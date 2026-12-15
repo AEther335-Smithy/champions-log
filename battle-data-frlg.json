@@ -116,6 +116,38 @@
       "source": "https://rotomlabs.net/firered-leafgreen/gym-leaders"
     },
     {
+      "id": "frlg-giovanni-hideout",
+      "name": "Giovanni (Rocket Hideout)",
+      "location": "Celadon City",
+      "category": "Team Rocket",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 95,
+          "level": 25,
+          "ability": "Rock Head",
+          "moves": "Bind · Rock Throw · Harden · Rage",
+          "item": "None"
+        },
+        {
+          "id": 111,
+          "level": 24,
+          "ability": "Lightning Rod",
+          "moves": "Tail Whip · Stomp · Fury Attack · Scary Face",
+          "item": "None"
+        },
+        {
+          "id": 115,
+          "level": 29,
+          "ability": "Early Bird",
+          "moves": "Bite · Tail Whip · Fake Out · Mega Punch",
+          "item": "None"
+        }
+      ],
+      "sprite": "giovanni-gen3",
+      "source": "https://rotomlabs.net/locations/firered-leafgreen/rocket-hideout"
+    },
+    {
       "id": "frlg-koga",
       "name": "Koga",
       "location": "Fuchsia City",
@@ -153,6 +185,45 @@
       ],
       "sprite": "koga-gen3",
       "source": "https://rotomlabs.net/firered-leafgreen/gym-leaders"
+    },
+    {
+      "id": "frlg-giovanni-silph",
+      "name": "Giovanni (Silph Co.)",
+      "location": "Saffron City",
+      "category": "Team Rocket",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 33,
+          "level": 37,
+          "ability": "Poison Point",
+          "moves": "Poison Sting · Horn Attack · Helping Hand · Fury Attack",
+          "item": "None"
+        },
+        {
+          "id": 115,
+          "level": 35,
+          "ability": "Early Bird",
+          "moves": "Tail Whip · Fake Out · Mega Punch · Rage",
+          "item": "None"
+        },
+        {
+          "id": 111,
+          "level": 37,
+          "ability": "Lightning Rod",
+          "moves": "Stomp · Fury Attack · Scary Face · Rock Blast",
+          "item": "None"
+        },
+        {
+          "id": 31,
+          "level": 41,
+          "ability": "Poison Point",
+          "moves": "Tail Whip · Double Kick · Poison Sting · Body Slam",
+          "item": "None"
+        }
+      ],
+      "sprite": "giovanni-gen3",
+      "source": "https://rotomlabs.net/locations/firered-leafgreen/silph-co"
     },
     {
       "id": "frlg-sabrina",
@@ -606,6 +677,116 @@
       }
     },
     {
+      "id": "frlg-warehouse-admin-f",
+      "name": "Rocket Admin (Female)",
+      "location": "Rocket Warehouse",
+      "category": "Team Rocket",
+      "phase": "Sevii Islands",
+      "team": [
+        {
+          "id": 89,
+          "level": 52,
+          "ability": "Stench",
+          "moves": "Sludge Bomb · Screech · Minimize · Rock Tomb",
+          "item": "None"
+        },
+        {
+          "id": 24,
+          "level": 53,
+          "ability": "Intimidate",
+          "moves": "Sludge Bomb · Bite · Earthquake · Iron Tail",
+          "item": "None"
+        },
+        {
+          "id": 45,
+          "level": 54,
+          "ability": "Chlorophyll",
+          "moves": "Sludge Bomb · Giga Drain · Sleep Powder · Stun Spore",
+          "item": "None"
+        }
+      ],
+      "sprite": "rocketgruntf",
+      "source": "https://rotomlabs.net/locations/firered-leafgreen/rocket-warehouse"
+    },
+    {
+      "id": "frlg-warehouse-admin-m",
+      "name": "Rocket Admin (Male)",
+      "location": "Rocket Warehouse",
+      "category": "Team Rocket",
+      "phase": "Sevii Islands",
+      "team": [
+        {
+          "id": 42,
+          "level": 53,
+          "ability": "Inner Focus",
+          "moves": "Confuse Ray · Sludge Bomb · Air Cutter · Shadow Ball",
+          "item": "None"
+        },
+        {
+          "id": 110,
+          "level": 54,
+          "ability": "Levitate",
+          "moves": "Sludge Bomb · Thunderbolt · Explosion · Shadow Ball",
+          "item": "None"
+        },
+        {
+          "id": 229,
+          "level": 55,
+          "ability": "Early Bird",
+          "moves": "Flamethrower · Crunch · Iron Tail · Shadow Ball",
+          "item": "None"
+        }
+      ],
+      "sprite": "rocketgrunt",
+      "source": "https://rotomlabs.net/locations/firered-leafgreen/rocket-warehouse"
+    },
+    {
+      "id": "frlg-gideon",
+      "name": "Scientist Gideon",
+      "location": "Rocket Warehouse",
+      "category": "Team Rocket",
+      "phase": "Sevii Islands",
+      "team": [
+        {
+          "id": 100,
+          "level": 46,
+          "ability": "Soundproof",
+          "moves": "Swift · Screech · Spark · Sonic Boom",
+          "item": "None"
+        },
+        {
+          "id": 101,
+          "level": 46,
+          "ability": "Soundproof",
+          "moves": "Spark · Sonic Boom · Screech · Charge",
+          "item": "None"
+        },
+        {
+          "id": 81,
+          "level": 46,
+          "ability": "Magnet Pull",
+          "moves": "Screech · Swift · Spark · Thunder Wave",
+          "item": "None"
+        },
+        {
+          "id": 82,
+          "level": 46,
+          "ability": "Magnet Pull",
+          "moves": "Tri Attack · Spark · Thunder Wave · Sonic Boom",
+          "item": "None"
+        },
+        {
+          "id": 137,
+          "level": 46,
+          "ability": "Trace",
+          "moves": "Tri Attack · Conversion · Recover · Psybeam",
+          "item": "None"
+        }
+      ],
+      "sprite": "scientist",
+      "source": "https://rotomlabs.net/locations/firered-leafgreen/rocket-warehouse"
+    },
+    {
       "id": "frlg-lorelei-rematch",
       "name": "Lorelei (Rematch)",
       "location": "Indigo Plateau",
@@ -931,187 +1112,6 @@
           }
         ]
       }
-    },
-    {
-      "id": "frlg-giovanni-hideout",
-      "name": "Giovanni (Rocket Hideout)",
-      "location": "Celadon City",
-      "category": "Team Rocket",
-      "phase": "Kanto",
-      "team": [
-        {
-          "id": 95,
-          "level": 25,
-          "ability": "Rock Head",
-          "moves": "Bind · Rock Throw · Harden · Rage",
-          "item": "None"
-        },
-        {
-          "id": 111,
-          "level": 24,
-          "ability": "Lightning Rod",
-          "moves": "Tail Whip · Stomp · Fury Attack · Scary Face",
-          "item": "None"
-        },
-        {
-          "id": 115,
-          "level": 29,
-          "ability": "Early Bird",
-          "moves": "Bite · Tail Whip · Fake Out · Mega Punch",
-          "item": "None"
-        }
-      ],
-      "sprite": "giovanni-gen3",
-      "source": "https://rotomlabs.net/locations/firered-leafgreen/rocket-hideout"
-    },
-    {
-      "id": "frlg-giovanni-silph",
-      "name": "Giovanni (Silph Co.)",
-      "location": "Saffron City",
-      "category": "Team Rocket",
-      "phase": "Kanto",
-      "team": [
-        {
-          "id": 33,
-          "level": 37,
-          "ability": "Poison Point",
-          "moves": "Poison Sting · Horn Attack · Helping Hand · Fury Attack",
-          "item": "None"
-        },
-        {
-          "id": 115,
-          "level": 35,
-          "ability": "Early Bird",
-          "moves": "Tail Whip · Fake Out · Mega Punch · Rage",
-          "item": "None"
-        },
-        {
-          "id": 111,
-          "level": 37,
-          "ability": "Lightning Rod",
-          "moves": "Stomp · Fury Attack · Scary Face · Rock Blast",
-          "item": "None"
-        },
-        {
-          "id": 31,
-          "level": 41,
-          "ability": "Poison Point",
-          "moves": "Tail Whip · Double Kick · Poison Sting · Body Slam",
-          "item": "None"
-        }
-      ],
-      "sprite": "giovanni-gen3",
-      "source": "https://rotomlabs.net/locations/firered-leafgreen/silph-co"
-    },
-    {
-      "id": "frlg-warehouse-admin-f",
-      "name": "Rocket Admin (Female)",
-      "location": "Rocket Warehouse",
-      "category": "Team Rocket",
-      "phase": "Sevii Islands",
-      "team": [
-        {
-          "id": 89,
-          "level": 52,
-          "ability": "Stench",
-          "moves": "Sludge Bomb · Screech · Minimize · Rock Tomb",
-          "item": "None"
-        },
-        {
-          "id": 24,
-          "level": 53,
-          "ability": "Intimidate",
-          "moves": "Sludge Bomb · Bite · Earthquake · Iron Tail",
-          "item": "None"
-        },
-        {
-          "id": 45,
-          "level": 54,
-          "ability": "Chlorophyll",
-          "moves": "Sludge Bomb · Giga Drain · Sleep Powder · Stun Spore",
-          "item": "None"
-        }
-      ],
-      "sprite": "rocketgruntf",
-      "source": "https://rotomlabs.net/locations/firered-leafgreen/rocket-warehouse"
-    },
-    {
-      "id": "frlg-warehouse-admin-m",
-      "name": "Rocket Admin (Male)",
-      "location": "Rocket Warehouse",
-      "category": "Team Rocket",
-      "phase": "Sevii Islands",
-      "team": [
-        {
-          "id": 42,
-          "level": 53,
-          "ability": "Inner Focus",
-          "moves": "Confuse Ray · Sludge Bomb · Air Cutter · Shadow Ball",
-          "item": "None"
-        },
-        {
-          "id": 110,
-          "level": 54,
-          "ability": "Levitate",
-          "moves": "Sludge Bomb · Thunderbolt · Explosion · Shadow Ball",
-          "item": "None"
-        },
-        {
-          "id": 229,
-          "level": 55,
-          "ability": "Early Bird",
-          "moves": "Flamethrower · Crunch · Iron Tail · Shadow Ball",
-          "item": "None"
-        }
-      ],
-      "sprite": "rocketgrunt",
-      "source": "https://rotomlabs.net/locations/firered-leafgreen/rocket-warehouse"
-    },
-    {
-      "id": "frlg-gideon",
-      "name": "Scientist Gideon",
-      "location": "Rocket Warehouse",
-      "category": "Team Rocket",
-      "phase": "Sevii Islands",
-      "team": [
-        {
-          "id": 100,
-          "level": 46,
-          "ability": "Soundproof",
-          "moves": "Swift · Screech · Spark · Sonic Boom",
-          "item": "None"
-        },
-        {
-          "id": 101,
-          "level": 46,
-          "ability": "Soundproof",
-          "moves": "Spark · Sonic Boom · Screech · Charge",
-          "item": "None"
-        },
-        {
-          "id": 81,
-          "level": 46,
-          "ability": "Magnet Pull",
-          "moves": "Screech · Swift · Spark · Thunder Wave",
-          "item": "None"
-        },
-        {
-          "id": 82,
-          "level": 46,
-          "ability": "Magnet Pull",
-          "moves": "Tri Attack · Spark · Thunder Wave · Sonic Boom",
-          "item": "None"
-        },
-        {
-          "id": 137,
-          "level": 46,
-          "ability": "Trace",
-          "moves": "Tri Attack · Conversion · Recover · Psybeam",
-          "item": "None"
-        }
-      ],
-      "sprite": "scientist",
-      "source": "https://rotomlabs.net/locations/firered-leafgreen/rocket-warehouse"
     }
   ]
 }
