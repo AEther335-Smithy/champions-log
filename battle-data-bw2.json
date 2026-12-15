@@ -4097,7 +4097,7 @@
       "location": "Black Tower — Area 1",
       "category": "Special",
       "phase": "Black Tower",
-      "sprite": "youngster",
+      "sprite": "pokemonbreeder",
       "source": "https://www.serebii.net/black2white2/bswth/",
       "note": "Fixed area boss; Normal Mode reference. The other-version facility requires the corresponding Key System unlock.",
       "sharedDifficulty": false,
@@ -4124,8 +4124,7 @@
           "item": "Muscle Band"
         }
       ],
-      "facilityBoss": true,
-      "noPortrait": true
+      "facilityBoss": true
     },
     {
       "id": "bw2-tower-2-bess",
@@ -4133,7 +4132,7 @@
       "location": "Black Tower — Area 2",
       "category": "Special",
       "phase": "Black Tower",
-      "sprite": "lass",
+      "sprite": "pokemonbreederf",
       "source": "https://www.serebii.net/black2white2/bswth/",
       "note": "Fixed area boss; Normal Mode reference. The other-version facility requires the corresponding Key System unlock.",
       "sharedDifficulty": false,
@@ -4160,8 +4159,7 @@
           "item": "Mystic Water"
         }
       ],
-      "facilityBoss": true,
-      "noPortrait": true
+      "facilityBoss": true
     },
     {
       "id": "bw2-tower-3-carlen",
@@ -4169,7 +4167,7 @@
       "location": "Black Tower — Area 3",
       "category": "Special",
       "phase": "Black Tower",
-      "sprite": "schoolkid",
+      "sprite": "pokemonranger",
       "source": "https://www.serebii.net/black2white2/bswth/",
       "note": "Fixed area boss; Normal Mode reference. The other-version facility requires the corresponding Key System unlock.",
       "sharedDifficulty": false,
@@ -4196,8 +4194,7 @@
           "item": "Life Orb"
         }
       ],
-      "facilityBoss": true,
-      "noPortrait": true
+      "facilityBoss": true
     },
     {
       "id": "bw2-tower-4-danelle",
@@ -4205,7 +4202,7 @@
       "location": "Black Tower — Area 4",
       "category": "Special",
       "phase": "Black Tower",
-      "sprite": "schoolkidf",
+      "sprite": "pokemonrangerf",
       "source": "https://www.serebii.net/black2white2/bswth/",
       "note": "Fixed area boss; Normal Mode reference. The other-version facility requires the corresponding Key System unlock.",
       "sharedDifficulty": false,
@@ -4232,8 +4229,7 @@
           "item": "Occa Berry"
         }
       ],
-      "facilityBoss": true,
-      "noPortrait": true
+      "facilityBoss": true
     },
     {
       "id": "bw2-tower-5-ellas",
@@ -4241,7 +4237,7 @@
       "location": "Black Tower — Area 5",
       "category": "Special",
       "phase": "Black Tower",
-      "sprite": "acetrainer",
+      "sprite": "veteran",
       "source": "https://www.serebii.net/black2white2/bswth/",
       "note": "Fixed area boss; Normal Mode reference. The other-version facility requires the corresponding Key System unlock.",
       "sharedDifficulty": false,
@@ -4268,8 +4264,7 @@
           "item": "Choice Scarf"
         }
       ],
-      "facilityBoss": true,
-      "noPortrait": true
+      "facilityBoss": true
     },
     {
       "id": "bw2-tower-6-freira",
@@ -4277,7 +4272,7 @@
       "location": "Black Tower — Area 6",
       "category": "Special",
       "phase": "Black Tower",
-      "sprite": "veteranf",
+      "sprite": "acetrainerf",
       "source": "https://www.serebii.net/black2white2/bswth/",
       "note": "Fixed area boss; Normal Mode reference. The other-version facility requires the corresponding Key System unlock.",
       "sharedDifficulty": false,
@@ -4304,8 +4299,7 @@
           "item": "Choice Band"
         }
       ],
-      "facilityBoss": true,
-      "noPortrait": true
+      "facilityBoss": true
     },
     {
       "id": "bw2-tower-7-gaius",
@@ -4313,7 +4307,7 @@
       "location": "Black Tower — Area 7",
       "category": "Special",
       "phase": "Black Tower",
-      "sprite": "veteran",
+      "sprite": "acetrainer",
       "source": "https://www.serebii.net/black2white2/bswth/",
       "note": "Fixed area boss; Normal Mode reference. The other-version facility requires the corresponding Key System unlock.",
       "sharedDifficulty": false,
@@ -4340,8 +4334,7 @@
           "item": "Focus Sash"
         }
       ],
-      "facilityBoss": true,
-      "noPortrait": true
+      "facilityBoss": true
     },
     {
       "id": "bw2-tower-8-harmony",
@@ -4349,7 +4342,7 @@
       "location": "Black Tower — Area 8",
       "category": "Special",
       "phase": "Black Tower",
-      "sprite": "acetrainerf",
+      "sprite": "veteranf",
       "source": "https://www.serebii.net/black2white2/bswth/",
       "note": "Fixed area boss; Normal Mode reference. The other-version facility requires the corresponding Key System unlock.",
       "sharedDifficulty": false,
@@ -4376,8 +4369,7 @@
           "item": "Mental Herb"
         }
       ],
-      "facilityBoss": true,
-      "noPortrait": true
+      "facilityBoss": true
     },
     {
       "id": "bw2-tower-9-ira",
@@ -4385,7 +4377,7 @@
       "location": "Black Tower — Area 9",
       "category": "Special",
       "phase": "Black Tower",
-      "sprite": "acetrainer",
+      "sprite": "veteran",
       "source": "https://www.serebii.net/black2white2/bswth/",
       "note": "Fixed area boss; Normal Mode reference. The other-version facility requires the corresponding Key System unlock.",
       "sharedDifficulty": false,
@@ -4412,8 +4404,7 @@
           "item": "Life Orb"
         }
       ],
-      "facilityBoss": true,
-      "noPortrait": true
+      "facilityBoss": true
     },
     {
       "id": "bw2-benga-black",
@@ -4456,7 +4447,7 @@
       "location": "Black Tower — Area 10",
       "category": "Special",
       "phase": "Black Tower",
-      "sprite": "acetrainerf",
+      "sprite": "veteranf",
       "source": "https://www.serebii.net/black2white2/bswth/",
       "note": "Fixed area boss; Normal Mode reference. Alternate Area 10 boss; availability depends on game and Benga completion. The other-version facility requires the corresponding Key System unlock.",
       "sharedDifficulty": false,
@@ -4483,8 +4474,7 @@
           "item": "White Herb"
         }
       ],
-      "facilityBoss": true,
-      "noPortrait": true
+      "facilityBoss": true
     },
     {
       "id": "bw2-treehollow-1-abigail",
@@ -4492,7 +4482,7 @@
       "location": "White Treehollow — Area 1",
       "category": "Special",
       "phase": "White Treehollow",
-      "sprite": "lass",
+      "sprite": "pokemonbreederf",
       "source": "https://www.serebii.net/black2white2/bswth/",
       "note": "Fixed area boss; Normal Mode reference. The other-version facility requires the corresponding Key System unlock.",
       "sharedDifficulty": false,
@@ -4519,8 +4509,7 @@
           "item": "Muscle Band"
         }
       ],
-      "facilityBoss": true,
-      "noPortrait": true
+      "facilityBoss": true
     },
     {
       "id": "bw2-treehollow-2-brent",
@@ -4528,7 +4517,7 @@
       "location": "White Treehollow — Area 2",
       "category": "Special",
       "phase": "White Treehollow",
-      "sprite": "youngster",
+      "sprite": "pokemonbreeder",
       "source": "https://www.serebii.net/black2white2/bswth/",
       "note": "Fixed area boss; Normal Mode reference. The other-version facility requires the corresponding Key System unlock.",
       "sharedDifficulty": false,
@@ -4555,8 +4544,7 @@
           "item": "Expert Belt"
         }
       ],
-      "facilityBoss": true,
-      "noPortrait": true
+      "facilityBoss": true
     },
     {
       "id": "bw2-treehollow-3-carleigh",
@@ -4564,7 +4552,7 @@
       "location": "White Treehollow — Area 3",
       "category": "Special",
       "phase": "White Treehollow",
-      "sprite": "schoolkidf",
+      "sprite": "pokemonrangerf",
       "source": "https://www.serebii.net/black2white2/bswth/",
       "note": "Fixed area boss; Normal Mode reference. The other-version facility requires the corresponding Key System unlock.",
       "sharedDifficulty": false,
@@ -4591,8 +4579,7 @@
           "item": "Life Orb"
         }
       ],
-      "facilityBoss": true,
-      "noPortrait": true
+      "facilityBoss": true
     },
     {
       "id": "bw2-treehollow-4-daneil",
@@ -4600,7 +4587,7 @@
       "location": "White Treehollow — Area 4",
       "category": "Special",
       "phase": "White Treehollow",
-      "sprite": "schoolkid",
+      "sprite": "pokemonranger",
       "source": "https://www.serebii.net/black2white2/bswth/",
       "note": "Fixed area boss; Normal Mode reference. The other-version facility requires the corresponding Key System unlock.",
       "sharedDifficulty": false,
@@ -4627,8 +4614,7 @@
           "item": "Zoom Lens"
         }
       ],
-      "facilityBoss": true,
-      "noPortrait": true
+      "facilityBoss": true
     },
     {
       "id": "bw2-treehollow-5-elie",
@@ -4636,7 +4622,7 @@
       "location": "White Treehollow — Area 5",
       "category": "Special",
       "phase": "White Treehollow",
-      "sprite": "acetrainerf",
+      "sprite": "veteranf",
       "source": "https://www.serebii.net/black2white2/bswth/",
       "note": "Fixed area boss; Normal Mode reference. The other-version facility requires the corresponding Key System unlock.",
       "sharedDifficulty": false,
@@ -4663,8 +4649,7 @@
           "item": "Choice Scarf"
         }
       ],
-      "facilityBoss": true,
-      "noPortrait": true
+      "facilityBoss": true
     },
     {
       "id": "bw2-treehollow-6-frederick",
@@ -4672,7 +4657,7 @@
       "location": "White Treehollow — Area 6",
       "category": "Special",
       "phase": "White Treehollow",
-      "sprite": "veteran",
+      "sprite": "acetrainer",
       "source": "https://www.serebii.net/black2white2/bswth/",
       "note": "Fixed area boss; Normal Mode reference. The other-version facility requires the corresponding Key System unlock.",
       "sharedDifficulty": false,
@@ -4699,8 +4684,7 @@
           "item": "Choice Scarf"
         }
       ],
-      "facilityBoss": true,
-      "noPortrait": true
+      "facilityBoss": true
     },
     {
       "id": "bw2-treehollow-7-gail",
@@ -4708,7 +4692,7 @@
       "location": "White Treehollow — Area 7",
       "category": "Special",
       "phase": "White Treehollow",
-      "sprite": "veteranf",
+      "sprite": "acetrainerf",
       "source": "https://www.serebii.net/black2white2/bswth/",
       "note": "Fixed area boss; Normal Mode reference. The other-version facility requires the corresponding Key System unlock.",
       "sharedDifficulty": false,
@@ -4735,8 +4719,7 @@
           "item": "Focus Sash"
         }
       ],
-      "facilityBoss": true,
-      "noPortrait": true
+      "facilityBoss": true
     },
     {
       "id": "bw2-treehollow-8-harmon",
@@ -4744,7 +4727,7 @@
       "location": "White Treehollow — Area 8",
       "category": "Special",
       "phase": "White Treehollow",
-      "sprite": "acetrainer",
+      "sprite": "veteran",
       "source": "https://www.serebii.net/black2white2/bswth/",
       "note": "Fixed area boss; Normal Mode reference. The other-version facility requires the corresponding Key System unlock.",
       "sharedDifficulty": false,
@@ -4771,8 +4754,7 @@
           "item": "Red Card"
         }
       ],
-      "facilityBoss": true,
-      "noPortrait": true
+      "facilityBoss": true
     },
     {
       "id": "bw2-treehollow-9-iria",
@@ -4780,7 +4762,7 @@
       "location": "White Treehollow — Area 9",
       "category": "Special",
       "phase": "White Treehollow",
-      "sprite": "acetrainerf",
+      "sprite": "veteranf",
       "source": "https://www.serebii.net/black2white2/bswth/",
       "note": "Fixed area boss; Normal Mode reference. The other-version facility requires the corresponding Key System unlock.",
       "sharedDifficulty": false,
@@ -4807,8 +4789,7 @@
           "item": "Air Balloon"
         }
       ],
-      "facilityBoss": true,
-      "noPortrait": true
+      "facilityBoss": true
     },
     {
       "id": "bw2-benga-white",
@@ -4851,7 +4832,7 @@
       "location": "White Treehollow — Area 10",
       "category": "Special",
       "phase": "White Treehollow",
-      "sprite": "acetrainer",
+      "sprite": "veteran",
       "source": "https://www.serebii.net/black2white2/bswth/",
       "note": "Fixed area boss; Normal Mode reference. Alternate Area 10 boss; availability depends on game and Benga completion. The other-version facility requires the corresponding Key System unlock.",
       "sharedDifficulty": false,
@@ -4878,8 +4859,7 @@
           "item": "White Herb"
         }
       ],
-      "facilityBoss": true,
-      "noPortrait": true
+      "facilityBoss": true
     }
   ]
 }
