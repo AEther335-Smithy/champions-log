@@ -12,14 +12,14 @@
           "id": 74,
           "level": 12,
           "ability": "Rock Head",
-          "moves": "Tackle \u00b7 Defense Curl",
+          "moves": "Tackle · Defense Curl",
           "item": "None"
         },
         {
           "id": 95,
           "level": 14,
           "ability": "Rock Head",
-          "moves": "Tackle \u00b7 Bind \u00b7 Rock Tomb",
+          "moves": "Tackle · Bind · Rock Tomb",
           "item": "None"
         }
       ],
@@ -37,14 +37,14 @@
           "id": 120,
           "level": 18,
           "ability": "Illuminate",
-          "moves": "Tackle \u00b7 Harden \u00b7 Recover \u00b7 Water Pulse",
+          "moves": "Tackle · Harden · Recover · Water Pulse",
           "item": "None"
         },
         {
           "id": 121,
           "level": 21,
           "ability": "Illuminate",
-          "moves": "Swift \u00b7 Recover \u00b7 Rapid Spin \u00b7 Water Pulse",
+          "moves": "Swift · Recover · Rapid Spin · Water Pulse",
           "item": "None"
         }
       ],
@@ -62,21 +62,21 @@
           "id": 100,
           "level": 21,
           "ability": "Soundproof",
-          "moves": "Sonic Boom \u00b7 Tackle \u00b7 Screech \u00b7 Shock Wave",
+          "moves": "Sonic Boom · Tackle · Screech · Shock Wave",
           "item": "None"
         },
         {
           "id": 25,
           "level": 18,
           "ability": "Static",
-          "moves": "Quick Attack \u00b7 Thunder Wave \u00b7 Double Team \u00b7 Shock Wave",
+          "moves": "Quick Attack · Thunder Wave · Double Team · Shock Wave",
           "item": "None"
         },
         {
           "id": 26,
           "level": 24,
           "ability": "Static",
-          "moves": "Quick Attack \u00b7 Thunder Wave \u00b7 Double Team \u00b7 Shock Wave",
+          "moves": "Quick Attack · Thunder Wave · Double Team · Shock Wave",
           "item": "None"
         }
       ],
@@ -94,21 +94,21 @@
           "id": 71,
           "level": 29,
           "ability": "Chlorophyll",
-          "moves": "Stun Spore \u00b7 Acid \u00b7 Poison Powder \u00b7 Giga Drain",
+          "moves": "Stun Spore · Acid · Poison Powder · Giga Drain",
           "item": "None"
         },
         {
           "id": 114,
           "level": 24,
           "ability": "Chlorophyll",
-          "moves": "Poison Powder \u00b7 Constrict \u00b7 Ingrain \u00b7 Giga Drain",
+          "moves": "Poison Powder · Constrict · Ingrain · Giga Drain",
           "item": "None"
         },
         {
           "id": 45,
           "level": 29,
           "ability": "Chlorophyll",
-          "moves": "Sleep Powder \u00b7 Acid \u00b7 Stun Spore \u00b7 Giga Drain",
+          "moves": "Sleep Powder · Acid · Stun Spore · Giga Drain",
           "item": "None"
         }
       ],
@@ -126,28 +126,28 @@
           "id": 109,
           "level": 37,
           "ability": "Levitate",
-          "moves": "Self-Destruct \u00b7 Sludge \u00b7 Smokescreen \u00b7 Toxic",
+          "moves": "Self-Destruct · Sludge · Smokescreen · Toxic",
           "item": "None"
         },
         {
           "id": 89,
           "level": 39,
           "ability": "Stench",
-          "moves": "Minimize \u00b7 Sludge \u00b7 Acid Armor \u00b7 Toxic",
+          "moves": "Minimize · Sludge · Acid Armor · Toxic",
           "item": "None"
         },
         {
           "id": 109,
           "level": 37,
           "ability": "Levitate",
-          "moves": "Self-Destruct \u00b7 Sludge \u00b7 Smokescreen \u00b7 Toxic",
+          "moves": "Self-Destruct · Sludge · Smokescreen · Toxic",
           "item": "None"
         },
         {
           "id": 110,
           "level": 43,
           "ability": "Levitate",
-          "moves": "Tackle \u00b7 Sludge \u00b7 Smokescreen \u00b7 Toxic",
+          "moves": "Tackle · Sludge · Smokescreen · Toxic",
           "item": "None"
         }
       ],
@@ -165,28 +165,28 @@
           "id": 64,
           "level": 38,
           "ability": "Synchronize",
-          "moves": "Psybeam \u00b7 Reflect \u00b7 Future Sight \u00b7 Calm Mind",
+          "moves": "Psybeam · Reflect · Future Sight · Calm Mind",
           "item": "None"
         },
         {
           "id": 122,
           "level": 37,
           "ability": "Soundproof",
-          "moves": "Barrier \u00b7 Psybeam \u00b7 Baton Pass \u00b7 Calm Mind",
+          "moves": "Barrier · Psybeam · Baton Pass · Calm Mind",
           "item": "None"
         },
         {
           "id": 49,
           "level": 38,
           "ability": "Shield Dust",
-          "moves": "Psybeam \u00b7 Gust \u00b7 Leech Life \u00b7 Supersonic",
+          "moves": "Psybeam · Gust · Leech Life · Supersonic",
           "item": "None"
         },
         {
           "id": 65,
           "level": 43,
           "ability": "Synchronize",
-          "moves": "Psychic \u00b7 Recover \u00b7 Future Sight \u00b7 Calm Mind",
+          "moves": "Psychic · Recover · Future Sight · Calm Mind",
           "item": "None"
         }
       ],
@@ -204,28 +204,28 @@
           "id": 58,
           "level": 42,
           "ability": "Intimidate",
-          "moves": "Bite \u00b7 Roar \u00b7 Take Down \u00b7 Fire Blast",
+          "moves": "Bite · Roar · Take Down · Fire Blast",
           "item": "None"
         },
         {
           "id": 77,
           "level": 40,
           "ability": "Run Away",
-          "moves": "Stomp \u00b7 Bounce \u00b7 Fire Spin \u00b7 Fire Blast",
+          "moves": "Stomp · Bounce · Fire Spin · Fire Blast",
           "item": "None"
         },
         {
           "id": 78,
           "level": 42,
           "ability": "Run Away",
-          "moves": "Stomp \u00b7 Bounce \u00b7 Fire Spin \u00b7 Fire Blast",
+          "moves": "Stomp · Bounce · Fire Spin · Fire Blast",
           "item": "None"
         },
         {
           "id": 59,
           "level": 47,
           "ability": "Intimidate",
-          "moves": "Bite \u00b7 Roar \u00b7 Take Down \u00b7 Fire Blast",
+          "moves": "Bite · Roar · Take Down · Fire Blast",
           "item": "None"
         }
       ],
@@ -243,35 +243,35 @@
           "id": 111,
           "level": 45,
           "ability": "Lightning Rod",
-          "moves": "Take Down \u00b7 Rock Blast \u00b7 Scary Face \u00b7 Earthquake",
+          "moves": "Take Down · Rock Blast · Scary Face · Earthquake",
           "item": "None"
         },
         {
           "id": 51,
           "level": 42,
           "ability": "Sand Veil",
-          "moves": "Slash \u00b7 Sand Tomb \u00b7 Mud-Slap \u00b7 Earthquake",
+          "moves": "Slash · Sand Tomb · Mud-Slap · Earthquake",
           "item": "None"
         },
         {
           "id": 31,
           "level": 44,
           "ability": "Poison Point",
-          "moves": "Body Slam \u00b7 Double Kick \u00b7 Poison Sting \u00b7 Earthquake",
+          "moves": "Body Slam · Double Kick · Poison Sting · Earthquake",
           "item": "None"
         },
         {
           "id": 34,
           "level": 45,
           "ability": "Poison Point",
-          "moves": "Thrash \u00b7 Double Kick \u00b7 Poison Sting \u00b7 Earthquake",
+          "moves": "Thrash · Double Kick · Poison Sting · Earthquake",
           "item": "None"
         },
         {
           "id": 111,
           "level": 50,
           "ability": "Lightning Rod",
-          "moves": "Take Down \u00b7 Rock Blast \u00b7 Scary Face \u00b7 Earthquake",
+          "moves": "Take Down · Rock Blast · Scary Face · Earthquake",
           "item": "None"
         }
       ],
@@ -283,41 +283,41 @@
       "name": "Lorelei",
       "location": "Indigo Plateau",
       "category": "Elite Four",
-      "phase": "Pok\u00e9mon League",
+      "phase": "Pokémon League",
       "team": [
         {
           "id": 87,
           "level": 52,
           "ability": "Thick Fat",
-          "moves": "Ice Beam \u00b7 Surf \u00b7 Hail \u00b7 Safeguard",
+          "moves": "Ice Beam · Surf · Hail · Safeguard",
           "item": "None"
         },
         {
           "id": 91,
           "level": 51,
           "ability": "Shell Armor",
-          "moves": "Spikes \u00b7 Protect \u00b7 Hail \u00b7 Dive",
+          "moves": "Spikes · Protect · Hail · Dive",
           "item": "None"
         },
         {
           "id": 80,
           "level": 52,
           "ability": "Oblivious",
-          "moves": "Ice Beam \u00b7 Surf \u00b7 Amnesia \u00b7 Yawn",
+          "moves": "Ice Beam · Surf · Amnesia · Yawn",
           "item": "None"
         },
         {
           "id": 124,
           "level": 54,
           "ability": "Oblivious",
-          "moves": "Ice Punch \u00b7 Double Slap \u00b7 Lovely Kiss \u00b7 Attract",
+          "moves": "Ice Punch · Double Slap · Lovely Kiss · Attract",
           "item": "None"
         },
         {
           "id": 131,
           "level": 54,
           "ability": "Water Absorb",
-          "moves": "Confuse Ray \u00b7 Ice Beam \u00b7 Surf \u00b7 Body Slam",
+          "moves": "Confuse Ray · Ice Beam · Surf · Body Slam",
           "item": "Sitrus Berry"
         }
       ],
@@ -329,41 +329,41 @@
       "name": "Bruno",
       "location": "Indigo Plateau",
       "category": "Elite Four",
-      "phase": "Pok\u00e9mon League",
+      "phase": "Pokémon League",
       "team": [
         {
           "id": 95,
           "level": 51,
           "ability": "Rock Head",
-          "moves": "Earthquake \u00b7 Rock Tomb \u00b7 Iron Tail \u00b7 Roar",
+          "moves": "Earthquake · Rock Tomb · Iron Tail · Roar",
           "item": "None"
         },
         {
           "id": 107,
           "level": 53,
           "ability": "Keen Eye",
-          "moves": "Sky Uppercut \u00b7 Mach Punch \u00b7 Rock Tomb \u00b7 Counter",
+          "moves": "Sky Uppercut · Mach Punch · Rock Tomb · Counter",
           "item": "None"
         },
         {
           "id": 106,
           "level": 53,
           "ability": "Limber",
-          "moves": "Mega Kick \u00b7 Foresight \u00b7 Brick Break \u00b7 Facade",
+          "moves": "Mega Kick · Foresight · Brick Break · Facade",
           "item": "None"
         },
         {
           "id": 95,
           "level": 54,
           "ability": "Rock Head",
-          "moves": "Double-Edge \u00b7 Earthquake \u00b7 Iron Tail \u00b7 Sand Tomb",
+          "moves": "Double-Edge · Earthquake · Iron Tail · Sand Tomb",
           "item": "None"
         },
         {
           "id": 68,
           "level": 56,
           "ability": "Guts",
-          "moves": "Cross Chop \u00b7 Bulk Up \u00b7 Scary Face \u00b7 Rock Tomb",
+          "moves": "Cross Chop · Bulk Up · Scary Face · Rock Tomb",
           "item": "Sitrus Berry"
         }
       ],
@@ -375,41 +375,41 @@
       "name": "Agatha",
       "location": "Indigo Plateau",
       "category": "Elite Four",
-      "phase": "Pok\u00e9mon League",
+      "phase": "Pokémon League",
       "team": [
         {
           "id": 94,
           "level": 54,
           "ability": "Levitate",
-          "moves": "Shadow Punch \u00b7 Confuse Ray \u00b7 Toxic \u00b7 Double Team",
+          "moves": "Shadow Punch · Confuse Ray · Toxic · Double Team",
           "item": "None"
         },
         {
           "id": 42,
           "level": 54,
           "ability": "Inner Focus",
-          "moves": "Confuse Ray \u00b7 Poison Fang \u00b7 Air Cutter \u00b7 Bite",
+          "moves": "Confuse Ray · Poison Fang · Air Cutter · Bite",
           "item": "None"
         },
         {
           "id": 93,
           "level": 53,
           "ability": "Levitate",
-          "moves": "Hypnosis \u00b7 Dream Eater \u00b7 Curse \u00b7 Mean Look",
+          "moves": "Hypnosis · Dream Eater · Curse · Mean Look",
           "item": "None"
         },
         {
           "id": 24,
           "level": 56,
           "ability": "Intimidate",
-          "moves": "Sludge Bomb \u00b7 Screech \u00b7 Iron Tail \u00b7 Bite",
+          "moves": "Sludge Bomb · Screech · Iron Tail · Bite",
           "item": "None"
         },
         {
           "id": 94,
           "level": 58,
           "ability": "Levitate",
-          "moves": "Shadow Ball \u00b7 Sludge Bomb \u00b7 Hypnosis \u00b7 Nightmare",
+          "moves": "Shadow Ball · Sludge Bomb · Hypnosis · Nightmare",
           "item": "Sitrus Berry"
         }
       ],
@@ -421,46 +421,516 @@
       "name": "Lance",
       "location": "Indigo Plateau",
       "category": "Elite Four",
-      "phase": "Pok\u00e9mon League",
+      "phase": "Pokémon League",
       "team": [
         {
           "id": 130,
           "level": 56,
           "ability": "Intimidate",
-          "moves": "Hyper Beam \u00b7 Dragon Rage \u00b7 Twister \u00b7 Bite",
+          "moves": "Hyper Beam · Dragon Rage · Twister · Bite",
           "item": "None"
         },
         {
           "id": 148,
           "level": 54,
           "ability": "Shed Skin",
-          "moves": "Hyper Beam \u00b7 Safeguard \u00b7 Dragon Rage \u00b7 Outrage",
+          "moves": "Hyper Beam · Safeguard · Dragon Rage · Outrage",
           "item": "None"
         },
         {
           "id": 148,
           "level": 54,
           "ability": "Shed Skin",
-          "moves": "Hyper Beam \u00b7 Safeguard \u00b7 Thunder Wave \u00b7 Outrage",
+          "moves": "Hyper Beam · Safeguard · Thunder Wave · Outrage",
           "item": "None"
         },
         {
           "id": 142,
           "level": 58,
           "ability": "Rock Head",
-          "moves": "Hyper Beam \u00b7 Ancient Power \u00b7 Wing Attack \u00b7 Scary Face",
+          "moves": "Hyper Beam · Ancient Power · Wing Attack · Scary Face",
           "item": "None"
         },
         {
           "id": 149,
           "level": 60,
           "ability": "Inner Focus",
-          "moves": "Hyper Beam \u00b7 Safeguard \u00b7 Outrage \u00b7 Wing Attack",
+          "moves": "Hyper Beam · Safeguard · Outrage · Wing Attack",
           "item": "Sitrus Berry"
         }
       ],
       "sprite": "lance-gen3",
       "source": "https://rotomlabs.net/firered-leafgreen/gym-leaders"
+    },
+    {
+      "id": "frlg-champion",
+      "name": "Champion Blue",
+      "location": "Indigo Plateau",
+      "category": "Champion",
+      "phase": "Pokémon League",
+      "source": "https://rotomlabs.net/firered-leafgreen/gym-leaders",
+      "sprite": "blue",
+      "variants": {
+        "Bulbasaur": [
+          {
+            "id": 18,
+            "level": 59,
+            "ability": "Keen Eye",
+            "moves": "Aerial Ace · Feather Dance · Sand Attack · Whirlwind",
+            "item": "None"
+          },
+          {
+            "id": 65,
+            "level": 57,
+            "ability": "Synchronize",
+            "moves": "Psychic · Future Sight · Recover · Reflect",
+            "item": "None"
+          },
+          {
+            "id": 112,
+            "level": 59,
+            "ability": "Lightning Rod",
+            "moves": "Take Down · Earthquake · Rock Tomb · Scary Face",
+            "item": "None"
+          },
+          {
+            "id": 103,
+            "level": 59,
+            "ability": "Chlorophyll",
+            "moves": "Giga Drain · Egg Bomb · Sleep Powder · Light Screen",
+            "item": "None"
+          },
+          {
+            "id": 130,
+            "level": 61,
+            "ability": "Intimidate",
+            "moves": "Hydro Pump · Dragon Rage · Bite · Thrash",
+            "item": "None"
+          },
+          {
+            "id": 6,
+            "level": 63,
+            "ability": "Blaze",
+            "moves": "Fire Blast · Aerial Ace · Slash · Fire Spin",
+            "item": "Sitrus Berry"
+          }
+        ],
+        "Charmander": [
+          {
+            "id": 18,
+            "level": 59,
+            "ability": "Keen Eye",
+            "moves": "Aerial Ace · Feather Dance · Sand Attack · Whirlwind",
+            "item": "None"
+          },
+          {
+            "id": 65,
+            "level": 57,
+            "ability": "Synchronize",
+            "moves": "Psychic · Future Sight · Recover · Reflect",
+            "item": "None"
+          },
+          {
+            "id": 112,
+            "level": 59,
+            "ability": "Lightning Rod",
+            "moves": "Take Down · Earthquake · Rock Tomb · Scary Face",
+            "item": "None"
+          },
+          {
+            "id": 59,
+            "level": 59,
+            "ability": "Intimidate",
+            "moves": "Extreme Speed · Flamethrower · Roar · Bite",
+            "item": "None"
+          },
+          {
+            "id": 103,
+            "level": 61,
+            "ability": "Chlorophyll",
+            "moves": "Giga Drain · Egg Bomb · Sleep Powder · Light Screen",
+            "item": "None"
+          },
+          {
+            "id": 9,
+            "level": 63,
+            "ability": "Torrent",
+            "moves": "Hydro Pump · Rain Dance · Skull Bash · Bite",
+            "item": "Sitrus Berry"
+          }
+        ],
+        "Squirtle": [
+          {
+            "id": 18,
+            "level": 59,
+            "ability": "Keen Eye",
+            "moves": "Aerial Ace · Feather Dance · Sand Attack · Whirlwind",
+            "item": "None"
+          },
+          {
+            "id": 65,
+            "level": 57,
+            "ability": "Synchronize",
+            "moves": "Psychic · Future Sight · Recover · Reflect",
+            "item": "None"
+          },
+          {
+            "id": 112,
+            "level": 59,
+            "ability": "Lightning Rod",
+            "moves": "Take Down · Earthquake · Rock Tomb · Scary Face",
+            "item": "None"
+          },
+          {
+            "id": 130,
+            "level": 59,
+            "ability": "Intimidate",
+            "moves": "Hydro Pump · Dragon Rage · Bite · Thrash",
+            "item": "None"
+          },
+          {
+            "id": 59,
+            "level": 61,
+            "ability": "Intimidate",
+            "moves": "Extreme Speed · Flamethrower · Roar · Bite",
+            "item": "None"
+          },
+          {
+            "id": 3,
+            "level": 63,
+            "ability": "Overgrow",
+            "moves": "Solar Beam · Synthesis · Sunny Day · Growth",
+            "item": "Sitrus Berry"
+          }
+        ]
+      }
+    },
+    {
+      "id": "frlg-lorelei-rematch",
+      "name": "Lorelei (Rematch)",
+      "location": "Indigo Plateau",
+      "category": "Elite Four",
+      "phase": "Pokémon League Rematches",
+      "source": "https://rotomlabs.net/firered-leafgreen/gym-leaders",
+      "sprite": "lorelei-gen3",
+      "team": [
+        {
+          "id": 87,
+          "level": 64,
+          "ability": "Thick Fat",
+          "moves": "Ice Beam · Surf · Signal Beam · Double Team",
+          "item": "None"
+        },
+        {
+          "id": 91,
+          "level": 63,
+          "ability": "Shell Armor",
+          "moves": "Ice Beam · Surf · Supersonic · Rain Dance",
+          "item": "None"
+        },
+        {
+          "id": 221,
+          "level": 63,
+          "ability": "Oblivious",
+          "moves": "Blizzard · Earthquake · Double-Edge · Rock Slide",
+          "item": "None"
+        },
+        {
+          "id": 124,
+          "level": 66,
+          "ability": "Oblivious",
+          "moves": "Ice Beam · Psychic · Lovely Kiss · Attract",
+          "item": "None"
+        },
+        {
+          "id": 131,
+          "level": 66,
+          "ability": "Water Absorb",
+          "moves": "Ice Beam · Surf · Psychic · Thunder",
+          "item": "Cheri Berry"
+        }
+      ]
+    },
+    {
+      "id": "frlg-bruno-rematch",
+      "name": "Bruno (Rematch)",
+      "location": "Indigo Plateau",
+      "category": "Elite Four",
+      "phase": "Pokémon League Rematches",
+      "source": "https://rotomlabs.net/firered-leafgreen/gym-leaders",
+      "sprite": "bruno-gen3",
+      "team": [
+        {
+          "id": 208,
+          "level": 65,
+          "ability": "Rock Head",
+          "moves": "Earthquake · Iron Tail · Crunch · Rock Tomb",
+          "item": "None"
+        },
+        {
+          "id": 107,
+          "level": 65,
+          "ability": "Keen Eye",
+          "moves": "Sky Uppercut · Mach Punch · Rock Slide · Counter",
+          "item": "None"
+        },
+        {
+          "id": 106,
+          "level": 65,
+          "ability": "Limber",
+          "moves": "Mega Kick · Foresight · Earthquake · Rock Slide",
+          "item": "None"
+        },
+        {
+          "id": 208,
+          "level": 66,
+          "ability": "Rock Head",
+          "moves": "Earthquake · Iron Tail · Crunch · Dragon Breath",
+          "item": "None"
+        },
+        {
+          "id": 68,
+          "level": 68,
+          "ability": "Guts",
+          "moves": "Cross Chop · Earthquake · Brick Break · Rock Slide",
+          "item": "Persim Berry"
+        }
+      ]
+    },
+    {
+      "id": "frlg-agatha-rematch",
+      "name": "Agatha (Rematch)",
+      "location": "Indigo Plateau",
+      "category": "Elite Four",
+      "phase": "Pokémon League Rematches",
+      "source": "https://rotomlabs.net/firered-leafgreen/gym-leaders",
+      "sprite": "agatha-gen3",
+      "team": [
+        {
+          "id": 94,
+          "level": 66,
+          "ability": "Levitate",
+          "moves": "Shadow Ball · Psychic · Confuse Ray · Hypnosis",
+          "item": "None"
+        },
+        {
+          "id": 169,
+          "level": 66,
+          "ability": "Inner Focus",
+          "moves": "Sludge Bomb · Air Cutter · Shadow Ball · Confuse Ray",
+          "item": "None"
+        },
+        {
+          "id": 200,
+          "level": 65,
+          "ability": "Levitate",
+          "moves": "Shadow Ball · Psychic · Thunderbolt · Attract",
+          "item": "None"
+        },
+        {
+          "id": 24,
+          "level": 68,
+          "ability": "Intimidate",
+          "moves": "Sludge Bomb · Earthquake · Giga Drain · Double Team",
+          "item": "None"
+        },
+        {
+          "id": 94,
+          "level": 70,
+          "ability": "Levitate",
+          "moves": "Shadow Ball · Psychic · Thunderbolt · Sludge Bomb",
+          "item": "Chesto Berry"
+        }
+      ]
+    },
+    {
+      "id": "frlg-lance-rematch",
+      "name": "Lance (Rematch)",
+      "location": "Indigo Plateau",
+      "category": "Elite Four",
+      "phase": "Pokémon League Rematches",
+      "source": "https://rotomlabs.net/firered-leafgreen/gym-leaders",
+      "sprite": "lance-gen3",
+      "team": [
+        {
+          "id": 130,
+          "level": 68,
+          "ability": "Intimidate",
+          "moves": "Hyper Beam · Dragon Dance · Earthquake · Thunder Wave",
+          "item": "None"
+        },
+        {
+          "id": 149,
+          "level": 66,
+          "ability": "Inner Focus",
+          "moves": "Hyper Beam · Earthquake · Dragon Claw · Flamethrower",
+          "item": "None"
+        },
+        {
+          "id": 230,
+          "level": 66,
+          "ability": "Swift Swim",
+          "moves": "Hyper Beam · Dragon Dance · Surf · Ice Beam",
+          "item": "None"
+        },
+        {
+          "id": 142,
+          "level": 70,
+          "ability": "Rock Head",
+          "moves": "Hyper Beam · Ancient Power · Aerial Ace · Earthquake",
+          "item": "None"
+        },
+        {
+          "id": 149,
+          "level": 72,
+          "ability": "Inner Focus",
+          "moves": "Hyper Beam · Outrage · Thunderbolt · Ice Beam",
+          "item": "Persim Berry"
+        }
+      ]
+    },
+    {
+      "id": "frlg-champion-rematch",
+      "name": "Champion Blue (Rematch)",
+      "location": "Indigo Plateau",
+      "category": "Champion",
+      "phase": "Pokémon League Rematches",
+      "source": "https://rotomlabs.net/firered-leafgreen/gym-leaders",
+      "sprite": "blue",
+      "variants": {
+        "Bulbasaur": [
+          {
+            "id": 214,
+            "level": 72,
+            "ability": "Swarm",
+            "moves": "Megahorn · Earthquake · Counter · Rock Tomb",
+            "item": "None"
+          },
+          {
+            "id": 65,
+            "level": 73,
+            "ability": "Synchronize",
+            "moves": "Psychic · Shadow Ball · Calm Mind · Reflect",
+            "item": "None"
+          },
+          {
+            "id": 248,
+            "level": 72,
+            "ability": "Sand Stream",
+            "moves": "Crunch · Earthquake · Thunderbolt · Aerial Ace",
+            "item": "None"
+          },
+          {
+            "id": 103,
+            "level": 73,
+            "ability": "Chlorophyll",
+            "moves": "Giga Drain · Psychic · Sleep Powder · Light Screen",
+            "item": "None"
+          },
+          {
+            "id": 130,
+            "level": 73,
+            "ability": "Intimidate",
+            "moves": "Hydro Pump · Dragon Dance · Earthquake · Hyper Beam",
+            "item": "None"
+          },
+          {
+            "id": 6,
+            "level": 75,
+            "ability": "Blaze",
+            "moves": "Fire Blast · Dragon Claw · Aerial Ace · Earthquake",
+            "item": "Sitrus Berry"
+          }
+        ],
+        "Charmander": [
+          {
+            "id": 214,
+            "level": 72,
+            "ability": "Swarm",
+            "moves": "Megahorn · Earthquake · Counter · Rock Tomb",
+            "item": "None"
+          },
+          {
+            "id": 65,
+            "level": 73,
+            "ability": "Synchronize",
+            "moves": "Psychic · Shadow Ball · Calm Mind · Reflect",
+            "item": "None"
+          },
+          {
+            "id": 248,
+            "level": 72,
+            "ability": "Sand Stream",
+            "moves": "Crunch · Earthquake · Thunderbolt · Aerial Ace",
+            "item": "None"
+          },
+          {
+            "id": 59,
+            "level": 73,
+            "ability": "Intimidate",
+            "moves": "Extreme Speed · Overheat · Aerial Ace · Iron Tail",
+            "item": "None"
+          },
+          {
+            "id": 103,
+            "level": 73,
+            "ability": "Chlorophyll",
+            "moves": "Giga Drain · Psychic · Sleep Powder · Light Screen",
+            "item": "None"
+          },
+          {
+            "id": 9,
+            "level": 75,
+            "ability": "Torrent",
+            "moves": "Hydro Pump · Ice Beam · Earthquake · Rain Dance",
+            "item": "Sitrus Berry"
+          }
+        ],
+        "Squirtle": [
+          {
+            "id": 214,
+            "level": 72,
+            "ability": "Swarm",
+            "moves": "Megahorn · Earthquake · Counter · Rock Tomb",
+            "item": "None"
+          },
+          {
+            "id": 65,
+            "level": 73,
+            "ability": "Synchronize",
+            "moves": "Psychic · Shadow Ball · Calm Mind · Reflect",
+            "item": "None"
+          },
+          {
+            "id": 248,
+            "level": 72,
+            "ability": "Sand Stream",
+            "moves": "Crunch · Earthquake · Thunderbolt · Aerial Ace",
+            "item": "None"
+          },
+          {
+            "id": 130,
+            "level": 73,
+            "ability": "Intimidate",
+            "moves": "Hydro Pump · Dragon Dance · Earthquake · Hyper Beam",
+            "item": "None"
+          },
+          {
+            "id": 59,
+            "level": 73,
+            "ability": "Intimidate",
+            "moves": "Extreme Speed · Overheat · Aerial Ace · Iron Tail",
+            "item": "None"
+          },
+          {
+            "id": 3,
+            "level": 75,
+            "ability": "Overgrow",
+            "moves": "Solar Beam · Sludge Bomb · Earthquake · Sunny Day",
+            "item": "Sitrus Berry"
+          }
+        ]
+      }
     }
   ]
 }
