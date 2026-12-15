@@ -2054,6 +2054,239 @@
         }
       ],
       "note": "Challenge Mode only; listed levels are displayed in-game levels."
+    },
+    {
+      "id": "bw2-alder-post",
+      "name": "Alder",
+      "location": "Floccesy Town",
+      "category": "Postgame",
+      "phase": "Postgame",
+      "sprite": "alder",
+      "source": "https://www.serebii.net/black2white2/strongtrainers.shtml",
+      "note": "Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 617,
+          "level": 60,
+          "ability": "Sticky Hold",
+          "moves": "Bug Buzz · Focus Blast · Giga Drain · Acid Spray",
+          "item": "None"
+        },
+        {
+          "id": 589,
+          "level": 60,
+          "ability": "Shell Armor",
+          "moves": "X-Scissor · Iron Head · Reversal · Swords Dance",
+          "item": "None"
+        },
+        {
+          "id": 626,
+          "level": 60,
+          "ability": "Reckless",
+          "moves": "Head Charge · Megahorn · Earthquake · Wild Charge",
+          "item": "None"
+        },
+        {
+          "id": 534,
+          "level": 60,
+          "ability": "Guts",
+          "moves": "Superpower · Stone Edge · Poison Jab · Earthquake",
+          "item": "None"
+        },
+        {
+          "id": 628,
+          "level": 60,
+          "ability": "Keen Eye",
+          "moves": "Crush Claw · Superpower · Aerial Ace · Rock Slide",
+          "item": "None"
+        },
+        {
+          "id": 637,
+          "level": 62,
+          "ability": "Flame Body",
+          "moves": "Heat Wave · Quiver Dance · Silver Wind · Psychic",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "bw2-cynthia-post",
+      "name": "Cynthia",
+      "location": "Undella Town",
+      "category": "Postgame",
+      "phase": "Postgame",
+      "sprite": "cynthia",
+      "source": "https://www.serebii.net/black2white2/strongtrainers.shtml",
+      "note": "Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 442,
+          "level": 76,
+          "ability": "Pressure",
+          "moves": "Shadow Ball · Double Team · Dream Eater · Hypnosis",
+          "item": "None"
+        },
+        {
+          "id": 350,
+          "level": 76,
+          "ability": "Marvel Scale",
+          "moves": "Blizzard · Hydro Pump · Attract · Rest",
+          "item": "None"
+        },
+        {
+          "id": 468,
+          "level": 76,
+          "ability": "Serene Grace",
+          "moves": "ExtremeSpeed · Aura Sphere · Air Slash · Thunder Wave",
+          "item": "None"
+        },
+        {
+          "id": 448,
+          "level": 76,
+          "ability": "Inner Focus",
+          "moves": "ExtremeSpeed · Close Combat · Flash Cannon · Psychic",
+          "item": "None"
+        },
+        {
+          "id": 471,
+          "level": 76,
+          "ability": "Snow Cloak",
+          "moves": "Ice Beam · Shadow Ball · Signal Beam · Barrier",
+          "item": "None"
+        },
+        {
+          "id": 445,
+          "level": 78,
+          "ability": "Sand Veil",
+          "moves": "Dragon Rush · Earthquake · Stone Edge · Fire Blast",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "bw2-colress-post",
+      "name": "Colress",
+      "location": "P2 Laboratory — Plasma Frigate",
+      "category": "Postgame",
+      "phase": "Postgame",
+      "sprite": "colress",
+      "source": "https://www.serebii.net/black2white2/strongtrainers.shtml",
+      "note": "Rotom is Wash Form. Published Normal Mode team. Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 82,
+          "level": 72,
+          "ability": "Sturdy",
+          "moves": "Volt Switch · Flash Cannon · Tri Attack · Thunder Wave",
+          "item": "Eviolite"
+        },
+        {
+          "id": 10009,
+          "level": 72,
+          "ability": "Levitate",
+          "moves": "Discharge · Hydro Pump · Will-O-Wisp · Substitute",
+          "item": "Life Orb"
+        },
+        {
+          "id": 376,
+          "level": 72,
+          "ability": "Clear Body",
+          "moves": "Meteor Mash · Zen Headbutt · Rock Slide · Agility",
+          "item": "Muscle Band"
+        },
+        {
+          "id": 606,
+          "level": 72,
+          "ability": "Synchronize",
+          "moves": "Psychic · Energy Ball · Calm Mind · Recover",
+          "item": "Leftovers"
+        },
+        {
+          "id": 462,
+          "level": 72,
+          "ability": "Sturdy",
+          "moves": "Thunderbolt · Flash Cannon · Hyper Beam · Thunder Wave",
+          "item": "Wise Glasses"
+        },
+        {
+          "id": 601,
+          "level": 74,
+          "ability": "Plus",
+          "moves": "Gear Grind · Wild Charge · Giga Impact · Shift Gear",
+          "item": "Air Balloon"
+        }
+      ]
+    },
+    {
+      "id": "bw2-benga-black",
+      "name": "Benga",
+      "location": "Black Tower — Area 10",
+      "category": "Postgame",
+      "phase": "Postgame",
+      "sprite": "benga",
+      "source": "https://www.serebii.net/black2white2/strongtrainers.shtml",
+      "note": "Normal Mode published team; other difficulty scaling not verified. Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 381,
+          "level": 80,
+          "ability": "Levitate",
+          "moves": "Draco Meteor · Psychic · Icy Wind · Thunderbolt",
+          "item": "White Herb"
+        },
+        {
+          "id": 445,
+          "level": 80,
+          "ability": "Sand Veil",
+          "moves": "Outrage · Earthquake · Fire Blast · Stone Edge",
+          "item": "Life Orb"
+        },
+        {
+          "id": 637,
+          "level": 80,
+          "ability": "Flame Body",
+          "moves": "Quiver Dance · Bug Buzz · Fire Blast · Psychic",
+          "item": "Focus Sash"
+        }
+      ]
+    },
+    {
+      "id": "bw2-benga-white",
+      "name": "Benga",
+      "location": "White Treehollow — Area 10",
+      "category": "Postgame",
+      "phase": "Postgame",
+      "sprite": "benga",
+      "source": "https://www.serebii.net/black2white2/strongtrainers.shtml",
+      "note": "Normal Mode published team; other difficulty scaling not verified. Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 380,
+          "level": 80,
+          "ability": "Levitate",
+          "moves": "Draco Meteor · Psychic · Icy Wind · Thunderbolt",
+          "item": "White Herb"
+        },
+        {
+          "id": 149,
+          "level": 80,
+          "ability": "Inner Focus",
+          "moves": "Outrage · Focus Blast · Fire Blast · Dragon Dance",
+          "item": "Life Orb"
+        },
+        {
+          "id": 637,
+          "level": 80,
+          "ability": "Flame Body",
+          "moves": "Quiver Dance · Bug Buzz · Fire Blast · Psychic",
+          "item": "Focus Sash"
+        }
+      ]
     }
   ]
 }
