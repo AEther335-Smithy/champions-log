@@ -2,6 +2,103 @@
   "version": 1,
   "battles": [
     {
+      "id": "frlg-rival-lab",
+      "name": "Rival Blue — Oak's Lab",
+      "location": "Pallet Town",
+      "category": "Rival",
+      "phase": "Kanto",
+      "sprite": "blue",
+      "source": "https://rotomlabs.net/locations/firered-leafgreen/pallet-town",
+      "variants": {
+        "Bulbasaur": [
+          {
+            "id": 4,
+            "level": 5,
+            "ability": "Blaze",
+            "moves": "Scratch · Growl",
+            "item": "None"
+          }
+        ],
+        "Charmander": [
+          {
+            "id": 7,
+            "level": 5,
+            "ability": "Torrent",
+            "moves": "Tackle · Tail Whip",
+            "item": "None"
+          }
+        ],
+        "Squirtle": [
+          {
+            "id": 1,
+            "level": 5,
+            "ability": "Overgrow",
+            "moves": "Tackle · Growl",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "frlg-rival-route22-early",
+      "name": "Rival Blue — Route 22 (Optional)",
+      "location": "Route 22",
+      "category": "Rival",
+      "phase": "Kanto",
+      "sprite": "blue",
+      "source": "https://rotomlabs.net/locations/firered-leafgreen/route-22",
+      "variants": {
+        "Bulbasaur": [
+          {
+            "id": 16,
+            "level": 9,
+            "ability": "Keen Eye",
+            "moves": "Tackle · Sand Attack",
+            "item": "None"
+          },
+          {
+            "id": 4,
+            "level": 9,
+            "ability": "Blaze",
+            "moves": "Scratch · Growl",
+            "item": "None"
+          }
+        ],
+        "Charmander": [
+          {
+            "id": 16,
+            "level": 9,
+            "ability": "Keen Eye",
+            "moves": "Tackle · Sand Attack",
+            "item": "None"
+          },
+          {
+            "id": 7,
+            "level": 9,
+            "ability": "Torrent",
+            "moves": "Tackle · Tail Whip",
+            "item": "None"
+          }
+        ],
+        "Squirtle": [
+          {
+            "id": 16,
+            "level": 9,
+            "ability": "Keen Eye",
+            "moves": "Tackle · Sand Attack",
+            "item": "None"
+          },
+          {
+            "id": 1,
+            "level": 9,
+            "ability": "Overgrow",
+            "moves": "Tackle · Growl",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
       "id": "frlg-brock",
       "name": "Brock",
       "location": "Pewter City",
@@ -27,6 +124,107 @@
       "source": "https://rotomlabs.net/firered-leafgreen/gym-leaders"
     },
     {
+      "id": "frlg-rival-cerulean",
+      "name": "Rival Blue — Cerulean City",
+      "location": "Cerulean City",
+      "category": "Rival",
+      "phase": "Kanto",
+      "sprite": "blue",
+      "source": "https://rotomlabs.net/locations/firered-leafgreen/cerulean-city",
+      "variants": {
+        "Bulbasaur": [
+          {
+            "id": 17,
+            "level": 17,
+            "ability": "Keen Eye",
+            "moves": "Tackle · Sand Attack · Gust · Quick Attack",
+            "item": "None"
+          },
+          {
+            "id": 63,
+            "level": 16,
+            "ability": "Synchronize",
+            "moves": "Teleport",
+            "item": "None"
+          },
+          {
+            "id": 19,
+            "level": 15,
+            "ability": "Run Away",
+            "moves": "Tackle · Tail Whip · Quick Attack",
+            "item": "None"
+          },
+          {
+            "id": 4,
+            "level": 18,
+            "ability": "Blaze",
+            "moves": "Metal Claw · Ember · Growl · Scratch",
+            "item": "None"
+          }
+        ],
+        "Charmander": [
+          {
+            "id": 17,
+            "level": 17,
+            "ability": "Keen Eye",
+            "moves": "Tackle · Sand Attack · Gust · Quick Attack",
+            "item": "None"
+          },
+          {
+            "id": 63,
+            "level": 16,
+            "ability": "Synchronize",
+            "moves": "Teleport",
+            "item": "None"
+          },
+          {
+            "id": 19,
+            "level": 15,
+            "ability": "Run Away",
+            "moves": "Tackle · Tail Whip · Quick Attack",
+            "item": "None"
+          },
+          {
+            "id": 7,
+            "level": 18,
+            "ability": "Torrent",
+            "moves": "Tackle · Tail Whip · Withdraw · Water Gun",
+            "item": "None"
+          }
+        ],
+        "Squirtle": [
+          {
+            "id": 17,
+            "level": 17,
+            "ability": "Keen Eye",
+            "moves": "Tackle · Sand Attack · Gust · Quick Attack",
+            "item": "None"
+          },
+          {
+            "id": 63,
+            "level": 16,
+            "ability": "Synchronize",
+            "moves": "Teleport",
+            "item": "None"
+          },
+          {
+            "id": 19,
+            "level": 15,
+            "ability": "Run Away",
+            "moves": "Tackle · Tail Whip · Quick Attack",
+            "item": "None"
+          },
+          {
+            "id": 1,
+            "level": 18,
+            "ability": "Overgrow",
+            "moves": "Sleep Powder · Poison Powder · Vine Whip · Leech Seed",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
       "id": "frlg-misty",
       "name": "Misty",
       "location": "Cerulean City",
@@ -50,6 +248,107 @@
       ],
       "sprite": "misty-gen3",
       "source": "https://rotomlabs.net/firered-leafgreen/gym-leaders"
+    },
+    {
+      "id": "frlg-rival-ss-anne",
+      "name": "Rival Blue — S.S. Anne",
+      "location": "S.S. Anne",
+      "category": "Rival",
+      "phase": "Kanto",
+      "sprite": "blue",
+      "source": "https://rotomlabs.net/locations/firered-leafgreen/ss-anne",
+      "variants": {
+        "Bulbasaur": [
+          {
+            "id": 17,
+            "level": 19,
+            "ability": "Keen Eye",
+            "moves": "Tackle · Sand Attack · Gust · Quick Attack",
+            "item": "None"
+          },
+          {
+            "id": 20,
+            "level": 16,
+            "ability": "Run Away",
+            "moves": "Tackle · Tail Whip · Quick Attack · Hyper Fang",
+            "item": "None"
+          },
+          {
+            "id": 64,
+            "level": 18,
+            "ability": "Synchronize",
+            "moves": "Teleport · Kinesis · Confusion · Disable",
+            "item": "None"
+          },
+          {
+            "id": 5,
+            "level": 20,
+            "ability": "Blaze",
+            "moves": "Growl · Ember · Metal Claw · Smokescreen",
+            "item": "None"
+          }
+        ],
+        "Charmander": [
+          {
+            "id": 17,
+            "level": 19,
+            "ability": "Keen Eye",
+            "moves": "Tackle · Sand Attack · Gust · Quick Attack",
+            "item": "None"
+          },
+          {
+            "id": 20,
+            "level": 16,
+            "ability": "Run Away",
+            "moves": "Tackle · Tail Whip · Quick Attack · Hyper Fang",
+            "item": "None"
+          },
+          {
+            "id": 64,
+            "level": 18,
+            "ability": "Synchronize",
+            "moves": "Teleport · Kinesis · Confusion · Disable",
+            "item": "None"
+          },
+          {
+            "id": 8,
+            "level": 20,
+            "ability": "Torrent",
+            "moves": "Bubble · Withdraw · Water Gun · Bite",
+            "item": "None"
+          }
+        ],
+        "Squirtle": [
+          {
+            "id": 17,
+            "level": 19,
+            "ability": "Keen Eye",
+            "moves": "Tackle · Sand Attack · Gust · Quick Attack",
+            "item": "None"
+          },
+          {
+            "id": 20,
+            "level": 16,
+            "ability": "Run Away",
+            "moves": "Tackle · Tail Whip · Quick Attack · Hyper Fang",
+            "item": "None"
+          },
+          {
+            "id": 64,
+            "level": 18,
+            "ability": "Synchronize",
+            "moves": "Teleport · Kinesis · Confusion · Disable",
+            "item": "None"
+          },
+          {
+            "id": 2,
+            "level": 20,
+            "ability": "Overgrow",
+            "moves": "Leech Seed · Vine Whip · Poison Powder · Sleep Powder",
+            "item": "None"
+          }
+        ]
+      }
     },
     {
       "id": "frlg-ltsurge",
@@ -82,6 +381,128 @@
       ],
       "sprite": "ltsurge-gen3",
       "source": "https://rotomlabs.net/firered-leafgreen/gym-leaders"
+    },
+    {
+      "id": "frlg-rival-tower",
+      "name": "Rival Blue — Pokémon Tower",
+      "location": "Lavender Town",
+      "category": "Rival",
+      "phase": "Kanto",
+      "sprite": "blue",
+      "source": "https://rotomlabs.net/locations/firered-leafgreen/pokemon-tower",
+      "variants": {
+        "Bulbasaur": [
+          {
+            "id": 17,
+            "level": 25,
+            "ability": "Keen Eye",
+            "moves": "Sand Attack · Gust · Quick Attack · Whirlwind",
+            "item": "None"
+          },
+          {
+            "id": 102,
+            "level": 23,
+            "ability": "Chlorophyll",
+            "moves": "Hypnosis · Reflect · Leech Seed · Confusion",
+            "item": "None"
+          },
+          {
+            "id": 130,
+            "level": 22,
+            "ability": "Intimidate",
+            "moves": "Thrash · Bite",
+            "item": "None"
+          },
+          {
+            "id": 64,
+            "level": 20,
+            "ability": "Synchronize",
+            "moves": "Teleport · Kinesis · Confusion · Disable",
+            "item": "None"
+          },
+          {
+            "id": 5,
+            "level": 25,
+            "ability": "Blaze",
+            "moves": "Growl · Ember · Metal Claw · Smokescreen",
+            "item": "None"
+          }
+        ],
+        "Charmander": [
+          {
+            "id": 17,
+            "level": 25,
+            "ability": "Keen Eye",
+            "moves": "Sand Attack · Gust · Quick Attack · Whirlwind",
+            "item": "None"
+          },
+          {
+            "id": 58,
+            "level": 23,
+            "ability": "Intimidate",
+            "moves": "Roar · Ember · Leer · Odor Sleuth",
+            "item": "None"
+          },
+          {
+            "id": 102,
+            "level": 22,
+            "ability": "Chlorophyll",
+            "moves": "Hypnosis · Reflect · Leech Seed · Confusion",
+            "item": "None"
+          },
+          {
+            "id": 64,
+            "level": 20,
+            "ability": "Synchronize",
+            "moves": "Teleport · Kinesis · Confusion · Disable",
+            "item": "None"
+          },
+          {
+            "id": 8,
+            "level": 25,
+            "ability": "Torrent",
+            "moves": "Withdraw · Water Gun · Bite · Rapid Spin",
+            "item": "None"
+          }
+        ],
+        "Squirtle": [
+          {
+            "id": 17,
+            "level": 25,
+            "ability": "Keen Eye",
+            "moves": "Sand Attack · Gust · Quick Attack · Whirlwind",
+            "item": "None"
+          },
+          {
+            "id": 130,
+            "level": 23,
+            "ability": "Intimidate",
+            "moves": "Thrash · Bite",
+            "item": "None"
+          },
+          {
+            "id": 58,
+            "level": 22,
+            "ability": "Intimidate",
+            "moves": "Roar · Ember · Leer · Odor Sleuth",
+            "item": "None"
+          },
+          {
+            "id": 64,
+            "level": 20,
+            "ability": "Synchronize",
+            "moves": "Teleport · Kinesis · Confusion · Disable",
+            "item": "None"
+          },
+          {
+            "id": 2,
+            "level": 25,
+            "ability": "Overgrow",
+            "moves": "Vine Whip · Poison Powder · Sleep Powder · Razor Leaf",
+            "item": "None"
+          }
+        ]
+      }
     },
     {
       "id": "frlg-erika",
@@ -185,6 +606,128 @@
       ],
       "sprite": "koga-gen3",
       "source": "https://rotomlabs.net/firered-leafgreen/gym-leaders"
+    },
+    {
+      "id": "frlg-rival-silph",
+      "name": "Rival Blue — Silph Co.",
+      "location": "Saffron City",
+      "category": "Rival",
+      "phase": "Kanto",
+      "sprite": "blue",
+      "source": "https://rotomlabs.net/locations/firered-leafgreen/silph-co",
+      "variants": {
+        "Bulbasaur": [
+          {
+            "id": 18,
+            "level": 37,
+            "ability": "Keen Eye",
+            "moves": "Quick Attack · Whirlwind · Wing Attack · Feather Dance",
+            "item": "None"
+          },
+          {
+            "id": 102,
+            "level": 38,
+            "ability": "Chlorophyll",
+            "moves": "Confusion · Stun Spore · Poison Powder · Sleep Powder",
+            "item": "None"
+          },
+          {
+            "id": 130,
+            "level": 35,
+            "ability": "Intimidate",
+            "moves": "Bite · Dragon Rage · Leer · Twister",
+            "item": "None"
+          },
+          {
+            "id": 65,
+            "level": 35,
+            "ability": "Synchronize",
+            "moves": "Reflect · Recover · Future Sight · Calm Mind",
+            "item": "None"
+          },
+          {
+            "id": 6,
+            "level": 40,
+            "ability": "Blaze",
+            "moves": "Smokescreen · Scary Face · Flamethrower · Wing Attack",
+            "item": "None"
+          }
+        ],
+        "Charmander": [
+          {
+            "id": 18,
+            "level": 37,
+            "ability": "Keen Eye",
+            "moves": "Quick Attack · Whirlwind · Wing Attack · Feather Dance",
+            "item": "None"
+          },
+          {
+            "id": 58,
+            "level": 38,
+            "ability": "Intimidate",
+            "moves": "Odor Sleuth · Take Down · Flame Wheel · Helping Hand",
+            "item": "None"
+          },
+          {
+            "id": 102,
+            "level": 35,
+            "ability": "Chlorophyll",
+            "moves": "Leech Seed · Confusion · Stun Spore · Poison Powder",
+            "item": "None"
+          },
+          {
+            "id": 65,
+            "level": 35,
+            "ability": "Synchronize",
+            "moves": "Reflect · Recover · Future Sight · Calm Mind",
+            "item": "None"
+          },
+          {
+            "id": 9,
+            "level": 40,
+            "ability": "Torrent",
+            "moves": "Water Gun · Bite · Rapid Spin · Protect",
+            "item": "None"
+          }
+        ],
+        "Squirtle": [
+          {
+            "id": 18,
+            "level": 37,
+            "ability": "Keen Eye",
+            "moves": "Quick Attack · Whirlwind · Wing Attack · Feather Dance",
+            "item": "None"
+          },
+          {
+            "id": 130,
+            "level": 38,
+            "ability": "Intimidate",
+            "moves": "Bite · Dragon Rage · Leer · Twister",
+            "item": "None"
+          },
+          {
+            "id": 58,
+            "level": 35,
+            "ability": "Intimidate",
+            "moves": "Leer · Odor Sleuth · Take Down · Flame Wheel",
+            "item": "None"
+          },
+          {
+            "id": 65,
+            "level": 35,
+            "ability": "Synchronize",
+            "moves": "Reflect · Recover · Future Sight · Calm Mind",
+            "item": "None"
+          },
+          {
+            "id": 3,
+            "level": 40,
+            "ability": "Overgrow",
+            "moves": "Poison Powder · Sleep Powder · Razor Leaf · Sweet Scent",
+            "item": "None"
+          }
+        ]
+      }
     },
     {
       "id": "frlg-giovanni-silph",
@@ -348,6 +891,149 @@
       ],
       "sprite": "giovanni-gen3",
       "source": "https://rotomlabs.net/firered-leafgreen/gym-leaders"
+    },
+    {
+      "id": "frlg-rival-route22-late",
+      "name": "Rival Blue — Route 22 (Late)",
+      "location": "Route 22",
+      "category": "Rival",
+      "phase": "Kanto",
+      "sprite": "blue",
+      "source": "https://rotomlabs.net/locations/firered-leafgreen/route-22",
+      "variants": {
+        "Bulbasaur": [
+          {
+            "id": 18,
+            "level": 47,
+            "ability": "Keen Eye",
+            "moves": "Feather Dance · Wing Attack · Gust · Quick Attack",
+            "item": "None"
+          },
+          {
+            "id": 111,
+            "level": 45,
+            "ability": "Lightning Rod",
+            "moves": "Take Down · Horn Drill · Rock Blast · Fury Attack",
+            "item": "None"
+          },
+          {
+            "id": 102,
+            "level": 45,
+            "ability": "Chlorophyll",
+            "moves": "Solar Beam · Sleep Powder · Poison Powder · Stun Spore",
+            "item": "None"
+          },
+          {
+            "id": 130,
+            "level": 45,
+            "ability": "Intimidate",
+            "moves": "Hydro Pump · Twister · Leer · Rain Dance",
+            "item": "None"
+          },
+          {
+            "id": 65,
+            "level": 47,
+            "ability": "Synchronize",
+            "moves": "Psychic · Calm Mind · Future Sight · Disable",
+            "item": "None"
+          },
+          {
+            "id": 6,
+            "level": 53,
+            "ability": "Blaze",
+            "moves": "Flamethrower · Wing Attack · Slash · Scary Face",
+            "item": "None"
+          }
+        ],
+        "Charmander": [
+          {
+            "id": 18,
+            "level": 47,
+            "ability": "Keen Eye",
+            "moves": "Feather Dance · Wing Attack · Gust · Quick Attack",
+            "item": "None"
+          },
+          {
+            "id": 111,
+            "level": 45,
+            "ability": "Lightning Rod",
+            "moves": "Take Down · Horn Drill · Rock Blast · Fury Attack",
+            "item": "None"
+          },
+          {
+            "id": 58,
+            "level": 45,
+            "ability": "Intimidate",
+            "moves": "Flame Wheel · Take Down · Leer · Agility",
+            "item": "None"
+          },
+          {
+            "id": 102,
+            "level": 45,
+            "ability": "Chlorophyll",
+            "moves": "Solar Beam · Sleep Powder · Poison Powder · Stun Spore",
+            "item": "None"
+          },
+          {
+            "id": 65,
+            "level": 47,
+            "ability": "Synchronize",
+            "moves": "Psychic · Calm Mind · Future Sight · Disable",
+            "item": "None"
+          },
+          {
+            "id": 9,
+            "level": 53,
+            "ability": "Torrent",
+            "moves": "Water Gun · Rain Dance · Bite · Rapid Spin",
+            "item": "None"
+          }
+        ],
+        "Squirtle": [
+          {
+            "id": 18,
+            "level": 47,
+            "ability": "Keen Eye",
+            "moves": "Feather Dance · Wing Attack · Gust · Quick Attack",
+            "item": "None"
+          },
+          {
+            "id": 111,
+            "level": 45,
+            "ability": "Lightning Rod",
+            "moves": "Take Down · Horn Drill · Rock Blast · Fury Attack",
+            "item": "None"
+          },
+          {
+            "id": 130,
+            "level": 45,
+            "ability": "Intimidate",
+            "moves": "Hydro Pump · Twister · Leer · Rain Dance",
+            "item": "None"
+          },
+          {
+            "id": 58,
+            "level": 45,
+            "ability": "Intimidate",
+            "moves": "Flame Wheel · Take Down · Leer · Agility",
+            "item": "None"
+          },
+          {
+            "id": 65,
+            "level": 47,
+            "ability": "Synchronize",
+            "moves": "Psychic · Calm Mind · Future Sight · Disable",
+            "item": "None"
+          },
+          {
+            "id": 3,
+            "level": 53,
+            "ability": "Overgrow",
+            "moves": "Razor Leaf · Sweet Scent · Growth · Synthesis",
+            "item": "None"
+          }
+        ]
+      }
     },
     {
       "id": "frlg-lorelei",
