@@ -1,0 +1,763 @@
+{
+  "version": 1,
+  "battles": [
+    {
+      "id": "bw-striaton",
+      "name": "Cilan / Chili / Cress",
+      "location": "Striaton City",
+      "category": "Gym",
+      "phase": "Unova",
+      "sprite": "cilan",
+      "source": "https://www.serebii.net/blackwhite/gyms.shtml",
+      "variants": {
+        "Snivy": [
+          {
+            "id": 506,
+            "level": 12,
+            "ability": "Vital Spirit",
+            "moves": "Bite \u00b7 Work Up \u00b7 Odor Sleuth \u00b7 Helping Hand",
+            "item": "None"
+          },
+          {
+            "id": 513,
+            "level": 14,
+            "ability": "Gluttony",
+            "moves": "Incinerate \u00b7 Work Up \u00b7 Lick \u00b7 Fury Swipes",
+            "item": "None"
+          }
+        ],
+        "Tepig": [
+          {
+            "id": 506,
+            "level": 12,
+            "ability": "Vital Spirit",
+            "moves": "Bite \u00b7 Work Up \u00b7 Odor Sleuth \u00b7 Helping Hand",
+            "item": "None"
+          },
+          {
+            "id": 515,
+            "level": 14,
+            "ability": "Gluttony",
+            "moves": "Water Gun \u00b7 Work Up \u00b7 Lick \u00b7 Fury Swipes",
+            "item": "None"
+          }
+        ],
+        "Oshawott": [
+          {
+            "id": 506,
+            "level": 12,
+            "ability": "Vital Spirit",
+            "moves": "Bite \u00b7 Work Up \u00b7 Odor Sleuth \u00b7 Helping Hand",
+            "item": "None"
+          },
+          {
+            "id": 511,
+            "level": 14,
+            "ability": "Gluttony",
+            "moves": "Vine Whip \u00b7 Work Up \u00b7 Lick \u00b7 Fury Swipes",
+            "item": "None"
+          }
+        ]
+      },
+      "variantSprites": {
+        "Snivy": "chili",
+        "Tepig": "cress",
+        "Oshawott": "cilan"
+      },
+      "note": "Trainer data transcribed from Serebii; independent game-data verification pending."
+    },
+    {
+      "id": "bw-lenora",
+      "name": "Lenora",
+      "location": "Nacrene City",
+      "category": "Gym",
+      "phase": "Unova",
+      "sprite": "lenora",
+      "source": "https://www.serebii.net/blackwhite/gyms.shtml",
+      "team": [
+        {
+          "id": 507,
+          "level": 18,
+          "ability": "Intimidate",
+          "moves": "Take Down \u00b7 Bite \u00b7 Retaliate \u00b7 Leer",
+          "item": "None"
+        },
+        {
+          "id": 505,
+          "level": 20,
+          "ability": "Illuminate",
+          "moves": "Leer \u00b7 Crunch \u00b7 Retaliate \u00b7 Hypnosis",
+          "item": "None"
+        }
+      ],
+      "note": "Trainer data transcribed from Serebii; independent game-data verification pending."
+    },
+    {
+      "id": "bw-burgh",
+      "name": "Burgh",
+      "location": "Castelia City",
+      "category": "Gym",
+      "phase": "Unova",
+      "sprite": "burgh",
+      "source": "https://www.serebii.net/blackwhite/gyms.shtml",
+      "team": [
+        {
+          "id": 544,
+          "level": 21,
+          "ability": "Poison Point",
+          "moves": "Poison Tail \u00b7 Struggle Bug \u00b7 Pursuit \u00b7 Screech",
+          "item": "None"
+        },
+        {
+          "id": 557,
+          "level": 21,
+          "ability": "Sturdy",
+          "moves": "Smack Down \u00b7 Struggle Bug \u00b7 Faint Attack \u00b7 Sand Attack",
+          "item": "None"
+        },
+        {
+          "id": 542,
+          "level": 23,
+          "ability": "Swarm",
+          "moves": "Razor Leaf \u00b7 Struggle Bug \u00b7 String Shot \u00b7 Protect",
+          "item": "None"
+        }
+      ],
+      "note": "Trainer data transcribed from Serebii; independent game-data verification pending."
+    },
+    {
+      "id": "bw-elesa",
+      "name": "Elesa",
+      "location": "Nimbasa City",
+      "category": "Gym",
+      "phase": "Unova",
+      "sprite": "elesa",
+      "source": "https://www.serebii.net/blackwhite/gyms.shtml",
+      "team": [
+        {
+          "id": 587,
+          "level": 25,
+          "ability": "Static",
+          "moves": "Pursuit \u00b7 Quick Attack \u00b7 Volt Switch \u00b7 Aerial Ace",
+          "item": "None"
+        },
+        {
+          "id": 587,
+          "level": 25,
+          "ability": "Static",
+          "moves": "Pursuit \u00b7 Quick Attack \u00b7 Volt Switch \u00b7 Aerial Ace",
+          "item": "None"
+        },
+        {
+          "id": 523,
+          "level": 27,
+          "ability": "Lightning Rod",
+          "moves": "Quick Attack \u00b7 Spark \u00b7 Volt Switch \u00b7 Flame Charge",
+          "item": "None"
+        }
+      ],
+      "note": "Trainer data transcribed from Serebii; independent game-data verification pending."
+    },
+    {
+      "id": "bw-clay",
+      "name": "Clay",
+      "location": "Driftveil City",
+      "category": "Gym",
+      "phase": "Unova",
+      "sprite": "clay",
+      "source": "https://www.serebii.net/blackwhite/gyms.shtml",
+      "team": [
+        {
+          "id": 552,
+          "level": 29,
+          "ability": "Intimidate",
+          "moves": "Crunch \u00b7 Swagger \u00b7 Bulldoze \u00b7 Torment",
+          "item": "None"
+        },
+        {
+          "id": 536,
+          "level": 29,
+          "ability": "Swift Swim",
+          "moves": "Muddy Water \u00b7 Aqua Ring \u00b7 Bulldoze \u00b7 Bubble Beam",
+          "item": "None"
+        },
+        {
+          "id": 530,
+          "level": 31,
+          "ability": "Sand Rush",
+          "moves": "Slash \u00b7 Rock Slide \u00b7 Bulldoze \u00b7 Hone Claws",
+          "item": "None"
+        }
+      ],
+      "note": "Trainer data transcribed from Serebii; independent game-data verification pending."
+    },
+    {
+      "id": "bw-skyla",
+      "name": "Skyla",
+      "location": "Mistralton City",
+      "category": "Gym",
+      "phase": "Unova",
+      "sprite": "skyla",
+      "source": "https://www.serebii.net/blackwhite/gyms.shtml",
+      "team": [
+        {
+          "id": 528,
+          "level": 33,
+          "ability": "Unaware",
+          "moves": "Heart Stamp \u00b7 Amnesia \u00b7 Acrobatics \u00b7 Assurance",
+          "item": "None"
+        },
+        {
+          "id": 521,
+          "level": 33,
+          "ability": "Big Pecks",
+          "moves": "Quick Attack \u00b7 Air Slash \u00b7 Leer \u00b7 Razor Wind",
+          "item": "None"
+        },
+        {
+          "id": 581,
+          "level": 35,
+          "ability": "Keen Eye",
+          "moves": "Aqua Ring \u00b7 Aerial Ace \u00b7 Air Slash \u00b7 Bubble Beam",
+          "item": "None"
+        }
+      ],
+      "note": "Trainer data transcribed from Serebii; independent game-data verification pending."
+    },
+    {
+      "id": "bw-brycen",
+      "name": "Brycen",
+      "location": "Icirrus City",
+      "category": "Gym",
+      "phase": "Unova",
+      "sprite": "brycen",
+      "source": "https://www.serebii.net/blackwhite/gyms.shtml",
+      "team": [
+        {
+          "id": 583,
+          "level": 37,
+          "ability": "Ice Body",
+          "moves": "Mirror Shot \u00b7 Acid Armor \u00b7 Frost Breath \u00b7 Astonish",
+          "item": "None"
+        },
+        {
+          "id": 615,
+          "level": 37,
+          "ability": "Levitate",
+          "moves": "Reflect \u00b7 Aurora Beam \u00b7 Frost Breath \u00b7 Rapid Spin",
+          "item": "None"
+        },
+        {
+          "id": 614,
+          "level": 39,
+          "ability": "Snow Cloak",
+          "moves": "Slash \u00b7 Brine \u00b7 Icicle Crash \u00b7 Swagger",
+          "item": "None"
+        }
+      ],
+      "note": "Trainer data transcribed from Serebii; independent game-data verification pending."
+    },
+    {
+      "id": "bw-drayden",
+      "name": "Drayden",
+      "location": "Opelucid City",
+      "category": "Gym",
+      "phase": "Unova",
+      "sprite": "drayden",
+      "source": "https://www.serebii.net/blackwhite/gyms.shtml",
+      "team": [
+        {
+          "id": 611,
+          "level": 41,
+          "ability": "Rivalry",
+          "moves": "Dragon Dance \u00b7 Dragon Rage \u00b7 Dragon Tail \u00b7 Assurance",
+          "item": "None"
+        },
+        {
+          "id": 621,
+          "level": 41,
+          "ability": "Rough Skin",
+          "moves": "Chip Away \u00b7 Revenge \u00b7 Dragon Tail \u00b7 Night Slash",
+          "item": "None"
+        },
+        {
+          "id": 612,
+          "level": 43,
+          "ability": "Mold Breaker",
+          "moves": "Dragon Dance \u00b7 Slash \u00b7 Dragon Tail \u00b7 Assurance",
+          "item": "None"
+        }
+      ],
+      "versions": [
+        "black"
+      ],
+      "note": "Trainer data transcribed from Serebii; independent game-data verification pending."
+    },
+    {
+      "id": "bw-iris",
+      "name": "Iris",
+      "location": "Opelucid City",
+      "category": "Gym",
+      "phase": "Unova",
+      "sprite": "iris",
+      "source": "https://www.serebii.net/blackwhite/gyms.shtml",
+      "team": [
+        {
+          "id": 611,
+          "level": 41,
+          "ability": "Rivalry",
+          "moves": "Dragon Dance \u00b7 Dragon Rage \u00b7 Dragon Tail \u00b7 Assurance",
+          "item": "None"
+        },
+        {
+          "id": 621,
+          "level": 41,
+          "ability": "Sheer Force",
+          "moves": "Chip Away \u00b7 Revenge \u00b7 Dragon Tail \u00b7 Night Slash",
+          "item": "None"
+        },
+        {
+          "id": 612,
+          "level": 43,
+          "ability": "Mold Breaker",
+          "moves": "Dragon Dance \u00b7 Slash \u00b7 Dragon Tail \u00b7 Assurance",
+          "item": "None"
+        }
+      ],
+      "versions": [
+        "white"
+      ],
+      "note": "Trainer data transcribed from Serebii; independent game-data verification pending."
+    },
+    {
+      "id": "bw-shauntal",
+      "name": "Shauntal",
+      "location": "Pok\u00e9mon League",
+      "category": "Elite Four",
+      "phase": "Pok\u00e9mon League",
+      "sprite": "shauntal",
+      "source": "https://serebii.net/blackwhite/elitefour.shtml",
+      "team": [
+        {
+          "id": 563,
+          "level": 48,
+          "ability": "Mummy",
+          "moves": "Will-O-Wisp \u00b7 Grass Knot \u00b7 Psychic \u00b7 Shadow Ball",
+          "item": "None"
+        },
+        {
+          "id": 593,
+          "level": 48,
+          "ability": "Cursed Body",
+          "moves": "Energy Ball \u00b7 Brine \u00b7 Surf \u00b7 Shadow Ball",
+          "item": "None"
+        },
+        {
+          "id": 623,
+          "level": 48,
+          "ability": "Iron Fist",
+          "moves": "Curse \u00b7 Earthquake \u00b7 Brick Break \u00b7 Shadow Punch",
+          "item": "None"
+        },
+        {
+          "id": 609,
+          "level": 50,
+          "ability": "Flame Body",
+          "moves": "Payback \u00b7 Fire Blast \u00b7 Psychic \u00b7 Shadow Ball",
+          "item": "None"
+        }
+      ],
+      "note": "Trainer data transcribed from Serebii; independent game-data verification pending."
+    },
+    {
+      "id": "bw-grimsley",
+      "name": "Grimsley",
+      "location": "Pok\u00e9mon League",
+      "category": "Elite Four",
+      "phase": "Pok\u00e9mon League",
+      "sprite": "grimsley",
+      "source": "https://serebii.net/blackwhite/elitefour.shtml",
+      "team": [
+        {
+          "id": 560,
+          "level": 48,
+          "ability": "Moxie",
+          "moves": "Crunch \u00b7 Brick Break \u00b7 Poison Jab \u00b7 Sand Attack",
+          "item": "None"
+        },
+        {
+          "id": 510,
+          "level": 48,
+          "ability": "Limber",
+          "moves": "Night Slash \u00b7 Fake Out \u00b7 Aerial Ace \u00b7 Attract",
+          "item": "None"
+        },
+        {
+          "id": 553,
+          "level": 48,
+          "ability": "Intimidate",
+          "moves": "Crunch \u00b7 Dragon Claw \u00b7 Earthquake \u00b7 Foul Play",
+          "item": "None"
+        },
+        {
+          "id": 625,
+          "level": 50,
+          "ability": "Defiant",
+          "moves": "Night Slash \u00b7 X-Scissor \u00b7 Metal Claw \u00b7 Aerial Ace",
+          "item": "None"
+        }
+      ],
+      "note": "Trainer data transcribed from Serebii; independent game-data verification pending."
+    },
+    {
+      "id": "bw-caitlin",
+      "name": "Caitlin",
+      "location": "Pok\u00e9mon League",
+      "category": "Elite Four",
+      "phase": "Pok\u00e9mon League",
+      "sprite": "caitlin",
+      "source": "https://serebii.net/blackwhite/elitefour.shtml",
+      "team": [
+        {
+          "id": 579,
+          "level": 48,
+          "ability": "Magic Guard",
+          "moves": "Psychic \u00b7 Energy Ball \u00b7 Focus Blast \u00b7 Thunder",
+          "item": "None"
+        },
+        {
+          "id": 518,
+          "level": 48,
+          "ability": "Synchronize",
+          "moves": "Psychic \u00b7 Shadow Ball \u00b7 Charge Beam \u00b7 Reflect",
+          "item": "None"
+        },
+        {
+          "id": 561,
+          "level": 48,
+          "ability": "Wonder Skin",
+          "moves": "Psychic \u00b7 Shadow Ball \u00b7 Ice Beam \u00b7 Air Slash",
+          "item": "None"
+        },
+        {
+          "id": 576,
+          "level": 50,
+          "ability": "Frisk",
+          "moves": "Psychic \u00b7 Shadow Ball \u00b7 Thunderbolt \u00b7 Calm Mind",
+          "item": "None"
+        }
+      ],
+      "note": "Trainer data transcribed from Serebii; independent game-data verification pending."
+    },
+    {
+      "id": "bw-marshal",
+      "name": "Marshal",
+      "location": "Pok\u00e9mon League",
+      "category": "Elite Four",
+      "phase": "Pok\u00e9mon League",
+      "sprite": "marshal",
+      "source": "https://serebii.net/blackwhite/elitefour.shtml",
+      "team": [
+        {
+          "id": 538,
+          "level": 48,
+          "ability": "Guts",
+          "moves": "Storm Throw \u00b7 Bulldoze \u00b7 Stone Edge \u00b7 Payback",
+          "item": "None"
+        },
+        {
+          "id": 539,
+          "level": 48,
+          "ability": "Sturdy",
+          "moves": "Karate Chop \u00b7 Grass Knot \u00b7 Stone Edge \u00b7 Retaliate",
+          "item": "None"
+        },
+        {
+          "id": 534,
+          "level": 48,
+          "ability": "Sheer Force",
+          "moves": "Hammer Arm \u00b7 Grass Knot \u00b7 Stone Edge \u00b7 Retaliate",
+          "item": "None"
+        },
+        {
+          "id": 620,
+          "level": 50,
+          "ability": "Inner Focus",
+          "moves": "Jump Kick \u00b7 U-turn \u00b7 Rock Slide \u00b7 Retaliate",
+          "item": "None"
+        }
+      ],
+      "note": "Trainer data transcribed from Serebii; independent game-data verification pending."
+    },
+    {
+      "id": "bw-shauntal-rematch",
+      "name": "Shauntal (Rematch)",
+      "location": "Pok\u00e9mon League",
+      "category": "Elite Four",
+      "phase": "Postgame",
+      "sprite": "shauntal",
+      "source": "https://serebii.net/blackwhite/elitefour.shtml",
+      "team": [
+        {
+          "id": 563,
+          "level": 71,
+          "ability": "Mummy",
+          "moves": "Shadow Ball \u00b7 Psychic \u00b7 Will-O-Wisp \u00b7 Energy Ball",
+          "item": "None"
+        },
+        {
+          "id": 593,
+          "level": 71,
+          "ability": "Cursed Body",
+          "moves": "Shadow Ball \u00b7 Psychic \u00b7 Hydro Pump \u00b7 Sludge Wave",
+          "item": "None"
+        },
+        {
+          "id": 478,
+          "level": 71,
+          "ability": "Snow Cloak",
+          "moves": "Shadow Ball \u00b7 Psychic \u00b7 Blizzard \u00b7 Ice Shard",
+          "item": "None"
+        },
+        {
+          "id": 426,
+          "level": 71,
+          "ability": "Aftermath",
+          "moves": "Shadow Ball \u00b7 Psychic \u00b7 Acrobatics \u00b7 Thunder",
+          "item": "None"
+        },
+        {
+          "id": 623,
+          "level": 71,
+          "ability": "Iron Fist",
+          "moves": "Shadow Punch \u00b7 Earthquake \u00b7 Hammer Arm \u00b7 Curse",
+          "item": "None"
+        },
+        {
+          "id": 609,
+          "level": 73,
+          "ability": "Flame Body",
+          "moves": "Shadow Ball \u00b7 Psychic \u00b7 Fire Blast \u00b7 Payback",
+          "item": "None"
+        }
+      ],
+      "note": "Trainer data transcribed from Serebii; independent game-data verification pending."
+    },
+    {
+      "id": "bw-grimsley-rematch",
+      "name": "Grimsley (Rematch)",
+      "location": "Pok\u00e9mon League",
+      "category": "Elite Four",
+      "phase": "Postgame",
+      "sprite": "grimsley",
+      "source": "https://serebii.net/blackwhite/elitefour.shtml",
+      "team": [
+        {
+          "id": 319,
+          "level": 71,
+          "ability": "Rough Skin",
+          "moves": "Aqua Jet \u00b7 Night Slash \u00b7 Waterfall \u00b7 Earthquake",
+          "item": "None"
+        },
+        {
+          "id": 510,
+          "level": 71,
+          "ability": "Limber",
+          "moves": "Sucker Punch \u00b7 Fake Out \u00b7 Aerial Ace \u00b7 Attract",
+          "item": "None"
+        },
+        {
+          "id": 560,
+          "level": 71,
+          "ability": "Moxie",
+          "moves": "Head Smash \u00b7 Crunch \u00b7 Brick Break \u00b7 Poison Jab",
+          "item": "None"
+        },
+        {
+          "id": 452,
+          "level": 71,
+          "ability": "Battle Armor",
+          "moves": "Thunder Fang \u00b7 Poison Fang \u00b7 Fire Fang \u00b7 Crunch",
+          "item": "None"
+        },
+        {
+          "id": 553,
+          "level": 71,
+          "ability": "Intimidate",
+          "moves": "Smack Down \u00b7 Earthquake \u00b7 Foul Play \u00b7 Outrage",
+          "item": "None"
+        },
+        {
+          "id": 625,
+          "level": 73,
+          "ability": "Defiant",
+          "moves": "Guillotine \u00b7 Night Slash \u00b7 X-Scissor \u00b7 Aerial Ace",
+          "item": "None"
+        }
+      ],
+      "note": "Trainer data transcribed from Serebii; independent game-data verification pending."
+    },
+    {
+      "id": "bw-caitlin-rematch",
+      "name": "Caitlin (Rematch)",
+      "location": "Pok\u00e9mon League",
+      "category": "Elite Four",
+      "phase": "Postgame",
+      "sprite": "caitlin",
+      "source": "https://serebii.net/blackwhite/elitefour.shtml",
+      "team": [
+        {
+          "id": 518,
+          "level": 71,
+          "ability": "Synchronize",
+          "moves": "Psychic \u00b7 Dream Eater \u00b7 Hypnosis \u00b7 Reflect",
+          "item": "None"
+        },
+        {
+          "id": 561,
+          "level": 71,
+          "ability": "Wonder Skin",
+          "moves": "Air Slash \u00b7 Psychic \u00b7 Flash Cannon \u00b7 Ice Beam",
+          "item": "None"
+        },
+        {
+          "id": 437,
+          "level": 71,
+          "ability": "Levitate",
+          "moves": "Payback \u00b7 Flash Cannon \u00b7 Psychic \u00b7 Charge Beam",
+          "item": "None"
+        },
+        {
+          "id": 579,
+          "level": 71,
+          "ability": "Magic Guard",
+          "moves": "Psychic \u00b7 Thunder \u00b7 Energy Ball \u00b7 Focus Blast",
+          "item": "None"
+        },
+        {
+          "id": 576,
+          "level": 71,
+          "ability": "Frisk",
+          "moves": "Psychic \u00b7 Payback \u00b7 Flatter \u00b7 Thunderbolt",
+          "item": "None"
+        },
+        {
+          "id": 376,
+          "level": 73,
+          "ability": "Clear Body",
+          "moves": "Zen Headbutt \u00b7 Bullet Punch \u00b7 Earthquake \u00b7 Giga Impact",
+          "item": "None"
+        }
+      ],
+      "note": "Trainer data transcribed from Serebii; independent game-data verification pending."
+    },
+    {
+      "id": "bw-marshal-rematch",
+      "name": "Marshal (Rematch)",
+      "location": "Pok\u00e9mon League",
+      "category": "Elite Four",
+      "phase": "Postgame",
+      "sprite": "marshal",
+      "source": "https://serebii.net/blackwhite/elitefour.shtml",
+      "team": [
+        {
+          "id": 286,
+          "level": 71,
+          "ability": "Effect Spore",
+          "moves": "Mach Punch \u00b7 Spore \u00b7 Grass Knot \u00b7 Sky Uppercut",
+          "item": "None"
+        },
+        {
+          "id": 539,
+          "level": 71,
+          "ability": "Sturdy",
+          "moves": "Close Combat \u00b7 Retaliate \u00b7 Stone Edge \u00b7 Poison Jab",
+          "item": "None"
+        },
+        {
+          "id": 538,
+          "level": 71,
+          "ability": "Guts",
+          "moves": "Superpower \u00b7 Retaliate \u00b7 Earthquake \u00b7 Grass Knot",
+          "item": "None"
+        },
+        {
+          "id": 454,
+          "level": 71,
+          "ability": "Anticipation",
+          "moves": "Venoshock \u00b7 Toxic \u00b7 Low Sweep \u00b7 Earthquake",
+          "item": "None"
+        },
+        {
+          "id": 620,
+          "level": 71,
+          "ability": "Inner Focus",
+          "moves": "High Jump Kick \u00b7 U-turn \u00b7 Acrobatics \u00b7 Fake Out",
+          "item": "None"
+        },
+        {
+          "id": 534,
+          "level": 73,
+          "ability": "Sheer Force",
+          "moves": "Hammer Arm \u00b7 Earthquake \u00b7 Stone Edge \u00b7 Payback",
+          "item": "None"
+        }
+      ],
+      "note": "Trainer data transcribed from Serebii; independent game-data verification pending."
+    },
+    {
+      "id": "bw-alder",
+      "name": "Champion Alder",
+      "location": "Pok\u00e9mon League",
+      "category": "Champion",
+      "phase": "Postgame",
+      "sprite": "alder",
+      "source": "https://serebii.net/blackwhite/elitefour.shtml",
+      "team": [
+        {
+          "id": 617,
+          "level": 75,
+          "ability": "Hydration",
+          "moves": "Focus Blast \u00b7 Bug Buzz \u00b7 Me First \u00b7 Energy Ball",
+          "item": "None"
+        },
+        {
+          "id": 626,
+          "level": 75,
+          "ability": "Sap Sipper",
+          "moves": "Head Charge \u00b7 Megahorn \u00b7 Earthquake \u00b7 Stone Edge",
+          "item": "None"
+        },
+        {
+          "id": 621,
+          "level": 75,
+          "ability": "Rough Skin",
+          "moves": "Outrage \u00b7 Superpower \u00b7 Night Slash \u00b7 Payback",
+          "item": "None"
+        },
+        {
+          "id": 584,
+          "level": 75,
+          "ability": "Ice Body",
+          "moves": "Blizzard \u00b7 Flash Cannon \u00b7 Light Screen \u00b7 Acid Armor",
+          "item": "None"
+        },
+        {
+          "id": 589,
+          "level": 75,
+          "ability": "Swarm",
+          "moves": "X-Scissor \u00b7 Iron Head \u00b7 Aerial Ace \u00b7 Giga Impact",
+          "item": "None"
+        },
+        {
+          "id": 637,
+          "level": 77,
+          "ability": "Flame Body",
+          "moves": "Overheat \u00b7 Quiver Dance \u00b7 Bug Buzz \u00b7 Hyper Beam",
+          "item": "None"
+        }
+      ],
+      "note": "Trainer data transcribed from Serebii; independent game-data verification pending."
+    }
+  ]
+}
