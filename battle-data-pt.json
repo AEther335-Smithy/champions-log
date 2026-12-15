@@ -1,0 +1,1347 @@
+{
+  "version": 1,
+  "battles": [
+    {
+      "id": "pt-roark",
+      "name": "Roark",
+      "location": "Oreburgh City",
+      "category": "Gym",
+      "phase": "Sinnoh",
+      "sprite": "roark",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Roark",
+      "team": [
+        {
+          "id": 74,
+          "level": 12,
+          "ability": "Rock Head",
+          "moves": "Rock Throw · Stealth Rock",
+          "item": "None"
+        },
+        {
+          "id": 95,
+          "level": 12,
+          "ability": "Rock Head",
+          "moves": "Rock Throw · Screech · Stealth Rock",
+          "item": "None"
+        },
+        {
+          "id": 408,
+          "level": 14,
+          "ability": "Mold Breaker",
+          "moves": "Headbutt · Pursuit · Leer",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "pt-gardenia",
+      "name": "Gardenia",
+      "location": "Eterna City",
+      "category": "Gym",
+      "phase": "Sinnoh",
+      "sprite": "gardenia",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Gardenia",
+      "team": [
+        {
+          "id": 387,
+          "level": 20,
+          "ability": "Overgrow",
+          "moves": "Grass Knot · Razor Leaf · Sunny Day · Reflect",
+          "item": "None"
+        },
+        {
+          "id": 421,
+          "level": 20,
+          "ability": "Flower Gift",
+          "moves": "Grass Knot · Leech Seed · Magical Leaf · Safeguard",
+          "item": "None"
+        },
+        {
+          "id": 407,
+          "level": 22,
+          "ability": "Natural Cure",
+          "moves": "Magical Leaf · Grass Knot · Stun Spore · Poison Sting",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "pt-fantina",
+      "name": "Fantina",
+      "location": "Hearthome City",
+      "category": "Gym",
+      "phase": "Sinnoh",
+      "sprite": "fantina",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Fantina",
+      "team": [
+        {
+          "id": 355,
+          "level": 24,
+          "ability": "Levitate",
+          "moves": "Will-O-Wisp · Shadow Sneak · Future Sight · Pursuit",
+          "item": "None"
+        },
+        {
+          "id": 93,
+          "level": 24,
+          "ability": "Levitate",
+          "moves": "Confuse Ray · Shadow Claw · Hypnosis · Sucker Punch",
+          "item": "None"
+        },
+        {
+          "id": 429,
+          "level": 26,
+          "ability": "Levitate",
+          "moves": "Shadow Ball · Psybeam · Magical Leaf · Confuse Ray",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "pt-maylene",
+      "name": "Maylene",
+      "location": "Veilstone City",
+      "category": "Gym",
+      "phase": "Sinnoh",
+      "sprite": "maylene",
+      "source": "https://www.tcgstacked.com/pokemon/nuzlocke/platinum/gyms",
+      "team": [
+        {
+          "id": 307,
+          "level": 28,
+          "ability": "Pure Power",
+          "moves": "Fake Out · Rock Tomb · Confusion · Drain Punch",
+          "item": "None"
+        },
+        {
+          "id": 67,
+          "level": 29,
+          "ability": "Guts",
+          "moves": "Strength · Karate Chop · Rock Tomb · Focus Energy",
+          "item": "None"
+        },
+        {
+          "id": 448,
+          "level": 32,
+          "ability": "Steadfast",
+          "moves": "Drain Punch · Force Palm · Metal Claw · Bone Rush",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "pt-crasherwake",
+      "name": "Crasher Wake",
+      "location": "Pastoria City",
+      "category": "Gym",
+      "phase": "Sinnoh",
+      "sprite": "crasherwake",
+      "source": "https://www.tcgstacked.com/pokemon/nuzlocke/platinum/gyms",
+      "team": [
+        {
+          "id": 130,
+          "level": 33,
+          "ability": "Intimidate",
+          "moves": "Brine · Waterfall · Twister · Bite",
+          "item": "None"
+        },
+        {
+          "id": 195,
+          "level": 34,
+          "ability": "Damp",
+          "moves": "Rock Tomb · Water Pulse · Mud Shot · Yawn",
+          "item": "None"
+        },
+        {
+          "id": 419,
+          "level": 37,
+          "ability": "Swift Swim",
+          "moves": "Brine · Ice Fang · Crunch · Aqua Jet",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "pt-byron",
+      "name": "Byron",
+      "location": "Canalave City",
+      "category": "Gym",
+      "phase": "Sinnoh",
+      "sprite": "byron",
+      "source": "https://www.tcgstacked.com/pokemon/nuzlocke/platinum/gyms",
+      "team": [
+        {
+          "id": 82,
+          "level": 37,
+          "ability": "Magnet Pull",
+          "moves": "Flash Cannon · Metal Sound · Thunderbolt · Tri Attack",
+          "item": "None"
+        },
+        {
+          "id": 208,
+          "level": 38,
+          "ability": "Rock Head",
+          "moves": "Earthquake · Flash Cannon · Sandstorm · Ice Fang",
+          "item": "None"
+        },
+        {
+          "id": 411,
+          "level": 41,
+          "ability": "Sturdy",
+          "moves": "Metal Burst · Iron Defense · Stone Edge · Taunt",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "pt-candice",
+      "name": "Candice",
+      "location": "Snowpoint City",
+      "category": "Gym",
+      "phase": "Sinnoh",
+      "sprite": "candice",
+      "source": "https://www.tcgstacked.com/pokemon/nuzlocke/platinum/gyms",
+      "team": [
+        {
+          "id": 215,
+          "level": 40,
+          "ability": "Inner Focus",
+          "moves": "Aerial Ace · Faint Attack · Ice Shard · Slash",
+          "item": "None"
+        },
+        {
+          "id": 221,
+          "level": 40,
+          "ability": "Oblivious",
+          "moves": "Earthquake · Stone Edge · Avalanche · Hail",
+          "item": "None"
+        },
+        {
+          "id": 460,
+          "level": 42,
+          "ability": "Snow Warning",
+          "moves": "Wood Hammer · Focus Blast · Avalanche · Water Pulse",
+          "item": "None"
+        },
+        {
+          "id": 478,
+          "level": 44,
+          "ability": "Snow Cloak",
+          "moves": "Double Team · Blizzard · Shadow Ball · Psychic",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "pt-volkner",
+      "name": "Volkner",
+      "location": "Sunyshore City",
+      "category": "Gym",
+      "phase": "Sinnoh",
+      "sprite": "volkner",
+      "source": "https://www.tcgstacked.com/pokemon/nuzlocke/platinum/gyms",
+      "team": [
+        {
+          "id": 135,
+          "level": 46,
+          "ability": "Volt Absorb",
+          "moves": "Charge Beam · Thunder Wave · Iron Tail · Quick Attack",
+          "item": "None"
+        },
+        {
+          "id": 26,
+          "level": 46,
+          "ability": "Static",
+          "moves": "Charge Beam · Signal Beam · Quick Attack · Focus Blast",
+          "item": "None"
+        },
+        {
+          "id": 405,
+          "level": 48,
+          "ability": "Rivalry",
+          "moves": "Thunder Fang · Fire Fang · Ice Fang · Crunch",
+          "item": "None"
+        },
+        {
+          "id": 466,
+          "level": 50,
+          "ability": "Motor Drive",
+          "moves": "ThunderPunch · Fire Punch · Giga Impact · Quick Attack",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "pt-aaron",
+      "name": "Aaron",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Pokémon League",
+      "sprite": "aaron",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pokémon_Platinum/Part_20",
+      "team": [
+        {
+          "id": 469,
+          "level": 49,
+          "ability": "Speed Boost",
+          "moves": "Air Slash · Bug Buzz · U-turn · Double Team",
+          "item": "None"
+        },
+        {
+          "id": 212,
+          "level": 49,
+          "ability": "Swarm",
+          "moves": "Iron Head · X-Scissor · Night Slash · Quick Attack",
+          "item": "None"
+        },
+        {
+          "id": 416,
+          "level": 50,
+          "ability": "Pressure",
+          "moves": "Attack Order · Defend Order · Heal Order · Power Gem",
+          "item": "None"
+        },
+        {
+          "id": 214,
+          "level": 51,
+          "ability": "Swarm",
+          "moves": "Megahorn · Close Combat · Night Slash · Stone Edge",
+          "item": "None"
+        },
+        {
+          "id": 452,
+          "level": 53,
+          "ability": "Battle Armor",
+          "moves": "X-Scissor · Cross Poison · Ice Fang · Aerial Ace",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "pt-bertha",
+      "name": "Bertha",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Pokémon League",
+      "sprite": "bertha",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pokémon_Platinum/Part_20",
+      "team": [
+        {
+          "id": 340,
+          "level": 50,
+          "ability": "Oblivious",
+          "moves": "Earth Power · Aqua Tail · Zen Headbutt · Sandstorm",
+          "item": "None"
+        },
+        {
+          "id": 472,
+          "level": 53,
+          "ability": "Hyper Cutter",
+          "moves": "Earthquake · Ice Fang · Fire Fang · Thunder Fang",
+          "item": "None"
+        },
+        {
+          "id": 450,
+          "level": 52,
+          "ability": "Sand Stream",
+          "moves": "Earthquake · Stone Edge · Crunch · Yawn",
+          "item": "None"
+        },
+        {
+          "id": 76,
+          "level": 52,
+          "ability": "Rock Head",
+          "moves": "Earthquake · Fire Punch · ThunderPunch · Sandstorm",
+          "item": "None"
+        },
+        {
+          "id": 464,
+          "level": 55,
+          "ability": "Lightningrod",
+          "moves": "Earthquake · Rock Wrecker · Megahorn · Avalanche",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "pt-flint",
+      "name": "Flint",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Pokémon League",
+      "sprite": "flint",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pokémon_Platinum/Part_20",
+      "team": [
+        {
+          "id": 229,
+          "level": 52,
+          "ability": "Early Bird",
+          "moves": "Flamethrower · Sunny Day · Sludge Bomb · Dark Pulse",
+          "item": "None"
+        },
+        {
+          "id": 136,
+          "level": 55,
+          "ability": "Flash Fire",
+          "moves": "Overheat · Will-O-Wisp · Giga Impact · Quick Attack",
+          "item": "None"
+        },
+        {
+          "id": 78,
+          "level": 53,
+          "ability": "Run Away",
+          "moves": "Sunny Day · Flare Blitz · SolarBeam · Bounce",
+          "item": "None"
+        },
+        {
+          "id": 392,
+          "level": 55,
+          "ability": "Blaze",
+          "moves": "Flare Blitz · ThunderPunch · Earthquake · Mach Punch",
+          "item": "None"
+        },
+        {
+          "id": 467,
+          "level": 57,
+          "ability": "Flame Body",
+          "moves": "Flamethrower · Thunderbolt · SolarBeam · Hyper Beam",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "pt-lucian",
+      "name": "Lucian",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Pokémon League",
+      "sprite": "lucian",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pokémon_Platinum/Part_20",
+      "team": [
+        {
+          "id": 122,
+          "level": 53,
+          "ability": "Soundproof",
+          "moves": "Psychic · Light Screen · Reflect · Thunderbolt",
+          "item": "None"
+        },
+        {
+          "id": 196,
+          "level": 55,
+          "ability": "Synchronize",
+          "moves": "Psychic · Shadow Ball · Quick Attack · Signal Beam",
+          "item": "None"
+        },
+        {
+          "id": 437,
+          "level": 54,
+          "ability": "Levitate",
+          "moves": "Psychic · Gyro Ball · Earthquake · Calm Mind",
+          "item": "None"
+        },
+        {
+          "id": 65,
+          "level": 56,
+          "ability": "Synchronize",
+          "moves": "Psychic · Energy Ball · Focus Blast · Recover",
+          "item": "None"
+        },
+        {
+          "id": 475,
+          "level": 59,
+          "ability": "Steadfast",
+          "moves": "Drain Punch · Psycho Cut · Leaf Blade · Stone Edge",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "pt-cynthia",
+      "name": "Champion Cynthia",
+      "location": "Pokémon League",
+      "category": "Champion",
+      "phase": "Pokémon League",
+      "sprite": "cynthia",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pokémon_Platinum/Part_20",
+      "team": [
+        {
+          "id": 442,
+          "level": 58,
+          "ability": "Pressure",
+          "moves": "Dark Pulse · Psychic · Silver Wind · Shadow Ball",
+          "item": "None"
+        },
+        {
+          "id": 407,
+          "level": 58,
+          "ability": "Natural Cure",
+          "moves": "Energy Ball · Sludge Bomb · Toxic · Extrasensory",
+          "item": "None"
+        },
+        {
+          "id": 468,
+          "level": 60,
+          "ability": "Hustle",
+          "moves": "Air Slash · Aura Sphere · Water Pulse · Shock Wave",
+          "item": "None"
+        },
+        {
+          "id": 448,
+          "level": 60,
+          "ability": "Steadfast",
+          "moves": "Aura Sphere · ExtremeSpeed · Shadow Ball · Stone Edge",
+          "item": "None"
+        },
+        {
+          "id": 350,
+          "level": 58,
+          "ability": "Marvel Scale",
+          "moves": "Surf · Ice Beam · Mirror Coat · Dragon Pulse",
+          "item": "None"
+        },
+        {
+          "id": 445,
+          "level": 62,
+          "ability": "Sand Veil",
+          "moves": "Dragon Rush · Earthquake · Flamethrower · Giga Impact",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "pt-roark-rematch",
+      "name": "Roark — Rematch",
+      "location": "Battleground, Survival Area",
+      "category": "Gym",
+      "phase": "Postgame",
+      "sprite": "roark",
+      "source": "https://pokemondb.net/platinum/gymleaders-elitefour",
+      "team": [
+        {
+          "id": 142,
+          "level": 62,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 476,
+          "level": 61,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 76,
+          "level": 61,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 409,
+          "level": 63,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 248,
+          "level": 65,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        }
+      ]
+    },
+    {
+      "id": "pt-gardenia-rematch",
+      "name": "Gardenia — Rematch",
+      "location": "Battleground, Survival Area",
+      "category": "Gym",
+      "phase": "Postgame",
+      "sprite": "gardenia",
+      "source": "https://pokemondb.net/platinum/gymleaders-elitefour",
+      "team": [
+        {
+          "id": 189,
+          "level": 61,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 182,
+          "level": 61,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 421,
+          "level": 62,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 389,
+          "level": 63,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 407,
+          "level": 65,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        }
+      ]
+    },
+    {
+      "id": "pt-fantina-rematch",
+      "name": "Fantina — Rematch",
+      "location": "Battleground, Survival Area",
+      "category": "Gym",
+      "phase": "Postgame",
+      "sprite": "fantina",
+      "source": "https://pokemondb.net/platinum/gymleaders-elitefour",
+      "team": [
+        {
+          "id": 354,
+          "level": 62,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 429,
+          "level": 62,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 477,
+          "level": 62,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 94,
+          "level": 63,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 426,
+          "level": 66,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        }
+      ]
+    },
+    {
+      "id": "pt-maylene-rematch",
+      "name": "Maylene — Rematch",
+      "location": "Battleground, Survival Area",
+      "category": "Gym",
+      "phase": "Postgame",
+      "sprite": "maylene",
+      "source": "https://pokemondb.net/platinum/gymleaders-elitefour",
+      "team": [
+        {
+          "id": 237,
+          "level": 62,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 286,
+          "level": 62,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 308,
+          "level": 63,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 68,
+          "level": 64,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 448,
+          "level": 66,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        }
+      ]
+    },
+    {
+      "id": "pt-crasherwake-rematch",
+      "name": "Crasher Wake — Rematch",
+      "location": "Battleground, Survival Area",
+      "category": "Gym",
+      "phase": "Postgame",
+      "sprite": "crasherwake",
+      "source": "https://pokemondb.net/platinum/gymleaders-elitefour",
+      "team": [
+        {
+          "id": 319,
+          "level": 61,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 419,
+          "level": 63,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 195,
+          "level": 63,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 272,
+          "level": 65,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 130,
+          "level": 66,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        }
+      ]
+    },
+    {
+      "id": "pt-byron-rematch",
+      "name": "Byron — Rematch",
+      "location": "Battleground, Survival Area",
+      "category": "Gym",
+      "phase": "Postgame",
+      "sprite": "byron",
+      "source": "https://pokemondb.net/platinum/gymleaders-elitefour",
+      "team": [
+        {
+          "id": 227,
+          "level": 61,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 208,
+          "level": 61,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 462,
+          "level": 62,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 411,
+          "level": 63,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 306,
+          "level": 65,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        }
+      ]
+    },
+    {
+      "id": "pt-candice-rematch",
+      "name": "Candice — Rematch",
+      "location": "Battleground, Survival Area",
+      "category": "Gym",
+      "phase": "Postgame",
+      "sprite": "candice",
+      "source": "https://pokemondb.net/platinum/gymleaders-elitefour",
+      "team": [
+        {
+          "id": 461,
+          "level": 62,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 460,
+          "level": 61,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 473,
+          "level": 61,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 478,
+          "level": 63,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 471,
+          "level": 65,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        }
+      ]
+    },
+    {
+      "id": "pt-volkner-rematch",
+      "name": "Volkner — Rematch",
+      "location": "Battleground, Survival Area",
+      "category": "Gym",
+      "phase": "Postgame",
+      "sprite": "volkner",
+      "source": "https://pokemondb.net/platinum/gymleaders-elitefour",
+      "team": [
+        {
+          "id": 135,
+          "level": 61,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 26,
+          "level": 61,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 405,
+          "level": 62,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 171,
+          "level": 63,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 466,
+          "level": 65,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        }
+      ]
+    },
+    {
+      "id": "pt-cheryl",
+      "name": "Cheryl",
+      "location": "Battleground, Survival Area",
+      "category": "Special",
+      "phase": "Postgame",
+      "sprite": "cheryl",
+      "source": "https://pokemondb.net/platinum/gymleaders-elitefour",
+      "team": [
+        {
+          "id": 202,
+          "level": 61,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 297,
+          "level": 62,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 321,
+          "level": 63,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 426,
+          "level": 61,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 242,
+          "level": 65,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        }
+      ]
+    },
+    {
+      "id": "pt-buck",
+      "name": "Buck",
+      "location": "Battleground, Survival Area",
+      "category": "Special",
+      "phase": "Postgame",
+      "sprite": "buck",
+      "source": "https://pokemondb.net/platinum/gymleaders-elitefour",
+      "team": [
+        {
+          "id": 213,
+          "level": 61,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 477,
+          "level": 63,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 324,
+          "level": 61,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 197,
+          "level": 63,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 344,
+          "level": 65,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        }
+      ]
+    },
+    {
+      "id": "pt-marley",
+      "name": "Marley",
+      "location": "Battleground, Survival Area",
+      "category": "Special",
+      "phase": "Postgame",
+      "sprite": "marley",
+      "source": "https://pokemondb.net/platinum/gymleaders-elitefour",
+      "team": [
+        {
+          "id": 291,
+          "level": 61,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 101,
+          "level": 61,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 169,
+          "level": 62,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 461,
+          "level": 63,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 59,
+          "level": 65,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        }
+      ]
+    },
+    {
+      "id": "pt-riley",
+      "name": "Riley",
+      "location": "Battleground, Survival Area",
+      "category": "Special",
+      "phase": "Postgame",
+      "sprite": "riley",
+      "source": "https://pokemondb.net/platinum/gymleaders-elitefour",
+      "team": [
+        {
+          "id": 359,
+          "level": 61,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 217,
+          "level": 61,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 376,
+          "level": 62,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 373,
+          "level": 63,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 448,
+          "level": 65,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        }
+      ]
+    },
+    {
+      "id": "pt-mira",
+      "name": "Mira",
+      "location": "Battleground, Survival Area",
+      "category": "Special",
+      "phase": "Postgame",
+      "sprite": "mira",
+      "source": "https://pokemondb.net/platinum/gymleaders-elitefour",
+      "team": [
+        {
+          "id": 474,
+          "level": 61,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 94,
+          "level": 61,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 462,
+          "level": 62,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 468,
+          "level": 63,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 65,
+          "level": 65,
+          "ability": "Not verified",
+          "moves": "Not verified",
+          "item": "Not verified"
+        }
+      ]
+    },
+    {
+      "id": "pt-aaron-rematch",
+      "name": "Aaron — Rematch",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "League Rematches",
+      "sprite": "aaron",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Appendix:Platinum_walkthrough/Elite_Four_rematches",
+      "team": [
+        {
+          "id": 469,
+          "level": 65,
+          "ability": "Speed Boost",
+          "moves": "Air Slash · Bug Buzz · U-turn · Double Team",
+          "item": "None"
+        },
+        {
+          "id": 212,
+          "level": 65,
+          "ability": "Swarm",
+          "moves": "Iron Head · X-Scissor · Night Slash · Quick Attack",
+          "item": "None"
+        },
+        {
+          "id": 416,
+          "level": 66,
+          "ability": "Pressure",
+          "moves": "Attack Order · Defend Order · Heal Order · Power Gem",
+          "item": "None"
+        },
+        {
+          "id": 214,
+          "level": 67,
+          "ability": "Swarm",
+          "moves": "Megahorn · Close Combat · Night Slash · Stone Edge",
+          "item": "None"
+        },
+        {
+          "id": 452,
+          "level": 69,
+          "ability": "Battle Armor",
+          "moves": "X-Scissor · Cross Poison · Ice Fang · Aerial Ace",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "pt-bertha-rematch",
+      "name": "Bertha — Rematch",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "League Rematches",
+      "sprite": "bertha",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Appendix:Platinum_walkthrough/Elite_Four_rematches",
+      "team": [
+        {
+          "id": 340,
+          "level": 66,
+          "ability": "Oblivious",
+          "moves": "Earth Power · Aqua Tail · Zen Headbutt · Sandstorm",
+          "item": "None"
+        },
+        {
+          "id": 472,
+          "level": 69,
+          "ability": "Hyper Cutter",
+          "moves": "Earthquake · Ice Fang · Fire Fang · Thunder Fang",
+          "item": "None"
+        },
+        {
+          "id": 450,
+          "level": 68,
+          "ability": "Sand Stream",
+          "moves": "Earthquake · Stone Edge · Crunch · Yawn",
+          "item": "None"
+        },
+        {
+          "id": 76,
+          "level": 68,
+          "ability": "Rock Head",
+          "moves": "Earthquake · Fire Punch · ThunderPunch · Sandstorm",
+          "item": "None"
+        },
+        {
+          "id": 464,
+          "level": 71,
+          "ability": "Lightningrod",
+          "moves": "Earthquake · Rock Wrecker · Megahorn · Avalanche",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "pt-flint-rematch",
+      "name": "Flint — Rematch",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "League Rematches",
+      "sprite": "flint",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Appendix:Platinum_walkthrough/Elite_Four_rematches",
+      "team": [
+        {
+          "id": 229,
+          "level": 68,
+          "ability": "Early Bird",
+          "moves": "Flamethrower · Sunny Day · Sludge Bomb · Dark Pulse",
+          "item": "None"
+        },
+        {
+          "id": 136,
+          "level": 71,
+          "ability": "Flash Fire",
+          "moves": "Overheat · Will-O-Wisp · Giga Impact · Quick Attack",
+          "item": "None"
+        },
+        {
+          "id": 78,
+          "level": 69,
+          "ability": "Run Away",
+          "moves": "Sunny Day · Flare Blitz · SolarBeam · Bounce",
+          "item": "None"
+        },
+        {
+          "id": 392,
+          "level": 71,
+          "ability": "Blaze",
+          "moves": "Flare Blitz · ThunderPunch · Earthquake · Mach Punch",
+          "item": "None"
+        },
+        {
+          "id": 467,
+          "level": 73,
+          "ability": "Flame Body",
+          "moves": "Flamethrower · Thunderbolt · SolarBeam · Hyper Beam",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "pt-lucian-rematch",
+      "name": "Lucian — Rematch",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "League Rematches",
+      "sprite": "lucian",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Appendix:Platinum_walkthrough/Elite_Four_rematches",
+      "team": [
+        {
+          "id": 122,
+          "level": 69,
+          "ability": "Soundproof",
+          "moves": "Psychic · Light Screen · Reflect · Thunderbolt",
+          "item": "None"
+        },
+        {
+          "id": 196,
+          "level": 71,
+          "ability": "Synchronize",
+          "moves": "Psychic · Shadow Ball · Quick Attack · Signal Beam",
+          "item": "None"
+        },
+        {
+          "id": 437,
+          "level": 70,
+          "ability": "Levitate",
+          "moves": "Psychic · Gyro Ball · Earthquake · Calm Mind",
+          "item": "None"
+        },
+        {
+          "id": 65,
+          "level": 72,
+          "ability": "Synchronize",
+          "moves": "Psychic · Energy Ball · Focus Blast · Recover",
+          "item": "None"
+        },
+        {
+          "id": 475,
+          "level": 75,
+          "ability": "Steadfast",
+          "moves": "Drain Punch · Psycho Cut · Leaf Blade · Stone Edge",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "pt-cynthia-rematch",
+      "name": "Champion Cynthia — Rematch",
+      "location": "Pokémon League",
+      "category": "Champion",
+      "phase": "League Rematches",
+      "sprite": "cynthia",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Appendix:Platinum_walkthrough/Elite_Four_rematches",
+      "team": [
+        {
+          "id": 442,
+          "level": 74,
+          "ability": "Pressure",
+          "moves": "Dark Pulse · Psychic · Silver Wind · Ominous Wind",
+          "item": "None"
+        },
+        {
+          "id": 407,
+          "level": 74,
+          "ability": "Natural Cure",
+          "moves": "Energy Ball · Sludge Bomb · Shadow Ball · Extrasensory",
+          "item": "None"
+        },
+        {
+          "id": 468,
+          "level": 76,
+          "ability": "Hustle",
+          "moves": "Air Slash · Aura Sphere · Water Pulse · Psychic",
+          "item": "None"
+        },
+        {
+          "id": 448,
+          "level": 76,
+          "ability": "Steadfast",
+          "moves": "Aura Sphere · Dragon Pulse · Psychic · Earthquake",
+          "item": "None"
+        },
+        {
+          "id": 350,
+          "level": 74,
+          "ability": "Marvel Scale",
+          "moves": "Surf · Ice Beam · Mirror Coat · Aqua Ring",
+          "item": "None"
+        },
+        {
+          "id": 445,
+          "level": 78,
+          "ability": "Sand Veil",
+          "moves": "Dragon Rush · Earthquake · Brick Break · Giga Impact",
+          "item": "Sitrus Berry"
+        }
+      ]
+    }
+  ]
+}
