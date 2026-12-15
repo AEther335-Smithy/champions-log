@@ -2,6 +2,86 @@
   "version": 1,
   "battles": [
     {
+      "id": "bw2-hugh-home",
+      "name": "Hugh",
+      "location": "Aspertia City",
+      "category": "Rival",
+      "phase": "Unova",
+      "sprite": "hugh",
+      "source": "https://www.serebii.net/black2white2/rival.shtml",
+      "note": "Story battle; same team shown in both difficulty views.",
+      "sharedDifficulty": true,
+      "variants": {
+        "Snivy": [
+          {
+            "id": 498,
+            "level": 5,
+            "ability": "Blaze",
+            "moves": "Tackle · Tail Whip",
+            "item": "None"
+          }
+        ],
+        "Tepig": [
+          {
+            "id": 501,
+            "level": 5,
+            "ability": "Torrent",
+            "moves": "Tackle · Tail Whip",
+            "item": "None"
+          }
+        ],
+        "Oshawott": [
+          {
+            "id": 495,
+            "level": 5,
+            "ability": "Overgrow",
+            "moves": "Tackle · Leer",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bw2-hugh-ranch",
+      "name": "Hugh",
+      "location": "Floccesy Ranch",
+      "category": "Rival",
+      "phase": "Unova",
+      "sprite": "hugh",
+      "source": "https://www.serebii.net/black2white2/rival.shtml",
+      "note": "Story battle; same team shown in both difficulty views.",
+      "sharedDifficulty": true,
+      "variants": {
+        "Snivy": [
+          {
+            "id": 498,
+            "level": 8,
+            "ability": "Blaze",
+            "moves": "Tackle · Tail Whip · Ember",
+            "item": "None"
+          }
+        ],
+        "Tepig": [
+          {
+            "id": 501,
+            "level": 8,
+            "ability": "Torrent",
+            "moves": "Tackle · Tail Whip · Water Gun",
+            "item": "None"
+          }
+        ],
+        "Oshawott": [
+          {
+            "id": 495,
+            "level": 8,
+            "ability": "Overgrow",
+            "moves": "Tackle · Leer · Vine Whip",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
       "id": "bw2-cheren",
       "name": "Cheren",
       "location": "Aspertia City",
@@ -87,6 +167,33 @@
       "note": "Normal Mode."
     },
     {
+      "id": "bw2-colress-route4",
+      "name": "Colress",
+      "location": "Route 4",
+      "category": "Villain",
+      "phase": "Unova",
+      "sprite": "colress",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Colress",
+      "note": "",
+      "sharedDifficulty": true,
+      "team": [
+        {
+          "id": 81,
+          "level": 21,
+          "ability": "Sturdy",
+          "moves": "SonicBoom · Thunder Wave · Magnet Bomb · Spark",
+          "item": "None"
+        },
+        {
+          "id": 599,
+          "level": 23,
+          "ability": "Plus",
+          "moves": "Charge · ThunderShock · Gear Grind · Bind",
+          "item": "None"
+        }
+      ]
+    },
+    {
       "id": "bw2-elesa",
       "name": "Elesa",
       "location": "Nimbasa City",
@@ -118,6 +225,33 @@
         }
       ],
       "note": "Normal Mode."
+    },
+    {
+      "id": "bw2-rood",
+      "name": "Rood",
+      "location": "Driftveil City",
+      "category": "Villain",
+      "phase": "Unova",
+      "sprite": "rood",
+      "source": "https://www.serebii.net/black2white2/teamplasma.shtml",
+      "note": "Former Team Plasma sage. Abilities pending verification.",
+      "sharedDifficulty": true,
+      "team": [
+        {
+          "id": 507,
+          "level": 27,
+          "ability": "",
+          "moves": "Helping Hand · Take Down · Work Up · Crunch",
+          "item": "None"
+        },
+        {
+          "id": 528,
+          "level": 27,
+          "ability": "",
+          "moves": "Heart Stamp · Imprison · Air Cutter · Attract",
+          "item": "None"
+        }
+      ]
     },
     {
       "id": "bw2-clay",
@@ -186,6 +320,33 @@
       "note": "Normal Mode."
     },
     {
+      "id": "bw2-zinzolin-lacunosa",
+      "name": "Zinzolin",
+      "location": "Lacunosa Town",
+      "category": "Villain",
+      "phase": "Unova",
+      "sprite": "zinzolin",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Zinzolin",
+      "note": "Multi Battle with Hugh; only the boss team is listed. Sneasel ability pending verification.",
+      "sharedDifficulty": true,
+      "team": [
+        {
+          "id": 615,
+          "level": 42,
+          "ability": "Levitate",
+          "moves": "Ice Beam · Light Screen · Reflect · Slash",
+          "item": "None"
+        },
+        {
+          "id": 215,
+          "level": 44,
+          "ability": "",
+          "moves": "Screech · Slash · Snatch · Punishment",
+          "item": "None"
+        }
+      ]
+    },
+    {
       "id": "bw2-drayden",
       "name": "Drayden",
       "location": "Opelucid City",
@@ -219,6 +380,74 @@
       "note": "Normal Mode."
     },
     {
+      "id": "bw2-zinzolin-opelucid",
+      "name": "Zinzolin",
+      "location": "Opelucid City",
+      "category": "Villain",
+      "phase": "Unova",
+      "sprite": "zinzolin",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Zinzolin",
+      "note": "",
+      "sharedDifficulty": true,
+      "team": [
+        {
+          "id": 615,
+          "level": 46,
+          "ability": "Levitate",
+          "moves": "Ice Beam · Reflect · Slash · Confuse Ray",
+          "item": "None"
+        },
+        {
+          "id": 615,
+          "level": 46,
+          "ability": "Levitate",
+          "moves": "Ice Beam · Light Screen · Slash · Confuse Ray",
+          "item": "None"
+        },
+        {
+          "id": 461,
+          "level": 48,
+          "ability": "Pressure",
+          "moves": "Night Slash · Slash · Ice Shard · Metal Claw",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "bw2-shadow-opelucid",
+      "name": "Shadow Triad",
+      "location": "Opelucid City",
+      "category": "Villain",
+      "phase": "Unova",
+      "sprite": "shadow triad",
+      "source": "https://www.serebii.net/black2white2/teamplasma.shtml",
+      "note": "Opelucid ability slots not independently confirmed; listed Pawniard and Absol abilities follow the later encounter records.",
+      "sharedDifficulty": true,
+      "team": [
+        {
+          "id": 624,
+          "level": 46,
+          "ability": "",
+          "moves": "Metal Claw · Faint Attack · Slash · Scary Face",
+          "item": "None"
+        },
+        {
+          "id": 624,
+          "level": 46,
+          "ability": "",
+          "moves": "Metal Claw · Faint Attack · Slash · Hone Claws",
+          "item": "None"
+        },
+        {
+          "id": 359,
+          "level": 48,
+          "ability": "",
+          "moves": "Night Slash · Slash · Future Sight · Swords Dance",
+          "item": "None"
+        }
+      ]
+    },
+    {
       "id": "bw2-marlon",
       "name": "Marlon",
       "location": "Humilau City",
@@ -250,6 +479,279 @@
         }
       ],
       "note": "Normal Mode."
+    },
+    {
+      "id": "bw2-zinzolin-route21",
+      "name": "Zinzolin",
+      "location": "Plasma Frigate (Route 21)",
+      "category": "Villain",
+      "phase": "Unova",
+      "sprite": "zinzolin",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Zinzolin",
+      "note": "Multi Battle; boss team only.",
+      "sharedDifficulty": true,
+      "team": [
+        {
+          "id": 615,
+          "level": 48,
+          "ability": "Levitate",
+          "moves": "Ice Beam · Reflect · Slash · Confuse Ray",
+          "item": "None"
+        },
+        {
+          "id": 615,
+          "level": 48,
+          "ability": "Levitate",
+          "moves": "Ice Beam · Light Screen · Slash · Confuse Ray",
+          "item": "None"
+        },
+        {
+          "id": 461,
+          "level": 50,
+          "ability": "Pressure",
+          "moves": "Night Slash · Slash · Ice Shard · Metal Claw",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "bw2-zinzolin-giant",
+      "name": "Zinzolin",
+      "location": "Plasma Frigate (Giant Chasm)",
+      "category": "Villain",
+      "phase": "Unova",
+      "sprite": "zinzolin",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Zinzolin",
+      "note": "Additional Frigate battle; version-specific availability needs verification.",
+      "sharedDifficulty": true,
+      "team": [
+        {
+          "id": 615,
+          "level": 49,
+          "ability": "Levitate",
+          "moves": "Ice Beam · Reflect · Slash · Confuse Ray",
+          "item": "None"
+        },
+        {
+          "id": 615,
+          "level": 49,
+          "ability": "Levitate",
+          "moves": "Ice Beam · Light Screen · Slash · Confuse Ray",
+          "item": "None"
+        },
+        {
+          "id": 461,
+          "level": 51,
+          "ability": "Pressure",
+          "moves": "Night Slash · Slash · Ice Shard · Metal Claw",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "bw2-colress-frigate",
+      "name": "Colress",
+      "location": "Plasma Frigate",
+      "category": "Villain",
+      "phase": "Unova",
+      "sprite": "colress",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Colress",
+      "note": "",
+      "sharedDifficulty": true,
+      "team": [
+        {
+          "id": 82,
+          "level": 50,
+          "ability": "Sturdy",
+          "moves": "Volt Switch · Flash Cannon · Tri Attack · Thunder Wave",
+          "item": "Eviolite"
+        },
+        {
+          "id": 375,
+          "level": 50,
+          "ability": "Clear Body",
+          "moves": "Meteor Mash · Zen Headbutt · Rock Slide · Agility",
+          "item": "None"
+        },
+        {
+          "id": 606,
+          "level": 50,
+          "ability": "Synchronize",
+          "moves": "Psychic · Energy Ball · Calm Mind · Recover",
+          "item": "None"
+        },
+        {
+          "id": 462,
+          "level": 50,
+          "ability": "Sturdy",
+          "moves": "Discharge · Flash Cannon · Explosion · Thunder Wave",
+          "item": "None"
+        },
+        {
+          "id": 601,
+          "level": 52,
+          "ability": "Plus",
+          "moves": "Gear Grind · Thunderbolt · Giga Impact · Shift Gear",
+          "item": "Air Balloon"
+        }
+      ]
+    },
+    {
+      "id": "bw2-shadow-absol",
+      "name": "Shadow Triad",
+      "location": "Plasma Frigate",
+      "category": "Villain",
+      "phase": "Unova",
+      "sprite": "shadow triad",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pokémon_Black_2_and_White_2/Part_14",
+      "note": "",
+      "sharedDifficulty": true,
+      "team": [
+        {
+          "id": 624,
+          "level": 49,
+          "ability": "Defiant",
+          "moves": "Metal Claw · Faint Attack · Slash · Scary Face",
+          "item": "None"
+        },
+        {
+          "id": 624,
+          "level": 49,
+          "ability": "Inner Focus",
+          "moves": "Metal Claw · Faint Attack · Slash · Hone Claws",
+          "item": "None"
+        },
+        {
+          "id": 359,
+          "level": 51,
+          "ability": "Super Luck",
+          "moves": "Night Slash · Slash · Future Sight · Swords Dance",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "bw2-shadow-banette",
+      "name": "Shadow Triad",
+      "location": "Plasma Frigate",
+      "category": "Villain",
+      "phase": "Unova",
+      "sprite": "shadow triad",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pokémon_Black_2_and_White_2/Part_14",
+      "note": "",
+      "sharedDifficulty": true,
+      "team": [
+        {
+          "id": 624,
+          "level": 49,
+          "ability": "Defiant",
+          "moves": "Metal Claw · Faint Attack · Slash · Scary Face",
+          "item": "None"
+        },
+        {
+          "id": 624,
+          "level": 49,
+          "ability": "Inner Focus",
+          "moves": "Metal Claw · Faint Attack · Slash · Hone Claws",
+          "item": "None"
+        },
+        {
+          "id": 354,
+          "level": 51,
+          "ability": "Insomnia",
+          "moves": "Shadow Claw · Sucker Punch · Psychic · Will-O-Wisp",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "bw2-shadow-accelgor",
+      "name": "Shadow Triad",
+      "location": "Plasma Frigate",
+      "category": "Villain",
+      "phase": "Unova",
+      "sprite": "shadow triad",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pokémon_Black_2_and_White_2/Part_14",
+      "note": "",
+      "sharedDifficulty": true,
+      "team": [
+        {
+          "id": 624,
+          "level": 49,
+          "ability": "Defiant",
+          "moves": "Metal Claw · Faint Attack · Slash · Scary Face",
+          "item": "None"
+        },
+        {
+          "id": 624,
+          "level": 49,
+          "ability": "Inner Focus",
+          "moves": "Metal Claw · Faint Attack · Slash · Hone Claws",
+          "item": "None"
+        },
+        {
+          "id": 617,
+          "level": 51,
+          "ability": "",
+          "moves": "Bug Buzz · Giga Drain · Swift · Me First",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "bw2-ghetsis",
+      "name": "Ghetsis",
+      "location": "Giant Chasm",
+      "category": "Villain",
+      "phase": "Unova",
+      "sprite": "ghetsis",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Ghetsis",
+      "note": "",
+      "sharedDifficulty": true,
+      "team": [
+        {
+          "id": 563,
+          "level": 50,
+          "ability": "Mummy",
+          "moves": "Protect · Shadow Ball · Toxic · Psychic",
+          "item": "Leftovers"
+        },
+        {
+          "id": 537,
+          "level": 50,
+          "ability": "Poison Touch",
+          "moves": "Muddy Water · Sludge Wave · Earthquake · Drain Punch",
+          "item": "None"
+        },
+        {
+          "id": 604,
+          "level": 50,
+          "ability": "Levitate",
+          "moves": "Thunderbolt · Crunch · Flamethrower · Acrobatics",
+          "item": "None"
+        },
+        {
+          "id": 452,
+          "level": 50,
+          "ability": "Sniper",
+          "moves": "Night Slash · Earthquake · Poison Fang · X-Scissor",
+          "item": "None"
+        },
+        {
+          "id": 454,
+          "level": 50,
+          "ability": "Anticipation",
+          "moves": "Poison Jab · Sucker Punch · Shadow Ball · Brick Break",
+          "item": "None"
+        },
+        {
+          "id": 635,
+          "level": 52,
+          "ability": "Levitate",
+          "moves": "Dragon Rush · Crunch · Rock Slide · Frustration",
+          "item": "Life Orb"
+        }
+      ]
     },
     {
       "id": "bw2-shauntal",
