@@ -134,6 +134,60 @@
       "note": "Normal Mode."
     },
     {
+      "id": "bw2-morimoto-early",
+      "name": "Morimoto",
+      "location": "Castelia City — Game Freak",
+      "category": "Special",
+      "phase": "Unova",
+      "sprite": "scientist",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Morimoto",
+      "note": "Normal Mode reference; Challenge scaling not verified.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 511,
+          "level": 14,
+          "ability": "Gluttony",
+          "moves": "Vine Whip · Lick · Fury Swipes",
+          "item": "Oran Berry"
+        },
+        {
+          "id": 513,
+          "level": 14,
+          "ability": "Gluttony",
+          "moves": "Incinerate · Lick · Fury Swipes",
+          "item": "Oran Berry"
+        },
+        {
+          "id": 515,
+          "level": 14,
+          "ability": "Gluttony",
+          "moves": "Water Gun · Lick · Fury Swipes",
+          "item": "Oran Berry"
+        }
+      ]
+    },
+    {
+      "id": "bw2-nishino-early",
+      "name": "Nishino",
+      "location": "Castelia City — Game Freak",
+      "category": "Special",
+      "phase": "Unova",
+      "sprite": "scientist",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Nishino",
+      "note": "Normal Mode reference; Challenge scaling not verified.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 35,
+          "level": 16,
+          "ability": "Cute Charm",
+          "moves": "Growl · DoubleSlap · Follow Me · Encore",
+          "item": "Leftovers"
+        }
+      ]
+    },
+    {
       "id": "bw2-burgh",
       "name": "Burgh",
       "location": "Castelia City",
@@ -194,6 +248,33 @@
       ]
     },
     {
+      "id": "bw2-subway-intro",
+      "name": "Ingo & Emmet",
+      "location": "Nimbasa City — Gear Station",
+      "category": "Special",
+      "phase": "Unova",
+      "sprite": "ingo",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_2_and_White_2/Part_6",
+      "note": "Normal Mode reference; Challenge scaling not verified.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 533,
+          "level": 26,
+          "ability": "Sheer Force",
+          "moves": "Wake-Up Slap · Rock Throw · Low Kick · Chip Away",
+          "item": "None"
+        },
+        {
+          "id": 525,
+          "level": 26,
+          "ability": "Sturdy",
+          "moves": "Iron Defense · Power Gem · Smack Down · Mud-Slap",
+          "item": "None"
+        }
+      ]
+    },
+    {
       "id": "bw2-elesa",
       "name": "Elesa",
       "location": "Nimbasa City",
@@ -233,21 +314,21 @@
       "category": "Villain",
       "phase": "Unova",
       "sprite": "rood",
-      "source": "https://www.serebii.net/black2white2/teamplasma.shtml",
-      "note": "Former Team Plasma sage. Abilities pending verification.",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Rood",
+      "note": "Normal Mode reference.",
       "sharedDifficulty": true,
       "team": [
         {
           "id": 507,
           "level": 27,
-          "ability": "",
+          "ability": "Intimidate",
           "moves": "Helping Hand · Take Down · Work Up · Crunch",
           "item": "None"
         },
         {
           "id": 528,
           "level": 27,
-          "ability": "",
+          "ability": "Unaware",
           "moves": "Heart Stamp · Imprison · Air Cutter · Attract",
           "item": "None"
         }
@@ -287,6 +368,156 @@
       "note": "Normal Mode."
     },
     {
+      "id": "bw2-hugh-pwt",
+      "name": "Hugh",
+      "location": "Driftveil Tournament — Round 1",
+      "category": "Rival",
+      "phase": "Unova",
+      "sprite": "hugh",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Driftveil_Tournament",
+      "note": "First story tournament; level 25 opponents.",
+      "sharedDifficulty": true,
+      "variants": {
+        "Snivy": [
+          {
+            "id": 499,
+            "level": 25,
+            "ability": "Blaze",
+            "moves": "Take Down · Smog · Heat Crash · Rollout",
+            "item": "None"
+          },
+          {
+            "id": 516,
+            "level": 25,
+            "ability": "Gluttony",
+            "moves": "Scald · Leer · Lick · Fury Swipes",
+            "item": "None"
+          },
+          {
+            "id": 520,
+            "level": 25,
+            "ability": "Super Luck",
+            "moves": "Taunt · Air Cutter · Roost · Detect",
+            "item": "None"
+          }
+        ],
+        "Tepig": [
+          {
+            "id": 502,
+            "level": 25,
+            "ability": "Torrent",
+            "moves": "Aqua Jet · Water Pulse · Revenge · Fury Cutter",
+            "item": "None"
+          },
+          {
+            "id": 512,
+            "level": 25,
+            "ability": "Gluttony",
+            "moves": "Seed Bomb · Leer · Lick · Fury Swipes",
+            "item": "None"
+          },
+          {
+            "id": 520,
+            "level": 25,
+            "ability": "Super Luck",
+            "moves": "Taunt · Air Cutter · Roost · Detect",
+            "item": "None"
+          }
+        ],
+        "Oshawott": [
+          {
+            "id": 496,
+            "level": 25,
+            "ability": "Overgrow",
+            "moves": "Leech Seed · Leaf Blade · Slam · Mega Drain",
+            "item": "None"
+          },
+          {
+            "id": 514,
+            "level": 25,
+            "ability": "Gluttony",
+            "moves": "Flame Burst · Leer · Lick · Fury Swipes",
+            "item": "None"
+          },
+          {
+            "id": 520,
+            "level": 25,
+            "ability": "Super Luck",
+            "moves": "Taunt · Air Cutter · Roost · Detect",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bw2-cheren-pwt",
+      "name": "Cheren",
+      "location": "Driftveil Tournament — Round 2",
+      "category": "Special",
+      "phase": "Unova",
+      "sprite": "cheren",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Driftveil_Tournament",
+      "note": "First story tournament; each listed ability is a genuine randomized standard ability.",
+      "sharedDifficulty": true,
+      "team": [
+        {
+          "id": 508,
+          "level": 25,
+          "ability": "Intimidate or Sand Rush",
+          "moves": "Tackle · Work Up · Bite · Odor Sleuth",
+          "item": "None"
+        },
+        {
+          "id": 573,
+          "level": 25,
+          "ability": "Cute Charm or Technician",
+          "moves": "Work Up · Sing · Wake-Up Slap · Bullet Seed",
+          "item": "None"
+        },
+        {
+          "id": 505,
+          "level": 25,
+          "ability": "Illuminate or Keen Eye",
+          "moves": "Work Up · Confuse Ray · Hypnosis · Bite",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "bw2-colress-pwt",
+      "name": "Colress",
+      "location": "Driftveil Tournament — Final",
+      "category": "Special",
+      "phase": "Unova",
+      "sprite": "colress",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Driftveil_Tournament",
+      "note": "First story tournament; each listed ability is a genuine randomized standard ability.",
+      "sharedDifficulty": true,
+      "team": [
+        {
+          "id": 82,
+          "level": 25,
+          "ability": "Magnet Pull or Sturdy",
+          "moves": "Thunder Wave · Supersonic · ThunderShock · Mirror Shot",
+          "item": "None"
+        },
+        {
+          "id": 605,
+          "level": 25,
+          "ability": "Telepathy or Synchronize",
+          "moves": "Growl · Headbutt · Psybeam · Heal Block",
+          "item": "None"
+        },
+        {
+          "id": 599,
+          "level": 25,
+          "ability": "Plus or Minus",
+          "moves": "Charge · ThunderShock · Gear Grind · Bind",
+          "item": "None"
+        }
+      ]
+    },
+    {
       "id": "bw2-skyla",
       "name": "Skyla",
       "location": "Mistralton City",
@@ -320,6 +551,88 @@
       "note": "Normal Mode."
     },
     {
+      "id": "bw2-hugh-undella",
+      "name": "Hugh",
+      "location": "Undella Town",
+      "category": "Rival",
+      "phase": "Unova",
+      "sprite": "hugh",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Hugh",
+      "note": "Normal Mode reference; Challenge scaling not verified.",
+      "sharedDifficulty": false,
+      "variants": {
+        "Snivy": [
+          {
+            "id": 521,
+            "level": 39,
+            "ability": "Super Luck",
+            "moves": "Detect · Taunt · Air Slash · Razor Wind",
+            "item": "Scope Lens"
+          },
+          {
+            "id": 516,
+            "level": 39,
+            "ability": "Gluttony",
+            "moves": "Leer · Lick · Fury Swipes · Scald",
+            "item": "Mystic Water"
+          },
+          {
+            "id": 500,
+            "level": 41,
+            "ability": "Blaze",
+            "moves": "Rollout · Take Down · Heat Crash · Assurance",
+            "item": "Charcoal"
+          }
+        ],
+        "Tepig": [
+          {
+            "id": 521,
+            "level": 39,
+            "ability": "Super Luck",
+            "moves": "Detect · Taunt · Air Slash · Razor Wind",
+            "item": "Scope Lens"
+          },
+          {
+            "id": 512,
+            "level": 39,
+            "ability": "Gluttony",
+            "moves": "Leer · Lick · Fury Swipes · Seed Bomb",
+            "item": "Miracle Seed"
+          },
+          {
+            "id": 503,
+            "level": 41,
+            "ability": "Torrent",
+            "moves": "Revenge · Aqua Jet · Slash · Encore",
+            "item": "Mystic Water"
+          }
+        ],
+        "Oshawott": [
+          {
+            "id": 521,
+            "level": 39,
+            "ability": "Super Luck",
+            "moves": "Detect · Taunt · Air Slash · Razor Wind",
+            "item": "Scope Lens"
+          },
+          {
+            "id": 514,
+            "level": 39,
+            "ability": "Gluttony",
+            "moves": "Leer · Lick · Fury Swipes · Flame Burst",
+            "item": "Charcoal"
+          },
+          {
+            "id": 497,
+            "level": 41,
+            "ability": "Overgrow",
+            "moves": "Mega Drain · Slam · Leaf Blade · Coil",
+            "item": "Miracle Seed"
+          }
+        ]
+      }
+    },
+    {
       "id": "bw2-zinzolin-lacunosa",
       "name": "Zinzolin",
       "location": "Lacunosa Town",
@@ -327,7 +640,7 @@
       "phase": "Unova",
       "sprite": "zinzolin",
       "source": "https://bulbapedia.bulbagarden.net/wiki/Zinzolin",
-      "note": "Multi Battle with Hugh; only the boss team is listed. Sneasel ability pending verification.",
+      "note": "Normal Mode reference; Multi Battle with Hugh; boss team only.",
       "sharedDifficulty": true,
       "team": [
         {
@@ -340,7 +653,7 @@
         {
           "id": 215,
           "level": 44,
-          "ability": "",
+          "ability": "Inner Focus",
           "moves": "Screech · Slash · Snatch · Punishment",
           "item": "None"
         }
@@ -420,28 +733,28 @@
       "category": "Villain",
       "phase": "Unova",
       "sprite": "shadowtriad",
-      "source": "https://www.serebii.net/black2white2/teamplasma.shtml",
-      "note": "Opelucid ability slots not independently confirmed; listed Pawniard and Absol abilities follow the later encounter records.",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Shadow_Triad",
+      "note": "Normal Mode reference.",
       "sharedDifficulty": true,
       "team": [
         {
           "id": 624,
           "level": 46,
-          "ability": "",
+          "ability": "Defiant",
           "moves": "Metal Claw · Faint Attack · Slash · Scary Face",
           "item": "None"
         },
         {
           "id": 624,
           "level": 46,
-          "ability": "",
+          "ability": "Inner Focus",
           "moves": "Metal Claw · Faint Attack · Slash · Hone Claws",
           "item": "None"
         },
         {
           "id": 359,
           "level": 48,
-          "ability": "",
+          "ability": "Super Luck",
           "moves": "Night Slash · Slash · Future Sight · Swords Dance",
           "item": "None"
         }
@@ -671,8 +984,8 @@
       "category": "Villain",
       "phase": "Unova",
       "sprite": "shadowtriad",
-      "source": "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pokémon_Black_2_and_White_2/Part_14",
-      "note": "",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Shadow_Triad",
+      "note": "Normal Mode reference; ",
       "sharedDifficulty": true,
       "team": [
         {
@@ -692,8 +1005,60 @@
         {
           "id": 617,
           "level": 51,
-          "ability": "",
+          "ability": "Hydration",
           "moves": "Bug Buzz · Giga Drain · Swift · Me First",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "bw2-kyurem-black",
+      "name": "Black Kyurem",
+      "location": "Giant Chasm",
+      "category": "Special",
+      "phase": "Unova",
+      "sprite": "ghetsis",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Giant_Chasm",
+      "note": "Mandatory uncapturable story encounter before Ghetsis. Normal Mode reference.",
+      "versions": [
+        "black2",
+        "bw2"
+      ],
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 646,
+          "displayName": "Black Kyurem",
+          "spriteId": 10022,
+          "level": 55,
+          "ability": "Teravolt",
+          "moves": "DragonBreath · Slash · Fusion Bolt · Freeze Shock",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "bw2-kyurem-white",
+      "name": "White Kyurem",
+      "location": "Giant Chasm",
+      "category": "Special",
+      "phase": "Unova",
+      "sprite": "ghetsis",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Giant_Chasm",
+      "note": "Mandatory uncapturable story encounter before Ghetsis. Normal Mode reference.",
+      "versions": [
+        "white2",
+        "bw2"
+      ],
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 646,
+          "displayName": "White Kyurem",
+          "spriteId": 10023,
+          "level": 55,
+          "ability": "Turboblaze",
+          "moves": "DragonBreath · Slash · Fusion Flare · Ice Burn",
           "item": "None"
         }
       ]
@@ -752,6 +1117,109 @@
           "item": "Life Orb"
         }
       ]
+    },
+    {
+      "id": "bw2-hugh-victory",
+      "name": "Hugh",
+      "location": "Victory Road",
+      "category": "Rival",
+      "phase": "Unova",
+      "sprite": "hugh",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Hugh",
+      "note": "Normal Mode reference; Challenge scaling not verified.",
+      "sharedDifficulty": false,
+      "variants": {
+        "Snivy": [
+          {
+            "id": 521,
+            "level": 55,
+            "ability": "Super Luck",
+            "moves": "Facade · Aerial Ace · U-turn · Swagger",
+            "item": "Scope Lens"
+          },
+          {
+            "id": 516,
+            "level": 55,
+            "ability": "Gluttony",
+            "moves": "Rock Slide · Crunch · Brick Break · Surf",
+            "item": "Mystic Water"
+          },
+          {
+            "id": 626,
+            "level": 55,
+            "ability": "Sap Sipper",
+            "moves": "Head Charge · Wild Charge · Megahorn · Earthquake",
+            "item": "None"
+          },
+          {
+            "id": 500,
+            "level": 57,
+            "ability": "Blaze",
+            "moves": "Flamethrower · Rock Slide · Brick Break · Scald",
+            "item": "Charcoal"
+          }
+        ],
+        "Tepig": [
+          {
+            "id": 521,
+            "level": 55,
+            "ability": "Super Luck",
+            "moves": "Facade · Aerial Ace · U-turn · Swagger",
+            "item": "Scope Lens"
+          },
+          {
+            "id": 512,
+            "level": 55,
+            "ability": "Gluttony",
+            "moves": "Rock Slide · Crunch · Brick Break · Energy Ball",
+            "item": "Miracle Seed"
+          },
+          {
+            "id": 626,
+            "level": 55,
+            "ability": "Sap Sipper",
+            "moves": "Head Charge · Wild Charge · Megahorn · Earthquake",
+            "item": "None"
+          },
+          {
+            "id": 503,
+            "level": 57,
+            "ability": "Torrent",
+            "moves": "Surf · X-Scissor · Ice Beam · Revenge",
+            "item": "Mystic Water"
+          }
+        ],
+        "Oshawott": [
+          {
+            "id": 521,
+            "level": 55,
+            "ability": "Super Luck",
+            "moves": "Facade · Aerial Ace · U-turn · Swagger",
+            "item": "Scope Lens"
+          },
+          {
+            "id": 514,
+            "level": 55,
+            "ability": "Gluttony",
+            "moves": "Rock Slide · Crunch · Brick Break · Flamethrower",
+            "item": "Charcoal"
+          },
+          {
+            "id": 626,
+            "level": 55,
+            "ability": "Sap Sipper",
+            "moves": "Head Charge · Wild Charge · Megahorn · Earthquake",
+            "item": "None"
+          },
+          {
+            "id": 497,
+            "level": 57,
+            "ability": "Overgrow",
+            "moves": "Giga Drain · Leaf Blade · Dragon Tail · Coil",
+            "item": "Miracle Seed"
+          }
+        ]
+      }
     },
     {
       "id": "bw2-shauntal",
@@ -2188,7 +2656,8 @@
           "level": 72,
           "ability": "Levitate",
           "moves": "Discharge · Hydro Pump · Will-O-Wisp · Substitute",
-          "item": "Life Orb"
+          "item": "Life Orb",
+          "displayName": "Rotom (Wash)"
         },
         {
           "id": 376,
@@ -2221,14 +2690,1728 @@
       ]
     },
     {
+      "id": "bw2-hugh-undella-post",
+      "name": "Hugh",
+      "location": "Undella Town",
+      "category": "Rival",
+      "phase": "Postgame",
+      "sprite": "hugh",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Hugh",
+      "note": "Normal Mode reference; Challenge scaling not verified.",
+      "sharedDifficulty": false,
+      "variants": {
+        "Snivy": [
+          {
+            "id": 521,
+            "level": 62,
+            "ability": "Super Luck",
+            "moves": "Facade · Aerial Ace · U-turn · Swagger",
+            "item": "Scope Lens"
+          },
+          {
+            "id": 516,
+            "level": 62,
+            "ability": "Gluttony",
+            "moves": "Rock Slide · Crunch · Brick Break · Surf",
+            "item": "Mystic Water"
+          },
+          {
+            "id": 626,
+            "level": 62,
+            "ability": "Sap Sipper",
+            "moves": "Head Charge · Wild Charge · Megahorn · Earthquake",
+            "item": "Muscle Band"
+          },
+          {
+            "id": 330,
+            "level": 62,
+            "ability": "Levitate",
+            "moves": "Earthquake · Fire Blast · Dragon Claw · Stone Edge",
+            "item": "Dragon Fang"
+          },
+          {
+            "id": 604,
+            "level": 62,
+            "ability": "Levitate",
+            "moves": "Wild Charge · Flamethrower · Dragon Claw · Crunch",
+            "item": "Leftovers"
+          },
+          {
+            "id": 500,
+            "level": 64,
+            "ability": "Blaze",
+            "moves": "Fire Blast · Head Smash · Hammer Arm · Scald",
+            "item": "Charcoal"
+          }
+        ],
+        "Tepig": [
+          {
+            "id": 521,
+            "level": 62,
+            "ability": "Super Luck",
+            "moves": "Facade · Aerial Ace · U-turn · Swagger",
+            "item": "Scope Lens"
+          },
+          {
+            "id": 512,
+            "level": 62,
+            "ability": "Gluttony",
+            "moves": "Rock Slide · Crunch · Brick Break · Energy Ball",
+            "item": "Miracle Seed"
+          },
+          {
+            "id": 626,
+            "level": 62,
+            "ability": "Sap Sipper",
+            "moves": "Head Charge · Wild Charge · Megahorn · Earthquake",
+            "item": "Muscle Band"
+          },
+          {
+            "id": 330,
+            "level": 62,
+            "ability": "Levitate",
+            "moves": "Earthquake · Fire Blast · Dragon Claw · Stone Edge",
+            "item": "Dragon Fang"
+          },
+          {
+            "id": 604,
+            "level": 62,
+            "ability": "Levitate",
+            "moves": "Wild Charge · Flamethrower · Dragon Claw · Crunch",
+            "item": "Leftovers"
+          },
+          {
+            "id": 503,
+            "level": 64,
+            "ability": "Torrent",
+            "moves": "Hydro Pump · Megahorn · Ice Beam · Grass Knot",
+            "item": "Mystic Water"
+          }
+        ],
+        "Oshawott": [
+          {
+            "id": 521,
+            "level": 62,
+            "ability": "Super Luck",
+            "moves": "Facade · Aerial Ace · U-turn · Swagger",
+            "item": "Scope Lens"
+          },
+          {
+            "id": 514,
+            "level": 62,
+            "ability": "Gluttony",
+            "moves": "Rock Slide · Crunch · Brick Break · Flamethrower",
+            "item": "Charcoal"
+          },
+          {
+            "id": 626,
+            "level": 62,
+            "ability": "Sap Sipper",
+            "moves": "Head Charge · Wild Charge · Megahorn · Earthquake",
+            "item": "Muscle Band"
+          },
+          {
+            "id": 330,
+            "level": 62,
+            "ability": "Levitate",
+            "moves": "Earthquake · Fire Blast · Dragon Claw · Stone Edge",
+            "item": "Dragon Fang"
+          },
+          {
+            "id": 604,
+            "level": 62,
+            "ability": "Levitate",
+            "moves": "Wild Charge · Flamethrower · Dragon Claw · Crunch",
+            "item": "Leftovers"
+          },
+          {
+            "id": 497,
+            "level": 64,
+            "ability": "Overgrow",
+            "moves": "Leaf Storm · Leaf Blade · Dragon Tail · Coil",
+            "item": "Miracle Seed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bw2-hugh-driftveil-post",
+      "name": "Hugh",
+      "location": "Driftveil City — Daily rematch",
+      "category": "Rival",
+      "phase": "Postgame",
+      "sprite": "hugh",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Hugh",
+      "note": "Normal Mode reference; Challenge scaling not verified.",
+      "sharedDifficulty": false,
+      "variants": {
+        "Snivy": [
+          {
+            "id": 521,
+            "level": 65,
+            "ability": "Super Luck",
+            "moves": "Giga Impact · Aerial Ace · U-turn · Swagger",
+            "item": "Scope Lens"
+          },
+          {
+            "id": 516,
+            "level": 65,
+            "ability": "Gluttony",
+            "moves": "Rock Slide · Focus Blast · Acrobatics · Surf",
+            "item": "Salac Berry"
+          },
+          {
+            "id": 626,
+            "level": 65,
+            "ability": "Sap Sipper",
+            "moves": "Head Charge · Wild Charge · Megahorn · Earthquake",
+            "item": "Muscle Band"
+          },
+          {
+            "id": 330,
+            "level": 65,
+            "ability": "Levitate",
+            "moves": "Earthquake · Fire Blast · Draco Meteor · Stone Edge",
+            "item": "Dragon Gem"
+          },
+          {
+            "id": 604,
+            "level": 65,
+            "ability": "Levitate",
+            "moves": "Wild Charge · Flamethrower · Dragon Claw · Crunch",
+            "item": "Leftovers"
+          },
+          {
+            "id": 500,
+            "level": 67,
+            "ability": "Blaze",
+            "moves": "Fire Blast · Head Smash · Hammer Arm · Scald",
+            "item": "Focus Sash"
+          }
+        ],
+        "Tepig": [
+          {
+            "id": 521,
+            "level": 65,
+            "ability": "Super Luck",
+            "moves": "Giga Impact · Aerial Ace · U-turn · Swagger",
+            "item": "Scope Lens"
+          },
+          {
+            "id": 512,
+            "level": 65,
+            "ability": "Gluttony",
+            "moves": "Rock Slide · Focus Blast · Acrobatics · Energy Ball",
+            "item": "Salac Berry"
+          },
+          {
+            "id": 626,
+            "level": 65,
+            "ability": "Sap Sipper",
+            "moves": "Head Charge · Wild Charge · Megahorn · Earthquake",
+            "item": "Muscle Band"
+          },
+          {
+            "id": 330,
+            "level": 65,
+            "ability": "Levitate",
+            "moves": "Earthquake · Fire Blast · Draco Meteor · Stone Edge",
+            "item": "Dragon Gem"
+          },
+          {
+            "id": 604,
+            "level": 65,
+            "ability": "Levitate",
+            "moves": "Wild Charge · Flamethrower · Dragon Claw · Crunch",
+            "item": "Leftovers"
+          },
+          {
+            "id": 503,
+            "level": 67,
+            "ability": "Torrent",
+            "moves": "Hydro Pump · Megahorn · Ice Beam · Grass Knot",
+            "item": "Focus Sash"
+          }
+        ],
+        "Oshawott": [
+          {
+            "id": 521,
+            "level": 65,
+            "ability": "Super Luck",
+            "moves": "Giga Impact · Aerial Ace · U-turn · Swagger",
+            "item": "Scope Lens"
+          },
+          {
+            "id": 514,
+            "level": 65,
+            "ability": "Gluttony",
+            "moves": "Rock Slide · Focus Blast · Acrobatics · Flamethrower",
+            "item": "Salac Berry"
+          },
+          {
+            "id": 626,
+            "level": 65,
+            "ability": "Sap Sipper",
+            "moves": "Head Charge · Wild Charge · Megahorn · Earthquake",
+            "item": "Muscle Band"
+          },
+          {
+            "id": 330,
+            "level": 65,
+            "ability": "Levitate",
+            "moves": "Earthquake · Fire Blast · Draco Meteor · Stone Edge",
+            "item": "Dragon Gem"
+          },
+          {
+            "id": 604,
+            "level": 65,
+            "ability": "Levitate",
+            "moves": "Wild Charge · Flamethrower · Dragon Claw · Crunch",
+            "item": "Leftovers"
+          },
+          {
+            "id": 497,
+            "level": 67,
+            "ability": "Overgrow",
+            "moves": "Leaf Storm · Leaf Blade · Dragon Tail · Coil",
+            "item": "Focus Sash"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bw2-morimoto-post",
+      "name": "Morimoto",
+      "location": "Castelia City — Game Freak",
+      "category": "Postgame",
+      "phase": "Postgame",
+      "sprite": "scientist",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Morimoto",
+      "note": "Normal Mode reference; Challenge scaling not verified.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 510,
+          "level": 76,
+          "ability": "Unburden",
+          "moves": "Fake Out · Sucker Punch · Night Slash · Grass Knot",
+          "item": "None"
+        },
+        {
+          "id": 516,
+          "level": 76,
+          "ability": "Gluttony",
+          "moves": "Surf · Crunch · Payback · Acrobatics",
+          "item": "Petaya Berry"
+        },
+        {
+          "id": 514,
+          "level": 76,
+          "ability": "Gluttony",
+          "moves": "Crunch · Flamethrower · Payback · Acrobatics",
+          "item": "Petaya Berry"
+        },
+        {
+          "id": 512,
+          "level": 76,
+          "ability": "Gluttony",
+          "moves": "Energy Ball · Acrobatics · Payback · Crunch",
+          "item": "Petaya Berry"
+        },
+        {
+          "id": 528,
+          "level": 76,
+          "ability": "Unaware",
+          "moves": "Air Slash · Psychic · Psyshock · Endeavor",
+          "item": "None"
+        },
+        {
+          "id": 523,
+          "level": 78,
+          "ability": "Motor Drive",
+          "moves": "Pursuit · Giga Impact · Flame Charge · Wild Charge",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "bw2-nishino-post",
+      "name": "Nishino",
+      "location": "Castelia City — Game Freak",
+      "category": "Postgame",
+      "phase": "Postgame",
+      "sprite": "scientist",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Nishino",
+      "note": "Normal Mode reference; Challenge scaling not verified.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 36,
+          "level": 76,
+          "ability": "Cute Charm",
+          "moves": "Cosmic Power · Sing · Metronome · Stored Power",
+          "item": "Leftovers"
+        },
+        {
+          "id": 184,
+          "level": 76,
+          "ability": "Huge Power",
+          "moves": "Aqua Tail · Double-Edge · Superpower · Bulldoze",
+          "item": "Leftovers"
+        },
+        {
+          "id": 40,
+          "level": 76,
+          "ability": "Cute Charm",
+          "moves": "Hyper Voice · Thunderbolt · Flamethrower · Ice Beam",
+          "item": "Leftovers"
+        },
+        {
+          "id": 594,
+          "level": 76,
+          "ability": "Hydration",
+          "moves": "Toxic · Aqua Jet · Protect · Wish",
+          "item": "Leftovers"
+        },
+        {
+          "id": 463,
+          "level": 76,
+          "ability": "Own Tempo",
+          "moves": "Power Whip · Earthquake · Fire Blast · Blizzard",
+          "item": "Leftovers"
+        },
+        {
+          "id": 143,
+          "level": 78,
+          "ability": "Thick Fat",
+          "moves": "Superpower · Crunch · Body Slam · Yawn",
+          "item": "Leftovers"
+        }
+      ]
+    },
+    {
+      "id": "bw2-n-black",
+      "name": "N — Black 2",
+      "location": "N's Castle",
+      "category": "Postgame",
+      "phase": "Postgame",
+      "sprite": "n",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/N",
+      "note": "Version-specific encounter: Black 2. Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 644,
+          "level": 70,
+          "ability": "Teravolt",
+          "moves": "Fusion Bolt · Imprison · Dragon Claw · Zen Headbutt",
+          "item": "None"
+        }
+      ],
+      "versions": [
+        "black2",
+        "bw2"
+      ]
+    },
+    {
+      "id": "bw2-n-white",
+      "name": "N — White 2",
+      "location": "N's Castle",
+      "category": "Postgame",
+      "phase": "Postgame",
+      "sprite": "n",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/N",
+      "note": "Version-specific encounter: White 2. Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 643,
+          "level": 70,
+          "ability": "Turboblaze",
+          "moves": "Fusion Flare · Imprison · Dragon Pulse · Extrasensory",
+          "item": "None"
+        }
+      ],
+      "versions": [
+        "white2",
+        "bw2"
+      ]
+    },
+    {
+      "id": "bw2-n-spring",
+      "name": "N — Spring",
+      "location": "N's Castle",
+      "category": "Postgame",
+      "phase": "Postgame",
+      "sprite": "n",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/N",
+      "note": "Seasonal rematch after the initial legendary battle. Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 186,
+          "level": 77,
+          "ability": "Drizzle",
+          "moves": "Hydro Pump · Focus Blast · Psychic · Hypnosis",
+          "item": "Life Orb"
+        },
+        {
+          "id": 171,
+          "level": 75,
+          "ability": "Volt Absorb",
+          "moves": "Thunder · Signal Beam · Hydro Pump · Stockpile",
+          "item": "None"
+        },
+        {
+          "id": 73,
+          "level": 75,
+          "ability": "Clear Body",
+          "moves": "Rain Dance · Giga Drain · Scald · Barrier",
+          "item": "Damp Rock"
+        },
+        {
+          "id": 139,
+          "level": 75,
+          "ability": "Swift Swim",
+          "moves": "Rain Dance · Hydro Pump · Ice Beam · Earth Power",
+          "item": "Damp Rock"
+        },
+        {
+          "id": 141,
+          "level": 75,
+          "ability": "Swift Swim",
+          "moves": "Stone Edge · Aqua Jet · X-Scissor · Low Kick",
+          "item": "None"
+        },
+        {
+          "id": 121,
+          "level": 75,
+          "ability": "Natural Cure",
+          "moves": "Hydro Pump · Thunder · Psychic · Ice Beam",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "bw2-n-summer",
+      "name": "N — Summer",
+      "location": "N's Castle",
+      "category": "Postgame",
+      "phase": "Postgame",
+      "sprite": "n",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/N",
+      "note": "Seasonal rematch after the initial legendary battle. Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 38,
+          "level": 77,
+          "ability": "Drought",
+          "moves": "Fire Blast · SolarBeam · Foul Play · Confuse Ray",
+          "item": "Life Orb"
+        },
+        {
+          "id": 59,
+          "level": 75,
+          "ability": "Intimidate",
+          "moves": "ExtremeSpeed · Overheat · Wild Charge · Outrage",
+          "item": "None"
+        },
+        {
+          "id": 78,
+          "level": 75,
+          "ability": "Flash Fire",
+          "moves": "Megahorn · Drill Run · Flare Blitz · SolarBeam",
+          "item": "None"
+        },
+        {
+          "id": 275,
+          "level": 75,
+          "ability": "Chlorophyll",
+          "moves": "Dark Pulse · SolarBeam · Focus Blast · Sunny Day",
+          "item": "Heat Rock"
+        },
+        {
+          "id": 291,
+          "level": 75,
+          "ability": "Speed Boost",
+          "moves": "Sunny Day · X-Scissor · SolarBeam · Protect",
+          "item": "Heat Rock"
+        },
+        {
+          "id": 470,
+          "level": 75,
+          "ability": "Leaf Guard",
+          "moves": "Leaf Blade · X-Scissor · Attract · Iron Tail",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "bw2-n-autumn",
+      "name": "N — Autumn",
+      "location": "N's Castle",
+      "category": "Postgame",
+      "phase": "Postgame",
+      "sprite": "n",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/N",
+      "note": "Seasonal rematch after the initial legendary battle. Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 450,
+          "level": 77,
+          "ability": "Sand Stream",
+          "moves": "Stone Edge · Crunch · Superpower · Stealth Rock",
+          "item": "Life Orb"
+        },
+        {
+          "id": 423,
+          "level": 75,
+          "ability": "Storm Drain",
+          "moves": "Earth Power · Muddy Water · Ice Beam · Sandstorm",
+          "item": "Smooth Rock"
+        },
+        {
+          "id": 346,
+          "level": 75,
+          "ability": "Suction Cups",
+          "moves": "Sandstorm · Giga Drain · Confuse Ray · Stockpile",
+          "item": "Smooth Rock"
+        },
+        {
+          "id": 348,
+          "level": 75,
+          "ability": "Battle Armor",
+          "moves": "Rock Slide · X-Scissor · Aqua Tail · Rock Polish",
+          "item": "None"
+        },
+        {
+          "id": 212,
+          "level": 75,
+          "ability": "Technician",
+          "moves": "Bullet Punch · Double Hit · Bug Bite · Aerial Ace",
+          "item": "None"
+        },
+        {
+          "id": 464,
+          "level": 75,
+          "ability": "Solid Rock",
+          "moves": "Earthquake · Stone Edge · Fire Punch · Ice Punch",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "bw2-n-winter",
+      "name": "N — Winter",
+      "location": "N's Castle",
+      "category": "Postgame",
+      "phase": "Postgame",
+      "sprite": "n",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/N",
+      "note": "Seasonal rematch after the initial legendary battle. Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 460,
+          "level": 77,
+          "ability": "Snow Warning",
+          "moves": "Blizzard · Wood Hammer · Earthquake · GrassWhistle",
+          "item": "Life Orb"
+        },
+        {
+          "id": 584,
+          "level": 75,
+          "ability": "Ice Body",
+          "moves": "Blizzard · Flash Cannon · Signal Beam · Hail",
+          "item": "Icy Rock"
+        },
+        {
+          "id": 91,
+          "level": 75,
+          "ability": "Skill Link",
+          "moves": "Icicle Spear · Hydro Pump · Ice Shard · Shell Smash",
+          "item": "None"
+        },
+        {
+          "id": 473,
+          "level": 75,
+          "ability": "Snow Cloak",
+          "moves": "Earthquake · Ice Shard · Blizzard · Stone Edge",
+          "item": "None"
+        },
+        {
+          "id": 478,
+          "level": 75,
+          "ability": "Snow Cloak",
+          "moves": "Blizzard · Shadow Ball · Psychic · Hail",
+          "item": "Icy Rock"
+        },
+        {
+          "id": 471,
+          "level": 75,
+          "ability": "Snow Cloak",
+          "moves": "Blizzard · Shadow Ball · Signal Beam · Attract",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "bw2-cilan-post",
+      "name": "Cilan",
+      "location": "Striaton City — Daily multi battle",
+      "category": "Postgame",
+      "phase": "Postgame",
+      "sprite": "cilan",
+      "source": "https://www.serebii.net/black2white2/strongtrainers.shtml",
+      "note": "Choose one brother as your partner; the other two are opponents. Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 556,
+          "level": 65,
+          "ability": "Water Absorb",
+          "moves": "Petal Dance · Sucker Punch · Poison Jab · Cotton Guard",
+          "item": "Muscle Band"
+        },
+        {
+          "id": 598,
+          "level": 65,
+          "ability": "Iron Barbs",
+          "moves": "Power Whip · Leech Seed · Gyro Ball · Curse",
+          "item": "Leftovers"
+        },
+        {
+          "id": 512,
+          "level": 67,
+          "ability": "Gluttony",
+          "moves": "Energy Ball · Rock Slide · Crunch · Work Up",
+          "item": "Life Orb"
+        }
+      ]
+    },
+    {
+      "id": "bw2-chili-post",
+      "name": "Chili",
+      "location": "Striaton City — Daily multi battle",
+      "category": "Postgame",
+      "phase": "Postgame",
+      "sprite": "chili",
+      "source": "https://www.serebii.net/black2white2/strongtrainers.shtml",
+      "note": "Choose one brother as your partner; the other two are opponents. Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 631,
+          "level": 65,
+          "ability": "Flash Fire",
+          "moves": "Fire Blast · Sucker Punch · Focus Blast · Stockpile",
+          "item": "Leftovers"
+        },
+        {
+          "id": 555,
+          "level": 65,
+          "ability": "Sheer Force",
+          "moves": "Flare Blitz · Rock Slide · Hammer Arm · Bulk Up",
+          "item": "Muscle Band"
+        },
+        {
+          "id": 514,
+          "level": 67,
+          "ability": "Gluttony",
+          "moves": "Flamethrower · Grass Knot · Crunch · Work Up",
+          "item": "Life Orb"
+        }
+      ]
+    },
+    {
+      "id": "bw2-cress-post",
+      "name": "Cress",
+      "location": "Striaton City — Daily multi battle",
+      "category": "Postgame",
+      "phase": "Postgame",
+      "sprite": "cress",
+      "source": "https://www.serebii.net/black2white2/strongtrainers.shtml",
+      "note": "Choose one brother as your partner; the other two are opponents. Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 550,
+          "level": 65,
+          "ability": "Reckless",
+          "moves": "Aqua Tail · Double-Edge · Ice Beam · Swagger",
+          "item": "Muscle Band"
+        },
+        {
+          "id": 199,
+          "level": 65,
+          "ability": "Oblivious",
+          "moves": "Scald · Psychic · Flamethrower · Calm Mind",
+          "item": "Leftovers"
+        },
+        {
+          "id": 516,
+          "level": 67,
+          "ability": "Gluttony",
+          "moves": "Scald · Ice Beam · Crunch · Work Up",
+          "item": "Life Orb"
+        }
+      ]
+    },
+    {
+      "id": "bw2-shadow-post-single",
+      "name": "Shadow Triad — Single",
+      "location": "Icirrus City",
+      "category": "Villain",
+      "phase": "Postgame",
+      "sprite": "shadowtriad",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Icirrus_City",
+      "note": "One rematch per season; single battle. Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 625,
+          "level": 65,
+          "ability": "Defiant",
+          "moves": "Scary Face · Iron Head · Night Slash · Low Sweep",
+          "item": "None"
+        },
+        {
+          "id": 625,
+          "level": 65,
+          "ability": "Inner Focus",
+          "moves": "Swords Dance · X-Scissor · Guillotine · Night Slash",
+          "item": "None"
+        },
+        {
+          "id": 359,
+          "level": 67,
+          "ability": "Super Luck",
+          "moves": "Aerial Ace · X-Scissor · Psycho Cut · Sucker Punch",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "bw2-shadow-post-triple",
+      "name": "Shadow Triad — Triple",
+      "location": "Icirrus City",
+      "category": "Villain",
+      "phase": "Postgame",
+      "sprite": "shadowtriad",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Icirrus_City",
+      "note": "One rematch per season; triple battle. Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 625,
+          "level": 65,
+          "ability": "Defiant",
+          "moves": "Scary Face · Iron Head · Night Slash · Low Sweep",
+          "item": "None"
+        },
+        {
+          "id": 617,
+          "level": 67,
+          "ability": "Hydration",
+          "moves": "Bug Buzz · Giga Drain · Sludge Bomb · Focus Blast",
+          "item": "None"
+        },
+        {
+          "id": 625,
+          "level": 65,
+          "ability": "Inner Focus",
+          "moves": "Swords Dance · X-Scissor · Guillotine · Night Slash",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "bw2-shadow-post-rotation",
+      "name": "Shadow Triad — Rotation",
+      "location": "Icirrus City",
+      "category": "Villain",
+      "phase": "Postgame",
+      "sprite": "shadowtriad",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Icirrus_City",
+      "note": "One rematch per season; rotation battle. Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 354,
+          "level": 67,
+          "ability": "Insomnia",
+          "moves": "Shadow Claw · Will-O-Wisp · Psychic · Sucker Punch",
+          "item": "None"
+        },
+        {
+          "id": 625,
+          "level": 65,
+          "ability": "Defiant",
+          "moves": "Scary Face · Iron Head · Night Slash · Low Sweep",
+          "item": "None"
+        },
+        {
+          "id": 625,
+          "level": 65,
+          "ability": "Inner Focus",
+          "moves": "Swords Dance · X-Scissor · Guillotine · Night Slash",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "bw2-cheren-memory",
+      "name": "Cheren — Memory Link",
+      "location": "Route 5",
+      "category": "Rival",
+      "phase": "Postgame",
+      "sprite": "cheren",
+      "source": "https://www.serebii.net/black2white2/memorylink.shtml",
+      "note": "Optional one-time battle. Choose the starter from your original Black / White save, not this adventure. Normal Mode reference.",
+      "sharedDifficulty": false,
+      "memoryLink": true,
+      "variants": {
+        "Snivy": [
+          {
+            "id": 510,
+            "level": 65,
+            "ability": "Unburden",
+            "moves": "Fake Out · Night Slash · Shadow Claw · Aerial Ace",
+            "item": "Sitrus Berry"
+          },
+          {
+            "id": 521,
+            "level": 65,
+            "ability": "Super Luck",
+            "moves": "Air Slash · Quick Attack · Facade · U-turn",
+            "item": "Scope Lens"
+          },
+          {
+            "id": 612,
+            "level": 65,
+            "ability": "Rivalry",
+            "moves": "Outrage · Rock Slide · X-Scissor · Surf",
+            "item": "Dragon Gem"
+          },
+          {
+            "id": 526,
+            "level": 65,
+            "ability": "Sturdy",
+            "moves": "Stone Edge · Stealth Rock · Earthquake · Giga Impact",
+            "item": "Leftovers"
+          },
+          {
+            "id": 516,
+            "level": 65,
+            "ability": "Gluttony",
+            "moves": "Surf · Brick Break · Payback · Rock Slide",
+            "item": "Mystic Water"
+          },
+          {
+            "id": 500,
+            "level": 67,
+            "ability": "Blaze",
+            "moves": "Flare Blitz · Head Smash · Brick Break · Wild Charge",
+            "item": "Focus Sash"
+          }
+        ],
+        "Tepig": [
+          {
+            "id": 510,
+            "level": 65,
+            "ability": "Unburden",
+            "moves": "Fake Out · Night Slash · Shadow Claw · Aerial Ace",
+            "item": "Sitrus Berry"
+          },
+          {
+            "id": 521,
+            "level": 65,
+            "ability": "Super Luck",
+            "moves": "Air Slash · Quick Attack · Facade · U-turn",
+            "item": "Scope Lens"
+          },
+          {
+            "id": 612,
+            "level": 65,
+            "ability": "Rivalry",
+            "moves": "Outrage · Rock Slide · X-Scissor · Surf",
+            "item": "Dragon Gem"
+          },
+          {
+            "id": 526,
+            "level": 65,
+            "ability": "Sturdy",
+            "moves": "Stone Edge · Stealth Rock · Earthquake · Giga Impact",
+            "item": "Leftovers"
+          },
+          {
+            "id": 512,
+            "level": 65,
+            "ability": "Gluttony",
+            "moves": "Energy Ball · Brick Break · Payback · Rock Slide",
+            "item": "Miracle Seed"
+          },
+          {
+            "id": 503,
+            "level": 67,
+            "ability": "Torrent",
+            "moves": "Hydro Pump · Aqua Jet · Blizzard · X-Scissor",
+            "item": "Focus Sash"
+          }
+        ],
+        "Oshawott": [
+          {
+            "id": 510,
+            "level": 65,
+            "ability": "Unburden",
+            "moves": "Fake Out · Night Slash · Shadow Claw · Aerial Ace",
+            "item": "Sitrus Berry"
+          },
+          {
+            "id": 521,
+            "level": 65,
+            "ability": "Super Luck",
+            "moves": "Air Slash · Quick Attack · Facade · U-turn",
+            "item": "Scope Lens"
+          },
+          {
+            "id": 612,
+            "level": 65,
+            "ability": "Rivalry",
+            "moves": "Outrage · Rock Slide · X-Scissor · Surf",
+            "item": "Dragon Gem"
+          },
+          {
+            "id": 526,
+            "level": 65,
+            "ability": "Sturdy",
+            "moves": "Stone Edge · Stealth Rock · Earthquake · Giga Impact",
+            "item": "Leftovers"
+          },
+          {
+            "id": 514,
+            "level": 65,
+            "ability": "Gluttony",
+            "moves": "Flamethrower · Brick Break · Payback · Rock Slide",
+            "item": "Charcoal"
+          },
+          {
+            "id": 497,
+            "level": 67,
+            "ability": "Overgrow",
+            "moves": "Leaf Storm · Coil · Dragon Tail · Leaf Blade",
+            "item": "Focus Sash"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bw2-bianca-memory",
+      "name": "Bianca — Memory Link",
+      "location": "Route 1",
+      "category": "Rival",
+      "phase": "Postgame",
+      "sprite": "bianca",
+      "source": "https://www.serebii.net/black2white2/memorylink.shtml",
+      "note": "Optional one-time battle. Choose the starter from your original Black / White save, not this adventure. Normal Mode reference.",
+      "sharedDifficulty": false,
+      "memoryLink": true,
+      "variants": {
+        "Snivy": [
+          {
+            "id": 508,
+            "level": 63,
+            "ability": "Intimidate",
+            "moves": "Ice Fang · Surf · Wild Charge · Return",
+            "item": "None"
+          },
+          {
+            "id": 609,
+            "level": 63,
+            "ability": "Flash Fire",
+            "moves": "Shadow Ball · Psychic · Overheat · Return",
+            "item": "None"
+          },
+          {
+            "id": 518,
+            "level": 63,
+            "ability": "Forewarn",
+            "moves": "Yawn · Dream Eater · Psychic · Return",
+            "item": "None"
+          },
+          {
+            "id": 620,
+            "level": 63,
+            "ability": "Inner Focus",
+            "moves": "Drain Punch · U-turn · Fake Out · Return",
+            "item": "None"
+          },
+          {
+            "id": 514,
+            "level": 63,
+            "ability": "Gluttony",
+            "moves": "Flamethrower · Rock Slide · Brick Break · Return",
+            "item": "None"
+          },
+          {
+            "id": 503,
+            "level": 65,
+            "ability": "Torrent",
+            "moves": "Aqua Tail · X-Scissor · Aerial Ace · Return",
+            "item": "None"
+          }
+        ],
+        "Tepig": [
+          {
+            "id": 508,
+            "level": 63,
+            "ability": "Intimidate",
+            "moves": "Ice Fang · Surf · Wild Charge · Return",
+            "item": "None"
+          },
+          {
+            "id": 609,
+            "level": 63,
+            "ability": "Flash Fire",
+            "moves": "Shadow Ball · Psychic · Overheat · Return",
+            "item": "None"
+          },
+          {
+            "id": 518,
+            "level": 63,
+            "ability": "Forewarn",
+            "moves": "Yawn · Dream Eater · Psychic · Return",
+            "item": "None"
+          },
+          {
+            "id": 620,
+            "level": 63,
+            "ability": "Inner Focus",
+            "moves": "Drain Punch · U-turn · Fake Out · Return",
+            "item": "None"
+          },
+          {
+            "id": 516,
+            "level": 63,
+            "ability": "Gluttony",
+            "moves": "Surf · Rock Slide · Brick Break · Return",
+            "item": "None"
+          },
+          {
+            "id": 497,
+            "level": 65,
+            "ability": "Overgrow",
+            "moves": "Leaf Storm · Dragon Tail · Coil · Return",
+            "item": "None"
+          }
+        ],
+        "Oshawott": [
+          {
+            "id": 508,
+            "level": 63,
+            "ability": "Intimidate",
+            "moves": "Ice Fang · Surf · Wild Charge · Return",
+            "item": "None"
+          },
+          {
+            "id": 609,
+            "level": 63,
+            "ability": "Flash Fire",
+            "moves": "Shadow Ball · Psychic · Overheat · Return",
+            "item": "None"
+          },
+          {
+            "id": 518,
+            "level": 63,
+            "ability": "Forewarn",
+            "moves": "Yawn · Dream Eater · Psychic · Return",
+            "item": "None"
+          },
+          {
+            "id": 620,
+            "level": 63,
+            "ability": "Inner Focus",
+            "moves": "Drain Punch · U-turn · Fake Out · Return",
+            "item": "None"
+          },
+          {
+            "id": 512,
+            "level": 63,
+            "ability": "Gluttony",
+            "moves": "Energy Ball · Rock Slide · Brick Break · Return",
+            "item": "None"
+          },
+          {
+            "id": 500,
+            "level": 65,
+            "ability": "Blaze",
+            "moves": "Flare Blitz · Brick Break · Wild Charge · Return",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bw2-ingo-21",
+      "name": "Ingo — Single (21)",
+      "location": "Battle Subway",
+      "category": "Special",
+      "phase": "Battle Subway",
+      "sprite": "ingo",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Ingo",
+      "team": [
+        {
+          "id": 558,
+          "level": 50,
+          "ability": "Variable: Sturdy / Shell Armor",
+          "moves": "Stone Edge · X-Scissor · Earthquake · Flail",
+          "item": "Rocky Helmet"
+        },
+        {
+          "id": 601,
+          "level": 50,
+          "ability": "Variable: Plus / Minus",
+          "moves": "Shift Gear · Gear Grind · Volt Switch · Giga Impact",
+          "item": "Occa Berry"
+        },
+        {
+          "id": 569,
+          "level": 50,
+          "ability": "Variable: Stench / Weak Armor",
+          "moves": "Venoshock · Psychic · Focus Blast · Toxic",
+          "item": "Black Sludge"
+        }
+      ],
+      "note": "Facility Pokémon are level 50; standard abilities may vary. Not affected by the story difficulty selector. Ability options are not independently verified against game data.",
+      "sharedDifficulty": true
+    },
+    {
+      "id": "bw2-ingo-49",
+      "name": "Ingo — Super Single (49)",
+      "location": "Battle Subway",
+      "category": "Special",
+      "phase": "Battle Subway",
+      "sprite": "ingo",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Ingo",
+      "team": [
+        {
+          "id": 530,
+          "level": 50,
+          "ability": "Variable: Sand Rush / Sand Force",
+          "moves": "Earthquake · Aerial Ace · Poison Jab · Rock Slide",
+          "item": "Life Orb"
+        },
+        {
+          "id": 612,
+          "level": 50,
+          "ability": "Variable: Rivalry / Mold Breaker",
+          "moves": "Dragon Dance · Dragon Claw · Dragon Tail · Earthquake",
+          "item": "Yache Berry"
+        },
+        {
+          "id": 609,
+          "level": 50,
+          "ability": "Variable: Flash Fire / Flame Body",
+          "moves": "Overheat · Shadow Ball · Protect · Will-O-Wisp",
+          "item": "White Herb"
+        }
+      ],
+      "note": "Facility Pokémon are level 50; standard abilities may vary. Not affected by the story difficulty selector. Ability options are not independently verified against game data.",
+      "sharedDifficulty": true
+    },
+    {
+      "id": "bw2-emmet-21",
+      "name": "Emmet — Double (21)",
+      "location": "Battle Subway",
+      "category": "Special",
+      "phase": "Battle Subway",
+      "sprite": "emmet",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Emmet",
+      "team": [
+        {
+          "id": 558,
+          "level": 50,
+          "ability": "Variable: Sturdy / Shell Armor",
+          "moves": "Stone Edge · X-Scissor · Earthquake · Flail",
+          "item": "Rocky Helmet"
+        },
+        {
+          "id": 601,
+          "level": 50,
+          "ability": "Variable: Plus / Minus",
+          "moves": "Flash Cannon · Thunderbolt · Protect · Toxic",
+          "item": "Steel Gem"
+        },
+        {
+          "id": 569,
+          "level": 50,
+          "ability": "Variable: Stench / Weak Armor",
+          "moves": "Venoshock · Psychic · Focus Blast · Toxic",
+          "item": "Black Sludge"
+        },
+        {
+          "id": 632,
+          "level": 50,
+          "ability": "Variable: Swarm / Hustle",
+          "moves": "X-Scissor · Iron Head · Rock Slide · Shadow Claw",
+          "item": "Occa Berry"
+        }
+      ],
+      "note": "Facility Pokémon are level 50; standard abilities may vary. Not affected by the story difficulty selector. Ability options are not independently verified against game data.",
+      "sharedDifficulty": true
+    },
+    {
+      "id": "bw2-emmet-49",
+      "name": "Emmet — Super Double (49)",
+      "location": "Battle Subway",
+      "category": "Special",
+      "phase": "Battle Subway",
+      "sprite": "emmet",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Emmet",
+      "team": [
+        {
+          "id": 530,
+          "level": 50,
+          "ability": "Variable: Sand Rush / Sand Force",
+          "moves": "Earthquake · Aerial Ace · Poison Jab · Rock Slide",
+          "item": "Life Orb"
+        },
+        {
+          "id": 612,
+          "level": 50,
+          "ability": "Variable: Rivalry / Mold Breaker",
+          "moves": "Dragon Dance · Dragon Claw · Dragon Tail · Earthquake",
+          "item": "Yache Berry"
+        },
+        {
+          "id": 609,
+          "level": 50,
+          "ability": "Variable: Flash Fire / Flame Body",
+          "moves": "Overheat · Shadow Ball · Protect · Will-O-Wisp",
+          "item": "White Herb"
+        },
+        {
+          "id": 604,
+          "level": 50,
+          "ability": "Levitate",
+          "moves": "Discharge · Gastro Acid · Thunderbolt · Thunder Wave",
+          "item": "Magnet"
+        }
+      ],
+      "note": "Facility Pokémon are level 50; standard abilities may vary. Not affected by the story difficulty selector. Ability options are not independently verified against game data.",
+      "sharedDifficulty": true
+    },
+    {
+      "id": "bw2-subway-multi-21",
+      "name": "Ingo & Emmet — Multi (21)",
+      "location": "Battle Subway",
+      "category": "Special",
+      "phase": "Battle Subway",
+      "sprite": "ingo",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Ingo",
+      "note": "Multi train boss battle; first two belong to Ingo and last two to Emmet. Standard abilities may vary. Ability options are not independently verified against game data.",
+      "sharedDifficulty": true,
+      "team": [
+        {
+          "id": 569,
+          "level": 50,
+          "ability": "Variable: Stench / Weak Armor",
+          "moves": "Venoshock · Psychic · Focus Blast · Toxic",
+          "item": "Black Sludge"
+        },
+        {
+          "id": 601,
+          "level": 50,
+          "ability": "Variable: Plus / Minus",
+          "moves": "Shift Gear · Gear Grind · Volt Switch · Giga Impact",
+          "item": "Occa Berry"
+        },
+        {
+          "id": 632,
+          "level": 50,
+          "ability": "Variable: Swarm / Hustle",
+          "moves": "X-Scissor · Iron Head · Rock Slide · Shadow Claw",
+          "item": "Occa Berry"
+        },
+        {
+          "id": 596,
+          "level": 50,
+          "ability": "Variable: Compound Eyes / Unnerve",
+          "moves": "X-Scissor · Wild Charge · Cross Poison · Thunder Wave",
+          "item": "Scope Lens"
+        }
+      ]
+    },
+    {
+      "id": "bw2-subway-multi-49",
+      "name": "Ingo & Emmet — Super Multi (49)",
+      "location": "Battle Subway",
+      "category": "Special",
+      "phase": "Battle Subway",
+      "sprite": "ingo",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Ingo",
+      "note": "Multi train boss battle; first two belong to Ingo and last two to Emmet. Standard abilities may vary. Ability options are not independently verified against game data.",
+      "sharedDifficulty": true,
+      "team": [
+        {
+          "id": 530,
+          "level": 50,
+          "ability": "Variable: Sand Rush / Sand Force",
+          "moves": "Earthquake · Aerial Ace · Poison Jab · Rock Slide",
+          "item": "Life Orb"
+        },
+        {
+          "id": 612,
+          "level": 50,
+          "ability": "Variable: Rivalry / Mold Breaker",
+          "moves": "Dragon Dance · Dragon Claw · Dragon Tail · Earthquake",
+          "item": "Yache Berry"
+        },
+        {
+          "id": 604,
+          "level": 50,
+          "ability": "Levitate",
+          "moves": "Discharge · Gastro Acid · Thunderbolt · Thunder Wave",
+          "item": "Magnet"
+        },
+        {
+          "id": 567,
+          "level": 50,
+          "ability": "Defeatist",
+          "moves": "Rock Slide · Earthquake · Aerial Ace · Protect",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "bw2-pwt-open",
+      "name": "Pokémon World Tournament — Repeat tournaments",
+      "location": "Driftveil City",
+      "category": "Special",
+      "phase": "Battle Facilities",
+      "sprite": "colress",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_World_Tournament",
+      "note": "Optional post-story tournament formats use different trainer pools and lineups. Open the reference for individual tournament rosters; this card is a facility milestone, not a fixed opponent.",
+      "sharedDifficulty": true,
+      "randomTeam": true
+    },
+    {
+      "id": "bw2-tower-1-abed",
+      "name": "Abed",
+      "location": "Black Tower — Area 1",
+      "category": "Special",
+      "phase": "Black Tower",
+      "sprite": "acetrainer",
+      "source": "https://www.serebii.net/black2white2/bswth/",
+      "note": "Fixed area boss; Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 521,
+          "level": 53,
+          "ability": "Super Luck",
+          "moves": "Air Cutter · Steel Wing · Quick Attack · Hypnosis",
+          "item": "Scope Lens"
+        },
+        {
+          "id": 525,
+          "level": 53,
+          "ability": "Sturdy",
+          "moves": "Rock Blast · Stealth Rock · Iron Defense · Protect",
+          "item": "Quick Claw"
+        },
+        {
+          "id": 624,
+          "level": 53,
+          "ability": "Defiant",
+          "moves": "Metal Claw · Night Slash · Psycho Cut · Rock Polish",
+          "item": "Muscle Band"
+        }
+      ]
+    },
+    {
+      "id": "bw2-tower-2-bess",
+      "name": "Bess",
+      "location": "Black Tower — Area 2",
+      "category": "Special",
+      "phase": "Black Tower",
+      "sprite": "acetrainer",
+      "source": "https://www.serebii.net/black2white2/bswth/",
+      "note": "Fixed area boss; Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 505,
+          "level": 56,
+          "ability": "Keen Eye",
+          "moves": "Crunch · Hyper Fang · Low Kick · Hypnosis",
+          "item": "Shell Bell"
+        },
+        {
+          "id": 528,
+          "level": 56,
+          "ability": "Unaware",
+          "moves": "Psychic · Air Slash · U-turn · Thunder Wave",
+          "item": "Wise Glasses"
+        },
+        {
+          "id": 550,
+          "level": 56,
+          "ability": "Reckless",
+          "moves": "Aqua Jet · Double-Edge · Ice Beam · Swagger",
+          "item": "Mystic Water"
+        }
+      ]
+    },
+    {
+      "id": "bw2-tower-3-carlen",
+      "name": "Carlen",
+      "location": "Black Tower — Area 3",
+      "category": "Special",
+      "phase": "Black Tower",
+      "sprite": "acetrainer",
+      "source": "https://www.serebii.net/black2white2/bswth/",
+      "note": "Fixed area boss; Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 626,
+          "level": 59,
+          "ability": "Reckless",
+          "moves": "Head Charge · Megahorn · Wild Charge · Scary Face",
+          "item": "Muscle Band"
+        },
+        {
+          "id": 581,
+          "level": 59,
+          "ability": "Big Pecks",
+          "moves": "Scald · Brave Bird · Ice Beam · FeatherDance",
+          "item": "Wacan Berry"
+        },
+        {
+          "id": 545,
+          "level": 59,
+          "ability": "Poison Point",
+          "moves": "Megahorn · Earthquake · Rock Slide · Swords Dance",
+          "item": "Life Orb"
+        }
+      ]
+    },
+    {
+      "id": "bw2-tower-4-danelle",
+      "name": "Danelle",
+      "location": "Black Tower — Area 4",
+      "category": "Special",
+      "phase": "Black Tower",
+      "sprite": "acetrainer",
+      "source": "https://www.serebii.net/black2white2/bswth/",
+      "note": "Fixed area boss; Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 526,
+          "level": 62,
+          "ability": "Sturdy",
+          "moves": "Rock Blast · Bulldoze · Stealth Rock · Iron Defense",
+          "item": "Quick Claw"
+        },
+        {
+          "id": 336,
+          "level": 62,
+          "ability": "Shed Skin",
+          "moves": "Poison Fang · Venoshock · Dragon Tail · Coil",
+          "item": "Black Sludge"
+        },
+        {
+          "id": 632,
+          "level": 62,
+          "ability": "Hustle",
+          "moves": "Hone Claws · Iron Head · Rock Slide · X-Scissor",
+          "item": "Occa Berry"
+        }
+      ]
+    },
+    {
+      "id": "bw2-tower-5-ellas",
+      "name": "Ellas",
+      "location": "Black Tower — Area 5",
+      "category": "Special",
+      "phase": "Black Tower",
+      "sprite": "acetrainer",
+      "source": "https://www.serebii.net/black2white2/bswth/",
+      "note": "Fixed area boss; Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 437,
+          "level": 65,
+          "ability": "Levitate",
+          "moves": "Sandstorm · Gyro Ball · Psychic · Explosion",
+          "item": "Quick Claw"
+        },
+        {
+          "id": 141,
+          "level": 65,
+          "ability": "Swift Swim",
+          "moves": "Aqua Tail · Stone Edge · Superpower · X-Scissor",
+          "item": "Choice Band"
+        },
+        {
+          "id": 623,
+          "level": 65,
+          "ability": "Iron Fist",
+          "moves": "Earthquake · ThunderPunch · Shadow Punch · Drain Punch",
+          "item": "Choice Scarf"
+        }
+      ]
+    },
+    {
+      "id": "bw2-tower-6-freira",
+      "name": "Freira",
+      "location": "Black Tower — Area 6",
+      "category": "Special",
+      "phase": "Black Tower",
+      "sprite": "acetrainer",
+      "source": "https://www.serebii.net/black2white2/bswth/",
+      "note": "Fixed area boss; Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 474,
+          "level": 68,
+          "ability": "Download",
+          "moves": "Psychic · Thunderbolt · Ice Beam · Conversion",
+          "item": "Petaya Berry"
+        },
+        {
+          "id": 286,
+          "level": 68,
+          "ability": "Poison Heal",
+          "moves": "Mach Punch · Stone Edge · Focus Punch · Spore",
+          "item": "Toxic Orb"
+        },
+        {
+          "id": 348,
+          "level": 68,
+          "ability": "Battle Armor",
+          "moves": "X-Scissor · Aqua Tail · Earthquake · Stone Edge",
+          "item": "Choice Band"
+        }
+      ]
+    },
+    {
+      "id": "bw2-tower-7-gaius",
+      "name": "Gaius",
+      "location": "Black Tower — Area 7",
+      "category": "Special",
+      "phase": "Black Tower",
+      "sprite": "acetrainer",
+      "source": "https://www.serebii.net/black2white2/bswth/",
+      "note": "Fixed area boss; Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 130,
+          "level": 71,
+          "ability": "Intimidate",
+          "moves": "Aqua Tail · Outrage · Earthquake · Dragon Dance",
+          "item": "Wacan Berry"
+        },
+        {
+          "id": 477,
+          "level": 71,
+          "ability": "Pressure",
+          "moves": "Ice Punch · Pain Split · Toxic · Will-O-Wisp",
+          "item": "Leftovers"
+        },
+        {
+          "id": 461,
+          "level": 71,
+          "ability": "Pressure",
+          "moves": "Ice Punch · Fake Out · Low Kick · Ice Shard",
+          "item": "Focus Sash"
+        }
+      ]
+    },
+    {
+      "id": "bw2-tower-8-harmony",
+      "name": "Harmony",
+      "location": "Black Tower — Area 8",
+      "category": "Special",
+      "phase": "Black Tower",
+      "sprite": "acetrainer",
+      "source": "https://www.serebii.net/black2white2/bswth/",
+      "note": "Fixed area boss; Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 392,
+          "level": 74,
+          "ability": "Blaze",
+          "moves": "Mach Punch · Fire Blast · ThunderPunch · Work Up",
+          "item": "Life Orb"
+        },
+        {
+          "id": 567,
+          "level": 74,
+          "ability": "Defeatist",
+          "moves": "Stone Edge · U-turn · Earthquake · Focus Blast",
+          "item": "Liechi Berry"
+        },
+        {
+          "id": 641,
+          "level": 74,
+          "ability": "Prankster",
+          "moves": "Hurricane · Superpower · Rain Dance · Taunt",
+          "item": "Mental Herb"
+        }
+      ]
+    },
+    {
+      "id": "bw2-tower-9-ira",
+      "name": "Ira",
+      "location": "Black Tower — Area 9",
+      "category": "Special",
+      "phase": "Black Tower",
+      "sprite": "acetrainer",
+      "source": "https://www.serebii.net/black2white2/bswth/",
+      "note": "Fixed area boss; Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 635,
+          "level": 77,
+          "ability": "Levitate",
+          "moves": "Outrage · Dark Pulse · Fire Blast · Earthquake",
+          "item": "Chople Berry"
+        },
+        {
+          "id": 144,
+          "level": 77,
+          "ability": "Pressure",
+          "moves": "Frost Breath · Ice Shard · Signal Beam · Roost",
+          "item": "Ice Gem"
+        },
+        {
+          "id": 244,
+          "level": 77,
+          "ability": "Pressure",
+          "moves": "Overheat · Stone Edge · Iron Tail · Roar",
+          "item": "Life Orb"
+        }
+      ]
+    },
+    {
       "id": "bw2-benga-black",
       "name": "Benga",
       "location": "Black Tower — Area 10",
       "category": "Postgame",
-      "phase": "Postgame",
+      "phase": "Black Tower",
       "sprite": "benga",
-      "source": "https://www.serebii.net/black2white2/strongtrainers.shtml",
-      "note": "Normal Mode published team; other difficulty scaling not verified. Normal Mode reference.",
+      "source": "https://www.serebii.net/black2white2/bswth/",
+      "note": "Area 10 boss; availability depends on game and which facility was completed first. Normal Mode reference.",
       "sharedDifficulty": false,
       "team": [
         {
@@ -2255,14 +4438,354 @@
       ]
     },
     {
+      "id": "bw2-tower-10-janna",
+      "name": "Janna",
+      "location": "Black Tower — Area 10",
+      "category": "Special",
+      "phase": "Black Tower",
+      "sprite": "acetrainer",
+      "source": "https://www.serebii.net/black2white2/bswth/",
+      "note": "Fixed area boss; Normal Mode reference. Alternate Area 10 boss; availability depends on game and Benga completion.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 245,
+          "level": 80,
+          "ability": "Pressure",
+          "moves": "Hydro Pump · Icy Wind · Mirror Coat · Calm Mind",
+          "item": "Ganlon Berry"
+        },
+        {
+          "id": 485,
+          "level": 80,
+          "ability": "Flash Fire",
+          "moves": "Overheat · Earthquake · Stone Edge · Scary Face",
+          "item": "Air Balloon"
+        },
+        {
+          "id": 381,
+          "level": 80,
+          "ability": "Levitate",
+          "moves": "Draco Meteor · Psychic · Icy Wind · Thunderbolt",
+          "item": "White Herb"
+        }
+      ]
+    },
+    {
+      "id": "bw2-treehollow-1-abigail",
+      "name": "Abigail",
+      "location": "White Treehollow — Area 1",
+      "category": "Special",
+      "phase": "White Treehollow",
+      "sprite": "acetrainer",
+      "source": "https://www.serebii.net/black2white2/bswth/",
+      "note": "Fixed area boss; Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 505,
+          "level": 53,
+          "ability": "Keen Eye",
+          "moves": "Crunch · Hyper Fang · Low Kick · Hypnosis",
+          "item": "Shell Bell"
+        },
+        {
+          "id": 544,
+          "level": 53,
+          "ability": "Poison Point",
+          "moves": "Steamroller · Toxic Spikes · Iron Defense · Protect",
+          "item": "Black Sludge"
+        },
+        {
+          "id": 622,
+          "level": 53,
+          "ability": "Iron Fist",
+          "moves": "Magnitude · Rock Slide · Shadow Punch · Iron Defense",
+          "item": "Muscle Band"
+        }
+      ]
+    },
+    {
+      "id": "bw2-treehollow-2-brent",
+      "name": "Brent",
+      "location": "White Treehollow — Area 2",
+      "category": "Special",
+      "phase": "White Treehollow",
+      "sprite": "acetrainer",
+      "source": "https://www.serebii.net/black2white2/bswth/",
+      "note": "Fixed area boss; Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 521,
+          "level": 56,
+          "ability": "Super Luck",
+          "moves": "Air Cutter · Steel Wing · Quick Attack · Hypnosis",
+          "item": "Scope Lens"
+        },
+        {
+          "id": 603,
+          "level": 56,
+          "ability": "Levitate",
+          "moves": "Discharge · Crunch · Signal Beam · Thunder Wave",
+          "item": "Wise Glasses"
+        },
+        {
+          "id": 531,
+          "level": 56,
+          "ability": "Healer",
+          "moves": "Ice Beam · Thunderbolt · Flamethrower · Attract",
+          "item": "Expert Belt"
+        }
+      ]
+    },
+    {
+      "id": "bw2-treehollow-3-carleigh",
+      "name": "Carleigh",
+      "location": "White Treehollow — Area 3",
+      "category": "Special",
+      "phase": "White Treehollow",
+      "sprite": "acetrainer",
+      "source": "https://www.serebii.net/black2white2/bswth/",
+      "note": "Fixed area boss; Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 508,
+          "level": 59,
+          "ability": "Intimidate",
+          "moves": "Fire Fang · Wild Charge · Take Down · Work Up",
+          "item": "Muscle Band"
+        },
+        {
+          "id": 587,
+          "level": 59,
+          "ability": "Static",
+          "moves": "Thunder · Air Slash · Iron Tail · Charm",
+          "item": "Wide Lens"
+        },
+        {
+          "id": 542,
+          "level": 59,
+          "ability": "Swarm",
+          "moves": "Leaf Storm · X-Scissor · Aerial Ace · Swords Dance",
+          "item": "Life Orb"
+        }
+      ]
+    },
+    {
+      "id": "bw2-treehollow-4-daneil",
+      "name": "Daneil",
+      "location": "White Treehollow — Area 4",
+      "category": "Special",
+      "phase": "White Treehollow",
+      "sprite": "acetrainer",
+      "source": "https://www.serebii.net/black2white2/bswth/",
+      "note": "Fixed area boss; Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 560,
+          "level": 62,
+          "ability": "Moxie",
+          "moves": "Hi Jump Kick · Head Smash · Bulk Up · Scary Face",
+          "item": "Leftovers"
+        },
+        {
+          "id": 335,
+          "level": 62,
+          "ability": "Immunity",
+          "moves": "Close Combat · Crush Claw · X-Scissor · Swords Dance",
+          "item": "Muscle Band"
+        },
+        {
+          "id": 631,
+          "level": 62,
+          "ability": "Flash Fire",
+          "moves": "Hone Claws · Inferno · Focus Blast · Sucker Punch",
+          "item": "Zoom Lens"
+        }
+      ]
+    },
+    {
+      "id": "bw2-treehollow-5-elie",
+      "name": "Elie",
+      "location": "White Treehollow — Area 5",
+      "category": "Special",
+      "phase": "White Treehollow",
+      "sprite": "acetrainer",
+      "source": "https://www.serebii.net/black2white2/bswth/",
+      "note": "Fixed area boss; Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 344,
+          "level": 65,
+          "ability": "Levitate",
+          "moves": "Rain Dance · Earthquake · Psychic · Explosion",
+          "item": "Quick Claw"
+        },
+        {
+          "id": 139,
+          "level": 65,
+          "ability": "Swift Swim",
+          "moves": "Hydro Pump · AncientPower · Ice Beam · Earth Power",
+          "item": "Choice Specs"
+        },
+        {
+          "id": 593,
+          "level": 65,
+          "ability": "Cursed Body",
+          "moves": "Water Spout · Shadow Ball · Energy Ball · Ice Beam",
+          "item": "Choice Scarf"
+        }
+      ]
+    },
+    {
+      "id": "bw2-treehollow-6-frederick",
+      "name": "Frederick",
+      "location": "White Treehollow — Area 6",
+      "category": "Special",
+      "phase": "White Treehollow",
+      "sprite": "acetrainer",
+      "source": "https://www.serebii.net/black2white2/bswth/",
+      "note": "Fixed area boss; Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 468,
+          "level": 68,
+          "ability": "Serene Grace",
+          "moves": "Air Slash · Aura Sphere · ExtremeSpeed · Encore",
+          "item": "Salac Berry"
+        },
+        {
+          "id": 214,
+          "level": 68,
+          "ability": "Guts",
+          "moves": "Megahorn · Close Combat · Aerial Ace · Night Slash",
+          "item": "Flame Orb"
+        },
+        {
+          "id": 409,
+          "level": 68,
+          "ability": "Mold Breaker",
+          "moves": "Head Smash · Earthquake · Zen Headbutt · Outrage",
+          "item": "Choice Scarf"
+        }
+      ]
+    },
+    {
+      "id": "bw2-treehollow-7-gail",
+      "name": "Gail",
+      "location": "White Treehollow — Area 7",
+      "category": "Special",
+      "phase": "White Treehollow",
+      "sprite": "acetrainer",
+      "source": "https://www.serebii.net/black2white2/bswth/",
+      "note": "Fixed area boss; Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 350,
+          "level": 71,
+          "ability": "Marvel Scale",
+          "moves": "Hydro Pump · Dragon Tail · Recover · Hypnosis",
+          "item": "Leftovers"
+        },
+        {
+          "id": 473,
+          "level": 71,
+          "ability": "Oblivious",
+          "moves": "Earthquake · Ice Shard · Superpower · Stone Edge",
+          "item": "Life Orb"
+        },
+        {
+          "id": 448,
+          "level": 71,
+          "ability": "Inner Focus",
+          "moves": "ExtremeSpeed · Aura Sphere · Dragon Pulse · Swords Dance",
+          "item": "Focus Sash"
+        }
+      ]
+    },
+    {
+      "id": "bw2-treehollow-8-harmon",
+      "name": "Harmon",
+      "location": "White Treehollow — Area 8",
+      "category": "Special",
+      "phase": "White Treehollow",
+      "sprite": "acetrainer",
+      "source": "https://www.serebii.net/black2white2/bswth/",
+      "note": "Fixed area boss; Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 389,
+          "level": 74,
+          "ability": "Overgrow",
+          "moves": "Wood Hammer · Earthquake · Outrage · Curse",
+          "item": "Yache Berry"
+        },
+        {
+          "id": 59,
+          "level": 74,
+          "ability": "Intimidate",
+          "moves": "Flare Blitz · Wild Charge · Close Combat · ExtremeSpeed",
+          "item": "Liechi Berry"
+        },
+        {
+          "id": 642,
+          "level": 74,
+          "ability": "Prankster",
+          "moves": "Thunder · Superpower · Rain Dance · Thunder Wave",
+          "item": "Red Card"
+        }
+      ]
+    },
+    {
+      "id": "bw2-treehollow-9-iria",
+      "name": "Iria",
+      "location": "White Treehollow — Area 9",
+      "category": "Special",
+      "phase": "White Treehollow",
+      "sprite": "acetrainer",
+      "source": "https://www.serebii.net/black2white2/bswth/",
+      "note": "Fixed area boss; Normal Mode reference.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 373,
+          "level": 77,
+          "ability": "Intimidate",
+          "moves": "Outrage · Earthquake · Heat Wave · Zen Headbutt",
+          "item": "Yache Berry"
+        },
+        {
+          "id": 146,
+          "level": 77,
+          "ability": "Pressure",
+          "moves": "Heat Wave · Sky Attack · SolarBeam · Roost",
+          "item": "Power Herb"
+        },
+        {
+          "id": 243,
+          "level": 77,
+          "ability": "Pressure",
+          "moves": "Thunder · Extrasensory · Shadow Ball · Magnet Rise",
+          "item": "Air Balloon"
+        }
+      ]
+    },
+    {
       "id": "bw2-benga-white",
       "name": "Benga",
       "location": "White Treehollow — Area 10",
       "category": "Postgame",
-      "phase": "Postgame",
+      "phase": "White Treehollow",
       "sprite": "benga",
-      "source": "https://www.serebii.net/black2white2/strongtrainers.shtml",
-      "note": "Normal Mode published team; other difficulty scaling not verified. Normal Mode reference.",
+      "source": "https://www.serebii.net/black2white2/bswth/",
+      "note": "Area 10 boss; availability depends on game and which facility was completed first. Normal Mode reference.",
       "sharedDifficulty": false,
       "team": [
         {
@@ -2285,6 +4808,40 @@
           "ability": "Flame Body",
           "moves": "Quiver Dance · Bug Buzz · Fire Blast · Psychic",
           "item": "Focus Sash"
+        }
+      ]
+    },
+    {
+      "id": "bw2-treehollow-10-jariel",
+      "name": "Jariel",
+      "location": "White Treehollow — Area 10",
+      "category": "Special",
+      "phase": "White Treehollow",
+      "sprite": "acetrainer",
+      "source": "https://www.serebii.net/black2white2/bswth/",
+      "note": "Fixed area boss; Normal Mode reference. Alternate Area 10 boss; availability depends on game and Benga completion.",
+      "sharedDifficulty": false,
+      "team": [
+        {
+          "id": 145,
+          "level": 80,
+          "ability": "Pressure",
+          "moves": "Thunder · Heat Wave · Discharge · Roost",
+          "item": "Life Orb"
+        },
+        {
+          "id": 488,
+          "level": 80,
+          "ability": "Levitate",
+          "moves": "Psychic · Substitute · Moonlight · Calm Mind",
+          "item": "Ganlon Berry"
+        },
+        {
+          "id": 380,
+          "level": 80,
+          "ability": "Levitate",
+          "moves": "Draco Meteor · Psychic · Icy Wind · Thunderbolt",
+          "item": "White Herb"
         }
       ]
     }
