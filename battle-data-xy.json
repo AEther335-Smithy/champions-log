@@ -150,7 +150,8 @@
           "moves": "Vice Grip · Swords Dance",
           "item": "None"
         }
-      ]
+      ],
+      "extraPortraitSprite": "trevor"
     },
     {
       "id": "xy-grant",
@@ -477,7 +478,7 @@
           "item": "None"
         }
       ],
-      "noPortrait": true
+      "portraitUrl": "https://archives.bulbagarden.net/media/upload/b/b0/XY_Aliana.png"
     },
     {
       "id": "xy-clemont",
@@ -654,7 +655,8 @@
           "moves": "Hone Claws · Assurance · Slash · Taunt",
           "item": "None"
         }
-      ]
+      ],
+      "extraPortraitUrl": "https://archives.bulbagarden.net/media/upload/thumb/4/4a/XY_Celosia.png/742px-XY_Celosia.png"
     },
     {
       "id": "xy-mable-frost",
@@ -881,7 +883,7 @@
           "item": "None"
         }
       ],
-      "noPortrait": true
+      "portraitUrl": "https://archives.bulbagarden.net/media/upload/b/b0/XY_Aliana.png"
     },
     {
       "id": "xy-celosia-labs",
@@ -908,7 +910,7 @@
           "item": "None"
         }
       ],
-      "noPortrait": true
+      "portraitUrl": "https://archives.bulbagarden.net/media/upload/thumb/4/4a/XY_Celosia.png/742px-XY_Celosia.png"
     },
     {
       "id": "xy-bryony-labs",
