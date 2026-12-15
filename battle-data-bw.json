@@ -15,7 +15,7 @@
             "id": 501,
             "level": 5,
             "ability": "Torrent",
-            "moves": "Tackle \u00b7 Tail Whip",
+            "moves": "Tackle · Tail Whip",
             "item": "None"
           }
         ],
@@ -24,7 +24,7 @@
             "id": 495,
             "level": 5,
             "ability": "Overgrow",
-            "moves": "Tackle \u00b7 Leer",
+            "moves": "Tackle · Leer",
             "item": "None"
           }
         ],
@@ -33,7 +33,7 @@
             "id": 498,
             "level": 5,
             "ability": "Blaze",
-            "moves": "Tackle \u00b7 Tail Whip",
+            "moves": "Tackle · Tail Whip",
             "item": "None"
           }
         ]
@@ -53,7 +53,7 @@
             "id": 498,
             "level": 5,
             "ability": "Blaze",
-            "moves": "Tackle \u00b7 Tail Whip",
+            "moves": "Tackle · Tail Whip",
             "item": "None"
           }
         ],
@@ -62,7 +62,7 @@
             "id": 501,
             "level": 5,
             "ability": "Torrent",
-            "moves": "Tackle \u00b7 Tail Whip",
+            "moves": "Tackle · Tail Whip",
             "item": "None"
           }
         ],
@@ -71,7 +71,7 @@
             "id": 495,
             "level": 5,
             "ability": "Overgrow",
-            "moves": "Tackle \u00b7 Leer",
+            "moves": "Tackle · Leer",
             "item": "None"
           }
         ]
@@ -90,7 +90,7 @@
           "id": 509,
           "level": 7,
           "ability": "Unburden",
-          "moves": "Scratch \u00b7 Growl",
+          "moves": "Scratch · Growl",
           "item": "None"
         }
       ]
@@ -109,14 +109,14 @@
             "id": 506,
             "level": 6,
             "ability": "Vital Spirit",
-            "moves": "Leer \u00b7 Tackle \u00b7 Odor Sleuth",
+            "moves": "Leer · Tackle · Odor Sleuth",
             "item": "None"
           },
           {
             "id": 501,
             "level": 7,
             "ability": "Torrent",
-            "moves": "Tackle \u00b7 Tail Whip \u00b7 Water Gun",
+            "moves": "Tackle · Tail Whip · Water Gun",
             "item": "None"
           }
         ],
@@ -125,14 +125,14 @@
             "id": 506,
             "level": 6,
             "ability": "Vital Spirit",
-            "moves": "Leer \u00b7 Tackle \u00b7 Odor Sleuth",
+            "moves": "Leer · Tackle · Odor Sleuth",
             "item": "None"
           },
           {
             "id": 495,
             "level": 7,
             "ability": "Overgrow",
-            "moves": "Tackle \u00b7 Leer \u00b7 Vine Whip",
+            "moves": "Tackle · Leer · Vine Whip",
             "item": "None"
           }
         ],
@@ -141,14 +141,14 @@
             "id": 506,
             "level": 6,
             "ability": "Vital Spirit",
-            "moves": "Leer \u00b7 Tackle \u00b7 Odor Sleuth",
+            "moves": "Leer · Tackle · Odor Sleuth",
             "item": "None"
           },
           {
             "id": 498,
             "level": 7,
             "ability": "Blaze",
-            "moves": "Tackle \u00b7 Tail Whip \u00b7 Ember",
+            "moves": "Tackle · Tail Whip · Ember",
             "item": "None"
           }
         ]
@@ -157,7 +157,7 @@
     {
       "id": "bw-cheren-school",
       "name": "Cheren",
-      "location": "Striaton City \u2014 Trainers\u2019 School",
+      "location": "Striaton City — Trainers’ School",
       "category": "Rival",
       "phase": "Unova",
       "sprite": "cheren",
@@ -168,14 +168,14 @@
             "id": 498,
             "level": 8,
             "ability": "Blaze",
-            "moves": "Tackle \u00b7 Tail Whip \u00b7 Ember",
+            "moves": "Tackle · Tail Whip · Ember",
             "item": "Oran Berry"
           },
           {
             "id": 509,
             "level": 8,
             "ability": "Unburden",
-            "moves": "Scratch \u00b7 Growl \u00b7 Assist",
+            "moves": "Scratch · Growl · Assist",
             "item": "None"
           }
         ],
@@ -184,14 +184,14 @@
             "id": 501,
             "level": 8,
             "ability": "Torrent",
-            "moves": "Tackle \u00b7 Tail Whip \u00b7 Water Gun",
+            "moves": "Tackle · Tail Whip · Water Gun",
             "item": "Oran Berry"
           },
           {
             "id": 509,
             "level": 8,
             "ability": "Unburden",
-            "moves": "Scratch \u00b7 Growl \u00b7 Assist",
+            "moves": "Scratch · Growl · Assist",
             "item": "None"
           }
         ],
@@ -200,14 +200,14 @@
             "id": 495,
             "level": 8,
             "ability": "Overgrow",
-            "moves": "Tackle \u00b7 Leer \u00b7 Vine Whip",
+            "moves": "Tackle · Leer · Vine Whip",
             "item": "Oran Berry"
           },
           {
             "id": 509,
             "level": 8,
             "ability": "Unburden",
-            "moves": "Scratch \u00b7 Growl \u00b7 Assist",
+            "moves": "Scratch · Growl · Assist",
             "item": "None"
           }
         ]
@@ -227,14 +227,14 @@
             "id": 506,
             "level": 12,
             "ability": "Vital Spirit",
-            "moves": "Bite \u00b7 Work Up \u00b7 Odor Sleuth \u00b7 Helping Hand",
+            "moves": "Bite · Work Up · Odor Sleuth · Helping Hand",
             "item": "None"
           },
           {
             "id": 513,
             "level": 14,
             "ability": "Gluttony",
-            "moves": "Incinerate \u00b7 Work Up \u00b7 Lick \u00b7 Fury Swipes",
+            "moves": "Incinerate · Work Up · Lick · Fury Swipes",
             "item": "None"
           }
         ],
@@ -243,14 +243,14 @@
             "id": 506,
             "level": 12,
             "ability": "Vital Spirit",
-            "moves": "Bite \u00b7 Work Up \u00b7 Odor Sleuth \u00b7 Helping Hand",
+            "moves": "Bite · Work Up · Odor Sleuth · Helping Hand",
             "item": "None"
           },
           {
             "id": 515,
             "level": 14,
             "ability": "Gluttony",
-            "moves": "Water Gun \u00b7 Work Up \u00b7 Lick \u00b7 Fury Swipes",
+            "moves": "Water Gun · Work Up · Lick · Fury Swipes",
             "item": "None"
           }
         ],
@@ -259,14 +259,14 @@
             "id": 506,
             "level": 12,
             "ability": "Vital Spirit",
-            "moves": "Bite \u00b7 Work Up \u00b7 Odor Sleuth \u00b7 Helping Hand",
+            "moves": "Bite · Work Up · Odor Sleuth · Helping Hand",
             "item": "None"
           },
           {
             "id": 511,
             "level": 14,
             "ability": "Gluttony",
-            "moves": "Vine Whip \u00b7 Work Up \u00b7 Lick \u00b7 Fury Swipes",
+            "moves": "Vine Whip · Work Up · Lick · Fury Swipes",
             "item": "None"
           }
         ]
@@ -277,6 +277,65 @@
         "Oshawott": "cilan"
       },
       "note": "Trainer data transcribed from Serebii; independent game-data verification pending."
+    },
+    {
+      "id": "bw-cheren-route3",
+      "name": "Cheren",
+      "location": "Route 3",
+      "category": "Rival",
+      "phase": "Unova",
+      "sprite": "cheren",
+      "source": "https://www.serebii.net/blackwhite/cheren.shtml",
+      "variants": {
+        "Snivy": [
+          {
+            "id": 498,
+            "level": 14,
+            "ability": "Blaze",
+            "moves": "Tail Whip · Ember · Odor Sleuth · Defense Curl",
+            "item": "Oran Berry"
+          },
+          {
+            "id": 509,
+            "level": 12,
+            "ability": "Unburden",
+            "moves": "Growl · Assist · Sand-Attack · Fury Swipes",
+            "item": "None"
+          }
+        ],
+        "Tepig": [
+          {
+            "id": 501,
+            "level": 14,
+            "ability": "Torrent",
+            "moves": "Tail Whip · Water Gun · Water Sport · Focus Energy",
+            "item": "Oran Berry"
+          },
+          {
+            "id": 509,
+            "level": 12,
+            "ability": "Unburden",
+            "moves": "Growl · Assist · Sand-Attack · Fury Swipes",
+            "item": "None"
+          }
+        ],
+        "Oshawott": [
+          {
+            "id": 495,
+            "level": 14,
+            "ability": "Overgrow",
+            "moves": "Leer · Vine Whip · Wrap · Growth",
+            "item": "Oran Berry"
+          },
+          {
+            "id": 509,
+            "level": 12,
+            "ability": "Unburden",
+            "moves": "Growl · Assist · Sand-Attack · Fury Swipes",
+            "item": "None"
+          }
+        ]
+      }
     },
     {
       "id": "bw-n-nacrene",
@@ -291,21 +350,21 @@
           "id": 519,
           "level": 13,
           "ability": "Big Pecks",
-          "moves": "Gust \u00b7 Quick Attack \u00b7 Leer \u00b7 Growl",
+          "moves": "Gust · Quick Attack · Leer · Growl",
           "item": "None"
         },
         {
           "id": 532,
           "level": 13,
           "ability": "Sheer Force",
-          "moves": "Low Kick \u00b7 Focus Energy \u00b7 Bide \u00b7 Leer",
+          "moves": "Low Kick · Focus Energy · Bide · Leer",
           "item": "None"
         },
         {
           "id": 535,
           "level": 13,
           "ability": "Swift Swim",
-          "moves": "Supersonic \u00b7 Bubble Beam \u00b7 Growl \u00b7 Round",
+          "moves": "Supersonic · Bubble Beam · Growl · Round",
           "item": "None"
         }
       ]
@@ -323,14 +382,14 @@
           "id": 507,
           "level": 18,
           "ability": "Intimidate",
-          "moves": "Take Down \u00b7 Bite \u00b7 Retaliate \u00b7 Leer",
+          "moves": "Take Down · Bite · Retaliate · Leer",
           "item": "None"
         },
         {
           "id": 505,
           "level": 20,
           "ability": "Illuminate",
-          "moves": "Leer \u00b7 Crunch \u00b7 Retaliate \u00b7 Hypnosis",
+          "moves": "Leer · Crunch · Retaliate · Hypnosis",
           "item": "None"
         }
       ],
@@ -349,25 +408,227 @@
           "id": 544,
           "level": 21,
           "ability": "Poison Point",
-          "moves": "Poison Tail \u00b7 Struggle Bug \u00b7 Pursuit \u00b7 Screech",
+          "moves": "Poison Tail · Struggle Bug · Pursuit · Screech",
           "item": "None"
         },
         {
           "id": 557,
           "level": 21,
           "ability": "Sturdy",
-          "moves": "Smack Down \u00b7 Struggle Bug \u00b7 Faint Attack \u00b7 Sand Attack",
+          "moves": "Smack Down · Struggle Bug · Faint Attack · Sand Attack",
           "item": "None"
         },
         {
           "id": 542,
           "level": 23,
           "ability": "Swarm",
-          "moves": "Razor Leaf \u00b7 Struggle Bug \u00b7 String Shot \u00b7 Protect",
+          "moves": "Razor Leaf · Struggle Bug · String Shot · Protect",
           "item": "None"
         }
       ],
       "note": "Trainer data transcribed from Serebii; independent game-data verification pending."
+    },
+    {
+      "id": "bw-bianca-castelia",
+      "name": "Bianca",
+      "location": "Castelia Gate",
+      "category": "Rival",
+      "phase": "Unova",
+      "sprite": "bianca",
+      "source": "https://www.serebii.net/blackwhite/bianca.shtml",
+      "variants": {
+        "Snivy": [
+          {
+            "id": 507,
+            "level": 18,
+            "ability": "Intimidate",
+            "moves": "Odor Sleuth · Bite · Helping Hand · Take Down",
+            "item": "None"
+          },
+          {
+            "id": 513,
+            "level": 18,
+            "ability": "Gluttony",
+            "moves": "Lick · Incinerate · Fury Swipes · Yawn",
+            "item": "None"
+          },
+          {
+            "id": 517,
+            "level": 18,
+            "ability": "Forewarn",
+            "moves": "Yawn · Psybeam · Imprison · Moonlight",
+            "item": "None"
+          },
+          {
+            "id": 502,
+            "level": 20,
+            "ability": "Torrent",
+            "moves": "Water Sport · Focus Energy · Razor Shell · Fury Cutter",
+            "item": "None"
+          }
+        ],
+        "Tepig": [
+          {
+            "id": 507,
+            "level": 18,
+            "ability": "Intimidate",
+            "moves": "Odor Sleuth · Bite · Helping Hand · Take Down",
+            "item": "None"
+          },
+          {
+            "id": 515,
+            "level": 18,
+            "ability": "Gluttony",
+            "moves": "Lick · Water Gun · Fury Swipes · Water Sport",
+            "item": "None"
+          },
+          {
+            "id": 517,
+            "level": 18,
+            "ability": "Forewarn",
+            "moves": "Yawn · Psybeam · Imprison · Moonlight",
+            "item": "None"
+          },
+          {
+            "id": 496,
+            "level": 20,
+            "ability": "Overgrow",
+            "moves": "Wrap · Growth · Leaf Tornado · Leech Seed",
+            "item": "None"
+          }
+        ],
+        "Oshawott": [
+          {
+            "id": 507,
+            "level": 18,
+            "ability": "Intimidate",
+            "moves": "Odor Sleuth · Bite · Helping Hand · Take Down",
+            "item": "None"
+          },
+          {
+            "id": 511,
+            "level": 18,
+            "ability": "Gluttony",
+            "moves": "Lick · Vine Whip · Fury Swipes · Leech Seed",
+            "item": "None"
+          },
+          {
+            "id": 517,
+            "level": 18,
+            "ability": "Forewarn",
+            "moves": "Yawn · Psybeam · Imprison · Moonlight",
+            "item": "None"
+          },
+          {
+            "id": 499,
+            "level": 20,
+            "ability": "Blaze",
+            "moves": "Defense Curl · Flame Charge · Arm Thrust · Smog",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bw-cheren-route4",
+      "name": "Cheren",
+      "location": "Route 4",
+      "category": "Rival",
+      "phase": "Unova",
+      "sprite": "cheren",
+      "source": "https://www.serebii.net/blackwhite/cheren.shtml",
+      "variants": {
+        "Snivy": [
+          {
+            "id": 519,
+            "level": 20,
+            "ability": "Super Luck",
+            "moves": "Leer · Quick Attack · Air Cutter · Roost",
+            "item": "None"
+          },
+          {
+            "id": 510,
+            "level": 20,
+            "ability": "Unburden",
+            "moves": "Sand-Attack · Fury Swipes · Pursuit · Torment",
+            "item": "None"
+          },
+          {
+            "id": 511,
+            "level": 20,
+            "ability": "Gluttony",
+            "moves": "Vine Whip · Fury Swipes · Leech Seed · Bite",
+            "item": "None"
+          },
+          {
+            "id": 499,
+            "level": 22,
+            "ability": "Blaze",
+            "moves": "Defense Curl · Flame Charge · Arm Thrust · Smog",
+            "item": "Sitrus Berry"
+          }
+        ],
+        "Tepig": [
+          {
+            "id": 519,
+            "level": 20,
+            "ability": "Super Luck",
+            "moves": "Leer · Quick Attack · Air Cutter · Roost",
+            "item": "None"
+          },
+          {
+            "id": 510,
+            "level": 20,
+            "ability": "Unburden",
+            "moves": "Sand-Attack · Fury Swipes · Pursuit · Torment",
+            "item": "None"
+          },
+          {
+            "id": 513,
+            "level": 20,
+            "ability": "Gluttony",
+            "moves": "Incinerate · Fury Swipes · Yawn · Bite",
+            "item": "None"
+          },
+          {
+            "id": 502,
+            "level": 22,
+            "ability": "Torrent",
+            "moves": "Water Sport · Focus Energy · Razor Shell · Fury Cutter",
+            "item": "Sitrus Berry"
+          }
+        ],
+        "Oshawott": [
+          {
+            "id": 519,
+            "level": 20,
+            "ability": "Super Luck",
+            "moves": "Leer · Quick Attack · Air Cutter · Roost",
+            "item": "None"
+          },
+          {
+            "id": 510,
+            "level": 20,
+            "ability": "Unburden",
+            "moves": "Sand-Attack · Fury Swipes · Pursuit · Torment",
+            "item": "None"
+          },
+          {
+            "id": 515,
+            "level": 20,
+            "ability": "Gluttony",
+            "moves": "Water Gun · Fury Swipes · Water Sport · Bite",
+            "item": "None"
+          },
+          {
+            "id": 496,
+            "level": 22,
+            "ability": "Overgrow",
+            "moves": "Wrap · Growth · Leaf Tornado · Leech Seed",
+            "item": "Sitrus Berry"
+          }
+        ]
+      }
     },
     {
       "id": "bw-n-nimbasa",
@@ -382,28 +643,28 @@
           "id": 551,
           "level": 22,
           "ability": "Moxie",
-          "moves": "Assurance \u00b7 Embargo \u00b7 Sand Tomb \u00b7 Mud-Slap",
+          "moves": "Assurance · Embargo · Sand Tomb · Mud-Slap",
           "item": "None"
         },
         {
           "id": 559,
           "level": 22,
           "ability": "Shed Skin",
-          "moves": "Swagger \u00b7 Brick Break \u00b7 Headbutt \u00b7 Faint Attack",
+          "moves": "Swagger · Brick Break · Headbutt · Faint Attack",
           "item": "None"
         },
         {
           "id": 554,
           "level": 22,
           "ability": "Hustle",
-          "moves": "Fire Punch \u00b7 Headbutt \u00b7 Facade \u00b7 Uproar",
+          "moves": "Fire Punch · Headbutt · Facade · Uproar",
           "item": "None"
         },
         {
           "id": 561,
           "level": 22,
           "ability": "Magic Guard",
-          "moves": "Whirlwind \u00b7 Psybeam \u00b7 Tailwind \u00b7 Air Cutter",
+          "moves": "Whirlwind · Psybeam · Tailwind · Air Cutter",
           "item": "None"
         }
       ]
@@ -421,25 +682,126 @@
           "id": 587,
           "level": 25,
           "ability": "Static",
-          "moves": "Pursuit \u00b7 Quick Attack \u00b7 Volt Switch \u00b7 Aerial Ace",
+          "moves": "Pursuit · Quick Attack · Volt Switch · Aerial Ace",
           "item": "None"
         },
         {
           "id": 587,
           "level": 25,
           "ability": "Static",
-          "moves": "Pursuit \u00b7 Quick Attack \u00b7 Volt Switch \u00b7 Aerial Ace",
+          "moves": "Pursuit · Quick Attack · Volt Switch · Aerial Ace",
           "item": "None"
         },
         {
           "id": 523,
           "level": 27,
           "ability": "Lightning Rod",
-          "moves": "Quick Attack \u00b7 Spark \u00b7 Volt Switch \u00b7 Flame Charge",
+          "moves": "Quick Attack · Spark · Volt Switch · Flame Charge",
           "item": "None"
         }
       ],
       "note": "Trainer data transcribed from Serebii; independent game-data verification pending."
+    },
+    {
+      "id": "bw-cheren-route5",
+      "name": "Cheren",
+      "location": "Route 5",
+      "category": "Rival",
+      "phase": "Unova",
+      "sprite": "cheren",
+      "source": "https://www.serebii.net/blackwhite/cheren.shtml",
+      "variants": {
+        "Snivy": [
+          {
+            "id": 510,
+            "level": 24,
+            "ability": "Unburden",
+            "moves": "Fury Swipes · Pursuit · Torment · Fake Out",
+            "item": "None"
+          },
+          {
+            "id": 511,
+            "level": 24,
+            "ability": "Gluttony",
+            "moves": "Fury Swipes · Leech Seed · Bite · Seed Bomb",
+            "item": "Miracle Seed"
+          },
+          {
+            "id": 520,
+            "level": 24,
+            "ability": "Super Luck",
+            "moves": "Quick Attack · Air Cutter · Roost · Detect",
+            "item": "None"
+          },
+          {
+            "id": 499,
+            "level": 26,
+            "ability": "Blaze",
+            "moves": "Flame Charge · Arm Thrust · Smog · Rollout",
+            "item": "Sitrus Berry"
+          }
+        ],
+        "Tepig": [
+          {
+            "id": 510,
+            "level": 24,
+            "ability": "Unburden",
+            "moves": "Fury Swipes · Pursuit · Torment · Fake Out",
+            "item": "None"
+          },
+          {
+            "id": 513,
+            "level": 24,
+            "ability": "Gluttony",
+            "moves": "Fury Swipes · Yawn · Bite · Flame Burst",
+            "item": "Charcoal"
+          },
+          {
+            "id": 520,
+            "level": 24,
+            "ability": "Super Luck",
+            "moves": "Quick Attack · Air Cutter · Roost · Detect",
+            "item": "None"
+          },
+          {
+            "id": 502,
+            "level": 26,
+            "ability": "Torrent",
+            "moves": "Focus Energy · Razor Shell · Fury Cutter · Water Pulse",
+            "item": "Sitrus Berry"
+          }
+        ],
+        "Oshawott": [
+          {
+            "id": 510,
+            "level": 24,
+            "ability": "Unburden",
+            "moves": "Fury Swipes · Pursuit · Torment · Fake Out",
+            "item": "None"
+          },
+          {
+            "id": 515,
+            "level": 24,
+            "ability": "Gluttony",
+            "moves": "Fury Swipes · Water Sport · Bite · Scald",
+            "item": "Mystic Water"
+          },
+          {
+            "id": 520,
+            "level": 24,
+            "ability": "Super Luck",
+            "moves": "Quick Attack · Air Cutter · Roost · Detect",
+            "item": "None"
+          },
+          {
+            "id": 496,
+            "level": 26,
+            "ability": "Overgrow",
+            "moves": "Growth · Leaf Tornado · Leech Seed · Mega Drain",
+            "item": "Sitrus Berry"
+          }
+        ]
+      }
     },
     {
       "id": "bw-clay",
@@ -454,25 +816,126 @@
           "id": 552,
           "level": 29,
           "ability": "Intimidate",
-          "moves": "Crunch \u00b7 Swagger \u00b7 Bulldoze \u00b7 Torment",
+          "moves": "Crunch · Swagger · Bulldoze · Torment",
           "item": "None"
         },
         {
           "id": 536,
           "level": 29,
           "ability": "Swift Swim",
-          "moves": "Muddy Water \u00b7 Aqua Ring \u00b7 Bulldoze \u00b7 Bubble Beam",
+          "moves": "Muddy Water · Aqua Ring · Bulldoze · Bubble Beam",
           "item": "None"
         },
         {
           "id": 530,
           "level": 31,
           "ability": "Sand Rush",
-          "moves": "Slash \u00b7 Rock Slide \u00b7 Bulldoze \u00b7 Hone Claws",
+          "moves": "Slash · Rock Slide · Bulldoze · Hone Claws",
           "item": "None"
         }
       ],
       "note": "Trainer data transcribed from Serebii; independent game-data verification pending."
+    },
+    {
+      "id": "bw-bianca-driftveil",
+      "name": "Bianca",
+      "location": "Driftveil City",
+      "category": "Rival",
+      "phase": "Unova",
+      "sprite": "bianca",
+      "source": "https://www.serebii.net/blackwhite/bianca.shtml",
+      "variants": {
+        "Snivy": [
+          {
+            "id": 507,
+            "level": 26,
+            "ability": "Intimidate",
+            "moves": "Helping Hand · Take Down · Work Up · Crunch",
+            "item": "None"
+          },
+          {
+            "id": 513,
+            "level": 26,
+            "ability": "Gluttony",
+            "moves": "Yawn · Bite · Flame Burst · Amnesia",
+            "item": "None"
+          },
+          {
+            "id": 518,
+            "level": 26,
+            "ability": "Forewarn",
+            "moves": "Defense Curl · Lucky Chant · Psybeam · Hypnosis",
+            "item": "None"
+          },
+          {
+            "id": 502,
+            "level": 28,
+            "ability": "Torrent",
+            "moves": "Razor Shell · Fury Cutter · Water Pulse · Revenge",
+            "item": "None"
+          }
+        ],
+        "Tepig": [
+          {
+            "id": 507,
+            "level": 26,
+            "ability": "Intimidate",
+            "moves": "Helping Hand · Take Down · Work Up · Crunch",
+            "item": "None"
+          },
+          {
+            "id": 515,
+            "level": 26,
+            "ability": "Gluttony",
+            "moves": "Water Sport · Bite · Scald · Taunt",
+            "item": "None"
+          },
+          {
+            "id": 518,
+            "level": 26,
+            "ability": "Forewarn",
+            "moves": "Defense Curl · Lucky Chant · Psybeam · Hypnosis",
+            "item": "None"
+          },
+          {
+            "id": 496,
+            "level": 28,
+            "ability": "Overgrow",
+            "moves": "Leaf Tornado · Leech Seed · Mega Drain · Slam",
+            "item": "None"
+          }
+        ],
+        "Oshawott": [
+          {
+            "id": 507,
+            "level": 26,
+            "ability": "Intimidate",
+            "moves": "Helping Hand · Take Down · Work Up · Crunch",
+            "item": "None"
+          },
+          {
+            "id": 511,
+            "level": 26,
+            "ability": "Gluttony",
+            "moves": "Leech Seed · Bite · Seed Bomb · Torment",
+            "item": "None"
+          },
+          {
+            "id": 518,
+            "level": 26,
+            "ability": "Forewarn",
+            "moves": "Defense Curl · Lucky Chant · Psybeam · Hypnosis",
+            "item": "None"
+          },
+          {
+            "id": 499,
+            "level": 28,
+            "ability": "Blaze",
+            "moves": "Arm Thrust · Smog · Rollout · Take Down",
+            "item": "None"
+          }
+        ]
+      }
     },
     {
       "id": "bw-n-chargestone",
@@ -487,28 +950,28 @@
           "id": 525,
           "level": 28,
           "ability": "Sturdy",
-          "moves": "Mud-Slap \u00b7 Iron Defense \u00b7 Smack Down \u00b7 Power Gem",
+          "moves": "Mud-Slap · Iron Defense · Smack Down · Power Gem",
           "item": "None"
         },
         {
           "id": 597,
           "level": 28,
           "ability": "Iron Barbs",
-          "moves": "Metal Claw \u00b7 Pin Missile \u00b7 Gyro Ball \u00b7 Iron Defense",
+          "moves": "Metal Claw · Pin Missile · Gyro Ball · Iron Defense",
           "item": "None"
         },
         {
           "id": 595,
           "level": 28,
           "ability": "Unnerve",
-          "moves": "Electroweb \u00b7 Bug Bite \u00b7 Gastro Acid \u00b7 Slash",
+          "moves": "Electroweb · Bug Bite · Gastro Acid · Slash",
           "item": "None"
         },
         {
           "id": 599,
           "level": 28,
           "ability": "Plus",
-          "moves": "Gear Grind \u00b7 Thunder Shock \u00b7 Bind \u00b7 Charge Beam",
+          "moves": "Gear Grind · Thunder Shock · Bind · Charge Beam",
           "item": "None"
         }
       ]
@@ -526,25 +989,126 @@
           "id": 528,
           "level": 33,
           "ability": "Unaware",
-          "moves": "Heart Stamp \u00b7 Amnesia \u00b7 Acrobatics \u00b7 Assurance",
+          "moves": "Heart Stamp · Amnesia · Acrobatics · Assurance",
           "item": "None"
         },
         {
           "id": 521,
           "level": 33,
           "ability": "Big Pecks",
-          "moves": "Quick Attack \u00b7 Air Slash \u00b7 Leer \u00b7 Razor Wind",
+          "moves": "Quick Attack · Air Slash · Leer · Razor Wind",
           "item": "None"
         },
         {
           "id": 581,
           "level": 35,
           "ability": "Keen Eye",
-          "moves": "Aqua Ring \u00b7 Aerial Ace \u00b7 Air Slash \u00b7 Bubble Beam",
+          "moves": "Aqua Ring · Aerial Ace · Air Slash · Bubble Beam",
           "item": "None"
         }
       ],
       "note": "Trainer data transcribed from Serebii; independent game-data verification pending."
+    },
+    {
+      "id": "bw-cheren-route7",
+      "name": "Cheren",
+      "location": "Route 7",
+      "category": "Rival",
+      "phase": "Unova",
+      "sprite": "cheren",
+      "source": "https://www.serebii.net/blackwhite/cheren.shtml",
+      "variants": {
+        "Snivy": [
+          {
+            "id": 521,
+            "level": 33,
+            "ability": "Super Luck",
+            "moves": "Roost · Detect · Taunt · Air Slash",
+            "item": "Scope Lens"
+          },
+          {
+            "id": 510,
+            "level": 33,
+            "ability": "Unburden",
+            "moves": "Torment · Fake Out · Hone Claws · Assurance",
+            "item": "Sitrus Berry"
+          },
+          {
+            "id": 512,
+            "level": 33,
+            "ability": "Gluttony",
+            "moves": "Leer · Lick · Fury Swipes · Seed Bomb",
+            "item": "Miracle Seed"
+          },
+          {
+            "id": 499,
+            "level": 35,
+            "ability": "Blaze",
+            "moves": "Smog · Rollout · Take Down · Heat Crash",
+            "item": "Leftovers"
+          }
+        ],
+        "Tepig": [
+          {
+            "id": 521,
+            "level": 33,
+            "ability": "Super Luck",
+            "moves": "Roost · Detect · Taunt · Air Slash",
+            "item": "Scope Lens"
+          },
+          {
+            "id": 510,
+            "level": 33,
+            "ability": "Unburden",
+            "moves": "Torment · Fake Out · Hone Claws · Assurance",
+            "item": "Sitrus Berry"
+          },
+          {
+            "id": 514,
+            "level": 33,
+            "ability": "Gluttony",
+            "moves": "Leer · Lick · Fury Swipes · Flame Burst",
+            "item": "Charcoal"
+          },
+          {
+            "id": 502,
+            "level": 35,
+            "ability": "Torrent",
+            "moves": "Fury Cutter · Water Pulse · Revenge · Aqua Jet",
+            "item": "Leftovers"
+          }
+        ],
+        "Oshawott": [
+          {
+            "id": 521,
+            "level": 33,
+            "ability": "Super Luck",
+            "moves": "Roost · Detect · Taunt · Air Slash",
+            "item": "Scope Lens"
+          },
+          {
+            "id": 510,
+            "level": 33,
+            "ability": "Unburden",
+            "moves": "Torment · Fake Out · Hone Claws · Assurance",
+            "item": "Sitrus Berry"
+          },
+          {
+            "id": 516,
+            "level": 33,
+            "ability": "Gluttony",
+            "moves": "Leer · Lick · Fury Swipes · Scald",
+            "item": "Mystic Water"
+          },
+          {
+            "id": 496,
+            "level": 35,
+            "ability": "Overgrow",
+            "moves": "Leech Seed · Mega Drain · Slam · Leaf Blade",
+            "item": "Leftovers"
+          }
+        ]
+      }
     },
     {
       "id": "bw-brycen",
@@ -559,21 +1123,21 @@
           "id": 583,
           "level": 37,
           "ability": "Ice Body",
-          "moves": "Mirror Shot \u00b7 Acid Armor \u00b7 Frost Breath \u00b7 Astonish",
+          "moves": "Mirror Shot · Acid Armor · Frost Breath · Astonish",
           "item": "None"
         },
         {
           "id": 615,
           "level": 37,
           "ability": "Levitate",
-          "moves": "Reflect \u00b7 Aurora Beam \u00b7 Frost Breath \u00b7 Rapid Spin",
+          "moves": "Reflect · Aurora Beam · Frost Breath · Rapid Spin",
           "item": "None"
         },
         {
           "id": 614,
           "level": 39,
           "ability": "Snow Cloak",
-          "moves": "Slash \u00b7 Brine \u00b7 Icicle Crash \u00b7 Swagger",
+          "moves": "Slash · Brine · Icicle Crash · Swagger",
           "item": "None"
         }
       ],
@@ -593,28 +1157,28 @@
             "id": 508,
             "level": 38,
             "ability": "Intimidate",
-            "moves": "Work Up \u00b7 Crunch \u00b7 Roar \u00b7 Retaliate",
+            "moves": "Work Up · Crunch · Roar · Retaliate",
             "item": "None"
           },
           {
             "id": 514,
             "level": 38,
             "ability": "Gluttony",
-            "moves": "Leer \u00b7 Lick \u00b7 Fury Swipes \u00b7 Flame Burst",
+            "moves": "Leer · Lick · Fury Swipes · Flame Burst",
             "item": "None"
           },
           {
             "id": 518,
             "level": 38,
             "ability": "Forewarn",
-            "moves": "Defense Curl \u00b7 Lucky Chant \u00b7 Psybeam \u00b7 Hypnosis",
+            "moves": "Defense Curl · Lucky Chant · Psybeam · Hypnosis",
             "item": "None"
           },
           {
             "id": 503,
             "level": 40,
             "ability": "Torrent",
-            "moves": "Revenge \u00b7 Aqua Jet \u00b7 Slash \u00b7 Encore",
+            "moves": "Revenge · Aqua Jet · Slash · Encore",
             "item": "None"
           }
         ],
@@ -623,28 +1187,28 @@
             "id": 508,
             "level": 38,
             "ability": "Intimidate",
-            "moves": "Work Up \u00b7 Crunch \u00b7 Roar \u00b7 Retaliate",
+            "moves": "Work Up · Crunch · Roar · Retaliate",
             "item": "None"
           },
           {
             "id": 516,
             "level": 38,
             "ability": "Gluttony",
-            "moves": "Leer \u00b7 Lick \u00b7 Fury Swipes \u00b7 Scald",
+            "moves": "Leer · Lick · Fury Swipes · Scald",
             "item": "None"
           },
           {
             "id": 518,
             "level": 38,
             "ability": "Forewarn",
-            "moves": "Defense Curl \u00b7 Lucky Chant \u00b7 Psybeam \u00b7 Hypnosis",
+            "moves": "Defense Curl · Lucky Chant · Psybeam · Hypnosis",
             "item": "None"
           },
           {
             "id": 497,
             "level": 40,
             "ability": "Overgrow",
-            "moves": "Mega Drain \u00b7 Slam \u00b7 Leaf Blade \u00b7 Coil",
+            "moves": "Mega Drain · Slam · Leaf Blade · Coil",
             "item": "None"
           }
         ],
@@ -653,28 +1217,28 @@
             "id": 508,
             "level": 38,
             "ability": "Intimidate",
-            "moves": "Work Up \u00b7 Crunch \u00b7 Roar \u00b7 Retaliate",
+            "moves": "Work Up · Crunch · Roar · Retaliate",
             "item": "None"
           },
           {
             "id": 512,
             "level": 38,
             "ability": "Gluttony",
-            "moves": "Leer \u00b7 Lick \u00b7 Fury Swipes \u00b7 Seed Bomb",
+            "moves": "Leer · Lick · Fury Swipes · Seed Bomb",
             "item": "None"
           },
           {
             "id": 518,
             "level": 38,
             "ability": "Forewarn",
-            "moves": "Defense Curl \u00b7 Lucky Chant \u00b7 Psybeam \u00b7 Hypnosis",
+            "moves": "Defense Curl · Lucky Chant · Psybeam · Hypnosis",
             "item": "None"
           },
           {
             "id": 500,
             "level": 40,
             "ability": "Blaze",
-            "moves": "Rollout \u00b7 Take Down \u00b7 Heat Crash \u00b7 Assurance",
+            "moves": "Rollout · Take Down · Heat Crash · Assurance",
             "item": "None"
           }
         ]
@@ -693,21 +1257,21 @@
           "id": 611,
           "level": 41,
           "ability": "Rivalry",
-          "moves": "Dragon Dance \u00b7 Dragon Rage \u00b7 Dragon Tail \u00b7 Assurance",
+          "moves": "Dragon Dance · Dragon Rage · Dragon Tail · Assurance",
           "item": "None"
         },
         {
           "id": 621,
           "level": 41,
           "ability": "Rough Skin",
-          "moves": "Chip Away \u00b7 Revenge \u00b7 Dragon Tail \u00b7 Night Slash",
+          "moves": "Chip Away · Revenge · Dragon Tail · Night Slash",
           "item": "None"
         },
         {
           "id": 612,
           "level": 43,
           "ability": "Mold Breaker",
-          "moves": "Dragon Dance \u00b7 Slash \u00b7 Dragon Tail \u00b7 Assurance",
+          "moves": "Dragon Dance · Slash · Dragon Tail · Assurance",
           "item": "None"
         }
       ],
@@ -729,21 +1293,21 @@
           "id": 611,
           "level": 41,
           "ability": "Rivalry",
-          "moves": "Dragon Dance \u00b7 Dragon Rage \u00b7 Dragon Tail \u00b7 Assurance",
+          "moves": "Dragon Dance · Dragon Rage · Dragon Tail · Assurance",
           "item": "None"
         },
         {
           "id": 621,
           "level": 41,
           "ability": "Sheer Force",
-          "moves": "Chip Away \u00b7 Revenge \u00b7 Dragon Tail \u00b7 Night Slash",
+          "moves": "Chip Away · Revenge · Dragon Tail · Night Slash",
           "item": "None"
         },
         {
           "id": 612,
           "level": 43,
           "ability": "Mold Breaker",
-          "moves": "Dragon Dance \u00b7 Slash \u00b7 Dragon Tail \u00b7 Assurance",
+          "moves": "Dragon Dance · Slash · Dragon Tail · Assurance",
           "item": "None"
         }
       ],
@@ -753,11 +1317,112 @@
       "note": "Trainer data transcribed from Serebii; independent game-data verification pending."
     },
     {
+      "id": "bw-cheren-route10",
+      "name": "Cheren",
+      "location": "Route 10",
+      "category": "Rival",
+      "phase": "Unova",
+      "sprite": "cheren",
+      "source": "https://www.serebii.net/blackwhite/cheren.shtml",
+      "variants": {
+        "Snivy": [
+          {
+            "id": 521,
+            "level": 43,
+            "ability": "Super Luck",
+            "moves": "Detect · Taunt · Air Slash · Razor Wind",
+            "item": "Scope Lens"
+          },
+          {
+            "id": 510,
+            "level": 43,
+            "ability": "Unburden",
+            "moves": "Assurance · Slash · Taunt · Night Slash",
+            "item": "Sitrus Berry"
+          },
+          {
+            "id": 512,
+            "level": 43,
+            "ability": "Gluttony",
+            "moves": "Leer · Lick · Fury Swipes · Seed Bomb",
+            "item": "Miracle Seed"
+          },
+          {
+            "id": 500,
+            "level": 45,
+            "ability": "Blaze",
+            "moves": "Take Down · Heat Crash · Assurance · Flamethrower",
+            "item": "Leftovers"
+          }
+        ],
+        "Tepig": [
+          {
+            "id": 521,
+            "level": 43,
+            "ability": "Super Luck",
+            "moves": "Detect · Taunt · Air Slash · Razor Wind",
+            "item": "Scope Lens"
+          },
+          {
+            "id": 510,
+            "level": 43,
+            "ability": "Unburden",
+            "moves": "Assurance · Slash · Taunt · Night Slash",
+            "item": "Sitrus Berry"
+          },
+          {
+            "id": 514,
+            "level": 43,
+            "ability": "Gluttony",
+            "moves": "Leer · Lick · Fury Swipes · Flame Burst",
+            "item": "Charcoal"
+          },
+          {
+            "id": 503,
+            "level": 45,
+            "ability": "Torrent",
+            "moves": "Aqua Jet · Slash · Encore · Aqua Tail",
+            "item": "Leftovers"
+          }
+        ],
+        "Oshawott": [
+          {
+            "id": 521,
+            "level": 43,
+            "ability": "Super Luck",
+            "moves": "Detect · Taunt · Air Slash · Razor Wind",
+            "item": "Scope Lens"
+          },
+          {
+            "id": 510,
+            "level": 43,
+            "ability": "Unburden",
+            "moves": "Assurance · Slash · Taunt · Night Slash",
+            "item": "Sitrus Berry"
+          },
+          {
+            "id": 516,
+            "level": 43,
+            "ability": "Gluttony",
+            "moves": "Leer · Lick · Fury Swipes · Scald",
+            "item": "Mystic Water"
+          },
+          {
+            "id": 497,
+            "level": 45,
+            "ability": "Overgrow",
+            "moves": "Slam · Leaf Blade · Coil · Giga Drain",
+            "item": "Leftovers"
+          }
+        ]
+      }
+    },
+    {
       "id": "bw-shauntal",
       "name": "Shauntal",
-      "location": "Pok\u00e9mon League",
+      "location": "Pokémon League",
       "category": "Elite Four",
-      "phase": "Pok\u00e9mon League",
+      "phase": "Pokémon League",
       "sprite": "shauntal",
       "source": "https://serebii.net/blackwhite/elitefour.shtml",
       "team": [
@@ -765,28 +1430,28 @@
           "id": 563,
           "level": 48,
           "ability": "Mummy",
-          "moves": "Will-O-Wisp \u00b7 Grass Knot \u00b7 Psychic \u00b7 Shadow Ball",
+          "moves": "Will-O-Wisp · Grass Knot · Psychic · Shadow Ball",
           "item": "None"
         },
         {
           "id": 593,
           "level": 48,
           "ability": "Cursed Body",
-          "moves": "Energy Ball \u00b7 Brine \u00b7 Surf \u00b7 Shadow Ball",
+          "moves": "Energy Ball · Brine · Surf · Shadow Ball",
           "item": "None"
         },
         {
           "id": 623,
           "level": 48,
           "ability": "Iron Fist",
-          "moves": "Curse \u00b7 Earthquake \u00b7 Brick Break \u00b7 Shadow Punch",
+          "moves": "Curse · Earthquake · Brick Break · Shadow Punch",
           "item": "None"
         },
         {
           "id": 609,
           "level": 50,
           "ability": "Flame Body",
-          "moves": "Payback \u00b7 Fire Blast \u00b7 Psychic \u00b7 Shadow Ball",
+          "moves": "Payback · Fire Blast · Psychic · Shadow Ball",
           "item": "None"
         }
       ],
@@ -795,9 +1460,9 @@
     {
       "id": "bw-grimsley",
       "name": "Grimsley",
-      "location": "Pok\u00e9mon League",
+      "location": "Pokémon League",
       "category": "Elite Four",
-      "phase": "Pok\u00e9mon League",
+      "phase": "Pokémon League",
       "sprite": "grimsley",
       "source": "https://serebii.net/blackwhite/elitefour.shtml",
       "team": [
@@ -805,28 +1470,28 @@
           "id": 560,
           "level": 48,
           "ability": "Moxie",
-          "moves": "Crunch \u00b7 Brick Break \u00b7 Poison Jab \u00b7 Sand Attack",
+          "moves": "Crunch · Brick Break · Poison Jab · Sand Attack",
           "item": "None"
         },
         {
           "id": 510,
           "level": 48,
           "ability": "Limber",
-          "moves": "Night Slash \u00b7 Fake Out \u00b7 Aerial Ace \u00b7 Attract",
+          "moves": "Night Slash · Fake Out · Aerial Ace · Attract",
           "item": "None"
         },
         {
           "id": 553,
           "level": 48,
           "ability": "Intimidate",
-          "moves": "Crunch \u00b7 Dragon Claw \u00b7 Earthquake \u00b7 Foul Play",
+          "moves": "Crunch · Dragon Claw · Earthquake · Foul Play",
           "item": "None"
         },
         {
           "id": 625,
           "level": 50,
           "ability": "Defiant",
-          "moves": "Night Slash \u00b7 X-Scissor \u00b7 Metal Claw \u00b7 Aerial Ace",
+          "moves": "Night Slash · X-Scissor · Metal Claw · Aerial Ace",
           "item": "None"
         }
       ],
@@ -835,9 +1500,9 @@
     {
       "id": "bw-caitlin",
       "name": "Caitlin",
-      "location": "Pok\u00e9mon League",
+      "location": "Pokémon League",
       "category": "Elite Four",
-      "phase": "Pok\u00e9mon League",
+      "phase": "Pokémon League",
       "sprite": "caitlin",
       "source": "https://serebii.net/blackwhite/elitefour.shtml",
       "team": [
@@ -845,28 +1510,28 @@
           "id": 579,
           "level": 48,
           "ability": "Magic Guard",
-          "moves": "Psychic \u00b7 Energy Ball \u00b7 Focus Blast \u00b7 Thunder",
+          "moves": "Psychic · Energy Ball · Focus Blast · Thunder",
           "item": "None"
         },
         {
           "id": 518,
           "level": 48,
           "ability": "Synchronize",
-          "moves": "Psychic \u00b7 Shadow Ball \u00b7 Charge Beam \u00b7 Reflect",
+          "moves": "Psychic · Shadow Ball · Charge Beam · Reflect",
           "item": "None"
         },
         {
           "id": 561,
           "level": 48,
           "ability": "Wonder Skin",
-          "moves": "Psychic \u00b7 Shadow Ball \u00b7 Ice Beam \u00b7 Air Slash",
+          "moves": "Psychic · Shadow Ball · Ice Beam · Air Slash",
           "item": "None"
         },
         {
           "id": 576,
           "level": 50,
           "ability": "Frisk",
-          "moves": "Psychic \u00b7 Shadow Ball \u00b7 Thunderbolt \u00b7 Calm Mind",
+          "moves": "Psychic · Shadow Ball · Thunderbolt · Calm Mind",
           "item": "None"
         }
       ],
@@ -875,9 +1540,9 @@
     {
       "id": "bw-marshal",
       "name": "Marshal",
-      "location": "Pok\u00e9mon League",
+      "location": "Pokémon League",
       "category": "Elite Four",
-      "phase": "Pok\u00e9mon League",
+      "phase": "Pokémon League",
       "sprite": "marshal",
       "source": "https://serebii.net/blackwhite/elitefour.shtml",
       "team": [
@@ -885,28 +1550,28 @@
           "id": 538,
           "level": 48,
           "ability": "Guts",
-          "moves": "Storm Throw \u00b7 Bulldoze \u00b7 Stone Edge \u00b7 Payback",
+          "moves": "Storm Throw · Bulldoze · Stone Edge · Payback",
           "item": "None"
         },
         {
           "id": 539,
           "level": 48,
           "ability": "Sturdy",
-          "moves": "Karate Chop \u00b7 Grass Knot \u00b7 Stone Edge \u00b7 Retaliate",
+          "moves": "Karate Chop · Grass Knot · Stone Edge · Retaliate",
           "item": "None"
         },
         {
           "id": 534,
           "level": 48,
           "ability": "Sheer Force",
-          "moves": "Hammer Arm \u00b7 Grass Knot \u00b7 Stone Edge \u00b7 Retaliate",
+          "moves": "Hammer Arm · Grass Knot · Stone Edge · Retaliate",
           "item": "None"
         },
         {
           "id": 620,
           "level": 50,
           "ability": "Inner Focus",
-          "moves": "Jump Kick \u00b7 U-turn \u00b7 Rock Slide \u00b7 Retaliate",
+          "moves": "Jump Kick · U-turn · Rock Slide · Retaliate",
           "item": "None"
         }
       ],
@@ -925,42 +1590,42 @@
           "id": 644,
           "level": 52,
           "ability": "Teravolt",
-          "moves": "Fusion Bolt \u00b7 Zen Headbutt \u00b7 Giga Impact \u00b7 Light Screen",
+          "moves": "Fusion Bolt · Zen Headbutt · Giga Impact · Light Screen",
           "item": "None"
         },
         {
           "id": 565,
           "level": 50,
           "ability": "Sturdy",
-          "moves": "Stone Edge \u00b7 Aqua Jet \u00b7 Crunch \u00b7 Waterfall",
+          "moves": "Stone Edge · Aqua Jet · Crunch · Waterfall",
           "item": "None"
         },
         {
           "id": 584,
           "level": 50,
           "ability": "Ice Body",
-          "moves": "Blizzard \u00b7 Hail \u00b7 Flash Cannon \u00b7 Frost Breath",
+          "moves": "Blizzard · Hail · Flash Cannon · Frost Breath",
           "item": "None"
         },
         {
           "id": 567,
           "level": 50,
           "ability": "Defeatist",
-          "moves": "Stone Edge \u00b7 Acrobatics \u00b7 Dragon Claw \u00b7 Crunch",
+          "moves": "Stone Edge · Acrobatics · Dragon Claw · Crunch",
           "item": "None"
         },
         {
           "id": 571,
           "level": 50,
           "ability": "Illusion",
-          "moves": "Flamethrower \u00b7 Focus Blast \u00b7 Night Slash \u00b7 Retaliate",
+          "moves": "Flamethrower · Focus Blast · Night Slash · Retaliate",
           "item": "None"
         },
         {
           "id": 601,
           "level": 50,
           "ability": "Plus",
-          "moves": "Flash Cannon \u00b7 Metal Sound \u00b7 Hyper Beam \u00b7 Thunderbolt",
+          "moves": "Flash Cannon · Metal Sound · Hyper Beam · Thunderbolt",
           "item": "None"
         }
       ],
@@ -981,42 +1646,42 @@
           "id": 643,
           "level": 52,
           "ability": "Turboblaze",
-          "moves": "Hyper Beam \u00b7 Fusion Flare \u00b7 Extrasensory \u00b7 Reflect",
+          "moves": "Hyper Beam · Fusion Flare · Extrasensory · Reflect",
           "item": "None"
         },
         {
           "id": 565,
           "level": 50,
           "ability": "Sturdy",
-          "moves": "Stone Edge \u00b7 Aqua Jet \u00b7 Crunch \u00b7 Waterfall",
+          "moves": "Stone Edge · Aqua Jet · Crunch · Waterfall",
           "item": "None"
         },
         {
           "id": 584,
           "level": 50,
           "ability": "Ice Body",
-          "moves": "Blizzard \u00b7 Hail \u00b7 Flash Cannon \u00b7 Frost Breath",
+          "moves": "Blizzard · Hail · Flash Cannon · Frost Breath",
           "item": "None"
         },
         {
           "id": 567,
           "level": 50,
           "ability": "Defeatist",
-          "moves": "Stone Edge \u00b7 Acrobatics \u00b7 Dragon Claw \u00b7 Crunch",
+          "moves": "Stone Edge · Acrobatics · Dragon Claw · Crunch",
           "item": "None"
         },
         {
           "id": 571,
           "level": 50,
           "ability": "Illusion",
-          "moves": "Flamethrower \u00b7 Focus Blast \u00b7 Night Slash \u00b7 Retaliate",
+          "moves": "Flamethrower · Focus Blast · Night Slash · Retaliate",
           "item": "None"
         },
         {
           "id": 601,
           "level": 50,
           "ability": "Plus",
-          "moves": "Flash Cannon \u00b7 Metal Sound \u00b7 Hyper Beam \u00b7 Thunderbolt",
+          "moves": "Flash Cannon · Metal Sound · Hyper Beam · Thunderbolt",
           "item": "None"
         }
       ],
@@ -1037,42 +1702,42 @@
           "id": 563,
           "level": 52,
           "ability": "Mummy",
-          "moves": "Shadow Ball \u00b7 Protect \u00b7 Psychic \u00b7 Toxic",
+          "moves": "Shadow Ball · Protect · Psychic · Toxic",
           "item": "None"
         },
         {
           "id": 626,
           "level": 52,
           "ability": "Reckless",
-          "moves": "Head Charge \u00b7 Wild Charge \u00b7 Earthquake \u00b7 Poison Jab",
+          "moves": "Head Charge · Wild Charge · Earthquake · Poison Jab",
           "item": "None"
         },
         {
           "id": 537,
           "level": 52,
           "ability": "Swift Swim",
-          "moves": "Muddy Water \u00b7 Rain Dance \u00b7 Earthquake \u00b7 Sludge Wave",
+          "moves": "Muddy Water · Rain Dance · Earthquake · Sludge Wave",
           "item": "None"
         },
         {
           "id": 625,
           "level": 52,
           "ability": "Defiant",
-          "moves": "Night Slash \u00b7 Stone Edge \u00b7 X-Scissor \u00b7 Metal Burst",
+          "moves": "Night Slash · Stone Edge · X-Scissor · Metal Burst",
           "item": "None"
         },
         {
           "id": 604,
           "level": 52,
           "ability": "Levitate",
-          "moves": "Wild Charge \u00b7 Flamethrower \u00b7 Acrobatics \u00b7 Crunch",
+          "moves": "Wild Charge · Flamethrower · Acrobatics · Crunch",
           "item": "None"
         },
         {
           "id": 635,
           "level": 54,
           "ability": "Levitate",
-          "moves": "Dragon Pulse \u00b7 Fire Blast \u00b7 Surf \u00b7 Focus Blast",
+          "moves": "Dragon Pulse · Fire Blast · Surf · Focus Blast",
           "item": "None"
         }
       ]
@@ -1080,7 +1745,7 @@
     {
       "id": "bw-shauntal-rematch",
       "name": "Shauntal (Rematch)",
-      "location": "Pok\u00e9mon League",
+      "location": "Pokémon League",
       "category": "Elite Four",
       "phase": "Postgame",
       "sprite": "shauntal",
@@ -1090,42 +1755,42 @@
           "id": 563,
           "level": 71,
           "ability": "Mummy",
-          "moves": "Shadow Ball \u00b7 Psychic \u00b7 Will-O-Wisp \u00b7 Energy Ball",
+          "moves": "Shadow Ball · Psychic · Will-O-Wisp · Energy Ball",
           "item": "None"
         },
         {
           "id": 593,
           "level": 71,
           "ability": "Cursed Body",
-          "moves": "Shadow Ball \u00b7 Psychic \u00b7 Hydro Pump \u00b7 Sludge Wave",
+          "moves": "Shadow Ball · Psychic · Hydro Pump · Sludge Wave",
           "item": "None"
         },
         {
           "id": 478,
           "level": 71,
           "ability": "Snow Cloak",
-          "moves": "Shadow Ball \u00b7 Psychic \u00b7 Blizzard \u00b7 Ice Shard",
+          "moves": "Shadow Ball · Psychic · Blizzard · Ice Shard",
           "item": "None"
         },
         {
           "id": 426,
           "level": 71,
           "ability": "Aftermath",
-          "moves": "Shadow Ball \u00b7 Psychic \u00b7 Acrobatics \u00b7 Thunder",
+          "moves": "Shadow Ball · Psychic · Acrobatics · Thunder",
           "item": "None"
         },
         {
           "id": 623,
           "level": 71,
           "ability": "Iron Fist",
-          "moves": "Shadow Punch \u00b7 Earthquake \u00b7 Hammer Arm \u00b7 Curse",
+          "moves": "Shadow Punch · Earthquake · Hammer Arm · Curse",
           "item": "None"
         },
         {
           "id": 609,
           "level": 73,
           "ability": "Flame Body",
-          "moves": "Shadow Ball \u00b7 Psychic \u00b7 Fire Blast \u00b7 Payback",
+          "moves": "Shadow Ball · Psychic · Fire Blast · Payback",
           "item": "None"
         }
       ],
@@ -1134,7 +1799,7 @@
     {
       "id": "bw-grimsley-rematch",
       "name": "Grimsley (Rematch)",
-      "location": "Pok\u00e9mon League",
+      "location": "Pokémon League",
       "category": "Elite Four",
       "phase": "Postgame",
       "sprite": "grimsley",
@@ -1144,42 +1809,42 @@
           "id": 319,
           "level": 71,
           "ability": "Rough Skin",
-          "moves": "Aqua Jet \u00b7 Night Slash \u00b7 Waterfall \u00b7 Earthquake",
+          "moves": "Aqua Jet · Night Slash · Waterfall · Earthquake",
           "item": "None"
         },
         {
           "id": 510,
           "level": 71,
           "ability": "Limber",
-          "moves": "Sucker Punch \u00b7 Fake Out \u00b7 Aerial Ace \u00b7 Attract",
+          "moves": "Sucker Punch · Fake Out · Aerial Ace · Attract",
           "item": "None"
         },
         {
           "id": 560,
           "level": 71,
           "ability": "Moxie",
-          "moves": "Head Smash \u00b7 Crunch \u00b7 Brick Break \u00b7 Poison Jab",
+          "moves": "Head Smash · Crunch · Brick Break · Poison Jab",
           "item": "None"
         },
         {
           "id": 452,
           "level": 71,
           "ability": "Battle Armor",
-          "moves": "Thunder Fang \u00b7 Poison Fang \u00b7 Fire Fang \u00b7 Crunch",
+          "moves": "Thunder Fang · Poison Fang · Fire Fang · Crunch",
           "item": "None"
         },
         {
           "id": 553,
           "level": 71,
           "ability": "Intimidate",
-          "moves": "Smack Down \u00b7 Earthquake \u00b7 Foul Play \u00b7 Outrage",
+          "moves": "Smack Down · Earthquake · Foul Play · Outrage",
           "item": "None"
         },
         {
           "id": 625,
           "level": 73,
           "ability": "Defiant",
-          "moves": "Guillotine \u00b7 Night Slash \u00b7 X-Scissor \u00b7 Aerial Ace",
+          "moves": "Guillotine · Night Slash · X-Scissor · Aerial Ace",
           "item": "None"
         }
       ],
@@ -1188,7 +1853,7 @@
     {
       "id": "bw-caitlin-rematch",
       "name": "Caitlin (Rematch)",
-      "location": "Pok\u00e9mon League",
+      "location": "Pokémon League",
       "category": "Elite Four",
       "phase": "Postgame",
       "sprite": "caitlin",
@@ -1198,42 +1863,42 @@
           "id": 518,
           "level": 71,
           "ability": "Synchronize",
-          "moves": "Psychic \u00b7 Dream Eater \u00b7 Hypnosis \u00b7 Reflect",
+          "moves": "Psychic · Dream Eater · Hypnosis · Reflect",
           "item": "None"
         },
         {
           "id": 561,
           "level": 71,
           "ability": "Wonder Skin",
-          "moves": "Air Slash \u00b7 Psychic \u00b7 Flash Cannon \u00b7 Ice Beam",
+          "moves": "Air Slash · Psychic · Flash Cannon · Ice Beam",
           "item": "None"
         },
         {
           "id": 437,
           "level": 71,
           "ability": "Levitate",
-          "moves": "Payback \u00b7 Flash Cannon \u00b7 Psychic \u00b7 Charge Beam",
+          "moves": "Payback · Flash Cannon · Psychic · Charge Beam",
           "item": "None"
         },
         {
           "id": 579,
           "level": 71,
           "ability": "Magic Guard",
-          "moves": "Psychic \u00b7 Thunder \u00b7 Energy Ball \u00b7 Focus Blast",
+          "moves": "Psychic · Thunder · Energy Ball · Focus Blast",
           "item": "None"
         },
         {
           "id": 576,
           "level": 71,
           "ability": "Frisk",
-          "moves": "Psychic \u00b7 Payback \u00b7 Flatter \u00b7 Thunderbolt",
+          "moves": "Psychic · Payback · Flatter · Thunderbolt",
           "item": "None"
         },
         {
           "id": 376,
           "level": 73,
           "ability": "Clear Body",
-          "moves": "Zen Headbutt \u00b7 Bullet Punch \u00b7 Earthquake \u00b7 Giga Impact",
+          "moves": "Zen Headbutt · Bullet Punch · Earthquake · Giga Impact",
           "item": "None"
         }
       ],
@@ -1242,7 +1907,7 @@
     {
       "id": "bw-marshal-rematch",
       "name": "Marshal (Rematch)",
-      "location": "Pok\u00e9mon League",
+      "location": "Pokémon League",
       "category": "Elite Four",
       "phase": "Postgame",
       "sprite": "marshal",
@@ -1252,42 +1917,42 @@
           "id": 286,
           "level": 71,
           "ability": "Effect Spore",
-          "moves": "Mach Punch \u00b7 Spore \u00b7 Grass Knot \u00b7 Sky Uppercut",
+          "moves": "Mach Punch · Spore · Grass Knot · Sky Uppercut",
           "item": "None"
         },
         {
           "id": 539,
           "level": 71,
           "ability": "Sturdy",
-          "moves": "Close Combat \u00b7 Retaliate \u00b7 Stone Edge \u00b7 Poison Jab",
+          "moves": "Close Combat · Retaliate · Stone Edge · Poison Jab",
           "item": "None"
         },
         {
           "id": 538,
           "level": 71,
           "ability": "Guts",
-          "moves": "Superpower \u00b7 Retaliate \u00b7 Earthquake \u00b7 Grass Knot",
+          "moves": "Superpower · Retaliate · Earthquake · Grass Knot",
           "item": "None"
         },
         {
           "id": 454,
           "level": 71,
           "ability": "Anticipation",
-          "moves": "Venoshock \u00b7 Toxic \u00b7 Low Sweep \u00b7 Earthquake",
+          "moves": "Venoshock · Toxic · Low Sweep · Earthquake",
           "item": "None"
         },
         {
           "id": 620,
           "level": 71,
           "ability": "Inner Focus",
-          "moves": "High Jump Kick \u00b7 U-turn \u00b7 Acrobatics \u00b7 Fake Out",
+          "moves": "High Jump Kick · U-turn · Acrobatics · Fake Out",
           "item": "None"
         },
         {
           "id": 534,
           "level": 73,
           "ability": "Sheer Force",
-          "moves": "Hammer Arm \u00b7 Earthquake \u00b7 Stone Edge \u00b7 Payback",
+          "moves": "Hammer Arm · Earthquake · Stone Edge · Payback",
           "item": "None"
         }
       ],
@@ -1296,7 +1961,7 @@
     {
       "id": "bw-alder",
       "name": "Champion Alder",
-      "location": "Pok\u00e9mon League",
+      "location": "Pokémon League",
       "category": "Champion",
       "phase": "Postgame",
       "sprite": "alder",
@@ -1306,46 +1971,332 @@
           "id": 617,
           "level": 75,
           "ability": "Hydration",
-          "moves": "Focus Blast \u00b7 Bug Buzz \u00b7 Me First \u00b7 Energy Ball",
+          "moves": "Focus Blast · Bug Buzz · Me First · Energy Ball",
           "item": "None"
         },
         {
           "id": 626,
           "level": 75,
           "ability": "Sap Sipper",
-          "moves": "Head Charge \u00b7 Megahorn \u00b7 Earthquake \u00b7 Stone Edge",
+          "moves": "Head Charge · Megahorn · Earthquake · Stone Edge",
           "item": "None"
         },
         {
           "id": 621,
           "level": 75,
           "ability": "Rough Skin",
-          "moves": "Outrage \u00b7 Superpower \u00b7 Night Slash \u00b7 Payback",
+          "moves": "Outrage · Superpower · Night Slash · Payback",
           "item": "None"
         },
         {
           "id": 584,
           "level": 75,
           "ability": "Ice Body",
-          "moves": "Blizzard \u00b7 Flash Cannon \u00b7 Light Screen \u00b7 Acid Armor",
+          "moves": "Blizzard · Flash Cannon · Light Screen · Acid Armor",
           "item": "None"
         },
         {
           "id": 589,
           "level": 75,
           "ability": "Swarm",
-          "moves": "X-Scissor \u00b7 Iron Head \u00b7 Aerial Ace \u00b7 Giga Impact",
+          "moves": "X-Scissor · Iron Head · Aerial Ace · Giga Impact",
           "item": "None"
         },
         {
           "id": 637,
           "level": 77,
           "ability": "Flame Body",
-          "moves": "Overheat \u00b7 Quiver Dance \u00b7 Bug Buzz \u00b7 Hyper Beam",
+          "moves": "Overheat · Quiver Dance · Bug Buzz · Hyper Beam",
           "item": "None"
         }
       ],
       "note": "Trainer data transcribed from Serebii; independent game-data verification pending."
+    },
+    {
+      "id": "bw-cheren-victory-road",
+      "name": "Cheren",
+      "location": "Victory Road",
+      "category": "Rival",
+      "phase": "Postgame",
+      "sprite": "cheren",
+      "source": "https://www.serebii.net/blackwhite/cheren.shtml",
+      "variants": {
+        "Snivy": [
+          {
+            "id": 510,
+            "level": 65,
+            "ability": "Unburden",
+            "moves": "Fake Out · Night Slash · Shadow Claw · Aerial Ace",
+            "item": "Sitrus Berry"
+          },
+          {
+            "id": 512,
+            "level": 65,
+            "ability": "Gluttony",
+            "moves": "Energy Ball · Brick Break · Payback · Rock Slide",
+            "item": "Miracle Seed"
+          },
+          {
+            "id": 521,
+            "level": 65,
+            "ability": "Super Luck",
+            "moves": "Air Slash · Quick Attack · Facade · U-turn",
+            "item": "Scope Lens"
+          },
+          {
+            "id": 526,
+            "level": 65,
+            "ability": "Sturdy",
+            "moves": "Stone Edge · Stealth Rock · Earthquake · Giga Impact",
+            "item": "Leftovers"
+          },
+          {
+            "id": 612,
+            "level": 65,
+            "ability": "Rivalry",
+            "moves": "Outrage · Rock Slide · X-Scissor · Surf",
+            "item": "Dragon Gem"
+          },
+          {
+            "id": 500,
+            "level": 67,
+            "ability": "Blaze",
+            "moves": "Flare Blitz · Head Smash · Brick Break · Wild Charge",
+            "item": "Focus Sash"
+          }
+        ],
+        "Tepig": [
+          {
+            "id": 510,
+            "level": 65,
+            "ability": "Unburden",
+            "moves": "Fake Out · Night Slash · Shadow Claw · Aerial Ace",
+            "item": "Sitrus Berry"
+          },
+          {
+            "id": 514,
+            "level": 65,
+            "ability": "Gluttony",
+            "moves": "Flamethrower · Brick Break · Payback · Rock Slide",
+            "item": "Charcoal"
+          },
+          {
+            "id": 521,
+            "level": 65,
+            "ability": "Super Luck",
+            "moves": "Air Slash · Quick Attack · Facade · U-turn",
+            "item": "Scope Lens"
+          },
+          {
+            "id": 526,
+            "level": 65,
+            "ability": "Sturdy",
+            "moves": "Stone Edge · Stealth Rock · Earthquake · Giga Impact",
+            "item": "Leftovers"
+          },
+          {
+            "id": 612,
+            "level": 65,
+            "ability": "Rivalry",
+            "moves": "Outrage · Rock Slide · X-Scissor · Surf",
+            "item": "Dragon Gem"
+          },
+          {
+            "id": 503,
+            "level": 67,
+            "ability": "Torrent",
+            "moves": "Hydro Pump · Aqua Jet · Blizzard · X-Scissor",
+            "item": "Focus Sash"
+          }
+        ],
+        "Oshawott": [
+          {
+            "id": 510,
+            "level": 65,
+            "ability": "Unburden",
+            "moves": "Fake Out · Night Slash · Shadow Claw · Aerial Ace",
+            "item": "Sitrus Berry"
+          },
+          {
+            "id": 516,
+            "level": 65,
+            "ability": "Gluttony",
+            "moves": "Surf · Brick Break · Payback · Rock Slide",
+            "item": "Mystic Water"
+          },
+          {
+            "id": 521,
+            "level": 65,
+            "ability": "Super Luck",
+            "moves": "Air Slash · Quick Attack · Facade · U-turn",
+            "item": "Scope Lens"
+          },
+          {
+            "id": 526,
+            "level": 65,
+            "ability": "Sturdy",
+            "moves": "Stone Edge · Stealth Rock · Earthquake · Giga Impact",
+            "item": "Leftovers"
+          },
+          {
+            "id": 612,
+            "level": 65,
+            "ability": "Rivalry",
+            "moves": "Outrage · Rock Slide · X-Scissor · Surf",
+            "item": "Dragon Gem"
+          },
+          {
+            "id": 497,
+            "level": 67,
+            "ability": "Overgrow",
+            "moves": "Leaf Storm · Coil · Dragon Tail · Leaf Blade",
+            "item": "Focus Sash"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bw-bianca-rematch",
+      "name": "Bianca",
+      "location": "Nuvema Town — Juniper’s Lab",
+      "category": "Rival",
+      "phase": "Postgame",
+      "sprite": "bianca",
+      "source": "https://www.serebii.net/blackwhite/bianca.shtml",
+      "variants": {
+        "Snivy": [
+          {
+            "id": 508,
+            "level": 63,
+            "ability": "Intimidate",
+            "moves": "Return · Ice Fang · Surf · Wild Charge",
+            "item": "None"
+          },
+          {
+            "id": 514,
+            "level": 63,
+            "ability": "Gluttony",
+            "moves": "Return · Flamethrower · Rock Slide · Brick Break",
+            "item": "None"
+          },
+          {
+            "id": 518,
+            "level": 63,
+            "ability": "Forewarn",
+            "moves": "Return · Yawn · Dream Eater · Psychic",
+            "item": "None"
+          },
+          {
+            "id": 620,
+            "level": 63,
+            "ability": "Inner Focus",
+            "moves": "Return · Drain Punch · U-turn · Fake Out",
+            "item": "None"
+          },
+          {
+            "id": 609,
+            "level": 63,
+            "ability": "Flash Fire",
+            "moves": "Return · Shadow Ball · Psychic · Overheat",
+            "item": "None"
+          },
+          {
+            "id": 503,
+            "level": 65,
+            "ability": "Torrent",
+            "moves": "Return · Aqua Tail · X-Scissor · Aerial Ace",
+            "item": "None"
+          }
+        ],
+        "Tepig": [
+          {
+            "id": 508,
+            "level": 63,
+            "ability": "Intimidate",
+            "moves": "Return · Ice Fang · Surf · Wild Charge",
+            "item": "None"
+          },
+          {
+            "id": 516,
+            "level": 63,
+            "ability": "Gluttony",
+            "moves": "Return · Surf · Rock Slide · Brick Break",
+            "item": "None"
+          },
+          {
+            "id": 518,
+            "level": 63,
+            "ability": "Forewarn",
+            "moves": "Return · Yawn · Dream Eater · Psychic",
+            "item": "None"
+          },
+          {
+            "id": 620,
+            "level": 63,
+            "ability": "Inner Focus",
+            "moves": "Return · Drain Punch · U-turn · Fake Out",
+            "item": "None"
+          },
+          {
+            "id": 609,
+            "level": 63,
+            "ability": "Flash Fire",
+            "moves": "Return · Shadow Ball · Psychic · Overheat",
+            "item": "None"
+          },
+          {
+            "id": 497,
+            "level": 65,
+            "ability": "Overgrow",
+            "moves": "Return · Leaf Storm · Dragon Tail · Coil",
+            "item": "None"
+          }
+        ],
+        "Oshawott": [
+          {
+            "id": 508,
+            "level": 63,
+            "ability": "Intimidate",
+            "moves": "Return · Ice Fang · Surf · Wild Charge",
+            "item": "None"
+          },
+          {
+            "id": 512,
+            "level": 63,
+            "ability": "Gluttony",
+            "moves": "Return · Energy Ball · Rock Slide · Brick Break",
+            "item": "None"
+          },
+          {
+            "id": 518,
+            "level": 63,
+            "ability": "Forewarn",
+            "moves": "Return · Yawn · Dream Eater · Psychic",
+            "item": "None"
+          },
+          {
+            "id": 620,
+            "level": 63,
+            "ability": "Inner Focus",
+            "moves": "Return · Drain Punch · U-turn · Fake Out",
+            "item": "None"
+          },
+          {
+            "id": 609,
+            "level": 63,
+            "ability": "Flash Fire",
+            "moves": "Return · Shadow Ball · Psychic · Overheat",
+            "item": "None"
+          },
+          {
+            "id": 500,
+            "level": 65,
+            "ability": "Blaze",
+            "moves": "Return · Flare Blitz · Brick Break · Wild Charge",
+            "item": "None"
+          }
+        ]
+      }
     },
     {
       "id": "bw-cynthia",
@@ -1360,42 +2311,42 @@
           "id": 442,
           "level": 75,
           "ability": "Pressure",
-          "moves": "Sucker Punch \u00b7 Shadow Ball \u00b7 Will-O-Wisp \u00b7 Double Team",
+          "moves": "Sucker Punch · Shadow Ball · Will-O-Wisp · Double Team",
           "item": "None"
         },
         {
           "id": 604,
           "level": 75,
           "ability": "Levitate",
-          "moves": "Crunch \u00b7 Wild Charge \u00b7 Dragon Claw \u00b7 Flamethrower",
+          "moves": "Crunch · Wild Charge · Dragon Claw · Flamethrower",
           "item": "None"
         },
         {
           "id": 350,
           "level": 75,
           "ability": "Marvel Scale",
-          "moves": "Hydro Pump \u00b7 Blizzard \u00b7 Bulldoze \u00b7 Dragon Tail",
+          "moves": "Hydro Pump · Blizzard · Bulldoze · Dragon Tail",
           "item": "None"
         },
         {
           "id": 628,
           "level": 75,
           "ability": "Keen Eye",
-          "moves": "Brave Bird \u00b7 Crush Claw \u00b7 Shadow Claw \u00b7 Retaliate",
+          "moves": "Brave Bird · Crush Claw · Shadow Claw · Retaliate",
           "item": "None"
         },
         {
           "id": 448,
           "level": 75,
           "ability": "Steadfast",
-          "moves": "Extreme Speed \u00b7 Dragon Pulse \u00b7 Close Combat \u00b7 Aura Sphere",
+          "moves": "Extreme Speed · Dragon Pulse · Close Combat · Aura Sphere",
           "item": "None"
         },
         {
           "id": 445,
           "level": 77,
           "ability": "Sand Veil",
-          "moves": "Dragon Rush \u00b7 Crunch \u00b7 Earthquake \u00b7 Stone Edge",
+          "moves": "Dragon Rush · Crunch · Earthquake · Stone Edge",
           "item": "None"
         }
       ]
@@ -1413,49 +2364,49 @@
           "id": 510,
           "level": 75,
           "ability": "Limber",
-          "moves": "Fake Out \u00b7 Grass Knot \u00b7 Night Slash \u00b7 Sucker Punch",
+          "moves": "Fake Out · Grass Knot · Night Slash · Sucker Punch",
           "item": "None"
         },
         {
           "id": 516,
           "level": 75,
           "ability": "Gluttony",
-          "moves": "Surf \u00b7 Crunch \u00b7 Payback \u00b7 Acrobatics",
+          "moves": "Surf · Crunch · Payback · Acrobatics",
           "item": "Petaya Berry"
         },
         {
           "id": 514,
           "level": 75,
           "ability": "Gluttony",
-          "moves": "Flamethrower \u00b7 Crunch \u00b7 Payback \u00b7 Acrobatics",
+          "moves": "Flamethrower · Crunch · Payback · Acrobatics",
           "item": "Petaya Berry"
         },
         {
           "id": 512,
           "level": 75,
           "ability": "Gluttony",
-          "moves": "Energy Ball \u00b7 Crunch \u00b7 Payback \u00b7 Acrobatics",
+          "moves": "Energy Ball · Crunch · Payback · Acrobatics",
           "item": "Petaya Berry"
         },
         {
           "id": 528,
           "level": 75,
           "ability": "Unaware",
-          "moves": "Air Slash \u00b7 Endeavor \u00b7 Psychic \u00b7 Psyshock",
+          "moves": "Air Slash · Endeavor · Psychic · Psyshock",
           "item": "None"
         },
         {
           "id": 523,
           "level": 77,
           "ability": "Lightning Rod",
-          "moves": "Pursuit \u00b7 Giga Impact \u00b7 Flame Charge \u00b7 Wild Charge",
+          "moves": "Pursuit · Giga Impact · Flame Charge · Wild Charge",
           "item": "None"
         }
       ]
     },
     {
       "id": "bw-ingo-21",
-      "name": "Ingo \u2014 Single (21)",
+      "name": "Ingo — Single (21)",
       "location": "Battle Subway",
       "category": "Special",
       "phase": "Battle Subway",
@@ -1466,21 +2417,21 @@
           "id": 558,
           "level": 50,
           "ability": "Unverified",
-          "moves": "Stone Edge \u00b7 X-Scissor \u00b7 Earthquake \u00b7 Flail",
+          "moves": "Stone Edge · X-Scissor · Earthquake · Flail",
           "item": "Rocky Helmet"
         },
         {
           "id": 601,
           "level": 50,
           "ability": "Unverified",
-          "moves": "Shift Gear \u00b7 Gear Grind \u00b7 Volt Switch \u00b7 Giga Impact",
+          "moves": "Shift Gear · Gear Grind · Volt Switch · Giga Impact",
           "item": "Occa Berry"
         },
         {
           "id": 569,
           "level": 50,
           "ability": "Unverified",
-          "moves": "Venoshock \u00b7 Psychic \u00b7 Focus Blast \u00b7 Toxic",
+          "moves": "Venoshock · Psychic · Focus Blast · Toxic",
           "item": "Black Sludge"
         }
       ],
@@ -1488,7 +2439,7 @@
     },
     {
       "id": "bw-ingo-49",
-      "name": "Ingo \u2014 Super Single (49)",
+      "name": "Ingo — Super Single (49)",
       "location": "Battle Subway",
       "category": "Special",
       "phase": "Battle Subway",
@@ -1499,21 +2450,21 @@
           "id": 530,
           "level": 50,
           "ability": "Unverified",
-          "moves": "Earthquake \u00b7 Aerial Ace \u00b7 Poison Jab \u00b7 Rock Slide",
+          "moves": "Earthquake · Aerial Ace · Poison Jab · Rock Slide",
           "item": "Life Orb"
         },
         {
           "id": 612,
           "level": 50,
           "ability": "Unverified",
-          "moves": "Dragon Dance \u00b7 Dragon Claw \u00b7 Dragon Tail \u00b7 Earthquake",
+          "moves": "Dragon Dance · Dragon Claw · Dragon Tail · Earthquake",
           "item": "Yache Berry"
         },
         {
           "id": 609,
           "level": 50,
           "ability": "Unverified",
-          "moves": "Overheat \u00b7 Shadow Ball \u00b7 Protect \u00b7 Will-O-Wisp",
+          "moves": "Overheat · Shadow Ball · Protect · Will-O-Wisp",
           "item": "White Herb"
         }
       ],
@@ -1521,7 +2472,7 @@
     },
     {
       "id": "bw-emmet-21",
-      "name": "Emmet \u2014 Double (21)",
+      "name": "Emmet — Double (21)",
       "location": "Battle Subway",
       "category": "Special",
       "phase": "Battle Subway",
@@ -1532,28 +2483,28 @@
           "id": 558,
           "level": 50,
           "ability": "Unverified",
-          "moves": "Stone Edge \u00b7 X-Scissor \u00b7 Earthquake \u00b7 Flail",
+          "moves": "Stone Edge · X-Scissor · Earthquake · Flail",
           "item": "Rocky Helmet"
         },
         {
           "id": 601,
           "level": 50,
           "ability": "Unverified",
-          "moves": "Flash Cannon \u00b7 Thunderbolt \u00b7 Protect \u00b7 Toxic",
+          "moves": "Flash Cannon · Thunderbolt · Protect · Toxic",
           "item": "Steel Gem"
         },
         {
           "id": 569,
           "level": 50,
           "ability": "Unverified",
-          "moves": "Venoshock \u00b7 Psychic \u00b7 Focus Blast \u00b7 Toxic",
+          "moves": "Venoshock · Psychic · Focus Blast · Toxic",
           "item": "Black Sludge"
         },
         {
           "id": 632,
           "level": 50,
           "ability": "Unverified",
-          "moves": "X-Scissor \u00b7 Iron Head \u00b7 Rock Slide \u00b7 Shadow Claw",
+          "moves": "X-Scissor · Iron Head · Rock Slide · Shadow Claw",
           "item": "Occa Berry"
         }
       ],
@@ -1561,7 +2512,7 @@
     },
     {
       "id": "bw-emmet-49",
-      "name": "Emmet \u2014 Super Double (49)",
+      "name": "Emmet — Super Double (49)",
       "location": "Battle Subway",
       "category": "Special",
       "phase": "Battle Subway",
@@ -1572,28 +2523,28 @@
           "id": 530,
           "level": 50,
           "ability": "Unverified",
-          "moves": "Earthquake \u00b7 Aerial Ace \u00b7 Poison Jab \u00b7 Rock Slide",
+          "moves": "Earthquake · Aerial Ace · Poison Jab · Rock Slide",
           "item": "Life Orb"
         },
         {
           "id": 612,
           "level": 50,
           "ability": "Unverified",
-          "moves": "Dragon Dance \u00b7 Dragon Claw \u00b7 Dragon Tail \u00b7 Earthquake",
+          "moves": "Dragon Dance · Dragon Claw · Dragon Tail · Earthquake",
           "item": "Yache Berry"
         },
         {
           "id": 609,
           "level": 50,
           "ability": "Unverified",
-          "moves": "Overheat \u00b7 Shadow Ball \u00b7 Protect \u00b7 Will-O-Wisp",
+          "moves": "Overheat · Shadow Ball · Protect · Will-O-Wisp",
           "item": "White Herb"
         },
         {
           "id": 604,
           "level": 50,
           "ability": "Levitate",
-          "moves": "Discharge \u00b7 Gastro Acid \u00b7 Thunderbolt \u00b7 Thunder Wave",
+          "moves": "Discharge · Gastro Acid · Thunderbolt · Thunder Wave",
           "item": "Magnet"
         }
       ],
@@ -1601,7 +2552,7 @@
     },
     {
       "id": "bw-multi-21",
-      "name": "Ingo & Emmet \u2014 Multi (21)",
+      "name": "Ingo & Emmet — Multi (21)",
       "location": "Battle Subway",
       "category": "Special",
       "phase": "Battle Subway",
@@ -1612,28 +2563,28 @@
           "id": 569,
           "level": 50,
           "ability": "Unverified",
-          "moves": "Venoshock \u00b7 Psychic \u00b7 Focus Blast \u00b7 Toxic",
+          "moves": "Venoshock · Psychic · Focus Blast · Toxic",
           "item": "Black Sludge"
         },
         {
           "id": 601,
           "level": 50,
           "ability": "Unverified",
-          "moves": "Shift Gear \u00b7 Gear Grind \u00b7 Volt Switch \u00b7 Giga Impact",
+          "moves": "Shift Gear · Gear Grind · Volt Switch · Giga Impact",
           "item": "Occa Berry"
         },
         {
           "id": 632,
           "level": 50,
           "ability": "Unverified",
-          "moves": "X-Scissor \u00b7 Iron Head \u00b7 Rock Slide \u00b7 Shadow Claw",
+          "moves": "X-Scissor · Iron Head · Rock Slide · Shadow Claw",
           "item": "Occa Berry"
         },
         {
           "id": 596,
           "level": 50,
           "ability": "Unverified",
-          "moves": "X-Scissor \u00b7 Wild Charge \u00b7 Cross Poison \u00b7 Thunder Wave",
+          "moves": "X-Scissor · Wild Charge · Cross Poison · Thunder Wave",
           "item": "Scope Lens"
         }
       ],
@@ -1641,7 +2592,7 @@
     },
     {
       "id": "bw-multi-49",
-      "name": "Ingo & Emmet \u2014 Super Multi (49)",
+      "name": "Ingo & Emmet — Super Multi (49)",
       "location": "Battle Subway",
       "category": "Special",
       "phase": "Battle Subway",
@@ -1652,28 +2603,28 @@
           "id": 530,
           "level": 50,
           "ability": "Unverified",
-          "moves": "Earthquake \u00b7 Aerial Ace \u00b7 Poison Jab \u00b7 Rock Slide",
+          "moves": "Earthquake · Aerial Ace · Poison Jab · Rock Slide",
           "item": "Life Orb"
         },
         {
           "id": 612,
           "level": 50,
           "ability": "Unverified",
-          "moves": "Dragon Dance \u00b7 Dragon Claw \u00b7 Dragon Tail \u00b7 Earthquake",
+          "moves": "Dragon Dance · Dragon Claw · Dragon Tail · Earthquake",
           "item": "Yache Berry"
         },
         {
           "id": 604,
           "level": 50,
           "ability": "Levitate",
-          "moves": "Discharge \u00b7 Gastro Acid \u00b7 Thunderbolt \u00b7 Thunder Wave",
+          "moves": "Discharge · Gastro Acid · Thunderbolt · Thunder Wave",
           "item": "Magnet"
         },
         {
           "id": 567,
           "level": 50,
           "ability": "Defeatist",
-          "moves": "Rock Slide \u00b7 Earthquake \u00b7 Aerial Ace \u00b7 Protect",
+          "moves": "Rock Slide · Earthquake · Aerial Ace · Protect",
           "item": "Sitrus Berry"
         }
       ],
