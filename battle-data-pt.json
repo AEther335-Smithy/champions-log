@@ -34,6 +34,31 @@
       ]
     },
     {
+      "id": "pt-mars-windworks",
+      "name": "Commander Mars",
+      "location": "Valley Windworks",
+      "category": "Villain",
+      "phase": "Sinnoh",
+      "sprite": "mars",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Mars",
+      "team": [
+        {
+          "id": 41,
+          "level": 15,
+          "ability": "Inner Focus",
+          "moves": "Bite · Leech Life · Toxic",
+          "item": "None"
+        },
+        {
+          "id": 432,
+          "level": 17,
+          "ability": "Thick Fat",
+          "moves": "Faint Attack · Scratch · Fake Out",
+          "item": "Oran Berry"
+        }
+      ]
+    },
+    {
       "id": "pt-gardenia",
       "name": "Gardenia",
       "location": "Eterna City",
@@ -61,6 +86,31 @@
           "level": 22,
           "ability": "Natural Cure",
           "moves": "Magical Leaf · Grass Knot · Stun Spore · Poison Sting",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "pt-jupiter-eterna",
+      "name": "Commander Jupiter",
+      "location": "Eterna Galactic Building",
+      "category": "Villain",
+      "phase": "Sinnoh",
+      "sprite": "jupiter",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Jupiter",
+      "team": [
+        {
+          "id": 41,
+          "level": 21,
+          "ability": "Inner Focus",
+          "moves": "Giga Drain · Wing Attack · Bite",
+          "item": "None"
+        },
+        {
+          "id": 435,
+          "level": 23,
+          "ability": "Stench",
+          "moves": "Night Slash · Poison Gas · Screech · SmokeScreen",
           "item": "Sitrus Berry"
         }
       ]
@@ -162,6 +212,38 @@
       ]
     },
     {
+      "id": "pt-cyrus-celestic",
+      "name": "Cyrus",
+      "location": "Celestic Ruins",
+      "category": "Villain",
+      "phase": "Sinnoh",
+      "sprite": "cyrus",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Cyrus",
+      "team": [
+        {
+          "id": 215,
+          "level": 34,
+          "ability": "Inner Focus",
+          "moves": "Screech · Ice Punch · Slash · Quick Attack",
+          "item": "None"
+        },
+        {
+          "id": 42,
+          "level": 34,
+          "ability": "Inner Focus",
+          "moves": "Air Cutter · Poison Fang · Confuse Ray · Bite",
+          "item": "None"
+        },
+        {
+          "id": 198,
+          "level": 36,
+          "ability": "Insomnia",
+          "moves": "Night Shade · Faint Attack · Drill Peck · Astonish",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
       "id": "pt-byron",
       "name": "Byron",
       "location": "Canalave City",
@@ -189,6 +271,70 @@
           "level": 41,
           "ability": "Sturdy",
           "moves": "Metal Burst · Iron Defense · Stone Edge · Taunt",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "pt-saturn-valor",
+      "name": "Commander Saturn",
+      "location": "Valor Cavern",
+      "category": "Villain",
+      "phase": "Sinnoh",
+      "sprite": "saturn",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Saturn",
+      "team": [
+        {
+          "id": 42,
+          "level": 38,
+          "ability": "Inner Focus",
+          "moves": "Air Cutter · Bite · Toxic · Supersonic",
+          "item": "None"
+        },
+        {
+          "id": 436,
+          "level": 38,
+          "ability": "Levitate",
+          "moves": "Gyro Ball · Shadow Ball · Rock Tomb · Iron Defense",
+          "item": "None"
+        },
+        {
+          "id": 454,
+          "level": 40,
+          "ability": "Anticipation",
+          "moves": "Poison Jab · Revenge · Mud Bomb · Faint Attack",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "pt-mars-verity",
+      "name": "Commander Mars",
+      "location": "Lake Verity",
+      "category": "Villain",
+      "phase": "Sinnoh",
+      "sprite": "mars",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Mars",
+      "team": [
+        {
+          "id": 42,
+          "level": 38,
+          "ability": "Inner Focus",
+          "moves": "Air Cutter · Bite · Toxic · Supersonic",
+          "item": "None"
+        },
+        {
+          "id": 436,
+          "level": 38,
+          "ability": "Levitate",
+          "moves": "Gyro Ball · Extrasensory · Iron Defense · Confuse Ray",
+          "item": "None"
+        },
+        {
+          "id": 432,
+          "level": 40,
+          "ability": "Thick Fat",
+          "moves": "Slash · Faint Attack · Hypnosis · Fake Out",
           "item": "Sitrus Berry"
         }
       ]
@@ -228,6 +374,169 @@
           "level": 44,
           "ability": "Snow Cloak",
           "moves": "Double Team · Blizzard · Shadow Ball · Psychic",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "pt-cyrus-hq",
+      "name": "Cyrus",
+      "location": "Team Galactic HQ",
+      "category": "Villain",
+      "phase": "Sinnoh",
+      "sprite": "cyrus",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Cyrus",
+      "team": [
+        {
+          "id": 215,
+          "level": 44,
+          "ability": "Inner Focus",
+          "moves": "Screech · Ice Punch · Slash · Quick Attack",
+          "item": "None"
+        },
+        {
+          "id": 169,
+          "level": 44,
+          "ability": "Inner Focus",
+          "moves": "Air Cutter · Poison Fang · Supersonic · Bite",
+          "item": "None"
+        },
+        {
+          "id": 430,
+          "level": 46,
+          "ability": "Insomnia",
+          "moves": "Night Shade · Faint Attack · Drill Peck · Astonish",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "pt-saturn-hq",
+      "name": "Commander Saturn",
+      "location": "Team Galactic HQ",
+      "category": "Villain",
+      "phase": "Sinnoh",
+      "sprite": "saturn",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Saturn",
+      "team": [
+        {
+          "id": 42,
+          "level": 42,
+          "ability": "Inner Focus",
+          "moves": "Air Cutter · Bite · Poison Fang · Confuse Ray",
+          "item": "None"
+        },
+        {
+          "id": 436,
+          "level": 42,
+          "ability": "Levitate",
+          "moves": "Gyro Ball · Extrasensory · Shadow Ball · Confuse Ray",
+          "item": "None"
+        },
+        {
+          "id": 454,
+          "level": 44,
+          "ability": "Anticipation",
+          "moves": "Poison Jab · Brick Break · X-Scissor · Faint Attack",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "pt-mars-jupiter-spear",
+      "name": "Mars & Jupiter (Multi Battle)",
+      "location": "Spear Pillar",
+      "category": "Villain",
+      "phase": "Sinnoh",
+      "sprite": "mars",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Mars",
+      "team": [
+        {
+          "id": 436,
+          "level": 44,
+          "ability": "Levitate",
+          "moves": "Gyro Ball · Extrasensory · Light Screen · Confuse Ray",
+          "item": "None"
+        },
+        {
+          "id": 42,
+          "level": 44,
+          "ability": "Inner Focus",
+          "moves": "Air Cutter · Bite · Poison Fang · Confuse Ray",
+          "item": "None"
+        },
+        {
+          "id": 432,
+          "level": 46,
+          "ability": "Thick Fat",
+          "moves": "Slash · Shadow Claw · Aerial Ace · Hypnosis",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 436,
+          "level": 44,
+          "ability": "Levitate",
+          "moves": "Gyro Ball · Extrasensory · Rock Slide · Reflect",
+          "item": "None"
+        },
+        {
+          "id": 42,
+          "level": 44,
+          "ability": "Inner Focus",
+          "moves": "Sludge Bomb · Air Cutter · Giga Drain · Mean Look",
+          "item": "None"
+        },
+        {
+          "id": 435,
+          "level": 46,
+          "ability": "Stench",
+          "moves": "Night Slash · Poison Jab · Flamethrower · SmokeScreen",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "pt-cyrus-distortion",
+      "name": "Cyrus",
+      "location": "Distortion World",
+      "category": "Villain",
+      "phase": "Sinnoh",
+      "sprite": "cyrus",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Cyrus",
+      "team": [
+        {
+          "id": 229,
+          "level": 45,
+          "ability": "Early Bird",
+          "moves": "Flamethrower · Dark Pulse · Will-O-Wisp · Thunder Fang",
+          "item": "None"
+        },
+        {
+          "id": 430,
+          "level": 47,
+          "ability": "Insomnia",
+          "moves": "Drill Peck · Night Slash · Heat Wave · Psychic",
+          "item": "None"
+        },
+        {
+          "id": 169,
+          "level": 46,
+          "ability": "Inner Focus",
+          "moves": "Cross Poison · Air Slash · Toxic · Confuse Ray",
+          "item": "None"
+        },
+        {
+          "id": 130,
+          "level": 46,
+          "ability": "Intimidate",
+          "moves": "Waterfall · Ice Fang · Earthquake · Giga Impact",
+          "item": "None"
+        },
+        {
+          "id": 461,
+          "level": 48,
+          "ability": "Pressure",
+          "moves": "Night Slash · Ice Punch · X-Scissor · Fake Out",
           "item": "Sitrus Berry"
         }
       ]
@@ -504,6 +813,70 @@
           "level": 62,
           "ability": "Sand Veil",
           "moves": "Dragon Rush · Earthquake · Flamethrower · Giga Impact",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "pt-mars-stark",
+      "name": "Commander Mars",
+      "location": "Stark Mountain",
+      "category": "Villain",
+      "phase": "Postgame",
+      "sprite": "mars",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Mars",
+      "team": [
+        {
+          "id": 437,
+          "level": 58,
+          "ability": "Levitate",
+          "moves": "Gyro Ball · Extrasensory · Light Screen · Confuse Ray",
+          "item": "None"
+        },
+        {
+          "id": 42,
+          "level": 58,
+          "ability": "Inner Focus",
+          "moves": "Air Cutter · Bite · Poison Fang · Confuse Ray",
+          "item": "None"
+        },
+        {
+          "id": 432,
+          "level": 60,
+          "ability": "Thick Fat",
+          "moves": "Slash · Shadow Claw · Aerial Ace · Hypnosis",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "pt-jupiter-stark",
+      "name": "Commander Jupiter",
+      "location": "Stark Mountain",
+      "category": "Villain",
+      "phase": "Postgame",
+      "sprite": "jupiter",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Jupiter",
+      "team": [
+        {
+          "id": 437,
+          "level": 58,
+          "ability": "Levitate",
+          "moves": "Gyro Ball · Extrasensory · Rock Slide · Reflect",
+          "item": "None"
+        },
+        {
+          "id": 42,
+          "level": 58,
+          "ability": "Inner Focus",
+          "moves": "Sludge Bomb · Air Cutter · Giga Drain · Mean Look",
+          "item": "None"
+        },
+        {
+          "id": 435,
+          "level": 60,
+          "ability": "Stench",
+          "moves": "Night Slash · Poison Jab · Flamethrower · SmokeScreen",
           "item": "Sitrus Berry"
         }
       ]
