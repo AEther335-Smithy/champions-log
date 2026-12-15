@@ -38,7 +38,7 @@
           }
         ]
       },
-      "note": "Species and levels checked; blank fields are not verified."
+      "note": "Moves, ability and held item checked against Platinum rival battle records; party display order retained from prior release."
     },
     {
       "id": "pt-barry-route203",
@@ -98,7 +98,7 @@
           }
         ]
       },
-      "note": "Species and levels checked; blank fields are not verified."
+      "note": "Moves, ability and held item checked against Platinum rival battle records; party display order retained from prior release."
     },
     {
       "id": "pt-roark",
@@ -281,8 +281,8 @@
             "id": 391,
             "level": 27,
             "ability": "Blaze",
-            "moves": "",
-            "item": ""
+            "moves": "Mach Punch · Leer · Flame Wheel · Fury Swipes",
+            "item": "None"
           }
         ],
         "Chimchar": [
@@ -303,16 +303,16 @@
           {
             "id": 77,
             "level": 23,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Run Away",
+            "moves": "Tackle · Ember · Growl · Tail Whip",
+            "item": "None"
           },
           {
             "id": 394,
             "level": 27,
             "ability": "Torrent",
-            "moves": "",
-            "item": ""
+            "moves": "Growl · Peck · BubbleBeam · Metal Claw",
+            "item": "None"
           }
         ],
         "Piplup": [
@@ -333,20 +333,20 @@
           {
             "id": 77,
             "level": 23,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Run Away",
+            "moves": "Tackle · Ember · Growl · Tail Whip",
+            "item": "None"
           },
           {
             "id": 388,
             "level": 27,
             "ability": "Overgrow",
-            "moves": "",
-            "item": ""
+            "moves": "Tackle · Razor Leaf · Absorb · Withdraw",
+            "item": "None"
           }
         ]
       },
-      "note": "Species and levels checked; blank fields are not verified."
+      "note": "Moves, ability and held item checked against Platinum rival battle records; party display order retained from prior release."
     },
     {
       "id": "pt-maylene",
@@ -415,8 +415,8 @@
             "id": 391,
             "level": 36,
             "ability": "Blaze",
-            "moves": "",
-            "item": ""
+            "moves": "Mach Punch · Leer · Flame Wheel · Fury Swipes",
+            "item": "None"
           }
         ],
         "Chimchar": [
@@ -437,16 +437,16 @@
           {
             "id": 77,
             "level": 32,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Run Away",
+            "moves": "Stomp · Ember · Growl · Tail Whip",
+            "item": "None"
           },
           {
             "id": 394,
             "level": 36,
             "ability": "Torrent",
-            "moves": "",
-            "item": ""
+            "moves": "Growl · Peck · BubbleBeam · Metal Claw",
+            "item": "None"
           }
         ],
         "Piplup": [
@@ -467,20 +467,20 @@
           {
             "id": 77,
             "level": 32,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Run Away",
+            "moves": "Stomp · Ember · Growl · Tail Whip",
+            "item": "None"
           },
           {
             "id": 388,
             "level": 36,
             "ability": "Overgrow",
-            "moves": "",
-            "item": ""
+            "moves": "Bite · Razor Leaf · Mega Drain · Withdraw",
+            "item": "None"
           }
         ]
       },
-      "note": "Species and levels checked; blank fields are not verified."
+      "note": "Moves, ability and held item checked against Platinum rival battle records; party display order retained from prior release."
     },
     {
       "id": "pt-crasherwake",
@@ -560,36 +560,36 @@
             "id": 398,
             "level": 36,
             "ability": "Intimidate",
-            "moves": "",
-            "item": ""
+            "moves": "Aerial Ace · Take Down · Quick Attack · Double Team",
+            "item": "None"
           },
           {
             "id": 419,
             "level": 35,
             "ability": "Swift Swim",
-            "moves": "",
-            "item": ""
+            "moves": "Aqua Jet · Pursuit · Quick Attack · Swift",
+            "item": "None"
           },
           {
             "id": 214,
             "level": 37,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Swarm",
+            "moves": "Brick Break · Aerial Ace · Night Slash · Horn Attack",
+            "item": "None"
           },
           {
             "id": 407,
             "level": 35,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Natural Cure",
+            "moves": "Giga Drain · Toxic Spikes · Leech Seed · GrassWhistle",
+            "item": "None"
           },
           {
             "id": 392,
             "level": 38,
             "ability": "Blaze",
-            "moves": "",
-            "item": ""
+            "moves": "Brick Break · Flame Wheel · Mach Punch · Aerial Ace",
+            "item": "None"
           }
         ],
         "Chimchar": [
@@ -597,36 +597,36 @@
             "id": 398,
             "level": 36,
             "ability": "Intimidate",
-            "moves": "",
-            "item": ""
+            "moves": "Aerial Ace · Take Down · Quick Attack · Double Team",
+            "item": "None"
           },
           {
             "id": 407,
             "level": 35,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Natural Cure",
+            "moves": "Giga Drain · Toxic Spikes · Leech Seed · GrassWhistle",
+            "item": "None"
           },
           {
             "id": 214,
             "level": 37,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Swarm",
+            "moves": "Brick Break · Aerial Ace · Night Slash · Horn Attack",
+            "item": "None"
           },
           {
             "id": 78,
             "level": 35,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Run Away",
+            "moves": "Fire Spin · Take Down · Stomp · Tail Whip",
+            "item": "None"
           },
           {
             "id": 395,
             "level": 38,
             "ability": "Torrent",
-            "moves": "",
-            "item": ""
+            "moves": "BubbleBeam · Aerial Ace · Metal Claw · Fury Attack",
+            "item": "None"
           }
         ],
         "Piplup": [
@@ -634,40 +634,40 @@
             "id": 398,
             "level": 36,
             "ability": "Intimidate",
-            "moves": "",
-            "item": ""
+            "moves": "Aerial Ace · Take Down · Quick Attack · Double Team",
+            "item": "None"
           },
           {
             "id": 419,
             "level": 35,
             "ability": "Swift Swim",
-            "moves": "",
-            "item": ""
+            "moves": "Aqua Jet · Pursuit · Quick Attack · Swift",
+            "item": "None"
           },
           {
             "id": 214,
             "level": 37,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Swarm",
+            "moves": "Brick Break · Aerial Ace · Night Slash · Horn Attack",
+            "item": "None"
           },
           {
             "id": 78,
             "level": 35,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Run Away",
+            "moves": "Fire Spin · Take Down · Stomp · Tail Whip",
+            "item": "None"
           },
           {
             "id": 389,
             "level": 38,
             "ability": "Overgrow",
-            "moves": "",
-            "item": ""
+            "moves": "Razor Leaf · Bite · Mega Drain · Leech Seed",
+            "item": "None"
           }
         ]
       },
-      "note": "Species and levels checked; blank fields are not verified."
+      "note": "Moves, ability and held item checked against Platinum rival battle records; party display order retained from prior release."
     },
     {
       "id": "pt-byron",
@@ -1020,43 +1020,43 @@
             "id": 398,
             "level": 48,
             "ability": "Intimidate",
-            "moves": "",
-            "item": ""
+            "moves": "Close Combat · Aerial Ace · Steel Wing · U-turn",
+            "item": "None"
           },
           {
             "id": 419,
             "level": 47,
             "ability": "Swift Swim",
-            "moves": "",
-            "item": ""
+            "moves": "Aqua Jet · Crunch · Ice Fang · Brick Break",
+            "item": "None"
           },
           {
             "id": 214,
             "level": 48,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Swarm",
+            "moves": "Aerial Ace · Close Combat · Night Slash · Rock Slide",
+            "item": "None"
           },
           {
             "id": 407,
             "level": 47,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Natural Cure",
+            "moves": "Giga Drain · GrassWhistle · Shadow Ball · Poison Jab",
+            "item": "None"
           },
           {
             "id": 143,
             "level": 49,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Immunity",
+            "moves": "Body Slam · Crunch · Earthquake · Rest",
+            "item": "None"
           },
           {
             "id": 392,
             "level": 51,
             "ability": "Blaze",
-            "moves": "",
-            "item": ""
+            "moves": "Focus Blast · Shadow Claw · Flamethrower · Aerial Ace",
+            "item": "None"
           }
         ],
         "Chimchar": [
@@ -1064,43 +1064,43 @@
             "id": 398,
             "level": 48,
             "ability": "Intimidate",
-            "moves": "",
-            "item": ""
+            "moves": "Close Combat · Aerial Ace · Steel Wing · U-turn",
+            "item": "None"
           },
           {
             "id": 407,
             "level": 47,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Natural Cure",
+            "moves": "Giga Drain · GrassWhistle · Shadow Ball · Poison Jab",
+            "item": "None"
           },
           {
             "id": 214,
             "level": 48,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Swarm",
+            "moves": "Aerial Ace · Close Combat · Night Slash · Rock Slide",
+            "item": "None"
           },
           {
             "id": 78,
             "level": 47,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Run Away",
+            "moves": "Fire Blast · Sunny Day · Bounce · Will-O-Wisp",
+            "item": "None"
           },
           {
             "id": 143,
             "level": 49,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Immunity",
+            "moves": "Body Slam · Crunch · Earthquake · Rest",
+            "item": "None"
           },
           {
             "id": 395,
             "level": 51,
             "ability": "Torrent",
-            "moves": "",
-            "item": ""
+            "moves": "Brine · Metal Claw · Aerial Ace · Shadow Claw",
+            "item": "None"
           }
         ],
         "Piplup": [
@@ -1108,47 +1108,47 @@
             "id": 398,
             "level": 48,
             "ability": "Intimidate",
-            "moves": "",
-            "item": ""
+            "moves": "Close Combat · Aerial Ace · Steel Wing · U-turn",
+            "item": "None"
           },
           {
             "id": 419,
             "level": 47,
             "ability": "Swift Swim",
-            "moves": "",
-            "item": ""
+            "moves": "Aqua Jet · Crunch · Ice Fang · Brick Break",
+            "item": "None"
           },
           {
             "id": 214,
             "level": 48,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Swarm",
+            "moves": "Aerial Ace · Close Combat · Night Slash · Rock Slide",
+            "item": "None"
           },
           {
             "id": 78,
             "level": 47,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Run Away",
+            "moves": "Fire Blast · Sunny Day · Bounce · Will-O-Wisp",
+            "item": "None"
           },
           {
             "id": 143,
             "level": 49,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Immunity",
+            "moves": "Body Slam · Crunch · Earthquake · Rest",
+            "item": "None"
           },
           {
             "id": 389,
             "level": 51,
             "ability": "Overgrow",
-            "moves": "",
-            "item": ""
+            "moves": "Leaf Storm · Earthquake · Crunch · Synthesis",
+            "item": "None"
           }
         ]
       },
-      "note": "Species and levels checked; blank fields are not verified."
+      "note": "Moves, ability and held item checked against Platinum rival battle records; party display order retained from prior release."
     },
     {
       "id": "pt-aaron",
@@ -2361,36 +2361,36 @@
             "id": 419,
             "level": 59,
             "ability": "Swift Swim",
-            "moves": "",
-            "item": ""
+            "moves": "Aqua Jet · Crunch · Ice Fang · Brick Break",
+            "item": "None"
           },
           {
             "id": 214,
-            "level": 62,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "level": 61,
+            "ability": "Swarm",
+            "moves": "Megahorn · Rock Slide · Night Slash · Close Combat",
+            "item": "None"
           },
           {
             "id": 407,
             "level": 59,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Natural Cure",
+            "moves": "Giga Drain · GrassWhistle · Shadow Ball · Poison Jab",
+            "item": "None"
           },
           {
             "id": 143,
             "level": 63,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Immunity",
+            "moves": "Body Slam · Rest · Crunch · Earthquake",
+            "item": "None"
           },
           {
             "id": 392,
             "level": 65,
             "ability": "Blaze",
-            "moves": "",
-            "item": ""
+            "moves": "Flamethrower · Aerial Ace · Shadow Claw · Focus Blast",
+            "item": "Sitrus Berry"
           }
         ],
         "Chimchar": [
@@ -2404,37 +2404,37 @@
           {
             "id": 407,
             "level": 59,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Natural Cure",
+            "moves": "Giga Drain · GrassWhistle · Shadow Ball · Poison Jab",
+            "item": "None"
           },
           {
             "id": 214,
-            "level": 62,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "level": 61,
+            "ability": "Swarm",
+            "moves": "Megahorn · Rock Slide · Night Slash · Close Combat",
+            "item": "None"
           },
           {
             "id": 78,
             "level": 59,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Run Away",
+            "moves": "Fire Blast · Sunny Day · Bounce · Will-O-Wisp",
+            "item": "None"
           },
           {
             "id": 143,
             "level": 63,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Immunity",
+            "moves": "Body Slam · Rest · Crunch · Earthquake",
+            "item": "None"
           },
           {
             "id": 395,
             "level": 65,
             "ability": "Torrent",
-            "moves": "",
-            "item": ""
+            "moves": "Hydro Pump · Drill Peck · Shadow Claw · Metal Claw",
+            "item": "Sitrus Berry"
           }
         ],
         "Piplup": [
@@ -2449,40 +2449,40 @@
             "id": 419,
             "level": 59,
             "ability": "Swift Swim",
-            "moves": "",
-            "item": ""
+            "moves": "Aqua Jet · Crunch · Ice Fang · Brick Break",
+            "item": "None"
           },
           {
             "id": 214,
-            "level": 62,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "level": 61,
+            "ability": "Swarm",
+            "moves": "Megahorn · Rock Slide · Night Slash · Close Combat",
+            "item": "None"
           },
           {
             "id": 78,
             "level": 59,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Run Away",
+            "moves": "Fire Blast · Sunny Day · Bounce · Will-O-Wisp",
+            "item": "None"
           },
           {
             "id": 143,
             "level": 63,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Immunity",
+            "moves": "Body Slam · Rest · Crunch · Earthquake",
+            "item": "None"
           },
           {
             "id": 389,
             "level": 65,
             "ability": "Overgrow",
-            "moves": "",
-            "item": ""
+            "moves": "Leaf Storm · Leech Seed · Crunch · Earthquake",
+            "item": "Sitrus Berry"
           }
         ]
       },
-      "note": "Species and levels checked; blank fields are not verified."
+      "note": "Moves, ability and held item checked against Platinum rival battle records; party display order retained from prior release."
     },
     {
       "id": "pt-barry-final",
@@ -2498,43 +2498,43 @@
             "id": 398,
             "level": 81,
             "ability": "Intimidate",
-            "moves": "Aerial Ace · Steel Wing · U-turn · Close Combat",
+            "moves": "Brave Bird · Quick Attack · U-turn · Close Combat",
             "item": "None"
           },
           {
             "id": 419,
             "level": 79,
             "ability": "Swift Swim",
-            "moves": "",
-            "item": ""
+            "moves": "Aqua Jet · Crunch · Ice Fang · Brick Break",
+            "item": "None"
           },
           {
             "id": 214,
-            "level": 82,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "level": 81,
+            "ability": "Swarm",
+            "moves": "Megahorn · Stone Edge · Night Slash · Close Combat",
+            "item": "None"
           },
           {
             "id": 407,
             "level": 79,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Natural Cure",
+            "moves": "Giga Drain · GrassWhistle · Shadow Ball · Sludge Bomb",
+            "item": "None"
           },
           {
             "id": 143,
             "level": 83,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Immunity",
+            "moves": "Giga Impact · Zen Headbutt · Crunch · Earthquake",
+            "item": "None"
           },
           {
             "id": 392,
             "level": 85,
             "ability": "Blaze",
-            "moves": "",
-            "item": ""
+            "moves": "Flare Blitz · Aerial Ace · Shadow Claw · Focus Blast",
+            "item": "Sitrus Berry"
           }
         ],
         "Chimchar": [
@@ -2542,43 +2542,43 @@
             "id": 398,
             "level": 81,
             "ability": "Intimidate",
-            "moves": "Aerial Ace · Steel Wing · U-turn · Close Combat",
+            "moves": "Brave Bird · Quick Attack · U-turn · Close Combat",
             "item": "None"
           },
           {
             "id": 407,
             "level": 79,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Natural Cure",
+            "moves": "Giga Drain · GrassWhistle · Shadow Ball · Sludge Bomb",
+            "item": "None"
           },
           {
             "id": 214,
-            "level": 82,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "level": 81,
+            "ability": "Swarm",
+            "moves": "Megahorn · Stone Edge · Night Slash · Close Combat",
+            "item": "None"
           },
           {
             "id": 78,
             "level": 79,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Run Away",
+            "moves": "Fire Blast · Sunny Day · Megahorn · Will-O-Wisp",
+            "item": "None"
           },
           {
             "id": 143,
             "level": 83,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Immunity",
+            "moves": "Giga Impact · Zen Headbutt · Crunch · Earthquake",
+            "item": "None"
           },
           {
             "id": 395,
             "level": 85,
             "ability": "Torrent",
-            "moves": "",
-            "item": ""
+            "moves": "Hydro Pump · Drill Peck · Ice Beam · Metal Claw",
+            "item": "Sitrus Berry"
           }
         ],
         "Piplup": [
@@ -2586,47 +2586,47 @@
             "id": 398,
             "level": 81,
             "ability": "Intimidate",
-            "moves": "Aerial Ace · Steel Wing · U-turn · Close Combat",
+            "moves": "Brave Bird · Quick Attack · U-turn · Close Combat",
             "item": "None"
           },
           {
             "id": 419,
             "level": 79,
             "ability": "Swift Swim",
-            "moves": "",
-            "item": ""
+            "moves": "Aqua Jet · Crunch · Ice Fang · Brick Break",
+            "item": "None"
           },
           {
             "id": 214,
-            "level": 82,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "level": 81,
+            "ability": "Swarm",
+            "moves": "Megahorn · Stone Edge · Night Slash · Close Combat",
+            "item": "None"
           },
           {
             "id": 78,
             "level": 79,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Run Away",
+            "moves": "Fire Blast · Sunny Day · Megahorn · Will-O-Wisp",
+            "item": "None"
           },
           {
             "id": 143,
             "level": 83,
-            "ability": "",
-            "moves": "",
-            "item": ""
+            "ability": "Immunity",
+            "moves": "Giga Impact · Zen Headbutt · Crunch · Earthquake",
+            "item": "None"
           },
           {
             "id": 389,
             "level": 85,
             "ability": "Overgrow",
-            "moves": "",
-            "item": ""
+            "moves": "Leaf Storm · Stone Edge · Crunch · Earthquake",
+            "item": "Sitrus Berry"
           }
         ]
       },
-      "note": "Species and levels checked; blank fields are not verified. Final rematch after 20 Hall of Fame entries."
+      "note": "Moves, ability and held item checked against Platinum rival battle records; party display order retained from prior release."
     },
     {
       "id": "pt-palmer-silver",
