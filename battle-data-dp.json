@@ -473,6 +473,128 @@
       ]
     },
     {
+      "id": "dp-barry-canalave",
+      "name": "Rival Barry — Canalave City",
+      "location": "Canalave City",
+      "category": "Rival",
+      "phase": "Sinnoh",
+      "sprite": "barry",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Barry_(game)/Diamond_and_Pearl",
+      "variants": {
+        "Turtwig": [
+          {
+            "id": 397,
+            "level": 31,
+            "ability": "Intimidate",
+            "moves": "Aerial Ace · Double Team · Quick Attack · Take Down",
+            "item": "None"
+          },
+          {
+            "id": 214,
+            "level": 30,
+            "ability": "Swarm",
+            "moves": "Horn Attack · Night Slash · Aerial Ace · Brick Break",
+            "item": "None"
+          },
+          {
+            "id": 315,
+            "level": 32,
+            "ability": "Natural Cure",
+            "moves": "Giga Drain · GrassWhistle · Leech Seed · Toxic Spikes",
+            "item": "None"
+          },
+          {
+            "id": 418,
+            "level": 32,
+            "ability": "Swift Swim",
+            "moves": "Swift · Aqua Jet · Pursuit · Quick Attack",
+            "item": "None"
+          },
+          {
+            "id": 391,
+            "level": 35,
+            "ability": "Blaze",
+            "moves": "Flame Wheel · Mach Punch · Aerial Ace · Brick Break",
+            "item": "None"
+          }
+        ],
+        "Chimchar": [
+          {
+            "id": 397,
+            "level": 31,
+            "ability": "Intimidate",
+            "moves": "Aerial Ace · Double Team · Quick Attack · Take Down",
+            "item": "None"
+          },
+          {
+            "id": 214,
+            "level": 30,
+            "ability": "Swarm",
+            "moves": "Horn Attack · Night Slash · Aerial Ace · Brick Break",
+            "item": "None"
+          },
+          {
+            "id": 77,
+            "level": 32,
+            "ability": "Run Away",
+            "moves": "Take Down · Stomp · Fire Spin · Tail Whip",
+            "item": "None"
+          },
+          {
+            "id": 315,
+            "level": 32,
+            "ability": "Natural Cure",
+            "moves": "Giga Drain · GrassWhistle · Leech Seed · Toxic Spikes",
+            "item": "None"
+          },
+          {
+            "id": 394,
+            "level": 35,
+            "ability": "Torrent",
+            "moves": "Fury Attack · BubbleBeam · Metal Claw · Aerial Ace",
+            "item": "None"
+          }
+        ],
+        "Piplup": [
+          {
+            "id": 397,
+            "level": 31,
+            "ability": "Intimidate",
+            "moves": "Aerial Ace · Double Team · Quick Attack · Take Down",
+            "item": "None"
+          },
+          {
+            "id": 214,
+            "level": 30,
+            "ability": "Swarm",
+            "moves": "Horn Attack · Night Slash · Aerial Ace · Brick Break",
+            "item": "None"
+          },
+          {
+            "id": 418,
+            "level": 32,
+            "ability": "Swift Swim",
+            "moves": "Swift · Aqua Jet · Pursuit · Quick Attack",
+            "item": "None"
+          },
+          {
+            "id": 77,
+            "level": 32,
+            "ability": "Run Away",
+            "moves": "Take Down · Stomp · Fire Spin · Tail Whip",
+            "item": "None"
+          },
+          {
+            "id": 388,
+            "level": 35,
+            "ability": "Overgrow",
+            "moves": "Razor Leaf · Leech Seed · Bite · Mega Drain",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
       "id": "dp-byron",
       "name": "Byron",
       "location": "Canalave City",
@@ -804,6 +926,149 @@
       ]
     },
     {
+      "id": "dp-barry-league",
+      "name": "Rival Barry — Pokémon League",
+      "location": "Pokémon League",
+      "category": "Rival",
+      "phase": "Pokémon League",
+      "sprite": "barry",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Barry_(game)/Diamond_and_Pearl",
+      "variants": {
+        "Turtwig": [
+          {
+            "id": 398,
+            "level": 48,
+            "ability": "Intimidate",
+            "moves": "Close Combat · Aerial Ace · Steel Wing · U-turn",
+            "item": "None"
+          },
+          {
+            "id": 214,
+            "level": 50,
+            "ability": "Swarm",
+            "moves": "Rock Slide · Close Combat · Night Slash · Aerial Ace",
+            "item": "None"
+          },
+          {
+            "id": 143,
+            "level": 51,
+            "ability": "Immunity",
+            "moves": "Rest · Crunch · Earthquake · Body Slam",
+            "item": "None"
+          },
+          {
+            "id": 407,
+            "level": 49,
+            "ability": "Natural Cure",
+            "moves": "Poison Jab · Giga Drain · Shadow Ball · GrassWhistle",
+            "item": "None"
+          },
+          {
+            "id": 419,
+            "level": 49,
+            "ability": "Swift Swim",
+            "moves": "Aqua Jet · Ice Fang · Crunch · Brick Break",
+            "item": "None"
+          },
+          {
+            "id": 392,
+            "level": 53,
+            "ability": "Blaze",
+            "moves": "Flamethrower · Focus Blast · Aerial Ace · Shadow Claw",
+            "item": "None"
+          }
+        ],
+        "Chimchar": [
+          {
+            "id": 398,
+            "level": 48,
+            "ability": "Intimidate",
+            "moves": "Close Combat · Aerial Ace · Steel Wing · U-turn",
+            "item": "None"
+          },
+          {
+            "id": 214,
+            "level": 50,
+            "ability": "Swarm",
+            "moves": "Rock Slide · Close Combat · Night Slash · Aerial Ace",
+            "item": "None"
+          },
+          {
+            "id": 143,
+            "level": 51,
+            "ability": "Immunity",
+            "moves": "Rest · Crunch · Earthquake · Body Slam",
+            "item": "None"
+          },
+          {
+            "id": 78,
+            "level": 49,
+            "ability": "Run Away",
+            "moves": "Will-O-Wisp · Sunny Day · Bounce · Fire Blast",
+            "item": "None"
+          },
+          {
+            "id": 407,
+            "level": 49,
+            "ability": "Natural Cure",
+            "moves": "Poison Jab · Giga Drain · Shadow Ball · GrassWhistle",
+            "item": "None"
+          },
+          {
+            "id": 395,
+            "level": 53,
+            "ability": "Torrent",
+            "moves": "Brine · Metal Claw · Aerial Ace · Shadow Claw",
+            "item": "None"
+          }
+        ],
+        "Piplup": [
+          {
+            "id": 398,
+            "level": 48,
+            "ability": "Intimidate",
+            "moves": "Close Combat · Aerial Ace · Steel Wing · U-turn",
+            "item": "None"
+          },
+          {
+            "id": 214,
+            "level": 50,
+            "ability": "Swarm",
+            "moves": "Rock Slide · Close Combat · Night Slash · Aerial Ace",
+            "item": "None"
+          },
+          {
+            "id": 143,
+            "level": 51,
+            "ability": "Immunity",
+            "moves": "Rest · Crunch · Earthquake · Body Slam",
+            "item": "None"
+          },
+          {
+            "id": 419,
+            "level": 49,
+            "ability": "Swift Swim",
+            "moves": "Aqua Jet · Ice Fang · Crunch · Brick Break",
+            "item": "None"
+          },
+          {
+            "id": 78,
+            "level": 49,
+            "ability": "Run Away",
+            "moves": "Will-O-Wisp · Sunny Day · Bounce · Fire Blast",
+            "item": "None"
+          },
+          {
+            "id": 389,
+            "level": 53,
+            "ability": "Overgrow",
+            "moves": "Leaf Storm · Earthquake · Crunch · Synthesis",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
       "id": "dp-aaron",
       "name": "Aaron",
       "location": "Pokémon League",
@@ -1039,6 +1304,294 @@
           "item": "Sitrus Berry"
         }
       ]
+    },
+    {
+      "id": "dp-barry-fight-area",
+      "name": "Rival Barry — Fight Area (Weekend)",
+      "location": "Fight Area",
+      "category": "Rival",
+      "phase": "Postgame",
+      "sprite": "barry",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Barry_(game)/Diamond_and_Pearl",
+      "variants": {
+        "Turtwig": [
+          {
+            "id": 398,
+            "level": 58,
+            "ability": "Intimidate",
+            "moves": "Close Combat · Aerial Ace · Steel Wing · U-turn",
+            "item": "None"
+          },
+          {
+            "id": 214,
+            "level": 60,
+            "ability": "Swarm",
+            "moves": "Megahorn · Close Combat · Night Slash · Rock Slide",
+            "item": "None"
+          },
+          {
+            "id": 143,
+            "level": 60,
+            "ability": "Immunity",
+            "moves": "Rest · Crunch · Earthquake · Body Slam",
+            "item": "None"
+          },
+          {
+            "id": 407,
+            "level": 59,
+            "ability": "Natural Cure",
+            "moves": "Poison Jab · Giga Drain · Shadow Ball · GrassWhistle",
+            "item": "None"
+          },
+          {
+            "id": 419,
+            "level": 59,
+            "ability": "Swift Swim",
+            "moves": "Aqua Jet · Ice Fang · Crunch · Brick Break",
+            "item": "None"
+          },
+          {
+            "id": 392,
+            "level": 64,
+            "ability": "Blaze",
+            "moves": "Flamethrower · Focus Blast · Aerial Ace · Shadow Claw",
+            "item": "None"
+          }
+        ],
+        "Chimchar": [
+          {
+            "id": 398,
+            "level": 58,
+            "ability": "Intimidate",
+            "moves": "Close Combat · Aerial Ace · Steel Wing · U-turn",
+            "item": "None"
+          },
+          {
+            "id": 214,
+            "level": 60,
+            "ability": "Swarm",
+            "moves": "Megahorn · Close Combat · Night Slash · Rock Slide",
+            "item": "None"
+          },
+          {
+            "id": 143,
+            "level": 60,
+            "ability": "Immunity",
+            "moves": "Rest · Crunch · Earthquake · Body Slam",
+            "item": "None"
+          },
+          {
+            "id": 78,
+            "level": 59,
+            "ability": "Run Away",
+            "moves": "Will-O-Wisp · Sunny Day · Bounce · Fire Blast",
+            "item": "None"
+          },
+          {
+            "id": 407,
+            "level": 59,
+            "ability": "Natural Cure",
+            "moves": "Poison Jab · Giga Drain · Shadow Ball · GrassWhistle",
+            "item": "None"
+          },
+          {
+            "id": 395,
+            "level": 64,
+            "ability": "Torrent",
+            "moves": "Hydro Pump · Metal Claw · Drill Peck · Shadow Claw",
+            "item": "None"
+          }
+        ],
+        "Piplup": [
+          {
+            "id": 398,
+            "level": 58,
+            "ability": "Intimidate",
+            "moves": "Close Combat · Aerial Ace · Steel Wing · U-turn",
+            "item": "None"
+          },
+          {
+            "id": 214,
+            "level": 60,
+            "ability": "Swarm",
+            "moves": "Megahorn · Close Combat · Night Slash · Rock Slide",
+            "item": "None"
+          },
+          {
+            "id": 143,
+            "level": 60,
+            "ability": "Immunity",
+            "moves": "Rest · Crunch · Earthquake · Body Slam",
+            "item": "None"
+          },
+          {
+            "id": 419,
+            "level": 59,
+            "ability": "Swift Swim",
+            "moves": "Aqua Jet · Ice Fang · Crunch · Brick Break",
+            "item": "None"
+          },
+          {
+            "id": 78,
+            "level": 59,
+            "ability": "Run Away",
+            "moves": "Will-O-Wisp · Sunny Day · Bounce · Fire Blast",
+            "item": "None"
+          },
+          {
+            "id": 389,
+            "level": 64,
+            "ability": "Overgrow",
+            "moves": "Leaf Storm · Earthquake · Crunch · Leech Seed",
+            "item": "None"
+          }
+        ]
+      },
+      "note": "Weekend rematch after entering the Hall of Fame."
+    },
+    {
+      "id": "dp-barry-fight-area-20",
+      "name": "Rival Barry — Fight Area (20 Hall of Fame entries)",
+      "location": "Fight Area",
+      "category": "Rival",
+      "phase": "Postgame",
+      "sprite": "barry",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Barry_(game)/Diamond_and_Pearl",
+      "variants": {
+        "Turtwig": [
+          {
+            "id": 398,
+            "level": 68,
+            "ability": "Intimidate",
+            "moves": "Close Combat · Aerial Ace · Steel Wing · U-turn",
+            "item": "None"
+          },
+          {
+            "id": 214,
+            "level": 70,
+            "ability": "Swarm",
+            "moves": "Megahorn · Close Combat · Night Slash · Rock Slide",
+            "item": "None"
+          },
+          {
+            "id": 143,
+            "level": 70,
+            "ability": "Immunity",
+            "moves": "Brick Break · Crunch · Earthquake · Giga Impact",
+            "item": "None"
+          },
+          {
+            "id": 407,
+            "level": 69,
+            "ability": "Natural Cure",
+            "moves": "Sludge Bomb · Giga Drain · Shadow Ball · GrassWhistle",
+            "item": "None"
+          },
+          {
+            "id": 419,
+            "level": 69,
+            "ability": "Swift Swim",
+            "moves": "Aqua Jet · Ice Fang · Crunch · Brick Break",
+            "item": "None"
+          },
+          {
+            "id": 392,
+            "level": 74,
+            "ability": "Blaze",
+            "moves": "Flare Blitz · Focus Blast · Aerial Ace · Shadow Claw",
+            "item": "None"
+          }
+        ],
+        "Chimchar": [
+          {
+            "id": 398,
+            "level": 68,
+            "ability": "Intimidate",
+            "moves": "Close Combat · Aerial Ace · Steel Wing · U-turn",
+            "item": "None"
+          },
+          {
+            "id": 214,
+            "level": 70,
+            "ability": "Swarm",
+            "moves": "Megahorn · Close Combat · Night Slash · Rock Slide",
+            "item": "None"
+          },
+          {
+            "id": 143,
+            "level": 70,
+            "ability": "Immunity",
+            "moves": "Brick Break · Crunch · Earthquake · Giga Impact",
+            "item": "None"
+          },
+          {
+            "id": 78,
+            "level": 69,
+            "ability": "Run Away",
+            "moves": "Will-O-Wisp · Sunny Day · Megahorn · Fire Blast",
+            "item": "None"
+          },
+          {
+            "id": 407,
+            "level": 69,
+            "ability": "Natural Cure",
+            "moves": "Sludge Bomb · Giga Drain · Shadow Ball · GrassWhistle",
+            "item": "None"
+          },
+          {
+            "id": 395,
+            "level": 74,
+            "ability": "Torrent",
+            "moves": "Hydro Pump · Metal Claw · Drill Peck · Ice Beam",
+            "item": "None"
+          }
+        ],
+        "Piplup": [
+          {
+            "id": 398,
+            "level": 68,
+            "ability": "Intimidate",
+            "moves": "Close Combat · Aerial Ace · Steel Wing · U-turn",
+            "item": "None"
+          },
+          {
+            "id": 214,
+            "level": 70,
+            "ability": "Swarm",
+            "moves": "Megahorn · Close Combat · Night Slash · Rock Slide",
+            "item": "None"
+          },
+          {
+            "id": 143,
+            "level": 70,
+            "ability": "Immunity",
+            "moves": "Brick Break · Crunch · Earthquake · Giga Impact",
+            "item": "None"
+          },
+          {
+            "id": 419,
+            "level": 69,
+            "ability": "Swift Swim",
+            "moves": "Aqua Jet · Ice Fang · Crunch · Brick Break",
+            "item": "None"
+          },
+          {
+            "id": 78,
+            "level": 69,
+            "ability": "Run Away",
+            "moves": "Will-O-Wisp · Sunny Day · Megahorn · Fire Blast",
+            "item": "None"
+          },
+          {
+            "id": 389,
+            "level": 74,
+            "ability": "Overgrow",
+            "moves": "Leaf Storm · Earthquake · Crunch · Stone Edge",
+            "item": "None"
+          }
+        ]
+      },
+      "note": "Stronger weekend team after entering the Hall of Fame 20 times."
     },
     {
       "id": "dp-palmer-21",
