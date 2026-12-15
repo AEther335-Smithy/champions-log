@@ -2,6 +2,24 @@
   "version": 1,
   "battles": [
     {
+      "id": "bw-n-accumula",
+      "name": "N",
+      "location": "Accumula Town",
+      "category": "Villain",
+      "phase": "Unova",
+      "sprite": "n",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/N_Harmonia",
+      "team": [
+        {
+          "id": 509,
+          "level": 7,
+          "ability": "Unburden",
+          "moves": "Scratch \u00b7 Growl",
+          "item": "None"
+        }
+      ]
+    },
+    {
       "id": "bw-striaton",
       "name": "Cilan / Chili / Cress",
       "location": "Striaton City",
@@ -67,6 +85,38 @@
       "note": "Trainer data transcribed from Serebii; independent game-data verification pending."
     },
     {
+      "id": "bw-n-nacrene",
+      "name": "N",
+      "location": "Nacrene City",
+      "category": "Villain",
+      "phase": "Unova",
+      "sprite": "n",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/N_Harmonia",
+      "team": [
+        {
+          "id": 519,
+          "level": 13,
+          "ability": "Big Pecks",
+          "moves": "Gust \u00b7 Quick Attack \u00b7 Leer \u00b7 Growl",
+          "item": "None"
+        },
+        {
+          "id": 532,
+          "level": 13,
+          "ability": "Sheer Force",
+          "moves": "Low Kick \u00b7 Focus Energy \u00b7 Bide \u00b7 Leer",
+          "item": "None"
+        },
+        {
+          "id": 535,
+          "level": 13,
+          "ability": "Swift Swim",
+          "moves": "Supersonic \u00b7 Bubble Beam \u00b7 Growl \u00b7 Round",
+          "item": "None"
+        }
+      ]
+    },
+    {
       "id": "bw-lenora",
       "name": "Lenora",
       "location": "Nacrene City",
@@ -124,6 +174,45 @@
         }
       ],
       "note": "Trainer data transcribed from Serebii; independent game-data verification pending."
+    },
+    {
+      "id": "bw-n-nimbasa",
+      "name": "N",
+      "location": "Nimbasa City",
+      "category": "Villain",
+      "phase": "Unova",
+      "sprite": "n",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/N_Harmonia",
+      "team": [
+        {
+          "id": 551,
+          "level": 22,
+          "ability": "Moxie",
+          "moves": "Assurance \u00b7 Embargo \u00b7 Sand Tomb \u00b7 Mud-Slap",
+          "item": "None"
+        },
+        {
+          "id": 559,
+          "level": 22,
+          "ability": "Shed Skin",
+          "moves": "Swagger \u00b7 Brick Break \u00b7 Headbutt \u00b7 Faint Attack",
+          "item": "None"
+        },
+        {
+          "id": 554,
+          "level": 22,
+          "ability": "Hustle",
+          "moves": "Fire Punch \u00b7 Headbutt \u00b7 Facade \u00b7 Uproar",
+          "item": "None"
+        },
+        {
+          "id": 561,
+          "level": 22,
+          "ability": "Magic Guard",
+          "moves": "Whirlwind \u00b7 Psybeam \u00b7 Tailwind \u00b7 Air Cutter",
+          "item": "None"
+        }
+      ]
     },
     {
       "id": "bw-elesa",
@@ -190,6 +279,45 @@
         }
       ],
       "note": "Trainer data transcribed from Serebii; independent game-data verification pending."
+    },
+    {
+      "id": "bw-n-chargestone",
+      "name": "N",
+      "location": "Chargestone Cave",
+      "category": "Villain",
+      "phase": "Unova",
+      "sprite": "n",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/N_Harmonia",
+      "team": [
+        {
+          "id": 525,
+          "level": 28,
+          "ability": "Sturdy",
+          "moves": "Mud-Slap \u00b7 Iron Defense \u00b7 Smack Down \u00b7 Power Gem",
+          "item": "None"
+        },
+        {
+          "id": 597,
+          "level": 28,
+          "ability": "Iron Barbs",
+          "moves": "Metal Claw \u00b7 Pin Missile \u00b7 Gyro Ball \u00b7 Iron Defense",
+          "item": "None"
+        },
+        {
+          "id": 595,
+          "level": 28,
+          "ability": "Unnerve",
+          "moves": "Electroweb \u00b7 Bug Bite \u00b7 Gastro Acid \u00b7 Slash",
+          "item": "None"
+        },
+        {
+          "id": 599,
+          "level": 28,
+          "ability": "Plus",
+          "moves": "Gear Grind \u00b7 Thunder Shock \u00b7 Bind \u00b7 Charge Beam",
+          "item": "None"
+        }
+      ]
     },
     {
       "id": "bw-skyla",
@@ -488,6 +616,171 @@
         }
       ],
       "note": "Trainer data transcribed from Serebii; independent game-data verification pending."
+    },
+    {
+      "id": "bw-n-castle-black",
+      "name": "N",
+      "location": "N's Castle",
+      "category": "Villain",
+      "phase": "Unova",
+      "sprite": "n",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/N_Harmonia",
+      "team": [
+        {
+          "id": 644,
+          "level": 52,
+          "ability": "Teravolt",
+          "moves": "Fusion Bolt \u00b7 Zen Headbutt \u00b7 Giga Impact \u00b7 Light Screen",
+          "item": "None"
+        },
+        {
+          "id": 565,
+          "level": 50,
+          "ability": "Sturdy",
+          "moves": "Stone Edge \u00b7 Aqua Jet \u00b7 Crunch \u00b7 Waterfall",
+          "item": "None"
+        },
+        {
+          "id": 584,
+          "level": 50,
+          "ability": "Ice Body",
+          "moves": "Blizzard \u00b7 Hail \u00b7 Flash Cannon \u00b7 Frost Breath",
+          "item": "None"
+        },
+        {
+          "id": 567,
+          "level": 50,
+          "ability": "Defeatist",
+          "moves": "Stone Edge \u00b7 Acrobatics \u00b7 Dragon Claw \u00b7 Crunch",
+          "item": "None"
+        },
+        {
+          "id": 571,
+          "level": 50,
+          "ability": "Illusion",
+          "moves": "Flamethrower \u00b7 Focus Blast \u00b7 Night Slash \u00b7 Retaliate",
+          "item": "None"
+        },
+        {
+          "id": 601,
+          "level": 50,
+          "ability": "Plus",
+          "moves": "Flash Cannon \u00b7 Metal Sound \u00b7 Hyper Beam \u00b7 Thunderbolt",
+          "item": "None"
+        }
+      ],
+      "versions": [
+        "black"
+      ]
+    },
+    {
+      "id": "bw-n-castle-white",
+      "name": "N",
+      "location": "N's Castle",
+      "category": "Villain",
+      "phase": "Unova",
+      "sprite": "n",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/N_Harmonia",
+      "team": [
+        {
+          "id": 643,
+          "level": 52,
+          "ability": "Turboblaze",
+          "moves": "Hyper Beam \u00b7 Fusion Flare \u00b7 Extrasensory \u00b7 Reflect",
+          "item": "None"
+        },
+        {
+          "id": 565,
+          "level": 50,
+          "ability": "Sturdy",
+          "moves": "Stone Edge \u00b7 Aqua Jet \u00b7 Crunch \u00b7 Waterfall",
+          "item": "None"
+        },
+        {
+          "id": 584,
+          "level": 50,
+          "ability": "Ice Body",
+          "moves": "Blizzard \u00b7 Hail \u00b7 Flash Cannon \u00b7 Frost Breath",
+          "item": "None"
+        },
+        {
+          "id": 567,
+          "level": 50,
+          "ability": "Defeatist",
+          "moves": "Stone Edge \u00b7 Acrobatics \u00b7 Dragon Claw \u00b7 Crunch",
+          "item": "None"
+        },
+        {
+          "id": 571,
+          "level": 50,
+          "ability": "Illusion",
+          "moves": "Flamethrower \u00b7 Focus Blast \u00b7 Night Slash \u00b7 Retaliate",
+          "item": "None"
+        },
+        {
+          "id": 601,
+          "level": 50,
+          "ability": "Plus",
+          "moves": "Flash Cannon \u00b7 Metal Sound \u00b7 Hyper Beam \u00b7 Thunderbolt",
+          "item": "None"
+        }
+      ],
+      "versions": [
+        "white"
+      ]
+    },
+    {
+      "id": "bw-ghetsis",
+      "name": "Ghetsis",
+      "location": "N's Castle",
+      "category": "Villain",
+      "phase": "Unova",
+      "sprite": "ghetsis",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Ghetsis",
+      "team": [
+        {
+          "id": 563,
+          "level": 52,
+          "ability": "Mummy",
+          "moves": "Shadow Ball \u00b7 Protect \u00b7 Psychic \u00b7 Toxic",
+          "item": "None"
+        },
+        {
+          "id": 626,
+          "level": 52,
+          "ability": "Reckless",
+          "moves": "Head Charge \u00b7 Wild Charge \u00b7 Earthquake \u00b7 Poison Jab",
+          "item": "None"
+        },
+        {
+          "id": 537,
+          "level": 52,
+          "ability": "Swift Swim",
+          "moves": "Muddy Water \u00b7 Rain Dance \u00b7 Earthquake \u00b7 Sludge Wave",
+          "item": "None"
+        },
+        {
+          "id": 625,
+          "level": 52,
+          "ability": "Defiant",
+          "moves": "Night Slash \u00b7 Stone Edge \u00b7 X-Scissor \u00b7 Metal Burst",
+          "item": "None"
+        },
+        {
+          "id": 604,
+          "level": 52,
+          "ability": "Levitate",
+          "moves": "Wild Charge \u00b7 Flamethrower \u00b7 Acrobatics \u00b7 Crunch",
+          "item": "None"
+        },
+        {
+          "id": 635,
+          "level": 54,
+          "ability": "Levitate",
+          "moves": "Dragon Pulse \u00b7 Fire Blast \u00b7 Surf \u00b7 Focus Blast",
+          "item": "None"
+        }
+      ]
     },
     {
       "id": "bw-shauntal-rematch",
