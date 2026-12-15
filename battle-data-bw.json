@@ -2,6 +2,82 @@
   "version": 1,
   "battles": [
     {
+      "id": "bw-bianca-home",
+      "name": "Bianca",
+      "location": "Nuvema Town",
+      "category": "Rival",
+      "phase": "Unova",
+      "sprite": "bianca",
+      "source": "https://www.serebii.net/blackwhite/bianca.shtml",
+      "variants": {
+        "Snivy": [
+          {
+            "id": 501,
+            "level": 5,
+            "ability": "Torrent",
+            "moves": "Tackle \u00b7 Tail Whip",
+            "item": "None"
+          }
+        ],
+        "Tepig": [
+          {
+            "id": 495,
+            "level": 5,
+            "ability": "Overgrow",
+            "moves": "Tackle \u00b7 Leer",
+            "item": "None"
+          }
+        ],
+        "Oshawott": [
+          {
+            "id": 498,
+            "level": 5,
+            "ability": "Blaze",
+            "moves": "Tackle \u00b7 Tail Whip",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bw-cheren-home",
+      "name": "Cheren",
+      "location": "Nuvema Town",
+      "category": "Rival",
+      "phase": "Unova",
+      "sprite": "cheren",
+      "source": "https://www.serebii.net/blackwhite/cheren.shtml",
+      "variants": {
+        "Snivy": [
+          {
+            "id": 498,
+            "level": 5,
+            "ability": "Blaze",
+            "moves": "Tackle \u00b7 Tail Whip",
+            "item": "None"
+          }
+        ],
+        "Tepig": [
+          {
+            "id": 501,
+            "level": 5,
+            "ability": "Torrent",
+            "moves": "Tackle \u00b7 Tail Whip",
+            "item": "None"
+          }
+        ],
+        "Oshawott": [
+          {
+            "id": 495,
+            "level": 5,
+            "ability": "Overgrow",
+            "moves": "Tackle \u00b7 Leer",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
       "id": "bw-n-accumula",
       "name": "N",
       "location": "Accumula Town",
@@ -18,6 +94,124 @@
           "item": "None"
         }
       ]
+    },
+    {
+      "id": "bw-bianca-route2",
+      "name": "Bianca",
+      "location": "Route 2",
+      "category": "Rival",
+      "phase": "Unova",
+      "sprite": "bianca",
+      "source": "https://www.serebii.net/blackwhite/bianca.shtml",
+      "variants": {
+        "Snivy": [
+          {
+            "id": 506,
+            "level": 6,
+            "ability": "Vital Spirit",
+            "moves": "Leer \u00b7 Tackle \u00b7 Odor Sleuth",
+            "item": "None"
+          },
+          {
+            "id": 501,
+            "level": 7,
+            "ability": "Torrent",
+            "moves": "Tackle \u00b7 Tail Whip \u00b7 Water Gun",
+            "item": "None"
+          }
+        ],
+        "Tepig": [
+          {
+            "id": 506,
+            "level": 6,
+            "ability": "Vital Spirit",
+            "moves": "Leer \u00b7 Tackle \u00b7 Odor Sleuth",
+            "item": "None"
+          },
+          {
+            "id": 495,
+            "level": 7,
+            "ability": "Overgrow",
+            "moves": "Tackle \u00b7 Leer \u00b7 Vine Whip",
+            "item": "None"
+          }
+        ],
+        "Oshawott": [
+          {
+            "id": 506,
+            "level": 6,
+            "ability": "Vital Spirit",
+            "moves": "Leer \u00b7 Tackle \u00b7 Odor Sleuth",
+            "item": "None"
+          },
+          {
+            "id": 498,
+            "level": 7,
+            "ability": "Blaze",
+            "moves": "Tackle \u00b7 Tail Whip \u00b7 Ember",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bw-cheren-school",
+      "name": "Cheren",
+      "location": "Striaton City \u2014 Trainers\u2019 School",
+      "category": "Rival",
+      "phase": "Unova",
+      "sprite": "cheren",
+      "source": "https://www.serebii.net/blackwhite/cheren.shtml",
+      "variants": {
+        "Snivy": [
+          {
+            "id": 498,
+            "level": 8,
+            "ability": "Blaze",
+            "moves": "Tackle \u00b7 Tail Whip \u00b7 Ember",
+            "item": "Oran Berry"
+          },
+          {
+            "id": 509,
+            "level": 8,
+            "ability": "Unburden",
+            "moves": "Scratch \u00b7 Growl \u00b7 Assist",
+            "item": "None"
+          }
+        ],
+        "Tepig": [
+          {
+            "id": 501,
+            "level": 8,
+            "ability": "Torrent",
+            "moves": "Tackle \u00b7 Tail Whip \u00b7 Water Gun",
+            "item": "Oran Berry"
+          },
+          {
+            "id": 509,
+            "level": 8,
+            "ability": "Unburden",
+            "moves": "Scratch \u00b7 Growl \u00b7 Assist",
+            "item": "None"
+          }
+        ],
+        "Oshawott": [
+          {
+            "id": 495,
+            "level": 8,
+            "ability": "Overgrow",
+            "moves": "Tackle \u00b7 Leer \u00b7 Vine Whip",
+            "item": "Oran Berry"
+          },
+          {
+            "id": 509,
+            "level": 8,
+            "ability": "Unburden",
+            "moves": "Scratch \u00b7 Growl \u00b7 Assist",
+            "item": "None"
+          }
+        ]
+      }
     },
     {
       "id": "bw-striaton",
@@ -384,6 +578,107 @@
         }
       ],
       "note": "Trainer data transcribed from Serebii; independent game-data verification pending."
+    },
+    {
+      "id": "bw-bianca-route8",
+      "name": "Bianca",
+      "location": "Route 8",
+      "category": "Rival",
+      "phase": "Unova",
+      "sprite": "bianca",
+      "source": "https://www.serebii.net/blackwhite/bianca.shtml",
+      "variants": {
+        "Snivy": [
+          {
+            "id": 508,
+            "level": 38,
+            "ability": "Intimidate",
+            "moves": "Work Up \u00b7 Crunch \u00b7 Roar \u00b7 Retaliate",
+            "item": "None"
+          },
+          {
+            "id": 514,
+            "level": 38,
+            "ability": "Gluttony",
+            "moves": "Leer \u00b7 Lick \u00b7 Fury Swipes \u00b7 Flame Burst",
+            "item": "None"
+          },
+          {
+            "id": 518,
+            "level": 38,
+            "ability": "Forewarn",
+            "moves": "Defense Curl \u00b7 Lucky Chant \u00b7 Psybeam \u00b7 Hypnosis",
+            "item": "None"
+          },
+          {
+            "id": 503,
+            "level": 40,
+            "ability": "Torrent",
+            "moves": "Revenge \u00b7 Aqua Jet \u00b7 Slash \u00b7 Encore",
+            "item": "None"
+          }
+        ],
+        "Tepig": [
+          {
+            "id": 508,
+            "level": 38,
+            "ability": "Intimidate",
+            "moves": "Work Up \u00b7 Crunch \u00b7 Roar \u00b7 Retaliate",
+            "item": "None"
+          },
+          {
+            "id": 516,
+            "level": 38,
+            "ability": "Gluttony",
+            "moves": "Leer \u00b7 Lick \u00b7 Fury Swipes \u00b7 Scald",
+            "item": "None"
+          },
+          {
+            "id": 518,
+            "level": 38,
+            "ability": "Forewarn",
+            "moves": "Defense Curl \u00b7 Lucky Chant \u00b7 Psybeam \u00b7 Hypnosis",
+            "item": "None"
+          },
+          {
+            "id": 497,
+            "level": 40,
+            "ability": "Overgrow",
+            "moves": "Mega Drain \u00b7 Slam \u00b7 Leaf Blade \u00b7 Coil",
+            "item": "None"
+          }
+        ],
+        "Oshawott": [
+          {
+            "id": 508,
+            "level": 38,
+            "ability": "Intimidate",
+            "moves": "Work Up \u00b7 Crunch \u00b7 Roar \u00b7 Retaliate",
+            "item": "None"
+          },
+          {
+            "id": 512,
+            "level": 38,
+            "ability": "Gluttony",
+            "moves": "Leer \u00b7 Lick \u00b7 Fury Swipes \u00b7 Seed Bomb",
+            "item": "None"
+          },
+          {
+            "id": 518,
+            "level": 38,
+            "ability": "Forewarn",
+            "moves": "Defense Curl \u00b7 Lucky Chant \u00b7 Psybeam \u00b7 Hypnosis",
+            "item": "None"
+          },
+          {
+            "id": 500,
+            "level": 40,
+            "ability": "Blaze",
+            "moves": "Rollout \u00b7 Take Down \u00b7 Heat Crash \u00b7 Assurance",
+            "item": "None"
+          }
+        ]
+      }
     },
     {
       "id": "bw-drayden",
@@ -1051,6 +1346,338 @@
         }
       ],
       "note": "Trainer data transcribed from Serebii; independent game-data verification pending."
+    },
+    {
+      "id": "bw-cynthia",
+      "name": "Cynthia",
+      "location": "Undella Town",
+      "category": "Special",
+      "phase": "Postgame",
+      "sprite": "cynthia",
+      "source": "https://www.serebii.net/blackwhite/strongtrainers.shtml",
+      "team": [
+        {
+          "id": 442,
+          "level": 75,
+          "ability": "Pressure",
+          "moves": "Sucker Punch \u00b7 Shadow Ball \u00b7 Will-O-Wisp \u00b7 Double Team",
+          "item": "None"
+        },
+        {
+          "id": 604,
+          "level": 75,
+          "ability": "Levitate",
+          "moves": "Crunch \u00b7 Wild Charge \u00b7 Dragon Claw \u00b7 Flamethrower",
+          "item": "None"
+        },
+        {
+          "id": 350,
+          "level": 75,
+          "ability": "Marvel Scale",
+          "moves": "Hydro Pump \u00b7 Blizzard \u00b7 Bulldoze \u00b7 Dragon Tail",
+          "item": "None"
+        },
+        {
+          "id": 628,
+          "level": 75,
+          "ability": "Keen Eye",
+          "moves": "Brave Bird \u00b7 Crush Claw \u00b7 Shadow Claw \u00b7 Retaliate",
+          "item": "None"
+        },
+        {
+          "id": 448,
+          "level": 75,
+          "ability": "Steadfast",
+          "moves": "Extreme Speed \u00b7 Dragon Pulse \u00b7 Close Combat \u00b7 Aura Sphere",
+          "item": "None"
+        },
+        {
+          "id": 445,
+          "level": 77,
+          "ability": "Sand Veil",
+          "moves": "Dragon Rush \u00b7 Crunch \u00b7 Earthquake \u00b7 Stone Edge",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "bw-morimoto",
+      "name": "Morimoto",
+      "location": "Castelia City",
+      "category": "Special",
+      "phase": "Postgame",
+      "sprite": "veteran",
+      "source": "https://www.serebii.net/blackwhite/strongtrainers.shtml",
+      "team": [
+        {
+          "id": 510,
+          "level": 75,
+          "ability": "Limber",
+          "moves": "Fake Out \u00b7 Grass Knot \u00b7 Night Slash \u00b7 Sucker Punch",
+          "item": "None"
+        },
+        {
+          "id": 516,
+          "level": 75,
+          "ability": "Gluttony",
+          "moves": "Surf \u00b7 Crunch \u00b7 Payback \u00b7 Acrobatics",
+          "item": "Petaya Berry"
+        },
+        {
+          "id": 514,
+          "level": 75,
+          "ability": "Gluttony",
+          "moves": "Flamethrower \u00b7 Crunch \u00b7 Payback \u00b7 Acrobatics",
+          "item": "Petaya Berry"
+        },
+        {
+          "id": 512,
+          "level": 75,
+          "ability": "Gluttony",
+          "moves": "Energy Ball \u00b7 Crunch \u00b7 Payback \u00b7 Acrobatics",
+          "item": "Petaya Berry"
+        },
+        {
+          "id": 528,
+          "level": 75,
+          "ability": "Unaware",
+          "moves": "Air Slash \u00b7 Endeavor \u00b7 Psychic \u00b7 Psyshock",
+          "item": "None"
+        },
+        {
+          "id": 523,
+          "level": 77,
+          "ability": "Lightning Rod",
+          "moves": "Pursuit \u00b7 Giga Impact \u00b7 Flame Charge \u00b7 Wild Charge",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "bw-ingo-21",
+      "name": "Ingo \u2014 Single (21)",
+      "location": "Battle Subway",
+      "category": "Special",
+      "phase": "Battle Subway",
+      "sprite": "ingo",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Battle_Subway",
+      "team": [
+        {
+          "id": 558,
+          "level": 50,
+          "ability": "Unverified",
+          "moves": "Stone Edge \u00b7 X-Scissor \u00b7 Earthquake \u00b7 Flail",
+          "item": "Rocky Helmet"
+        },
+        {
+          "id": 601,
+          "level": 50,
+          "ability": "Unverified",
+          "moves": "Shift Gear \u00b7 Gear Grind \u00b7 Volt Switch \u00b7 Giga Impact",
+          "item": "Occa Berry"
+        },
+        {
+          "id": 569,
+          "level": 50,
+          "ability": "Unverified",
+          "moves": "Venoshock \u00b7 Psychic \u00b7 Focus Blast \u00b7 Toxic",
+          "item": "Black Sludge"
+        }
+      ],
+      "note": "Level 50 facility battle. Ability slots not established for dual-ability species; multi teams list Ingo first, then Emmet."
+    },
+    {
+      "id": "bw-ingo-49",
+      "name": "Ingo \u2014 Super Single (49)",
+      "location": "Battle Subway",
+      "category": "Special",
+      "phase": "Battle Subway",
+      "sprite": "ingo",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Battle_Subway",
+      "team": [
+        {
+          "id": 530,
+          "level": 50,
+          "ability": "Unverified",
+          "moves": "Earthquake \u00b7 Aerial Ace \u00b7 Poison Jab \u00b7 Rock Slide",
+          "item": "Life Orb"
+        },
+        {
+          "id": 612,
+          "level": 50,
+          "ability": "Unverified",
+          "moves": "Dragon Dance \u00b7 Dragon Claw \u00b7 Dragon Tail \u00b7 Earthquake",
+          "item": "Yache Berry"
+        },
+        {
+          "id": 609,
+          "level": 50,
+          "ability": "Unverified",
+          "moves": "Overheat \u00b7 Shadow Ball \u00b7 Protect \u00b7 Will-O-Wisp",
+          "item": "White Herb"
+        }
+      ],
+      "note": "Level 50 facility battle. Ability slots not established for dual-ability species; multi teams list Ingo first, then Emmet."
+    },
+    {
+      "id": "bw-emmet-21",
+      "name": "Emmet \u2014 Double (21)",
+      "location": "Battle Subway",
+      "category": "Special",
+      "phase": "Battle Subway",
+      "sprite": "emmet",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Battle_Subway",
+      "team": [
+        {
+          "id": 558,
+          "level": 50,
+          "ability": "Unverified",
+          "moves": "Stone Edge \u00b7 X-Scissor \u00b7 Earthquake \u00b7 Flail",
+          "item": "Rocky Helmet"
+        },
+        {
+          "id": 601,
+          "level": 50,
+          "ability": "Unverified",
+          "moves": "Flash Cannon \u00b7 Thunderbolt \u00b7 Protect \u00b7 Toxic",
+          "item": "Steel Gem"
+        },
+        {
+          "id": 569,
+          "level": 50,
+          "ability": "Unverified",
+          "moves": "Venoshock \u00b7 Psychic \u00b7 Focus Blast \u00b7 Toxic",
+          "item": "Black Sludge"
+        },
+        {
+          "id": 632,
+          "level": 50,
+          "ability": "Unverified",
+          "moves": "X-Scissor \u00b7 Iron Head \u00b7 Rock Slide \u00b7 Shadow Claw",
+          "item": "Occa Berry"
+        }
+      ],
+      "note": "Level 50 facility battle. Ability slots not established for dual-ability species; multi teams list Ingo first, then Emmet."
+    },
+    {
+      "id": "bw-emmet-49",
+      "name": "Emmet \u2014 Super Double (49)",
+      "location": "Battle Subway",
+      "category": "Special",
+      "phase": "Battle Subway",
+      "sprite": "emmet",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Battle_Subway",
+      "team": [
+        {
+          "id": 530,
+          "level": 50,
+          "ability": "Unverified",
+          "moves": "Earthquake \u00b7 Aerial Ace \u00b7 Poison Jab \u00b7 Rock Slide",
+          "item": "Life Orb"
+        },
+        {
+          "id": 612,
+          "level": 50,
+          "ability": "Unverified",
+          "moves": "Dragon Dance \u00b7 Dragon Claw \u00b7 Dragon Tail \u00b7 Earthquake",
+          "item": "Yache Berry"
+        },
+        {
+          "id": 609,
+          "level": 50,
+          "ability": "Unverified",
+          "moves": "Overheat \u00b7 Shadow Ball \u00b7 Protect \u00b7 Will-O-Wisp",
+          "item": "White Herb"
+        },
+        {
+          "id": 604,
+          "level": 50,
+          "ability": "Levitate",
+          "moves": "Discharge \u00b7 Gastro Acid \u00b7 Thunderbolt \u00b7 Thunder Wave",
+          "item": "Magnet"
+        }
+      ],
+      "note": "Level 50 facility battle. Ability slots not established for dual-ability species; multi teams list Ingo first, then Emmet."
+    },
+    {
+      "id": "bw-multi-21",
+      "name": "Ingo & Emmet \u2014 Multi (21)",
+      "location": "Battle Subway",
+      "category": "Special",
+      "phase": "Battle Subway",
+      "sprite": "ingo",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Battle_Subway",
+      "team": [
+        {
+          "id": 569,
+          "level": 50,
+          "ability": "Unverified",
+          "moves": "Venoshock \u00b7 Psychic \u00b7 Focus Blast \u00b7 Toxic",
+          "item": "Black Sludge"
+        },
+        {
+          "id": 601,
+          "level": 50,
+          "ability": "Unverified",
+          "moves": "Shift Gear \u00b7 Gear Grind \u00b7 Volt Switch \u00b7 Giga Impact",
+          "item": "Occa Berry"
+        },
+        {
+          "id": 632,
+          "level": 50,
+          "ability": "Unverified",
+          "moves": "X-Scissor \u00b7 Iron Head \u00b7 Rock Slide \u00b7 Shadow Claw",
+          "item": "Occa Berry"
+        },
+        {
+          "id": 596,
+          "level": 50,
+          "ability": "Unverified",
+          "moves": "X-Scissor \u00b7 Wild Charge \u00b7 Cross Poison \u00b7 Thunder Wave",
+          "item": "Scope Lens"
+        }
+      ],
+      "note": "Level 50 facility battle. Ability slots not established for dual-ability species; multi teams list Ingo first, then Emmet."
+    },
+    {
+      "id": "bw-multi-49",
+      "name": "Ingo & Emmet \u2014 Super Multi (49)",
+      "location": "Battle Subway",
+      "category": "Special",
+      "phase": "Battle Subway",
+      "sprite": "ingo",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Battle_Subway",
+      "team": [
+        {
+          "id": 530,
+          "level": 50,
+          "ability": "Unverified",
+          "moves": "Earthquake \u00b7 Aerial Ace \u00b7 Poison Jab \u00b7 Rock Slide",
+          "item": "Life Orb"
+        },
+        {
+          "id": 612,
+          "level": 50,
+          "ability": "Unverified",
+          "moves": "Dragon Dance \u00b7 Dragon Claw \u00b7 Dragon Tail \u00b7 Earthquake",
+          "item": "Yache Berry"
+        },
+        {
+          "id": 604,
+          "level": 50,
+          "ability": "Levitate",
+          "moves": "Discharge \u00b7 Gastro Acid \u00b7 Thunderbolt \u00b7 Thunder Wave",
+          "item": "Magnet"
+        },
+        {
+          "id": 567,
+          "level": 50,
+          "ability": "Defeatist",
+          "moves": "Rock Slide \u00b7 Earthquake \u00b7 Aerial Ace \u00b7 Protect",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "note": "Level 50 facility battle. Ability slots not established for dual-ability species; multi teams list Ingo first, then Emmet."
     }
   ]
 }
