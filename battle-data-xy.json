@@ -2152,6 +2152,356 @@
           }
         ]
       }
+    },
+    {
+      "id": "xy-maison-nita-20",
+      "name": "Nita — Single (20)",
+      "location": "Kiloude City",
+      "category": "Facility",
+      "phase": "Battle Maison",
+      "sprite": "nita",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Battle_Maison",
+      "detailSource": "https://www.serebii.net/xy/battlemaison.shtml",
+      "note": "Fixed species, moves and held items. Abilities are variable when the facility randomizes them. Battle order can vary.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 432,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Hypnosis · Dream Eater · Shadow Ball · Round",
+          "item": "Big Root"
+        },
+        {
+          "id": 40,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Disarming Voice · Round · Focus Blast · Thunderbolt",
+          "item": "Shell Bell"
+        },
+        {
+          "id": 326,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Psychic · Shadow Ball · Power Gem · Energy Ball",
+          "item": "Wise Glasses"
+        }
+      ]
+    },
+    {
+      "id": "xy-maison-nita-50",
+      "name": "Nita — Super Single (50)",
+      "location": "Kiloude City",
+      "category": "Facility",
+      "phase": "Battle Maison",
+      "sprite": "nita",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Battle_Maison",
+      "detailSource": "https://www.serebii.net/xy/battlemaison.shtml",
+      "note": "Fixed species, moves and held items. Abilities are variable when the facility randomizes them. Battle order can vary.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 641,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Substitute · Double Team · Focus Blast · Hurricane",
+          "item": "Yache Berry"
+        },
+        {
+          "id": 642,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Wild Charge · U-turn · Crunch · Sky Drop",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 645,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Earth Power · Extrasensory · Focus Blast · Grass Knot",
+          "item": "Choice Scarf"
+        }
+      ]
+    },
+    {
+      "id": "xy-maison-evelyn-20",
+      "name": "Evelyn — Double (20)",
+      "location": "Kiloude City",
+      "category": "Facility",
+      "phase": "Battle Maison",
+      "sprite": "evelyn",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Battle_Maison",
+      "detailSource": "https://www.serebii.net/xy/battlemaison.shtml",
+      "note": "Fixed species, moves and held items. Abilities are variable when the facility randomizes them. Battle order can vary.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 57,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Cross Chop · Stone Edge · Retaliate · Earthquake",
+          "item": "Scope Lens"
+        },
+        {
+          "id": 53,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Round · Fake Out · Power Gem · Dark Pulse",
+          "item": "Life Orb"
+        },
+        {
+          "id": 417,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Volt Switch · U-turn · Super Fang · Light Screen",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 457,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Rain Dance · Surf · Ice Beam · Silver Wind",
+          "item": "Expert Belt"
+        }
+      ]
+    },
+    {
+      "id": "xy-maison-evelyn-50",
+      "name": "Evelyn — Super Double (50)",
+      "location": "Kiloude City",
+      "category": "Facility",
+      "phase": "Battle Maison",
+      "sprite": "evelyn",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Battle_Maison",
+      "detailSource": "https://www.serebii.net/xy/battlemaison.shtml",
+      "note": "Fixed species, moves and held items. Abilities are variable when the facility randomizes them. Battle order can vary.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 243,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Thunderbolt · Volt Switch · Shadow Ball · Protect",
+          "item": "Air Balloon"
+        },
+        {
+          "id": 244,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Sacred Fire · Iron Head · Stone Edge · Protect",
+          "item": "Life Orb"
+        },
+        {
+          "id": 245,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Icy Wind · Surf · Blizzard · Protect",
+          "item": "Lum Berry"
+        },
+        {
+          "id": 381,
+          "level": 50,
+          "ability": "Levitate",
+          "moves": "Calm Mind · Luster Purge · Dragon Pulse · Recover",
+          "item": "Lax Incense"
+        }
+      ]
+    },
+    {
+      "id": "xy-maison-dana-20",
+      "name": "Dana — Triple (20)",
+      "location": "Kiloude City",
+      "category": "Facility",
+      "phase": "Battle Maison",
+      "sprite": "dana",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Battle_Maison",
+      "detailSource": "https://www.serebii.net/xy/battlemaison.shtml",
+      "note": "Fixed species, moves and held items. Abilities are variable when the facility randomizes them. Battle order can vary.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 221,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Blizzard · Thrash · Earthquake · Hail",
+          "item": "Persim Berry"
+        },
+        {
+          "id": 691,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Waterfall · Facade · Double Team · Poison Tail",
+          "item": "Bright Powder"
+        },
+        {
+          "id": 547,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Energy Ball · Moonblast · Leech Seed · Tailwind",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 82,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Thunderbolt · Flash Cannon · Screech · Metal Sound",
+          "item": "Shuca Berry"
+        },
+        {
+          "id": 203,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Psychic · Thunderbolt · Energy Ball · Dazzling Gleam",
+          "item": "Colbur Berry"
+        },
+        {
+          "id": 219,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Overheat · Earth Power · Gyro Ball · Body Slam",
+          "item": "White Herb"
+        }
+      ]
+    },
+    {
+      "id": "xy-maison-dana-50",
+      "name": "Dana — Super Triple (50)",
+      "location": "Kiloude City",
+      "category": "Facility",
+      "phase": "Battle Maison",
+      "sprite": "dana",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Battle_Maison",
+      "detailSource": "https://www.serebii.net/xy/battlemaison.shtml",
+      "note": "Fixed species, moves and held items. Abilities are variable when the facility randomizes them. Battle order can vary.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 144,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Frost Breath · Reflect · Steel Wing · U-turn",
+          "item": "Charti Berry"
+        },
+        {
+          "id": 145,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Thunder · Light Screen · Rain Dance · Drill Peck",
+          "item": "Petaya Berry"
+        },
+        {
+          "id": 146,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Overheat · Air Slash · Tailwind · Will-O-Wisp",
+          "item": "White Herb"
+        },
+        {
+          "id": 377,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Ice Punch · Rock Slide · Drain Punch · Earthquake",
+          "item": "Luminous Moss"
+        },
+        {
+          "id": 378,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Thunder · Blizzard · Focus Blast · Thunder Wave",
+          "item": "Zoom Lens"
+        },
+        {
+          "id": 379,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Rock Polish · Earthquake · Iron Head · Thunder Punch",
+          "item": "King's Rock"
+        }
+      ]
+    },
+    {
+      "id": "xy-maison-morgan-20",
+      "name": "Morgan — Rotation (20)",
+      "location": "Kiloude City",
+      "category": "Facility",
+      "phase": "Battle Maison",
+      "sprite": "morgan",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Battle_Maison",
+      "detailSource": "https://www.serebii.net/xy/battlemaison.shtml",
+      "note": "Fixed species, moves and held items. Abilities are variable when the facility randomizes them. Battle order can vary.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 226,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Air Slash · Scald · Wide Guard · Aqua Ring",
+          "item": "Wacan Berry"
+        },
+        {
+          "id": 586,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Horn Leech · Double-Edge · Megahorn · Leech Seed",
+          "item": "Shell Bell"
+        },
+        {
+          "id": 317,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Stockpile · Toxic · Protect · Earthquake",
+          "item": "Black Sludge"
+        },
+        {
+          "id": 707,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Flash Cannon · Recycle · Draining Kiss · Metal Sound",
+          "item": "Apicot Berry"
+        }
+      ]
+    },
+    {
+      "id": "xy-maison-morgan-50",
+      "name": "Morgan — Super Rotation (50)",
+      "location": "Kiloude City",
+      "category": "Facility",
+      "phase": "Battle Maison",
+      "sprite": "morgan",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Battle_Maison",
+      "detailSource": "https://www.serebii.net/xy/battlemaison.shtml",
+      "note": "Fixed species, moves and held items. Abilities are variable when the facility randomizes them. Battle order can vary.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 638,
+          "level": 50,
+          "ability": "Justified",
+          "moves": "Metal Burst · Sacred Sword · Quick Attack · Iron Head",
+          "item": "Maranga Berry"
+        },
+        {
+          "id": 639,
+          "level": 50,
+          "ability": "Justified",
+          "moves": "Swords Dance · Sacred Sword · Earthquake · Rock Slide",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 640,
+          "level": 50,
+          "ability": "Justified",
+          "moves": "Leaf Blade · Stone Edge · Sacred Sword · Protect",
+          "item": "Coba Berry"
+        },
+        {
+          "id": 380,
+          "level": 50,
+          "ability": "Levitate",
+          "moves": "Calm Mind · Mist Ball · Dragon Pulse · Recover",
+          "item": "Lax Incense"
+        }
+      ]
     }
   ]
 }

@@ -1,4 +1,4 @@
-const CACHE = 'champions-log-pwa-2.8.29';
+const CACHE = 'champions-log-pwa-2.8.29.1';
 const PAGE = new URL('./champions-log-preview.html', self.location).href;
 const LIB = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2';
 const assets = ['./battle-data-xy.json','./battle-data-bw2.json','./battle-data-bw.json','./battle-data-pt.json','./battle-data-dp.json','./battle-data-frlg.json','./battle-data-emerald.json','./battle-data-rs.json','./battle-data-gs.json','./battle-data-crystal.json','./battle-data-hgss.json','./battle-data-rb.json','./battle-data-yellow.json','./champions-log-preview.html','./champions-log.webmanifest','./champions-icon-192.png','./champions-icon-512.png','./champions-logo.png','./champions-favicon.png'];
