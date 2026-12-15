@@ -2,6 +2,105 @@
   "version": 1,
   "battles": [
     {
+      "id": "pt-barry-route201",
+      "name": "Rival Barry — Route 201",
+      "location": "Route 201",
+      "category": "Rival",
+      "phase": "Sinnoh",
+      "sprite": "barry",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Barry_(game)/Platinum",
+      "variants": {
+        "Turtwig": [
+          {
+            "id": 390,
+            "level": 5,
+            "ability": "Blaze",
+            "moves": "Scratch · Leer",
+            "item": "None"
+          }
+        ],
+        "Chimchar": [
+          {
+            "id": 393,
+            "level": 5,
+            "ability": "Torrent",
+            "moves": "Pound · Growl",
+            "item": "None"
+          }
+        ],
+        "Piplup": [
+          {
+            "id": 387,
+            "level": 5,
+            "ability": "Overgrow",
+            "moves": "Tackle · Withdraw",
+            "item": "None"
+          }
+        ]
+      },
+      "note": "Species and levels checked; blank fields are not verified."
+    },
+    {
+      "id": "pt-barry-route203",
+      "name": "Rival Barry — Route 203",
+      "location": "Route 203",
+      "category": "Rival",
+      "phase": "Sinnoh",
+      "sprite": "barry",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Barry_(game)/Platinum",
+      "variants": {
+        "Turtwig": [
+          {
+            "id": 396,
+            "level": 7,
+            "ability": "Keen Eye",
+            "moves": "Quick Attack · Growl",
+            "item": "None"
+          },
+          {
+            "id": 390,
+            "level": 9,
+            "ability": "Blaze",
+            "moves": "Scratch · Leer",
+            "item": "None"
+          }
+        ],
+        "Chimchar": [
+          {
+            "id": 396,
+            "level": 7,
+            "ability": "Keen Eye",
+            "moves": "Quick Attack · Growl",
+            "item": "None"
+          },
+          {
+            "id": 393,
+            "level": 9,
+            "ability": "Torrent",
+            "moves": "Pound · Growl",
+            "item": "None"
+          }
+        ],
+        "Piplup": [
+          {
+            "id": 396,
+            "level": 7,
+            "ability": "Keen Eye",
+            "moves": "Quick Attack · Growl",
+            "item": "None"
+          },
+          {
+            "id": 387,
+            "level": 9,
+            "ability": "Overgrow",
+            "moves": "Tackle · Withdraw",
+            "item": "None"
+          }
+        ]
+      },
+      "note": "Species and levels checked; blank fields are not verified."
+    },
+    {
       "id": "pt-roark",
       "name": "Roark",
       "location": "Oreburgh City",
@@ -148,6 +247,108 @@
       ]
     },
     {
+      "id": "pt-barry-route209",
+      "name": "Rival Barry — Route 209",
+      "location": "Route 209",
+      "category": "Rival",
+      "phase": "Sinnoh",
+      "sprite": "barry",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Barry_(game)/Platinum",
+      "variants": {
+        "Turtwig": [
+          {
+            "id": 397,
+            "level": 25,
+            "ability": "Intimidate",
+            "moves": "Double Team · Wing Attack · Quick Attack · Endeavor",
+            "item": "None"
+          },
+          {
+            "id": 418,
+            "level": 23,
+            "ability": "Swift Swim",
+            "moves": "Water Gun · Quick Attack · Growl · Pursuit",
+            "item": "None"
+          },
+          {
+            "id": 315,
+            "level": 23,
+            "ability": "Natural Cure",
+            "moves": "Stun Spore · Mega Drain · Poison Sting · Leech Seed",
+            "item": "None"
+          },
+          {
+            "id": 391,
+            "level": 27,
+            "ability": "Blaze",
+            "moves": "",
+            "item": ""
+          }
+        ],
+        "Chimchar": [
+          {
+            "id": 397,
+            "level": 25,
+            "ability": "Intimidate",
+            "moves": "Double Team · Wing Attack · Quick Attack · Endeavor",
+            "item": "None"
+          },
+          {
+            "id": 315,
+            "level": 23,
+            "ability": "Natural Cure",
+            "moves": "Stun Spore · Mega Drain · Poison Sting · Leech Seed",
+            "item": "None"
+          },
+          {
+            "id": 77,
+            "level": 23,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 394,
+            "level": 27,
+            "ability": "Torrent",
+            "moves": "",
+            "item": ""
+          }
+        ],
+        "Piplup": [
+          {
+            "id": 397,
+            "level": 25,
+            "ability": "Intimidate",
+            "moves": "Double Team · Wing Attack · Quick Attack · Endeavor",
+            "item": "None"
+          },
+          {
+            "id": 418,
+            "level": 23,
+            "ability": "Swift Swim",
+            "moves": "Water Gun · Quick Attack · Growl · Pursuit",
+            "item": "None"
+          },
+          {
+            "id": 77,
+            "level": 23,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 388,
+            "level": 27,
+            "ability": "Overgrow",
+            "moves": "",
+            "item": ""
+          }
+        ]
+      },
+      "note": "Species and levels checked; blank fields are not verified."
+    },
+    {
       "id": "pt-maylene",
       "name": "Maylene",
       "location": "Veilstone City",
@@ -178,6 +379,108 @@
           "item": "Sitrus Berry"
         }
       ]
+    },
+    {
+      "id": "pt-barry-pastoria",
+      "name": "Rival Barry — Pastoria City",
+      "location": "Pastoria City",
+      "category": "Rival",
+      "phase": "Sinnoh",
+      "sprite": "barry",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Barry_(game)/Platinum",
+      "variants": {
+        "Turtwig": [
+          {
+            "id": 397,
+            "level": 34,
+            "ability": "Intimidate",
+            "moves": "Double Team · Wing Attack · Quick Attack · Endeavor",
+            "item": "None"
+          },
+          {
+            "id": 418,
+            "level": 32,
+            "ability": "Swift Swim",
+            "moves": "Aqua Jet · Quick Attack · Growl · Pursuit",
+            "item": "None"
+          },
+          {
+            "id": 315,
+            "level": 32,
+            "ability": "Natural Cure",
+            "moves": "Magical Leaf · Mega Drain · Poison Sting · Leech Seed",
+            "item": "None"
+          },
+          {
+            "id": 391,
+            "level": 36,
+            "ability": "Blaze",
+            "moves": "",
+            "item": ""
+          }
+        ],
+        "Chimchar": [
+          {
+            "id": 397,
+            "level": 34,
+            "ability": "Intimidate",
+            "moves": "Double Team · Wing Attack · Quick Attack · Endeavor",
+            "item": "None"
+          },
+          {
+            "id": 315,
+            "level": 32,
+            "ability": "Natural Cure",
+            "moves": "Magical Leaf · Mega Drain · Poison Sting · Leech Seed",
+            "item": "None"
+          },
+          {
+            "id": 77,
+            "level": 32,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 394,
+            "level": 36,
+            "ability": "Torrent",
+            "moves": "",
+            "item": ""
+          }
+        ],
+        "Piplup": [
+          {
+            "id": 397,
+            "level": 34,
+            "ability": "Intimidate",
+            "moves": "Double Team · Wing Attack · Quick Attack · Endeavor",
+            "item": "None"
+          },
+          {
+            "id": 418,
+            "level": 32,
+            "ability": "Swift Swim",
+            "moves": "Aqua Jet · Quick Attack · Growl · Pursuit",
+            "item": "None"
+          },
+          {
+            "id": 77,
+            "level": 32,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 388,
+            "level": 36,
+            "ability": "Overgrow",
+            "moves": "",
+            "item": ""
+          }
+        ]
+      },
+      "note": "Species and levels checked; blank fields are not verified."
     },
     {
       "id": "pt-crasherwake",
@@ -242,6 +545,129 @@
           "item": "Sitrus Berry"
         }
       ]
+    },
+    {
+      "id": "pt-barry-canalave",
+      "name": "Rival Barry — Canalave City",
+      "location": "Canalave City",
+      "category": "Rival",
+      "phase": "Sinnoh",
+      "sprite": "barry",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Barry_(game)/Platinum",
+      "variants": {
+        "Turtwig": [
+          {
+            "id": 398,
+            "level": 36,
+            "ability": "Intimidate",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 419,
+            "level": 35,
+            "ability": "Swift Swim",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 214,
+            "level": 37,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 407,
+            "level": 35,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 392,
+            "level": 38,
+            "ability": "Blaze",
+            "moves": "",
+            "item": ""
+          }
+        ],
+        "Chimchar": [
+          {
+            "id": 398,
+            "level": 36,
+            "ability": "Intimidate",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 407,
+            "level": 35,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 214,
+            "level": 37,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 78,
+            "level": 35,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 395,
+            "level": 38,
+            "ability": "Torrent",
+            "moves": "",
+            "item": ""
+          }
+        ],
+        "Piplup": [
+          {
+            "id": 398,
+            "level": 36,
+            "ability": "Intimidate",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 419,
+            "level": 35,
+            "ability": "Swift Swim",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 214,
+            "level": 37,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 78,
+            "level": 35,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 389,
+            "level": 38,
+            "ability": "Overgrow",
+            "moves": "",
+            "item": ""
+          }
+        ]
+      },
+      "note": "Species and levels checked; blank fields are not verified."
     },
     {
       "id": "pt-byron",
@@ -581,6 +1007,150 @@
       ]
     },
     {
+      "id": "pt-barry-league",
+      "name": "Rival Barry — Pokémon League",
+      "location": "Pokémon League",
+      "category": "Rival",
+      "phase": "Sinnoh",
+      "sprite": "barry",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Barry_(game)/Platinum",
+      "variants": {
+        "Turtwig": [
+          {
+            "id": 398,
+            "level": 48,
+            "ability": "Intimidate",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 419,
+            "level": 47,
+            "ability": "Swift Swim",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 214,
+            "level": 48,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 407,
+            "level": 47,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 143,
+            "level": 49,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 392,
+            "level": 51,
+            "ability": "Blaze",
+            "moves": "",
+            "item": ""
+          }
+        ],
+        "Chimchar": [
+          {
+            "id": 398,
+            "level": 48,
+            "ability": "Intimidate",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 407,
+            "level": 47,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 214,
+            "level": 48,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 78,
+            "level": 47,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 143,
+            "level": 49,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 395,
+            "level": 51,
+            "ability": "Torrent",
+            "moves": "",
+            "item": ""
+          }
+        ],
+        "Piplup": [
+          {
+            "id": 398,
+            "level": 48,
+            "ability": "Intimidate",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 419,
+            "level": 47,
+            "ability": "Swift Swim",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 214,
+            "level": 48,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 78,
+            "level": 47,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 143,
+            "level": 49,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 389,
+            "level": 51,
+            "ability": "Overgrow",
+            "moves": "",
+            "item": ""
+          }
+        ]
+      },
+      "note": "Species and levels checked; blank fields are not verified."
+    },
+    {
       "id": "pt-aaron",
       "name": "Aaron",
       "location": "Pokémon League",
@@ -816,6 +1386,60 @@
           "item": "Sitrus Berry"
         }
       ]
+    },
+    {
+      "id": "pt-flint-volkner",
+      "name": "Flint & Volkner — Multi Battle",
+      "location": "Fight Area",
+      "category": "Special",
+      "phase": "Postgame",
+      "sprite": "flint",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Flint",
+      "team": [
+        {
+          "id": 229,
+          "level": 56,
+          "ability": "Flash Fire",
+          "moves": "Flamethrower · Sludge Bomb · Dark Pulse · Sunny Day",
+          "item": "None"
+        },
+        {
+          "id": 136,
+          "level": 56,
+          "ability": "Flash Fire",
+          "moves": "Overheat · Giga Impact · Quick Attack · Will-O-Wisp",
+          "item": "None"
+        },
+        {
+          "id": 467,
+          "level": 58,
+          "ability": "Flame Body",
+          "moves": "Flamethrower · Thunderbolt · SolarBeam · Hyper Beam",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 405,
+          "level": 56,
+          "ability": "Rivalry",
+          "moves": "Ice Fang · Thunder Fang · Crunch · Fire Fang",
+          "item": "None"
+        },
+        {
+          "id": 135,
+          "level": 56,
+          "ability": "Volt Absorb",
+          "moves": "Pin Missile · Charge Beam · Double Kick · Quick Attack",
+          "item": "None"
+        },
+        {
+          "id": 466,
+          "level": 58,
+          "ability": "Motor Drive",
+          "moves": "ThunderPunch · Fire Punch · Brick Break · Giga Impact",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "note": "Multi Battle alongside Barry. First three Pokémon belong to Flint; last three to Volkner."
     },
     {
       "id": "pt-mars-stark",
@@ -1715,6 +2339,606 @@
           "item": "Sitrus Berry"
         }
       ]
+    },
+    {
+      "id": "pt-barry-weekend",
+      "name": "Rival Barry — Survival Area (Weekend)",
+      "location": "Survival Area (Weekend)",
+      "category": "Rival",
+      "phase": "Postgame",
+      "sprite": "barry",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Barry_(game)/Platinum",
+      "variants": {
+        "Turtwig": [
+          {
+            "id": 398,
+            "level": 61,
+            "ability": "Intimidate",
+            "moves": "Aerial Ace · Steel Wing · U-turn · Close Combat",
+            "item": "None"
+          },
+          {
+            "id": 419,
+            "level": 59,
+            "ability": "Swift Swim",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 214,
+            "level": 62,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 407,
+            "level": 59,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 143,
+            "level": 63,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 392,
+            "level": 65,
+            "ability": "Blaze",
+            "moves": "",
+            "item": ""
+          }
+        ],
+        "Chimchar": [
+          {
+            "id": 398,
+            "level": 61,
+            "ability": "Intimidate",
+            "moves": "Aerial Ace · Steel Wing · U-turn · Close Combat",
+            "item": "None"
+          },
+          {
+            "id": 407,
+            "level": 59,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 214,
+            "level": 62,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 78,
+            "level": 59,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 143,
+            "level": 63,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 395,
+            "level": 65,
+            "ability": "Torrent",
+            "moves": "",
+            "item": ""
+          }
+        ],
+        "Piplup": [
+          {
+            "id": 398,
+            "level": 61,
+            "ability": "Intimidate",
+            "moves": "Aerial Ace · Steel Wing · U-turn · Close Combat",
+            "item": "None"
+          },
+          {
+            "id": 419,
+            "level": 59,
+            "ability": "Swift Swim",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 214,
+            "level": 62,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 78,
+            "level": 59,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 143,
+            "level": 63,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 389,
+            "level": 65,
+            "ability": "Overgrow",
+            "moves": "",
+            "item": ""
+          }
+        ]
+      },
+      "note": "Species and levels checked; blank fields are not verified."
+    },
+    {
+      "id": "pt-barry-final",
+      "name": "Rival Barry — Survival Area (Final Rematch)",
+      "location": "Survival Area (Final Rematch)",
+      "category": "Rival",
+      "phase": "Postgame",
+      "sprite": "barry",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Barry_(game)/Platinum",
+      "variants": {
+        "Turtwig": [
+          {
+            "id": 398,
+            "level": 81,
+            "ability": "Intimidate",
+            "moves": "Aerial Ace · Steel Wing · U-turn · Close Combat",
+            "item": "None"
+          },
+          {
+            "id": 419,
+            "level": 79,
+            "ability": "Swift Swim",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 214,
+            "level": 82,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 407,
+            "level": 79,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 143,
+            "level": 83,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 392,
+            "level": 85,
+            "ability": "Blaze",
+            "moves": "",
+            "item": ""
+          }
+        ],
+        "Chimchar": [
+          {
+            "id": 398,
+            "level": 81,
+            "ability": "Intimidate",
+            "moves": "Aerial Ace · Steel Wing · U-turn · Close Combat",
+            "item": "None"
+          },
+          {
+            "id": 407,
+            "level": 79,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 214,
+            "level": 82,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 78,
+            "level": 79,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 143,
+            "level": 83,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 395,
+            "level": 85,
+            "ability": "Torrent",
+            "moves": "",
+            "item": ""
+          }
+        ],
+        "Piplup": [
+          {
+            "id": 398,
+            "level": 81,
+            "ability": "Intimidate",
+            "moves": "Aerial Ace · Steel Wing · U-turn · Close Combat",
+            "item": "None"
+          },
+          {
+            "id": 419,
+            "level": 79,
+            "ability": "Swift Swim",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 214,
+            "level": 82,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 78,
+            "level": 79,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 143,
+            "level": 83,
+            "ability": "",
+            "moves": "",
+            "item": ""
+          },
+          {
+            "id": 389,
+            "level": 85,
+            "ability": "Overgrow",
+            "moves": "",
+            "item": ""
+          }
+        ]
+      },
+      "note": "Species and levels checked; blank fields are not verified. Final rematch after 20 Hall of Fame entries."
+    },
+    {
+      "id": "pt-palmer-silver",
+      "name": "Palmer — Silver Print",
+      "location": "Battle Tower",
+      "category": "Special",
+      "phase": "Battle Frontier",
+      "sprite": "palmer",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Palmer",
+      "team": [
+        {
+          "id": 350,
+          "level": 50,
+          "ability": "Marvel Scale",
+          "moves": "Surf · Ice Beam · Attract · Hypnosis",
+          "item": "Shell Bell"
+        },
+        {
+          "id": 464,
+          "level": 50,
+          "ability": "",
+          "moves": "Rock Wrecker · Earthquake · Crunch · Roar",
+          "item": "Focus Band"
+        },
+        {
+          "id": 149,
+          "level": 50,
+          "ability": "Inner Focus",
+          "moves": "Dragon Claw · Aerial Ace · Thunder Wave · Dragon Dance",
+          "item": "Lum Berry"
+        }
+      ],
+      "note": "Level 50 format; Open Level scales according to facility rules. Battle 21."
+    },
+    {
+      "id": "pt-palmer-gold",
+      "name": "Palmer — Gold Print",
+      "location": "Battle Tower",
+      "category": "Special",
+      "phase": "Battle Frontier",
+      "sprite": "palmer",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Palmer",
+      "team": [
+        {
+          "id": 486,
+          "level": 50,
+          "ability": "Slow Start",
+          "moves": "Crush Grip · Earthquake · Stone Edge · Drain Punch",
+          "item": "BrightPowder"
+        },
+        {
+          "id": 485,
+          "level": 50,
+          "ability": "Flash Fire",
+          "moves": "Magma Storm · Flash Cannon · Earth Power · Explosion",
+          "item": "Focus Sash"
+        },
+        {
+          "id": 488,
+          "level": 50,
+          "ability": "Levitate",
+          "moves": "Psychic · Ice Beam · Signal Beam · Moonlight",
+          "item": "Leftovers"
+        }
+      ],
+      "note": "Level 50 format; Open Level scales according to facility rules. Battle 49."
+    },
+    {
+      "id": "pt-dahlia-silver",
+      "name": "Dahlia — Silver Print",
+      "location": "Battle Arcade",
+      "category": "Special",
+      "phase": "Battle Frontier",
+      "sprite": "dahlia",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Dahlia",
+      "team": [
+        {
+          "id": 477,
+          "level": 50,
+          "ability": "Pressure",
+          "moves": "Shadow Punch · Fling · Will-O-Wisp · Trick Room",
+          "item": "None"
+        },
+        {
+          "id": 308,
+          "level": 50,
+          "ability": "Pure Power",
+          "moves": "Zen Headbutt · Reversal · Endure · Fake Out",
+          "item": "None"
+        },
+        {
+          "id": 272,
+          "level": 50,
+          "ability": "",
+          "moves": "Waterfall · Razor Leaf · Drain Punch · Swords Dance",
+          "item": "None"
+        }
+      ],
+      "note": "Level 50 format; Open Level scales according to facility rules. Ability slots not confirmed for dual-ability species."
+    },
+    {
+      "id": "pt-dahlia-gold",
+      "name": "Dahlia — Gold Print",
+      "location": "Battle Arcade",
+      "category": "Special",
+      "phase": "Battle Frontier",
+      "sprite": "dahlia",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Dahlia",
+      "team": [
+        {
+          "id": 145,
+          "level": 50,
+          "ability": "Pressure",
+          "moves": "Thunderbolt · Air Cutter · Heat Wave · Signal Beam",
+          "item": "None"
+        },
+        {
+          "id": 257,
+          "level": 50,
+          "ability": "Blaze",
+          "moves": "Flare Blitz · Superpower · ThunderPunch · Night Slash",
+          "item": "None"
+        },
+        {
+          "id": 468,
+          "level": 50,
+          "ability": "",
+          "moves": "Hyper Beam · Air Slash · Aura Sphere · Psychic",
+          "item": "None"
+        }
+      ],
+      "note": "Level 50 format; Open Level scales according to facility rules. Ability slots not confirmed for dual-ability species."
+    },
+    {
+      "id": "pt-darach-silver-set1",
+      "name": "Darach — Silver Print (Set 1)",
+      "location": "Battle Castle",
+      "category": "Special",
+      "phase": "Battle Frontier",
+      "sprite": "darach",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Darach",
+      "team": [
+        {
+          "id": 229,
+          "level": 50,
+          "ability": "",
+          "moves": "Fire Fang · Crunch · Roar · Counter",
+          "item": "Focus Sash"
+        },
+        {
+          "id": 395,
+          "level": 50,
+          "ability": "Torrent",
+          "moves": "Waterfall · Metal Claw · Brick Break · Knock Off",
+          "item": "Razor Claw"
+        },
+        {
+          "id": 398,
+          "level": 50,
+          "ability": "Intimidate",
+          "moves": "Return · Aerial Ace · Double Team · Roost",
+          "item": "King's Rock"
+        }
+      ],
+      "note": "Level 50 format; Open Level scales according to facility rules. Alternative move configuration for the same challenge; not a separate mandatory battle."
+    },
+    {
+      "id": "pt-darach-silver-set2",
+      "name": "Darach — Silver Print (Set 2)",
+      "location": "Battle Castle",
+      "category": "Special",
+      "phase": "Battle Frontier",
+      "sprite": "darach",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Darach",
+      "team": [
+        {
+          "id": 229,
+          "level": 50,
+          "ability": "",
+          "moves": "Fire Fang · Thunder Fang · Reversal · Endure",
+          "item": "Focus Sash"
+        },
+        {
+          "id": 395,
+          "level": 50,
+          "ability": "Torrent",
+          "moves": "Drill Peck · Aqua Jet · Shadow Claw · Rock Slide",
+          "item": "Razor Claw"
+        },
+        {
+          "id": 398,
+          "level": 50,
+          "ability": "Intimidate",
+          "moves": "Endeavor · Aerial Ace · Endure · Quick Attack",
+          "item": "King's Rock"
+        }
+      ],
+      "note": "Level 50 format; Open Level scales according to facility rules. Alternative move configuration for the same challenge; not a separate mandatory battle."
+    },
+    {
+      "id": "pt-darach-gold-set1",
+      "name": "Darach — Gold Print (Set 1)",
+      "location": "Battle Castle",
+      "category": "Special",
+      "phase": "Battle Frontier",
+      "sprite": "darach",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Darach",
+      "team": [
+        {
+          "id": 244,
+          "level": 50,
+          "ability": "Pressure",
+          "moves": "Fire Blast · SolarBeam · Hyper Beam · Sunny Day",
+          "item": "Shuca Berry"
+        },
+        {
+          "id": 395,
+          "level": 50,
+          "ability": "Torrent",
+          "moves": "Surf · Earthquake · Blizzard · Signal Beam",
+          "item": "Quick Claw"
+        },
+        {
+          "id": 475,
+          "level": 50,
+          "ability": "Steadfast",
+          "moves": "Psycho Cut · Stone Edge · Aerial Ace · X-Scissor",
+          "item": "Scope Lens"
+        }
+      ],
+      "note": "Level 50 format; Open Level scales according to facility rules. Alternative move configuration for the same challenge; not a separate mandatory battle."
+    },
+    {
+      "id": "pt-darach-gold-set2",
+      "name": "Darach — Gold Print (Set 2)",
+      "location": "Battle Castle",
+      "category": "Special",
+      "phase": "Battle Frontier",
+      "sprite": "darach",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Darach",
+      "team": [
+        {
+          "id": 244,
+          "level": 50,
+          "ability": "Pressure",
+          "moves": "Overheat · Extrasensory · Shadow Ball · Calm Mind",
+          "item": "Shuca Berry"
+        },
+        {
+          "id": 395,
+          "level": 50,
+          "ability": "Torrent",
+          "moves": "Hydro Cannon · Flash Cannon · Drill Peck · Earthquake",
+          "item": "Quick Claw"
+        },
+        {
+          "id": 475,
+          "level": 50,
+          "ability": "Steadfast",
+          "moves": "Psycho Cut · Close Combat · Leaf Blade · Night Slash",
+          "item": "Scope Lens"
+        }
+      ],
+      "note": "Level 50 format; Open Level scales according to facility rules. Alternative move configuration for the same challenge; not a separate mandatory battle."
+    },
+    {
+      "id": "pt-thorton-silver",
+      "name": "Thorton — Silver Print",
+      "location": "Battle Factory",
+      "category": "Special",
+      "phase": "Battle Frontier",
+      "sprite": "thorton",
+      "source": "https://www.serebii.net/platinum/frontierbrains.shtml",
+      "team": [],
+      "note": "Level 50 format; Open Level scales according to facility rules. Battle 21. Random rental team.",
+      "randomTeam": true
+    },
+    {
+      "id": "pt-thorton-gold",
+      "name": "Thorton — Gold Print",
+      "location": "Battle Factory",
+      "category": "Special",
+      "phase": "Battle Frontier",
+      "sprite": "thorton",
+      "source": "https://www.serebii.net/platinum/frontierbrains.shtml",
+      "team": [],
+      "note": "Level 50 format; Open Level scales according to facility rules. Battle 49. Random rental team.",
+      "randomTeam": true
+    },
+    {
+      "id": "pt-argenta-silver",
+      "name": "Argenta — Silver Print",
+      "location": "Battle Hall",
+      "category": "Special",
+      "phase": "Battle Frontier",
+      "sprite": "argenta",
+      "source": "https://www.serebii.net/platinum/frontierbrains.shtml",
+      "team": [],
+      "note": "Battle Hall: level matches the chosen Pokémon. Battle 50. Random single opponent.",
+      "randomTeam": true
+    },
+    {
+      "id": "pt-argenta-gold",
+      "name": "Argenta — Gold Print",
+      "location": "Battle Hall",
+      "category": "Special",
+      "phase": "Battle Frontier",
+      "sprite": "argenta",
+      "source": "https://www.serebii.net/platinum/frontierbrains.shtml",
+      "team": [],
+      "note": "Battle Hall: level matches the chosen Pokémon. Battle 170. Random single opponent.",
+      "randomTeam": true
     }
   ]
 }
