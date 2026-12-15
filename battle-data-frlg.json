@@ -1,0 +1,466 @@
+{
+  "version": 1,
+  "battles": [
+    {
+      "id": "frlg-brock",
+      "name": "Brock",
+      "location": "Pewter City",
+      "category": "Gym",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 74,
+          "level": 12,
+          "ability": "Rock Head",
+          "moves": "Tackle \u00b7 Defense Curl",
+          "item": "None"
+        },
+        {
+          "id": 95,
+          "level": 14,
+          "ability": "Rock Head",
+          "moves": "Tackle \u00b7 Bind \u00b7 Rock Tomb",
+          "item": "None"
+        }
+      ],
+      "sprite": "brock-gen3",
+      "source": "https://rotomlabs.net/firered-leafgreen/gym-leaders"
+    },
+    {
+      "id": "frlg-misty",
+      "name": "Misty",
+      "location": "Cerulean City",
+      "category": "Gym",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 120,
+          "level": 18,
+          "ability": "Illuminate",
+          "moves": "Tackle \u00b7 Harden \u00b7 Recover \u00b7 Water Pulse",
+          "item": "None"
+        },
+        {
+          "id": 121,
+          "level": 21,
+          "ability": "Illuminate",
+          "moves": "Swift \u00b7 Recover \u00b7 Rapid Spin \u00b7 Water Pulse",
+          "item": "None"
+        }
+      ],
+      "sprite": "misty-gen3",
+      "source": "https://rotomlabs.net/firered-leafgreen/gym-leaders"
+    },
+    {
+      "id": "frlg-ltsurge",
+      "name": "Lt. Surge",
+      "location": "Vermilion City",
+      "category": "Gym",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 100,
+          "level": 21,
+          "ability": "Soundproof",
+          "moves": "Sonic Boom \u00b7 Tackle \u00b7 Screech \u00b7 Shock Wave",
+          "item": "None"
+        },
+        {
+          "id": 25,
+          "level": 18,
+          "ability": "Static",
+          "moves": "Quick Attack \u00b7 Thunder Wave \u00b7 Double Team \u00b7 Shock Wave",
+          "item": "None"
+        },
+        {
+          "id": 26,
+          "level": 24,
+          "ability": "Static",
+          "moves": "Quick Attack \u00b7 Thunder Wave \u00b7 Double Team \u00b7 Shock Wave",
+          "item": "None"
+        }
+      ],
+      "sprite": "ltsurge-gen3",
+      "source": "https://rotomlabs.net/firered-leafgreen/gym-leaders"
+    },
+    {
+      "id": "frlg-erika",
+      "name": "Erika",
+      "location": "Celadon City",
+      "category": "Gym",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 71,
+          "level": 29,
+          "ability": "Chlorophyll",
+          "moves": "Stun Spore \u00b7 Acid \u00b7 Poison Powder \u00b7 Giga Drain",
+          "item": "None"
+        },
+        {
+          "id": 114,
+          "level": 24,
+          "ability": "Chlorophyll",
+          "moves": "Poison Powder \u00b7 Constrict \u00b7 Ingrain \u00b7 Giga Drain",
+          "item": "None"
+        },
+        {
+          "id": 45,
+          "level": 29,
+          "ability": "Chlorophyll",
+          "moves": "Sleep Powder \u00b7 Acid \u00b7 Stun Spore \u00b7 Giga Drain",
+          "item": "None"
+        }
+      ],
+      "sprite": "erika-gen3",
+      "source": "https://rotomlabs.net/firered-leafgreen/gym-leaders"
+    },
+    {
+      "id": "frlg-koga",
+      "name": "Koga",
+      "location": "Fuchsia City",
+      "category": "Gym",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 109,
+          "level": 37,
+          "ability": "Levitate",
+          "moves": "Self-Destruct \u00b7 Sludge \u00b7 Smokescreen \u00b7 Toxic",
+          "item": "None"
+        },
+        {
+          "id": 89,
+          "level": 39,
+          "ability": "Stench",
+          "moves": "Minimize \u00b7 Sludge \u00b7 Acid Armor \u00b7 Toxic",
+          "item": "None"
+        },
+        {
+          "id": 109,
+          "level": 37,
+          "ability": "Levitate",
+          "moves": "Self-Destruct \u00b7 Sludge \u00b7 Smokescreen \u00b7 Toxic",
+          "item": "None"
+        },
+        {
+          "id": 110,
+          "level": 43,
+          "ability": "Levitate",
+          "moves": "Tackle \u00b7 Sludge \u00b7 Smokescreen \u00b7 Toxic",
+          "item": "None"
+        }
+      ],
+      "sprite": "koga-gen3",
+      "source": "https://rotomlabs.net/firered-leafgreen/gym-leaders"
+    },
+    {
+      "id": "frlg-sabrina",
+      "name": "Sabrina",
+      "location": "Saffron City",
+      "category": "Gym",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 64,
+          "level": 38,
+          "ability": "Synchronize",
+          "moves": "Psybeam \u00b7 Reflect \u00b7 Future Sight \u00b7 Calm Mind",
+          "item": "None"
+        },
+        {
+          "id": 122,
+          "level": 37,
+          "ability": "Soundproof",
+          "moves": "Barrier \u00b7 Psybeam \u00b7 Baton Pass \u00b7 Calm Mind",
+          "item": "None"
+        },
+        {
+          "id": 49,
+          "level": 38,
+          "ability": "Shield Dust",
+          "moves": "Psybeam \u00b7 Gust \u00b7 Leech Life \u00b7 Supersonic",
+          "item": "None"
+        },
+        {
+          "id": 65,
+          "level": 43,
+          "ability": "Synchronize",
+          "moves": "Psychic \u00b7 Recover \u00b7 Future Sight \u00b7 Calm Mind",
+          "item": "None"
+        }
+      ],
+      "sprite": "sabrina-gen3",
+      "source": "https://rotomlabs.net/firered-leafgreen/gym-leaders"
+    },
+    {
+      "id": "frlg-blaine",
+      "name": "Blaine",
+      "location": "Cinnabar Island",
+      "category": "Gym",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 58,
+          "level": 42,
+          "ability": "Intimidate",
+          "moves": "Bite \u00b7 Roar \u00b7 Take Down \u00b7 Fire Blast",
+          "item": "None"
+        },
+        {
+          "id": 77,
+          "level": 40,
+          "ability": "Run Away",
+          "moves": "Stomp \u00b7 Bounce \u00b7 Fire Spin \u00b7 Fire Blast",
+          "item": "None"
+        },
+        {
+          "id": 78,
+          "level": 42,
+          "ability": "Run Away",
+          "moves": "Stomp \u00b7 Bounce \u00b7 Fire Spin \u00b7 Fire Blast",
+          "item": "None"
+        },
+        {
+          "id": 59,
+          "level": 47,
+          "ability": "Intimidate",
+          "moves": "Bite \u00b7 Roar \u00b7 Take Down \u00b7 Fire Blast",
+          "item": "None"
+        }
+      ],
+      "sprite": "blaine-gen3",
+      "source": "https://rotomlabs.net/firered-leafgreen/gym-leaders"
+    },
+    {
+      "id": "frlg-giovanni",
+      "name": "Giovanni",
+      "location": "Viridian City",
+      "category": "Gym",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 111,
+          "level": 45,
+          "ability": "Lightning Rod",
+          "moves": "Take Down \u00b7 Rock Blast \u00b7 Scary Face \u00b7 Earthquake",
+          "item": "None"
+        },
+        {
+          "id": 51,
+          "level": 42,
+          "ability": "Sand Veil",
+          "moves": "Slash \u00b7 Sand Tomb \u00b7 Mud-Slap \u00b7 Earthquake",
+          "item": "None"
+        },
+        {
+          "id": 31,
+          "level": 44,
+          "ability": "Poison Point",
+          "moves": "Body Slam \u00b7 Double Kick \u00b7 Poison Sting \u00b7 Earthquake",
+          "item": "None"
+        },
+        {
+          "id": 34,
+          "level": 45,
+          "ability": "Poison Point",
+          "moves": "Thrash \u00b7 Double Kick \u00b7 Poison Sting \u00b7 Earthquake",
+          "item": "None"
+        },
+        {
+          "id": 111,
+          "level": 50,
+          "ability": "Lightning Rod",
+          "moves": "Take Down \u00b7 Rock Blast \u00b7 Scary Face \u00b7 Earthquake",
+          "item": "None"
+        }
+      ],
+      "sprite": "giovanni-gen3",
+      "source": "https://rotomlabs.net/firered-leafgreen/gym-leaders"
+    },
+    {
+      "id": "frlg-lorelei",
+      "name": "Lorelei",
+      "location": "Indigo Plateau",
+      "category": "Elite Four",
+      "phase": "Pok\u00e9mon League",
+      "team": [
+        {
+          "id": 87,
+          "level": 52,
+          "ability": "Thick Fat",
+          "moves": "Ice Beam \u00b7 Surf \u00b7 Hail \u00b7 Safeguard",
+          "item": "None"
+        },
+        {
+          "id": 91,
+          "level": 51,
+          "ability": "Shell Armor",
+          "moves": "Spikes \u00b7 Protect \u00b7 Hail \u00b7 Dive",
+          "item": "None"
+        },
+        {
+          "id": 80,
+          "level": 52,
+          "ability": "Oblivious",
+          "moves": "Ice Beam \u00b7 Surf \u00b7 Amnesia \u00b7 Yawn",
+          "item": "None"
+        },
+        {
+          "id": 124,
+          "level": 54,
+          "ability": "Oblivious",
+          "moves": "Ice Punch \u00b7 Double Slap \u00b7 Lovely Kiss \u00b7 Attract",
+          "item": "None"
+        },
+        {
+          "id": 131,
+          "level": 54,
+          "ability": "Water Absorb",
+          "moves": "Confuse Ray \u00b7 Ice Beam \u00b7 Surf \u00b7 Body Slam",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "sprite": "lorelei-gen3",
+      "source": "https://rotomlabs.net/firered-leafgreen/gym-leaders"
+    },
+    {
+      "id": "frlg-bruno",
+      "name": "Bruno",
+      "location": "Indigo Plateau",
+      "category": "Elite Four",
+      "phase": "Pok\u00e9mon League",
+      "team": [
+        {
+          "id": 95,
+          "level": 51,
+          "ability": "Rock Head",
+          "moves": "Earthquake \u00b7 Rock Tomb \u00b7 Iron Tail \u00b7 Roar",
+          "item": "None"
+        },
+        {
+          "id": 107,
+          "level": 53,
+          "ability": "Keen Eye",
+          "moves": "Sky Uppercut \u00b7 Mach Punch \u00b7 Rock Tomb \u00b7 Counter",
+          "item": "None"
+        },
+        {
+          "id": 106,
+          "level": 53,
+          "ability": "Limber",
+          "moves": "Mega Kick \u00b7 Foresight \u00b7 Brick Break \u00b7 Facade",
+          "item": "None"
+        },
+        {
+          "id": 95,
+          "level": 54,
+          "ability": "Rock Head",
+          "moves": "Double-Edge \u00b7 Earthquake \u00b7 Iron Tail \u00b7 Sand Tomb",
+          "item": "None"
+        },
+        {
+          "id": 68,
+          "level": 56,
+          "ability": "Guts",
+          "moves": "Cross Chop \u00b7 Bulk Up \u00b7 Scary Face \u00b7 Rock Tomb",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "sprite": "bruno-gen3",
+      "source": "https://rotomlabs.net/firered-leafgreen/gym-leaders"
+    },
+    {
+      "id": "frlg-agatha",
+      "name": "Agatha",
+      "location": "Indigo Plateau",
+      "category": "Elite Four",
+      "phase": "Pok\u00e9mon League",
+      "team": [
+        {
+          "id": 94,
+          "level": 54,
+          "ability": "Levitate",
+          "moves": "Shadow Punch \u00b7 Confuse Ray \u00b7 Toxic \u00b7 Double Team",
+          "item": "None"
+        },
+        {
+          "id": 42,
+          "level": 54,
+          "ability": "Inner Focus",
+          "moves": "Confuse Ray \u00b7 Poison Fang \u00b7 Air Cutter \u00b7 Bite",
+          "item": "None"
+        },
+        {
+          "id": 93,
+          "level": 53,
+          "ability": "Levitate",
+          "moves": "Hypnosis \u00b7 Dream Eater \u00b7 Curse \u00b7 Mean Look",
+          "item": "None"
+        },
+        {
+          "id": 24,
+          "level": 56,
+          "ability": "Intimidate",
+          "moves": "Sludge Bomb \u00b7 Screech \u00b7 Iron Tail \u00b7 Bite",
+          "item": "None"
+        },
+        {
+          "id": 94,
+          "level": 58,
+          "ability": "Levitate",
+          "moves": "Shadow Ball \u00b7 Sludge Bomb \u00b7 Hypnosis \u00b7 Nightmare",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "sprite": "agatha-gen3",
+      "source": "https://rotomlabs.net/firered-leafgreen/gym-leaders"
+    },
+    {
+      "id": "frlg-lance",
+      "name": "Lance",
+      "location": "Indigo Plateau",
+      "category": "Elite Four",
+      "phase": "Pok\u00e9mon League",
+      "team": [
+        {
+          "id": 130,
+          "level": 56,
+          "ability": "Intimidate",
+          "moves": "Hyper Beam \u00b7 Dragon Rage \u00b7 Twister \u00b7 Bite",
+          "item": "None"
+        },
+        {
+          "id": 148,
+          "level": 54,
+          "ability": "Shed Skin",
+          "moves": "Hyper Beam \u00b7 Safeguard \u00b7 Dragon Rage \u00b7 Outrage",
+          "item": "None"
+        },
+        {
+          "id": 148,
+          "level": 54,
+          "ability": "Shed Skin",
+          "moves": "Hyper Beam \u00b7 Safeguard \u00b7 Thunder Wave \u00b7 Outrage",
+          "item": "None"
+        },
+        {
+          "id": 142,
+          "level": 58,
+          "ability": "Rock Head",
+          "moves": "Hyper Beam \u00b7 Ancient Power \u00b7 Wing Attack \u00b7 Scary Face",
+          "item": "None"
+        },
+        {
+          "id": 149,
+          "level": 60,
+          "ability": "Inner Focus",
+          "moves": "Hyper Beam \u00b7 Safeguard \u00b7 Outrage \u00b7 Wing Attack",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "sprite": "lance-gen3",
+      "source": "https://rotomlabs.net/firered-leafgreen/gym-leaders"
+    }
+  ]
+}
