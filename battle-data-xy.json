@@ -1,0 +1,2157 @@
+{
+  "version": 1,
+  "game": "X / Y",
+  "battles": [
+    {
+      "id": "xy-shauna-aquacorde",
+      "name": "Shauna",
+      "location": "Aquacorde Town",
+      "category": "Rival",
+      "phase": "Opening & Santalune",
+      "sprite": "shauna",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Shauna",
+      "note": "",
+      "variants": {
+        "Chespin": [
+          {
+            "id": 656,
+            "level": 5,
+            "ability": "Torrent",
+            "moves": "Pound · Growl · Bubble",
+            "item": "None"
+          }
+        ],
+        "Fennekin": [
+          {
+            "id": 650,
+            "level": 5,
+            "ability": "Overgrow",
+            "moves": "Tackle · Growl · Vine Whip",
+            "item": "None"
+          }
+        ],
+        "Froakie": [
+          {
+            "id": 653,
+            "level": 5,
+            "ability": "Blaze",
+            "moves": "Scratch · Tail Whip · Ember",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "xy-viola",
+      "name": "Viola",
+      "location": "Santalune City",
+      "category": "Gym",
+      "phase": "Opening & Santalune",
+      "sprite": "viola",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Viola",
+      "note": "",
+      "team": [
+        {
+          "id": 283,
+          "level": 10,
+          "ability": "Swift Swim",
+          "moves": "Bubble · Water Sport · Quick Attack",
+          "item": "None"
+        },
+        {
+          "id": 666,
+          "level": 12,
+          "ability": "Shield Dust",
+          "moves": "Harden · Tackle · Infestation",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-sycamore-first",
+      "name": "Professor Sycamore",
+      "location": "Lumiose City",
+      "category": "Special",
+      "phase": "Road to Cyllage",
+      "sprite": "sycamore",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Professor_Sycamore",
+      "note": "",
+      "team": [
+        {
+          "id": 1,
+          "level": 10,
+          "ability": "Overgrow",
+          "moves": "Tackle · Growl · Leech Seed · Vine Whip",
+          "item": "None"
+        },
+        {
+          "id": 4,
+          "level": 10,
+          "ability": "Blaze",
+          "moves": "Scratch · Growl · Ember · Smokescreen",
+          "item": "None"
+        },
+        {
+          "id": 7,
+          "level": 10,
+          "ability": "Torrent",
+          "moves": "Tackle · Tail Whip · Water Gun · Withdraw",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-tierno-route5",
+      "name": "Tierno",
+      "location": "Route 5",
+      "category": "Rival",
+      "phase": "Road to Cyllage",
+      "sprite": "tierno",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Tierno",
+      "note": "",
+      "team": [
+        {
+          "id": 341,
+          "level": 12,
+          "ability": "Shell Armor",
+          "moves": "Vice Grip · Swords Dance",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-tierno-trevor",
+      "name": "Tierno & Trevor",
+      "location": "Route 7",
+      "category": "Rival",
+      "phase": "Road to Cyllage",
+      "sprite": "tierno",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Kalos_Route_7",
+      "note": "Multi Battle alongside Calem / Serena.",
+      "team": [
+        {
+          "id": 25,
+          "level": 14,
+          "ability": "Static",
+          "moves": "Thunder Shock · Quick Attack",
+          "item": "None"
+        },
+        {
+          "id": 669,
+          "level": 14,
+          "ability": "Flower Veil",
+          "moves": "Vine Whip · Fairy Wind · Tackle",
+          "item": "None"
+        },
+        {
+          "id": 341,
+          "level": 16,
+          "ability": "Shell Armor",
+          "moves": "Vice Grip · Swords Dance",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-grant",
+      "name": "Grant",
+      "location": "Cyllage City",
+      "category": "Gym",
+      "phase": "Road to Cyllage",
+      "sprite": "grant",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Grant",
+      "note": "",
+      "team": [
+        {
+          "id": 698,
+          "level": 25,
+          "ability": "Refrigerate",
+          "moves": "Thunder Wave · Rock Tomb · Aurora Beam · Take Down",
+          "item": "None"
+        },
+        {
+          "id": 696,
+          "level": 25,
+          "ability": "Strong Jaw",
+          "moves": "Bite · Rock Tomb · Stomp",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-korrina-geosenge",
+      "name": "Korrina",
+      "location": "Geosenge Town",
+      "category": "Special",
+      "phase": "Shalour & Mega Evolution",
+      "sprite": "korrina",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Korrina",
+      "note": "",
+      "team": [
+        {
+          "id": 448,
+          "level": 25,
+          "ability": "Steadfast",
+          "moves": "Swords Dance · Power-Up Punch · Metal Sound · Feint",
+          "item": "None"
+        },
+        {
+          "id": 448,
+          "level": 25,
+          "ability": "Steadfast",
+          "moves": "Swords Dance · Power-Up Punch · Metal Sound · Feint",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-rival-tower",
+      "name": "Calem / Serena",
+      "location": "Tower of Mastery",
+      "category": "Rival",
+      "phase": "Shalour & Mega Evolution",
+      "sprite": "calem",
+      "source": "https://pokeidb.com/location/tower-of-mastery",
+      "note": "Select your rival and starter above.",
+      "xyRival": true,
+      "variants": {
+        "Chespin": [
+          {
+            "id": 678,
+            "level": 28,
+            "ability": "Keen Eye",
+            "moves": "Fake Out · Light Screen · Psybeam · Disarming Voice",
+            "item": "None",
+            "displayName": "Meowstic"
+          },
+          {
+            "id": 359,
+            "level": 28,
+            "ability": "Super Luck",
+            "moves": "Bite · Slash · Quick Attack",
+            "item": "None"
+          },
+          {
+            "id": 654,
+            "level": 30,
+            "ability": "Blaze",
+            "moves": "Psybeam · Fire Spin",
+            "item": "None"
+          }
+        ],
+        "Fennekin": [
+          {
+            "id": 678,
+            "level": 28,
+            "ability": "Keen Eye",
+            "moves": "Fake Out · Light Screen · Psybeam · Disarming Voice",
+            "item": "None",
+            "displayName": "Meowstic"
+          },
+          {
+            "id": 359,
+            "level": 28,
+            "ability": "Super Luck",
+            "moves": "Bite · Slash · Quick Attack",
+            "item": "None"
+          },
+          {
+            "id": 657,
+            "level": 30,
+            "ability": "Torrent",
+            "moves": "Quick Attack · Water Pulse",
+            "item": "None"
+          }
+        ],
+        "Froakie": [
+          {
+            "id": 678,
+            "level": 28,
+            "ability": "Keen Eye",
+            "moves": "Fake Out · Light Screen · Psybeam · Disarming Voice",
+            "item": "None",
+            "displayName": "Meowstic"
+          },
+          {
+            "id": 359,
+            "level": 28,
+            "ability": "Super Luck",
+            "moves": "Bite · Slash · Quick Attack",
+            "item": "None"
+          },
+          {
+            "id": 651,
+            "level": 30,
+            "ability": "Overgrow",
+            "moves": "Bite · Needle Arm",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "xy-korrina",
+      "name": "Korrina",
+      "location": "Shalour City",
+      "category": "Gym",
+      "phase": "Shalour & Mega Evolution",
+      "sprite": "korrina",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Korrina",
+      "note": "",
+      "team": [
+        {
+          "id": 619,
+          "level": 29,
+          "ability": "Regenerator",
+          "moves": "Fake Out · Double Slap · Power-Up Punch",
+          "item": "None"
+        },
+        {
+          "id": 67,
+          "level": 28,
+          "ability": "Guts",
+          "moves": "Rock Tomb · Power-Up Punch · Leer",
+          "item": "None"
+        },
+        {
+          "id": 701,
+          "level": 32,
+          "ability": "Unburden",
+          "moves": "Hone Claws · Flying Press · Power-Up Punch",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-korrina-mega",
+      "name": "Korrina — Mega Evolution",
+      "location": "Tower of Mastery",
+      "category": "Special",
+      "phase": "Shalour & Mega Evolution",
+      "sprite": "korrina",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Korrina",
+      "note": "Scripted Mega Evolution battle using the loaned Lucario.",
+      "team": [
+        {
+          "id": 448,
+          "level": 32,
+          "ability": "Steadfast → Adaptability (Mega)",
+          "moves": "Swords Dance · Power-Up Punch · Metal Sound · Bone Rush",
+          "item": "Lucarionite"
+        }
+      ]
+    },
+    {
+      "id": "xy-rival-coumarine",
+      "name": "Calem / Serena",
+      "location": "Coumarine City",
+      "category": "Rival",
+      "phase": "Coumarine & Lumiose",
+      "sprite": "calem",
+      "source": "https://pokeidb.com/location/coumarine-city",
+      "note": "Select your rival and starter above.",
+      "xyRival": true,
+      "variants": {
+        "Chespin": [
+          {
+            "id": 678,
+            "level": 31,
+            "ability": "Keen Eye",
+            "moves": "Psybeam · Fake Out · Disarming Voice · Light Screen",
+            "item": "None",
+            "displayName": "Meowstic"
+          },
+          {
+            "id": 359,
+            "level": 31,
+            "ability": "Super Luck",
+            "moves": "Slash · Bite · Quick Attack",
+            "item": "None"
+          },
+          {
+            "id": 654,
+            "level": 33,
+            "ability": "Blaze",
+            "moves": "Psybeam · Fire Spin",
+            "item": "None"
+          }
+        ],
+        "Fennekin": [
+          {
+            "id": 678,
+            "level": 31,
+            "ability": "Keen Eye",
+            "moves": "Psybeam · Fake Out · Disarming Voice · Light Screen",
+            "item": "None",
+            "displayName": "Meowstic"
+          },
+          {
+            "id": 359,
+            "level": 31,
+            "ability": "Super Luck",
+            "moves": "Slash · Bite · Quick Attack",
+            "item": "None"
+          },
+          {
+            "id": 657,
+            "level": 33,
+            "ability": "Torrent",
+            "moves": "Quick Attack · Water Pulse",
+            "item": "None"
+          }
+        ],
+        "Froakie": [
+          {
+            "id": 678,
+            "level": 31,
+            "ability": "Keen Eye",
+            "moves": "Psybeam · Fake Out · Disarming Voice · Light Screen",
+            "item": "None",
+            "displayName": "Meowstic"
+          },
+          {
+            "id": 359,
+            "level": 31,
+            "ability": "Super Luck",
+            "moves": "Slash · Bite · Quick Attack",
+            "item": "None"
+          },
+          {
+            "id": 651,
+            "level": 33,
+            "ability": "Overgrow",
+            "moves": "Needle Arm · Bite",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "xy-ramos",
+      "name": "Ramos",
+      "location": "Coumarine City",
+      "category": "Gym",
+      "phase": "Coumarine & Lumiose",
+      "sprite": "ramos",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Ramos",
+      "note": "",
+      "team": [
+        {
+          "id": 189,
+          "level": 30,
+          "ability": "Chlorophyll",
+          "moves": "Bullet Seed · Acrobatics · Leech Seed",
+          "item": "None"
+        },
+        {
+          "id": 70,
+          "level": 31,
+          "ability": "Chlorophyll",
+          "moves": "Grass Knot · Poison Powder · Acid · Gastro Acid",
+          "item": "None"
+        },
+        {
+          "id": 673,
+          "level": 34,
+          "ability": "Sap Sipper",
+          "moves": "Bulldoze · Grass Knot · Take Down",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-aliana-power",
+      "name": "Aliana",
+      "location": "Kalos Power Plant",
+      "category": "Villain",
+      "phase": "Coumarine & Lumiose",
+      "sprite": "aliana",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Aliana",
+      "note": "",
+      "team": [
+        {
+          "id": 262,
+          "level": 38,
+          "ability": "Intimidate",
+          "moves": "Roar · Swagger · Assurance · Scary Face",
+          "item": "None"
+        }
+      ],
+      "noPortrait": true
+    },
+    {
+      "id": "xy-clemont",
+      "name": "Clemont",
+      "location": "Lumiose City",
+      "category": "Gym",
+      "phase": "Coumarine & Lumiose",
+      "sprite": "clemont",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Clemont",
+      "note": "",
+      "team": [
+        {
+          "id": 587,
+          "level": 35,
+          "ability": "Static",
+          "moves": "Volt Switch · Quick Attack · Aerial Ace",
+          "item": "None"
+        },
+        {
+          "id": 82,
+          "level": 35,
+          "ability": "Sturdy",
+          "moves": "Thunderbolt · Electric Terrain · Mirror Shot",
+          "item": "None"
+        },
+        {
+          "id": 695,
+          "level": 37,
+          "ability": "Dry Skin",
+          "moves": "Thunderbolt · Quick Attack · Grass Knot",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-rival-route14",
+      "name": "Calem / Serena",
+      "location": "Route 14",
+      "category": "Rival",
+      "phase": "Laverre & Anistar",
+      "sprite": "calem",
+      "source": "https://pokeidb.com/location/kalos-route-14",
+      "note": "Select your rival and starter above.",
+      "xyRival": true,
+      "variants": {
+        "Chespin": [
+          {
+            "id": 678,
+            "level": 35,
+            "ability": "Keen Eye",
+            "moves": "Fake Out · Light Screen · Psychic · Disarming Voice",
+            "item": "None",
+            "displayName": "Meowstic"
+          },
+          {
+            "id": 359,
+            "level": 35,
+            "ability": "Super Luck",
+            "moves": "Bite · Slash · Quick Attack · Swords Dance",
+            "item": "None"
+          },
+          {
+            "id": 655,
+            "level": 37,
+            "ability": "Blaze",
+            "moves": "Psybeam · Mystical Fire",
+            "item": "None"
+          }
+        ],
+        "Fennekin": [
+          {
+            "id": 678,
+            "level": 35,
+            "ability": "Keen Eye",
+            "moves": "Fake Out · Light Screen · Psychic · Disarming Voice",
+            "item": "None",
+            "displayName": "Meowstic"
+          },
+          {
+            "id": 359,
+            "level": 35,
+            "ability": "Super Luck",
+            "moves": "Bite · Slash · Quick Attack · Swords Dance",
+            "item": "None"
+          },
+          {
+            "id": 658,
+            "level": 37,
+            "ability": "Torrent",
+            "moves": "Quick Attack · Water Shuriken",
+            "item": "None"
+          }
+        ],
+        "Froakie": [
+          {
+            "id": 678,
+            "level": 35,
+            "ability": "Keen Eye",
+            "moves": "Fake Out · Light Screen · Psychic · Disarming Voice",
+            "item": "None",
+            "displayName": "Meowstic"
+          },
+          {
+            "id": 359,
+            "level": 35,
+            "ability": "Super Luck",
+            "moves": "Bite · Slash · Quick Attack · Swords Dance",
+            "item": "None"
+          },
+          {
+            "id": 652,
+            "level": 37,
+            "ability": "Overgrow",
+            "moves": "Bite · Seed Bomb",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "xy-valerie",
+      "name": "Valerie",
+      "location": "Laverre City",
+      "category": "Gym",
+      "phase": "Laverre & Anistar",
+      "sprite": "valerie",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Valerie",
+      "note": "",
+      "team": [
+        {
+          "id": 303,
+          "level": 38,
+          "ability": "Hyper Cutter",
+          "moves": "Feint Attack · Crunch · Iron Defense",
+          "item": "None"
+        },
+        {
+          "id": 122,
+          "level": 39,
+          "ability": "Soundproof",
+          "moves": "Light Screen · Reflect · Psychic · Dazzling Gleam",
+          "item": "None"
+        },
+        {
+          "id": 700,
+          "level": 42,
+          "ability": "Cute Charm",
+          "moves": "Dazzling Gleam · Quick Attack · Swift · Charm",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-celosia-bryony",
+      "name": "Celosia & Bryony",
+      "location": "Poké Ball Factory",
+      "category": "Villain",
+      "phase": "Laverre & Anistar",
+      "sprite": "bryony",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9_Ball_Factory",
+      "note": "Multi Battle alongside Calem / Serena.",
+      "team": [
+        {
+          "id": 310,
+          "level": 41,
+          "ability": "Lightning Rod",
+          "moves": "Spark · Thunder Fang · Bite · Odor Sleuth",
+          "item": "None"
+        },
+        {
+          "id": 510,
+          "level": 41,
+          "ability": "Unburden",
+          "moves": "Hone Claws · Assurance · Slash · Taunt",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-mable-frost",
+      "name": "Mable",
+      "location": "Frost Cavern",
+      "category": "Villain",
+      "phase": "Laverre & Anistar",
+      "sprite": "mable",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Mable",
+      "note": "",
+      "team": [
+        {
+          "id": 229,
+          "level": 48,
+          "ability": "Flash Fire",
+          "moves": "Embargo · Foul Play · Fire Fang · Feint Attack",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-rival-anistar",
+      "name": "Calem / Serena",
+      "location": "Anistar City",
+      "category": "Rival",
+      "phase": "Laverre & Anistar",
+      "sprite": "calem",
+      "source": "https://pokeidb.com/location/anistar-city",
+      "note": "Select your rival and starter above.",
+      "xyRival": true,
+      "variants": {
+        "Chespin": [
+          {
+            "id": 678,
+            "level": 44,
+            "ability": "Keen Eye",
+            "moves": "Fake Out · Psychic · Disarming Voice · Shadow Ball",
+            "item": "None",
+            "displayName": "Meowstic"
+          },
+          {
+            "id": 359,
+            "level": 44,
+            "ability": "Super Luck",
+            "moves": "Swords Dance · Slash · Night Slash · Quick Attack",
+            "item": "None"
+          },
+          {
+            "id": 135,
+            "level": 44,
+            "ability": "Volt Absorb",
+            "moves": "Discharge · Quick Attack · Double Kick",
+            "item": "None"
+          },
+          {
+            "id": 655,
+            "level": 46,
+            "ability": "Blaze",
+            "moves": "Psychic · Flamethrower",
+            "item": "None"
+          }
+        ],
+        "Fennekin": [
+          {
+            "id": 678,
+            "level": 44,
+            "ability": "Keen Eye",
+            "moves": "Fake Out · Psychic · Disarming Voice · Shadow Ball",
+            "item": "None",
+            "displayName": "Meowstic"
+          },
+          {
+            "id": 359,
+            "level": 44,
+            "ability": "Super Luck",
+            "moves": "Swords Dance · Slash · Night Slash · Quick Attack",
+            "item": "None"
+          },
+          {
+            "id": 136,
+            "level": 44,
+            "ability": "Flash Fire",
+            "moves": "Quick Attack · Lava Plume · Bite",
+            "item": "None"
+          },
+          {
+            "id": 658,
+            "level": 46,
+            "ability": "Torrent",
+            "moves": "Water Shuriken · Dark Pulse",
+            "item": "None"
+          }
+        ],
+        "Froakie": [
+          {
+            "id": 678,
+            "level": 44,
+            "ability": "Keen Eye",
+            "moves": "Fake Out · Psychic · Disarming Voice · Shadow Ball",
+            "item": "None",
+            "displayName": "Meowstic"
+          },
+          {
+            "id": 359,
+            "level": 44,
+            "ability": "Super Luck",
+            "moves": "Swords Dance · Slash · Night Slash · Quick Attack",
+            "item": "None"
+          },
+          {
+            "id": 134,
+            "level": 44,
+            "ability": "Water Absorb",
+            "moves": "Aurora Beam · Muddy Water · Quick Attack",
+            "item": "None"
+          },
+          {
+            "id": 652,
+            "level": 46,
+            "ability": "Overgrow",
+            "moves": "Seed Bomb · Brick Break",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "xy-olympia",
+      "name": "Olympia",
+      "location": "Anistar City",
+      "category": "Gym",
+      "phase": "Laverre & Anistar",
+      "sprite": "olympia",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Olympia",
+      "note": "",
+      "team": [
+        {
+          "id": 561,
+          "level": 44,
+          "ability": "Magic Guard",
+          "moves": "Psychic · Air Slash · Light Screen · Reflect",
+          "item": "None"
+        },
+        {
+          "id": 199,
+          "level": 45,
+          "ability": "Oblivious",
+          "moves": "Psychic · Calm Mind · Power Gem · Yawn",
+          "item": "None"
+        },
+        {
+          "id": 678,
+          "level": 48,
+          "ability": "Infiltrator",
+          "moves": "Psychic · Calm Mind · Fake Out · Shadow Ball",
+          "item": "None",
+          "displayName": "Meowstic ♀",
+          "spriteId": 10025
+        }
+      ]
+    },
+    {
+      "id": "xy-lysandre-1",
+      "name": "Lysandre",
+      "location": "Lysandre Labs",
+      "category": "Villain",
+      "phase": "Team Flare finale",
+      "sprite": "lysandre",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Lysandre",
+      "note": "First battle.",
+      "team": [
+        {
+          "id": 619,
+          "level": 45,
+          "ability": "Inner Focus",
+          "moves": "Swords Dance · High Jump Kick · Acrobatics",
+          "item": "None"
+        },
+        {
+          "id": 198,
+          "level": 45,
+          "ability": "Super Luck",
+          "moves": "Foul Play · Aerial Ace · Retaliate · Steel Wing",
+          "item": "None"
+        },
+        {
+          "id": 668,
+          "level": 47,
+          "ability": "Rivalry",
+          "moves": "Hyper Voice · Fire Blast · Dark Pulse",
+          "item": "None"
+        },
+        {
+          "id": 130,
+          "level": 49,
+          "ability": "Intimidate",
+          "moves": "Aqua Tail · Earthquake · Iron Head · Outrage",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-aliana-labs",
+      "name": "Aliana",
+      "location": "Lysandre Labs",
+      "category": "Villain",
+      "phase": "Team Flare finale",
+      "sprite": "aliana",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Aliana",
+      "note": "Scientist battle; the four female scientists can be fought in flexible order.",
+      "team": [
+        {
+          "id": 262,
+          "level": 46,
+          "ability": "Intimidate",
+          "moves": "Taunt · Sucker Punch · Crunch · Embargo",
+          "item": "None"
+        },
+        {
+          "id": 621,
+          "level": 48,
+          "ability": "Sheer Force",
+          "moves": "Dragon Claw · Crunch · Shadow Claw · Surf",
+          "item": "None"
+        }
+      ],
+      "noPortrait": true
+    },
+    {
+      "id": "xy-celosia-labs",
+      "name": "Celosia",
+      "location": "Lysandre Labs",
+      "category": "Villain",
+      "phase": "Team Flare finale",
+      "sprite": "celosia",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Celosia",
+      "note": "Scientist battle; the four female scientists can be fought in flexible order.",
+      "team": [
+        {
+          "id": 310,
+          "level": 46,
+          "ability": "Static",
+          "moves": "Thunderbolt · Quick Attack · Flamethrower · Thunder Wave",
+          "item": "None"
+        },
+        {
+          "id": 452,
+          "level": 48,
+          "ability": "Battle Armor",
+          "moves": "Night Slash · X-Scissor · Poison Jab · Acupressure",
+          "item": "None"
+        }
+      ],
+      "noPortrait": true
+    },
+    {
+      "id": "xy-bryony-labs",
+      "name": "Bryony",
+      "location": "Lysandre Labs",
+      "category": "Villain",
+      "phase": "Team Flare finale",
+      "sprite": "bryony",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Bryony",
+      "note": "Scientist battle; the four female scientists can be fought in flexible order.",
+      "team": [
+        {
+          "id": 510,
+          "level": 46,
+          "ability": "Limber",
+          "moves": "Fake Out · Sucker Punch · Taunt · Slash",
+          "item": "None"
+        },
+        {
+          "id": 625,
+          "level": 48,
+          "ability": "Inner Focus",
+          "moves": "Night Slash · Iron Head · X-Scissor · Shadow Claw",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-mable-labs",
+      "name": "Mable",
+      "location": "Lysandre Labs",
+      "category": "Villain",
+      "phase": "Team Flare finale",
+      "sprite": "mable",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Mable",
+      "note": "Scientist battle; the four female scientists can be fought in flexible order.",
+      "team": [
+        {
+          "id": 229,
+          "level": 46,
+          "ability": "Early Bird",
+          "moves": "Snarl · Flamethrower · Sludge Bomb · Foul Play",
+          "item": "None"
+        },
+        {
+          "id": 461,
+          "level": 48,
+          "ability": "Pressure",
+          "moves": "Night Slash · Quick Attack · Ice Shard · Low Sweep",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-xerosic-labs",
+      "name": "Xerosic",
+      "location": "Lysandre Labs",
+      "category": "Villain",
+      "phase": "Team Flare finale",
+      "sprite": "xerosic",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Xerosic",
+      "note": "",
+      "team": [
+        {
+          "id": 169,
+          "level": 46,
+          "ability": "Inner Focus",
+          "moves": "X-Scissor · Cross Poison · Steel Wing · Air Slash",
+          "item": "None"
+        },
+        {
+          "id": 687,
+          "level": 48,
+          "ability": "Contrary",
+          "moves": "Superpower · Payback · Psycho Cut · Retaliate",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-lysandre-2",
+      "name": "Lysandre",
+      "location": "Team Flare Secret HQ",
+      "category": "Villain",
+      "phase": "Team Flare finale",
+      "sprite": "lysandre",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Lysandre",
+      "note": "Second battle.",
+      "team": [
+        {
+          "id": 620,
+          "level": 47,
+          "ability": "Inner Focus",
+          "moves": "Swords Dance · High Jump Kick · Acrobatics",
+          "item": "None"
+        },
+        {
+          "id": 430,
+          "level": 47,
+          "ability": "Insomnia",
+          "moves": "Night Slash · Aerial Ace · Retaliate · Steel Wing",
+          "item": "None"
+        },
+        {
+          "id": 668,
+          "level": 49,
+          "ability": "Unnerve",
+          "moves": "Hyper Voice · Fire Blast · Dark Pulse",
+          "item": "None"
+        },
+        {
+          "id": 130,
+          "level": 51,
+          "ability": "Intimidate",
+          "moves": "Aqua Tail · Earthquake · Iron Head · Outrage",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-xerneas",
+      "name": "Xerneas",
+      "location": "Team Flare Secret HQ",
+      "category": "Special",
+      "phase": "Team Flare finale",
+      "source": "https://www.serebii.net/xy/legendary.shtml",
+      "note": "Required story capture before the final Lysandre battle.",
+      "versions": [
+        "x",
+        "xy"
+      ],
+      "team": [
+        {
+          "id": 716,
+          "level": 50,
+          "ability": "Fairy Aura",
+          "moves": "Gravity · Geomancy · Moonblast · Megahorn",
+          "item": "None"
+        }
+      ],
+      "pokemonPortrait": 716
+    },
+    {
+      "id": "xy-yveltal",
+      "name": "Yveltal",
+      "location": "Team Flare Secret HQ",
+      "category": "Special",
+      "phase": "Team Flare finale",
+      "source": "https://www.serebii.net/xy/legendary.shtml",
+      "note": "Required story capture before the final Lysandre battle.",
+      "versions": [
+        "y",
+        "xy"
+      ],
+      "team": [
+        {
+          "id": 717,
+          "level": 50,
+          "ability": "Dark Aura",
+          "moves": "Snarl · Oblivion Wing · Disable · Dark Pulse",
+          "item": "None"
+        }
+      ],
+      "pokemonPortrait": 717
+    },
+    {
+      "id": "xy-lysandre-3",
+      "name": "Lysandre",
+      "location": "Team Flare Secret HQ",
+      "category": "Villain",
+      "phase": "Team Flare finale",
+      "sprite": "lysandre",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Lysandre",
+      "note": "Final battle; Gyarados Mega Evolves.",
+      "team": [
+        {
+          "id": 620,
+          "level": 49,
+          "ability": "Inner Focus",
+          "moves": "Swords Dance · High Jump Kick · Acrobatics",
+          "item": "None"
+        },
+        {
+          "id": 430,
+          "level": 49,
+          "ability": "Super Luck",
+          "moves": "Night Slash · Aerial Ace · Retaliate · Steel Wing",
+          "item": "None"
+        },
+        {
+          "id": 668,
+          "level": 51,
+          "ability": "Unnerve",
+          "moves": "Hyper Voice · Fire Blast · Dark Pulse",
+          "item": "None"
+        },
+        {
+          "id": 130,
+          "level": 53,
+          "ability": "Intimidate → Mold Breaker (Mega)",
+          "moves": "Aqua Tail · Earthquake · Iron Head · Outrage",
+          "item": "Gyaradosite"
+        }
+      ]
+    },
+    {
+      "id": "xy-sycamore-second",
+      "name": "Professor Sycamore",
+      "location": "Couriway Town",
+      "category": "Special",
+      "phase": "Road to Snowbelle",
+      "sprite": "sycamore",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Professor_Sycamore",
+      "note": "",
+      "team": [
+        {
+          "id": 3,
+          "level": 50,
+          "ability": "Overgrow",
+          "moves": "Petal Dance · Worry Seed · Synthesis · Petal Blizzard",
+          "item": "None"
+        },
+        {
+          "id": 6,
+          "level": 50,
+          "ability": "Blaze",
+          "moves": "Flame Burst · Wing Attack · Slash · Flamethrower",
+          "item": "None"
+        },
+        {
+          "id": 9,
+          "level": 50,
+          "ability": "Torrent",
+          "moves": "Water Pulse · Aqua Tail · Skull Bash · Iron Defense",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-shauna-route19",
+      "name": "Shauna",
+      "location": "Route 19",
+      "category": "Rival",
+      "phase": "Road to Snowbelle",
+      "sprite": "shauna",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Shauna",
+      "note": "",
+      "variants": {
+        "Chespin": [
+          {
+            "id": 301,
+            "level": 49,
+            "ability": "Cute Charm",
+            "moves": "Charm · Play Rough · Feint Attack · Return",
+            "item": "None"
+          },
+          {
+            "id": 706,
+            "level": 49,
+            "ability": "Sap Sipper",
+            "moves": "Dragon Pulse · Sludge Wave · Body Slam · Earthquake",
+            "item": "None"
+          },
+          {
+            "id": 658,
+            "level": 51,
+            "ability": "Torrent",
+            "moves": "Water Shuriken · Extrasensory · Double Team",
+            "item": "None"
+          }
+        ],
+        "Fennekin": [
+          {
+            "id": 301,
+            "level": 49,
+            "ability": "Cute Charm",
+            "moves": "Charm · Play Rough · Feint Attack · Return",
+            "item": "None"
+          },
+          {
+            "id": 706,
+            "level": 49,
+            "ability": "Sap Sipper",
+            "moves": "Dragon Pulse · Sludge Wave · Body Slam · Earthquake",
+            "item": "None"
+          },
+          {
+            "id": 652,
+            "level": 51,
+            "ability": "Overgrow",
+            "moves": "Spiky Shield · Seed Bomb · Brick Break",
+            "item": "None"
+          }
+        ],
+        "Froakie": [
+          {
+            "id": 301,
+            "level": 49,
+            "ability": "Cute Charm",
+            "moves": "Charm · Play Rough · Feint Attack · Return",
+            "item": "None"
+          },
+          {
+            "id": 706,
+            "level": 49,
+            "ability": "Sap Sipper",
+            "moves": "Dragon Pulse · Sludge Wave · Body Slam · Earthquake",
+            "item": "None"
+          },
+          {
+            "id": 655,
+            "level": 51,
+            "ability": "Blaze",
+            "moves": "Mystical Fire · Psychic · Calm Mind",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "xy-tierno-route19",
+      "name": "Tierno",
+      "location": "Route 19",
+      "category": "Rival",
+      "phase": "Road to Snowbelle",
+      "sprite": "tierno",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Tierno",
+      "note": "",
+      "team": [
+        {
+          "id": 663,
+          "level": 48,
+          "ability": "Flame Body",
+          "moves": "Swords Dance · Acrobatics · Quick Attack",
+          "item": "None"
+        },
+        {
+          "id": 407,
+          "level": 49,
+          "ability": "Poison Point",
+          "moves": "Petal Dance",
+          "item": "None"
+        },
+        {
+          "id": 342,
+          "level": 52,
+          "ability": "Shell Armor",
+          "moves": "Swords Dance · Crabhammer · Night Slash",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-trevor-route19",
+      "name": "Trevor",
+      "location": "Route 19",
+      "category": "Rival",
+      "phase": "Road to Snowbelle",
+      "sprite": "trevor",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Trevor",
+      "note": "",
+      "team": [
+        {
+          "id": 26,
+          "level": 49,
+          "ability": "Static",
+          "moves": "Thunderbolt · Quick Attack · Nuzzle · Slam",
+          "item": "None"
+        },
+        {
+          "id": 142,
+          "level": 49,
+          "ability": "Rock Head",
+          "moves": "Crunch · Ancient Power · Sky Drop · Supersonic",
+          "item": "None"
+        },
+        {
+          "id": 671,
+          "level": 51,
+          "ability": "Flower Veil",
+          "moves": "Moonblast · Energy Ball · Confide · Misty Terrain",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-wulfric",
+      "name": "Wulfric",
+      "location": "Snowbelle City",
+      "category": "Gym",
+      "phase": "Road to Snowbelle",
+      "sprite": "wulfric",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Wulfric",
+      "note": "",
+      "team": [
+        {
+          "id": 460,
+          "level": 56,
+          "ability": "Snow Warning",
+          "moves": "Ice Beam · Ice Shard · Energy Ball",
+          "item": "None"
+        },
+        {
+          "id": 615,
+          "level": 55,
+          "ability": "Levitate",
+          "moves": "Ice Beam · Confuse Ray · Flash Cannon · Hail",
+          "item": "None"
+        },
+        {
+          "id": 713,
+          "level": 59,
+          "ability": "Ice Body",
+          "moves": "Avalanche · Crunch · Curse · Gyro Ball",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-rival-victory",
+      "name": "Calem / Serena",
+      "location": "Victory Road",
+      "category": "Rival",
+      "phase": "Victory Road & League",
+      "sprite": "calem",
+      "source": "https://pokeidb.com/location/kalos-victory-road",
+      "note": "Select your rival and starter above.",
+      "xyRival": true,
+      "variants": {
+        "Chespin": [
+          {
+            "id": 678,
+            "level": 57,
+            "ability": "Keen Eye",
+            "moves": "Psychic · Fake Out · Disarming Voice · Shadow Ball",
+            "item": "None",
+            "displayName": "Meowstic"
+          },
+          {
+            "id": 135,
+            "level": 57,
+            "ability": "Volt Absorb",
+            "moves": "Discharge · Quick Attack · Double Kick",
+            "item": "None"
+          },
+          {
+            "id": 334,
+            "level": 58,
+            "ability": "Natural Cure",
+            "moves": "Dragon Pulse · Dazzling Gleam · Confide",
+            "item": "None"
+          },
+          {
+            "id": 359,
+            "level": 59,
+            "ability": "Super Luck",
+            "moves": "Night Slash · Quick Attack · Swords Dance · Slash",
+            "item": "None"
+          },
+          {
+            "id": 655,
+            "level": 61,
+            "ability": "Blaze",
+            "moves": "Psychic · Shadow Ball · Flamethrower",
+            "item": "None"
+          }
+        ],
+        "Fennekin": [
+          {
+            "id": 678,
+            "level": 57,
+            "ability": "Keen Eye",
+            "moves": "Psychic · Fake Out · Disarming Voice · Shadow Ball",
+            "item": "None",
+            "displayName": "Meowstic"
+          },
+          {
+            "id": 136,
+            "level": 57,
+            "ability": "Flash Fire",
+            "moves": "Quick Attack · Lava Plume · Bite",
+            "item": "None"
+          },
+          {
+            "id": 334,
+            "level": 58,
+            "ability": "Natural Cure",
+            "moves": "Dragon Pulse · Dazzling Gleam · Confide",
+            "item": "None"
+          },
+          {
+            "id": 359,
+            "level": 59,
+            "ability": "Super Luck",
+            "moves": "Night Slash · Quick Attack · Swords Dance · Slash",
+            "item": "None"
+          },
+          {
+            "id": 658,
+            "level": 61,
+            "ability": "Torrent",
+            "moves": "Dark Pulse · Ice Beam · Water Shuriken",
+            "item": "None"
+          }
+        ],
+        "Froakie": [
+          {
+            "id": 678,
+            "level": 57,
+            "ability": "Keen Eye",
+            "moves": "Psychic · Fake Out · Disarming Voice · Shadow Ball",
+            "item": "None",
+            "displayName": "Meowstic"
+          },
+          {
+            "id": 134,
+            "level": 57,
+            "ability": "Water Absorb",
+            "moves": "Aurora Beam · Muddy Water · Quick Attack",
+            "item": "None"
+          },
+          {
+            "id": 334,
+            "level": 58,
+            "ability": "Natural Cure",
+            "moves": "Dragon Pulse · Dazzling Gleam · Confide",
+            "item": "None"
+          },
+          {
+            "id": 359,
+            "level": 59,
+            "ability": "Super Luck",
+            "moves": "Night Slash · Quick Attack · Swords Dance · Slash",
+            "item": "None"
+          },
+          {
+            "id": 652,
+            "level": 61,
+            "ability": "Overgrow",
+            "moves": "Brick Break · Seed Bomb · Body Slam",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "xy-malva",
+      "name": "Malva",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Victory Road & League",
+      "sprite": "malva",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Malva",
+      "note": "Elite Four can be challenged in any order; repeat League battles use the same team.",
+      "team": [
+        {
+          "id": 668,
+          "level": 63,
+          "ability": "Rivalry",
+          "moves": "Hyper Voice · Noble Roar · Flamethrower · Wild Charge",
+          "item": "None"
+        },
+        {
+          "id": 324,
+          "level": 63,
+          "ability": "White Smoke",
+          "moves": "Curse · Flame Wheel · Stone Edge · Earthquake",
+          "item": "None"
+        },
+        {
+          "id": 609,
+          "level": 63,
+          "ability": "Flame Body",
+          "moves": "Flamethrower · Confuse Ray · Confide · Shadow Ball",
+          "item": "None"
+        },
+        {
+          "id": 663,
+          "level": 65,
+          "ability": "Flame Body",
+          "moves": "Quick Attack · Brave Bird · Flare Blitz · Flail",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-wikstrom",
+      "name": "Wikstrom",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Victory Road & League",
+      "sprite": "wikstrom",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Wikstrom",
+      "note": "Elite Four can be challenged in any order; repeat League battles use the same team.",
+      "team": [
+        {
+          "id": 707,
+          "level": 63,
+          "ability": "Prankster",
+          "moves": "Spikes · Torment · Dazzling Gleam · Flash Cannon",
+          "item": "None"
+        },
+        {
+          "id": 476,
+          "level": 63,
+          "ability": "Sturdy",
+          "moves": "Power Gem · Earth Power · Flash Cannon · Discharge",
+          "item": "None"
+        },
+        {
+          "id": 212,
+          "level": 63,
+          "ability": "Technician",
+          "moves": "X-Scissor · Iron Head · Bullet Punch · Night Slash",
+          "item": "None"
+        },
+        {
+          "id": 681,
+          "level": 65,
+          "ability": "Stance Change",
+          "moves": "Sacred Sword · Iron Head · King's Shield · Shadow Claw",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-drasna",
+      "name": "Drasna",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Victory Road & League",
+      "sprite": "drasna",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Drasna",
+      "note": "Elite Four can be challenged in any order; repeat League battles use the same team.",
+      "team": [
+        {
+          "id": 691,
+          "level": 63,
+          "ability": "Poison Point",
+          "moves": "Sludge Bomb · Surf · Thunderbolt · Dragon Pulse",
+          "item": "None"
+        },
+        {
+          "id": 334,
+          "level": 63,
+          "ability": "Natural Cure",
+          "moves": "Dragon Pulse · Moonblast · Sing · Cotton Guard",
+          "item": "None"
+        },
+        {
+          "id": 621,
+          "level": 63,
+          "ability": "Rough Skin",
+          "moves": "Dragon Tail · Revenge · Retaliate · Chip Away",
+          "item": "None"
+        },
+        {
+          "id": 715,
+          "level": 65,
+          "ability": "Frisk",
+          "moves": "Flamethrower · Boomburst · Air Slash · Dragon Pulse",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-siebold",
+      "name": "Siebold",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Victory Road & League",
+      "sprite": "siebold",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Siebold",
+      "note": "Elite Four can be challenged in any order; repeat League battles use the same team.",
+      "team": [
+        {
+          "id": 693,
+          "level": 63,
+          "ability": "Mega Launcher",
+          "moves": "Dragon Pulse · Water Pulse · Aura Sphere · Dark Pulse",
+          "item": "None"
+        },
+        {
+          "id": 121,
+          "level": 63,
+          "ability": "Illuminate",
+          "moves": "Psychic · Light Screen · Surf · Dazzling Gleam",
+          "item": "None"
+        },
+        {
+          "id": 130,
+          "level": 63,
+          "ability": "Intimidate",
+          "moves": "Waterfall · Ice Fang · Dragon Dance · Earthquake",
+          "item": "None"
+        },
+        {
+          "id": 689,
+          "level": 65,
+          "ability": "Tough Claws",
+          "moves": "Stone Edge · Razor Shell · Cross Chop · X-Scissor",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-diantha",
+      "name": "Diantha",
+      "location": "Pokémon League",
+      "category": "Champion",
+      "phase": "Victory Road & League",
+      "sprite": "diantha",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Diantha",
+      "note": "Gardevoir Mega Evolves. League rematch uses the same team.",
+      "team": [
+        {
+          "id": 701,
+          "level": 64,
+          "ability": "Limber",
+          "moves": "Poison Jab · Flying Press · Swords Dance · X-Scissor",
+          "item": "None"
+        },
+        {
+          "id": 697,
+          "level": 65,
+          "ability": "Strong Jaw",
+          "moves": "Head Smash · Dragon Claw · Earthquake · Crunch",
+          "item": "None"
+        },
+        {
+          "id": 699,
+          "level": 65,
+          "ability": "Refrigerate",
+          "moves": "Thunder · Blizzard · Reflect · Light Screen",
+          "item": "None"
+        },
+        {
+          "id": 711,
+          "level": 65,
+          "ability": "Pickup",
+          "moves": "Trick-or-Treat · Phantom Force · Seed Bomb · Shadow Sneak",
+          "item": "None"
+        },
+        {
+          "id": 706,
+          "level": 66,
+          "ability": "Sap Sipper",
+          "moves": "Focus Blast · Dragon Pulse · Fire Blast · Muddy Water",
+          "item": "None"
+        },
+        {
+          "id": 282,
+          "level": 68,
+          "ability": "Trace → Pixilate (Mega)",
+          "moves": "Thunderbolt · Moonblast · Psychic · Shadow Ball",
+          "item": "Gardevoirite"
+        }
+      ]
+    },
+    {
+      "id": "xy-az",
+      "name": "AZ",
+      "location": "Lumiose City",
+      "category": "Special",
+      "phase": "Victory Road & League",
+      "sprite": "az",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/AZ",
+      "note": "",
+      "team": [
+        {
+          "id": 324,
+          "level": 60,
+          "ability": "White Smoke",
+          "moves": "Lava Plume · Stone Edge · Body Slam · Return",
+          "item": "None"
+        },
+        {
+          "id": 623,
+          "level": 60,
+          "ability": "No Guard",
+          "moves": "Phantom Force · Heavy Slam · Mega Punch · Return",
+          "item": "None"
+        },
+        {
+          "id": 561,
+          "level": 60,
+          "ability": "Magic Guard",
+          "moves": "Psychic · Air Slash · Cosmic Power · Return",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-rival-kiloude",
+      "name": "Calem / Serena",
+      "location": "Kiloude City",
+      "category": "Rival",
+      "phase": "Postgame",
+      "sprite": "calem",
+      "source": "https://pokeidb.com/location/kiloude-city",
+      "note": "Select your rival and starter above. Postgame rematch; Absol Mega Evolves.",
+      "xyRival": true,
+      "variants": {
+        "Chespin": [
+          {
+            "id": 678,
+            "level": 66,
+            "ability": "Keen Eye",
+            "moves": "Fake Out · Psychic · Disarming Voice · Shadow Ball",
+            "item": "None",
+            "displayName": "Meowstic"
+          },
+          {
+            "id": 36,
+            "level": 68,
+            "ability": "Magic Guard",
+            "moves": "Moonblast · Focus Blast · Meteor Mash · Sing",
+            "item": "None"
+          },
+          {
+            "id": 135,
+            "level": 66,
+            "ability": "Volt Absorb",
+            "moves": "Thunder · Double Kick · Quick Attack",
+            "item": "None"
+          },
+          {
+            "id": 359,
+            "level": 68,
+            "ability": "Super Luck → Magic Bounce (Mega)",
+            "moves": "Night Slash · Swords Dance · Slash · Quick Attack",
+            "item": "Absolite"
+          },
+          {
+            "id": 334,
+            "level": 67,
+            "ability": "Natural Cure",
+            "moves": "Dragon Pulse · Dazzling Gleam · Confide",
+            "item": "None"
+          },
+          {
+            "id": 655,
+            "level": 70,
+            "ability": "Blaze",
+            "moves": "Fire Blast · Psychic · Shadow Ball",
+            "item": "None"
+          }
+        ],
+        "Fennekin": [
+          {
+            "id": 678,
+            "level": 66,
+            "ability": "Keen Eye",
+            "moves": "Fake Out · Psychic · Disarming Voice · Shadow Ball",
+            "item": "None",
+            "displayName": "Meowstic"
+          },
+          {
+            "id": 36,
+            "level": 68,
+            "ability": "Magic Guard",
+            "moves": "Moonblast · Focus Blast · Meteor Mash · Sing",
+            "item": "None"
+          },
+          {
+            "id": 136,
+            "level": 66,
+            "ability": "Flash Fire",
+            "moves": "Fire Blast · Quick Attack · Bite",
+            "item": "None"
+          },
+          {
+            "id": 359,
+            "level": 68,
+            "ability": "Super Luck → Magic Bounce (Mega)",
+            "moves": "Night Slash · Swords Dance · Slash · Quick Attack",
+            "item": "Absolite"
+          },
+          {
+            "id": 334,
+            "level": 67,
+            "ability": "Natural Cure",
+            "moves": "Dragon Pulse · Dazzling Gleam · Confide",
+            "item": "None"
+          },
+          {
+            "id": 658,
+            "level": 70,
+            "ability": "Torrent",
+            "moves": "Hydro Pump · Dark Pulse · Ice Beam",
+            "item": "None"
+          }
+        ],
+        "Froakie": [
+          {
+            "id": 678,
+            "level": 66,
+            "ability": "Keen Eye",
+            "moves": "Fake Out · Psychic · Disarming Voice · Shadow Ball",
+            "item": "None",
+            "displayName": "Meowstic"
+          },
+          {
+            "id": 36,
+            "level": 68,
+            "ability": "Magic Guard",
+            "moves": "Moonblast · Focus Blast · Meteor Mash · Sing",
+            "item": "None"
+          },
+          {
+            "id": 134,
+            "level": 66,
+            "ability": "Water Absorb",
+            "moves": "Hydro Pump · Aurora Beam · Quick Attack",
+            "item": "None"
+          },
+          {
+            "id": 359,
+            "level": 68,
+            "ability": "Super Luck → Magic Bounce (Mega)",
+            "moves": "Night Slash · Swords Dance · Slash · Quick Attack",
+            "item": "Absolite"
+          },
+          {
+            "id": 334,
+            "level": 67,
+            "ability": "Natural Cure",
+            "moves": "Dragon Pulse · Dazzling Gleam · Confide",
+            "item": "None"
+          },
+          {
+            "id": 652,
+            "level": 70,
+            "ability": "Overgrow",
+            "moves": "Wood Hammer · Brick Break · Body Slam",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "xy-essentia-first",
+      "name": "Suspicious Woman",
+      "location": "Lumiose City",
+      "category": "Postgame",
+      "phase": "Postgame — Looker Bureau",
+      "sprite": "essentia",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Emma",
+      "note": "",
+      "team": [
+        {
+          "id": 593,
+          "level": 58,
+          "ability": "Water Absorb",
+          "moves": "Brine · Rain Dance · Hex · Hydro Pump",
+          "item": "None"
+        },
+        {
+          "id": 637,
+          "level": 60,
+          "ability": "Flame Body",
+          "moves": "Whirlwind · Silver Wind · Quiver Dance · Heat Wave",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-essentia-second",
+      "name": "Suspicious Child",
+      "location": "Lumiose City",
+      "category": "Postgame",
+      "phase": "Postgame — Looker Bureau",
+      "sprite": "essentia",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Emma",
+      "note": "",
+      "team": [
+        {
+          "id": 547,
+          "level": 57,
+          "ability": "Prankster",
+          "moves": "Gust · Tailwind · Hurricane · Moonblast",
+          "item": "None"
+        },
+        {
+          "id": 303,
+          "level": 57,
+          "ability": "Hyper Cutter",
+          "moves": "Stockpile · Swallow · Spit Up · Iron Head",
+          "item": "None"
+        },
+        {
+          "id": 210,
+          "level": 57,
+          "ability": "Intimidate",
+          "moves": "Roar · Rage · Play Rough · Payback",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-essentia-third",
+      "name": "Suspicious Lady",
+      "location": "Lumiose City",
+      "category": "Postgame",
+      "phase": "Postgame — Looker Bureau",
+      "sprite": "essentia",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Emma",
+      "note": "",
+      "team": [
+        {
+          "id": 53,
+          "level": 60,
+          "ability": "Limber",
+          "moves": "Slash · Nasty Plot · Assurance · Captivate",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-malva-postgame",
+      "name": "Malva",
+      "location": "Hotel Richissime",
+      "category": "Postgame",
+      "phase": "Postgame — Looker Bureau",
+      "sprite": "malva",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Malva",
+      "note": "",
+      "team": [
+        {
+          "id": 668,
+          "level": 63,
+          "ability": "Rivalry",
+          "moves": "Hyper Voice · Flamethrower · Wild Charge · Noble Roar",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-essentia-fourth",
+      "name": "Essentia — Battle 4",
+      "location": "Lysandre Labs",
+      "category": "Postgame",
+      "phase": "Postgame — Looker Bureau",
+      "sprite": "essentia",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Emma",
+      "note": "",
+      "team": [
+        {
+          "id": 593,
+          "level": 64,
+          "ability": "Water Absorb",
+          "moves": "Rain Dance · Hex · Hydro Pump · Wring Out",
+          "item": "None"
+        },
+        {
+          "id": 637,
+          "level": 66,
+          "ability": "Flame Body",
+          "moves": "Whirlwind · Silver Wind · Quiver Dance · Heat Wave",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-essentia-fifth",
+      "name": "Essentia — Battle 5",
+      "location": "Lysandre Labs",
+      "category": "Postgame",
+      "phase": "Postgame — Looker Bureau",
+      "sprite": "essentia",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Emma",
+      "note": "",
+      "team": [
+        {
+          "id": 547,
+          "level": 63,
+          "ability": "Prankster",
+          "moves": "Gust · Tailwind · Hurricane · Moonblast",
+          "item": "None"
+        },
+        {
+          "id": 303,
+          "level": 63,
+          "ability": "Hyper Cutter",
+          "moves": "Swallow · Spit Up · Iron Head · Play Rough",
+          "item": "None"
+        },
+        {
+          "id": 210,
+          "level": 63,
+          "ability": "Intimidate",
+          "moves": "Rage · Play Rough · Payback · Crunch",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-essentia-sixth",
+      "name": "Essentia — Battle 6",
+      "location": "Lysandre Labs",
+      "category": "Postgame",
+      "phase": "Postgame — Looker Bureau",
+      "sprite": "essentia",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Emma",
+      "note": "",
+      "team": [
+        {
+          "id": 53,
+          "level": 66,
+          "ability": "Limber",
+          "moves": "Assurance · Captivate · Night Slash · Feint",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-essentia-seventh",
+      "name": "Essentia — Final battle",
+      "location": "Lysandre Labs",
+      "category": "Postgame",
+      "phase": "Postgame — Looker Bureau",
+      "sprite": "essentia",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Emma",
+      "note": "",
+      "team": [
+        {
+          "id": 169,
+          "level": 68,
+          "ability": "Inner Focus",
+          "moves": "Mean Look · Poison Fang · Haze · Air Slash",
+          "item": "None"
+        },
+        {
+          "id": 687,
+          "level": 70,
+          "ability": "Contrary",
+          "moves": "Psycho Cut · Slash · Night Slash · Superpower",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-essentia-rematch",
+      "name": "Essentia — Rematch",
+      "location": "Looker Bureau",
+      "category": "Postgame",
+      "phase": "Postgame — Looker Bureau",
+      "sprite": "essentia",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Emma",
+      "note": "Optional post-quest rematch.",
+      "team": [
+        {
+          "id": 169,
+          "level": 73,
+          "ability": "Inner Focus",
+          "moves": "Mean Look · Poison Fang · Haze · Air Slash",
+          "item": "None"
+        },
+        {
+          "id": 687,
+          "level": 75,
+          "ability": "Contrary",
+          "moves": "Psycho Cut · Slash · Night Slash · Superpower",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "xy-zygarde",
+      "name": "Zygarde",
+      "location": "Terminus Cave",
+      "category": "Special",
+      "phase": "Postgame — legendary encounters",
+      "source": "https://www.serebii.net/xy/legendary.shtml",
+      "note": "Optional legendary encounter.",
+      "team": [
+        {
+          "id": 718,
+          "level": 70,
+          "ability": "Aura Break",
+          "moves": "Crunch · Earthquake · Camouflage · Dragon Pulse",
+          "item": "None"
+        }
+      ],
+      "pokemonPortrait": 718
+    },
+    {
+      "id": "xy-mewtwo",
+      "name": "Mewtwo",
+      "location": "Unknown Dungeon",
+      "category": "Special",
+      "phase": "Postgame — legendary encounters",
+      "source": "https://www.serebii.net/xy/legendary.shtml",
+      "note": "Optional legendary encounter.",
+      "team": [
+        {
+          "id": 150,
+          "level": 70,
+          "ability": "Pressure",
+          "moves": "Recover · Psychic · Barrier · Aura Sphere",
+          "item": "None"
+        }
+      ],
+      "pokemonPortrait": 150
+    },
+    {
+      "id": "xy-legendary-bird",
+      "name": "Legendary bird",
+      "location": "Sea Spirit’s Den",
+      "category": "Special",
+      "phase": "Postgame — legendary encounters",
+      "source": "https://www.serebii.net/xy/legendary.shtml",
+      "note": "The starter determines which bird roams Kalos and can eventually be battled at Sea Spirit’s Den.",
+      "xyBird": true,
+      "variants": {
+        "Chespin": [
+          {
+            "id": 144,
+            "level": 70,
+            "ability": "Pressure",
+            "moves": "Ice Beam · Reflect · Hail · Tailwind",
+            "item": "None"
+          }
+        ],
+        "Fennekin": [
+          {
+            "id": 145,
+            "level": 70,
+            "ability": "Pressure",
+            "moves": "Agility · Discharge · Rain Dance · Light Screen",
+            "item": "None"
+          }
+        ],
+        "Froakie": [
+          {
+            "id": 146,
+            "level": 70,
+            "ability": "Pressure",
+            "moves": "Safeguard · Air Slash · Sunny Day · Heat Wave",
+            "item": "None"
+          }
+        ]
+      }
+    }
+  ]
+}
