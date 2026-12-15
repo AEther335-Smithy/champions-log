@@ -1,0 +1,1557 @@
+{
+  "version": 1,
+  "battles": [
+    {
+      "id": "bw2-cheren",
+      "name": "Cheren",
+      "location": "Aspertia City",
+      "category": "Gym",
+      "phase": "Unova",
+      "sprite": "cheren",
+      "source": "https://www.serebii.net/black2white2/gyms.shtml",
+      "team": [
+        {
+          "id": 504,
+          "level": 11,
+          "ability": "Keen Eye",
+          "moves": "Work Up · Bite · Tackle · Detect",
+          "item": "None"
+        },
+        {
+          "id": 506,
+          "level": 13,
+          "ability": "Vital Spirit",
+          "moves": "Work Up · Bite · Tackle · Helping Hand",
+          "item": "None"
+        }
+      ],
+      "note": "Normal Mode."
+    },
+    {
+      "id": "bw2-roxie",
+      "name": "Roxie",
+      "location": "Virbank City",
+      "category": "Gym",
+      "phase": "Unova",
+      "sprite": "roxie",
+      "source": "https://www.serebii.net/black2white2/gyms.shtml",
+      "team": [
+        {
+          "id": 109,
+          "level": 16,
+          "ability": "Levitate",
+          "moves": "Smog · Assurance · Tackle · Clear Smog",
+          "item": "None"
+        },
+        {
+          "id": 544,
+          "level": 18,
+          "ability": "Poison Point",
+          "moves": "Venoshock · Poison Sting · Protect · Pursuit",
+          "item": "None"
+        }
+      ],
+      "note": "Normal Mode."
+    },
+    {
+      "id": "bw2-burgh",
+      "name": "Burgh",
+      "location": "Castelia City",
+      "category": "Gym",
+      "phase": "Unova",
+      "sprite": "burgh",
+      "source": "https://www.serebii.net/black2white2/gyms.shtml",
+      "team": [
+        {
+          "id": 541,
+          "level": 22,
+          "ability": "Leaf Guard",
+          "moves": "Struggle Bug · Razor Leaf · String Shot · Protect",
+          "item": "None"
+        },
+        {
+          "id": 557,
+          "level": 22,
+          "ability": "Sturdy",
+          "moves": "Struggle Bug · Smack Down · Faint Attack · Rock Polish",
+          "item": "None"
+        },
+        {
+          "id": 542,
+          "level": 24,
+          "ability": "Swarm",
+          "moves": "Struggle Bug · Razor Leaf · Cut · String Shot",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "note": "Normal Mode."
+    },
+    {
+      "id": "bw2-elesa",
+      "name": "Elesa",
+      "location": "Nimbasa City",
+      "category": "Gym",
+      "phase": "Unova",
+      "sprite": "elesa",
+      "source": "https://www.serebii.net/black2white2/gyms.shtml",
+      "team": [
+        {
+          "id": 587,
+          "level": 28,
+          "ability": "Static",
+          "moves": "Volt Switch · Quick Attack · Pursuit · Electro Ball",
+          "item": "None"
+        },
+        {
+          "id": 180,
+          "level": 28,
+          "ability": "Static",
+          "moves": "Volt Switch · Take Down · Thunder Wave · Electro Ball",
+          "item": "None"
+        },
+        {
+          "id": 523,
+          "level": 30,
+          "ability": "Motor Drive",
+          "moves": "Volt Switch · Flame Charge · Quick Attack · Pursuit",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "note": "Normal Mode."
+    },
+    {
+      "id": "bw2-clay",
+      "name": "Clay",
+      "location": "Driftveil City",
+      "category": "Gym",
+      "phase": "Unova",
+      "sprite": "clay",
+      "source": "https://www.serebii.net/black2white2/gyms.shtml",
+      "team": [
+        {
+          "id": 552,
+          "level": 31,
+          "ability": "Intimidate",
+          "moves": "Bulldoze · Crunch · Sand Tomb · Torment",
+          "item": "None"
+        },
+        {
+          "id": 28,
+          "level": 31,
+          "ability": "Sand Veil",
+          "moves": "Bulldoze · Crush Claw · Rollout · Fury Cutter",
+          "item": "None"
+        },
+        {
+          "id": 530,
+          "level": 33,
+          "ability": "Sand Force",
+          "moves": "Bulldoze · Metal Claw · Slash · Rock Slide",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "note": "Normal Mode."
+    },
+    {
+      "id": "bw2-skyla",
+      "name": "Skyla",
+      "location": "Mistralton City",
+      "category": "Gym",
+      "phase": "Unova",
+      "sprite": "skyla",
+      "source": "https://www.serebii.net/black2white2/gyms.shtml",
+      "team": [
+        {
+          "id": 528,
+          "level": 37,
+          "ability": "Unaware",
+          "moves": "Acrobatics · Heart Stamp · Assurance · Attract",
+          "item": "None"
+        },
+        {
+          "id": 227,
+          "level": 37,
+          "ability": "Sturdy",
+          "moves": "Air Cutter · Steel Wing · Fury Attack · Agility",
+          "item": "None"
+        },
+        {
+          "id": 581,
+          "level": 39,
+          "ability": "Big Pecks",
+          "moves": "Air Slash · Bubble Beam · Roost · Feather Dance",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "note": "Normal Mode."
+    },
+    {
+      "id": "bw2-drayden",
+      "name": "Drayden",
+      "location": "Opelucid City",
+      "category": "Gym",
+      "phase": "Unova",
+      "sprite": "drayden",
+      "source": "https://www.serebii.net/black2white2/gyms.shtml",
+      "team": [
+        {
+          "id": 621,
+          "level": 46,
+          "ability": "Sheer Force",
+          "moves": "Dragon Tail · Revenge · Slash · Crunch",
+          "item": "None"
+        },
+        {
+          "id": 330,
+          "level": 46,
+          "ability": "Levitate",
+          "moves": "Dragon Tail · Crunch · Earth Power · Rock Slide",
+          "item": "None"
+        },
+        {
+          "id": 612,
+          "level": 48,
+          "ability": "Mold Breaker",
+          "moves": "Dragon Tail · Slash · Assurance · Dragon Dance",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "note": "Normal Mode."
+    },
+    {
+      "id": "bw2-marlon",
+      "name": "Marlon",
+      "location": "Humilau City",
+      "category": "Gym",
+      "phase": "Unova",
+      "sprite": "marlon",
+      "source": "https://www.serebii.net/black2white2/gyms.shtml",
+      "team": [
+        {
+          "id": 565,
+          "level": 49,
+          "ability": "Sturdy",
+          "moves": "Scald · Smack Down · Crunch · Shell Smash",
+          "item": "None"
+        },
+        {
+          "id": 321,
+          "level": 49,
+          "ability": "Water Veil",
+          "moves": "Scald · Rollout · Bounce · Amnesia",
+          "item": "None"
+        },
+        {
+          "id": 593,
+          "level": 51,
+          "ability": "Cursed Body",
+          "moves": "Scald · Ominous Wind · Brine · Recover",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "note": "Normal Mode."
+    },
+    {
+      "id": "bw2-shauntal",
+      "name": "Shauntal",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Pokémon League",
+      "sprite": "shauntal",
+      "source": "https://www.serebii.net/black2white2/elitefour.shtml",
+      "team": [
+        {
+          "id": 563,
+          "level": 56,
+          "ability": "Mummy",
+          "moves": "Will-O-Wisp · Grass Knot · Psychic · Shadow Ball",
+          "item": "None"
+        },
+        {
+          "id": 426,
+          "level": 56,
+          "ability": "Aftermath",
+          "moves": "Psychic · Thunderbolt · Acrobatics · Shadow Ball",
+          "item": "None"
+        },
+        {
+          "id": 623,
+          "level": 56,
+          "ability": "Iron Fist",
+          "moves": "Heavy Slam · Earthquake · Brick Break · Shadow Punch",
+          "item": "None"
+        },
+        {
+          "id": 609,
+          "level": 58,
+          "ability": "Flame Body",
+          "moves": "Energy Ball · Fire Blast · Psychic · Shadow Ball",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "note": "Normal Mode."
+    },
+    {
+      "id": "bw2-grimsley",
+      "name": "Grimsley",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Pokémon League",
+      "sprite": "grimsley",
+      "source": "https://www.serebii.net/black2white2/elitefour.shtml",
+      "team": [
+        {
+          "id": 510,
+          "level": 56,
+          "ability": "Limber",
+          "moves": "Night Slash · Fake Out · Aerial Ace · Attract",
+          "item": "None"
+        },
+        {
+          "id": 560,
+          "level": 56,
+          "ability": "Moxie",
+          "moves": "Crunch · Brick Break · Poison Jab · Rock Tomb",
+          "item": "None"
+        },
+        {
+          "id": 553,
+          "level": 56,
+          "ability": "Intimidate",
+          "moves": "Crunch · Dragon Claw · Earthquake · Rock Tomb",
+          "item": "None"
+        },
+        {
+          "id": 625,
+          "level": 58,
+          "ability": "Defiant",
+          "moves": "Night Slash · X-Scissor · Metal Claw · Aerial Ace",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "note": "Normal Mode."
+    },
+    {
+      "id": "bw2-caitlin",
+      "name": "Caitlin",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Pokémon League",
+      "sprite": "caitlin",
+      "source": "https://www.serebii.net/black2white2/elitefour.shtml",
+      "team": [
+        {
+          "id": 518,
+          "level": 56,
+          "ability": "Synchronize",
+          "moves": "Charge Beam · Dream Eater · Yawn · Reflect",
+          "item": "None"
+        },
+        {
+          "id": 579,
+          "level": 56,
+          "ability": "Magic Guard",
+          "moves": "Psychic · Energy Ball · Focus Blast · Recover",
+          "item": "None"
+        },
+        {
+          "id": 561,
+          "level": 56,
+          "ability": "Wonder Skin",
+          "moves": "Psychic · Shadow Ball · Ice Beam · Air Slash",
+          "item": "None"
+        },
+        {
+          "id": 576,
+          "level": 58,
+          "ability": "Frisk",
+          "moves": "Psychic · Shadow Ball · Thunderbolt · Calm Mind",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "note": "Normal Mode."
+    },
+    {
+      "id": "bw2-marshal",
+      "name": "Marshal",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Pokémon League",
+      "sprite": "marshal",
+      "source": "https://www.serebii.net/black2white2/elitefour.shtml",
+      "team": [
+        {
+          "id": 538,
+          "level": 56,
+          "ability": "Guts",
+          "moves": "Storm Throw · Bulldoze · Rock Tomb · Payback",
+          "item": "None"
+        },
+        {
+          "id": 539,
+          "level": 56,
+          "ability": "Sturdy",
+          "moves": "Brick Break · Retaliate · Rock Slide · Payback",
+          "item": "None"
+        },
+        {
+          "id": 620,
+          "level": 56,
+          "ability": "Regenerator",
+          "moves": "High Jump Kick · U-turn · Bounce · Retaliate",
+          "item": "None"
+        },
+        {
+          "id": 534,
+          "level": 58,
+          "ability": "Guts",
+          "moves": "Hammer Arm · Bulk Up · Stone Edge · Retaliate",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "note": "Normal Mode."
+    },
+    {
+      "id": "bw2-iris",
+      "name": "Iris",
+      "location": "Pokémon League",
+      "category": "Champion",
+      "phase": "Pokémon League",
+      "sprite": "iris",
+      "source": "https://www.serebii.net/black2white2/elitefour.shtml",
+      "team": [
+        {
+          "id": 635,
+          "level": 57,
+          "ability": "Levitate",
+          "moves": "Flamethrower · Charge Beam · Dragon Pulse · Surf",
+          "item": "None"
+        },
+        {
+          "id": 621,
+          "level": 57,
+          "ability": "Sheer Force",
+          "moves": "Rock Slide · Flamethrower · Dragon Tail · Focus Blast",
+          "item": "Life Orb"
+        },
+        {
+          "id": 567,
+          "level": 57,
+          "ability": "Defeatist",
+          "moves": "Acrobatics · Rock Slide · Dragon Claw · Endeavor",
+          "item": "None"
+        },
+        {
+          "id": 306,
+          "level": 57,
+          "ability": "Rock Head",
+          "moves": "Earthquake · Double-Edge · Rock Slide · Autotomize",
+          "item": "None"
+        },
+        {
+          "id": 131,
+          "level": 57,
+          "ability": "Water Absorb",
+          "moves": "Surf · Ice Beam · Thunderbolt · Sing",
+          "item": "None"
+        },
+        {
+          "id": 612,
+          "level": 59,
+          "ability": "Mold Breaker",
+          "moves": "Earthquake · X-Scissor · Dual Chop · Dragon Dance",
+          "item": "Focus Sash"
+        }
+      ],
+      "note": "Normal Mode."
+    },
+    {
+      "id": "bw2-shauntal-rematch",
+      "name": "Shauntal (Rematch)",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Postgame",
+      "sprite": "shauntal",
+      "source": "https://www.serebii.net/black2white2/elitefour.shtml",
+      "team": [
+        {
+          "id": 563,
+          "level": 72,
+          "ability": "Mummy",
+          "moves": "Shadow Ball · Psychic · Will-O-Wisp · Energy Ball",
+          "item": "None"
+        },
+        {
+          "id": 429,
+          "level": 72,
+          "ability": "Levitate",
+          "moves": "Shadow Ball · Psychic · Power Gem · Perish Song",
+          "item": "None"
+        },
+        {
+          "id": 478,
+          "level": 72,
+          "ability": "Snow Cloak",
+          "moves": "Shadow Ball · Psychic · Blizzard · Ice Shard",
+          "item": "None"
+        },
+        {
+          "id": 426,
+          "level": 72,
+          "ability": "Unburden",
+          "moves": "Shadow Ball · Psychic · Acrobatics · Thunder",
+          "item": "Flying Gem"
+        },
+        {
+          "id": 623,
+          "level": 72,
+          "ability": "Iron Fist",
+          "moves": "Shadow Punch · Earthquake · Hammer Arm · Stone Edge",
+          "item": "None"
+        },
+        {
+          "id": 609,
+          "level": 74,
+          "ability": "Flame Body",
+          "moves": "Shadow Ball · Psychic · Fire Blast · Energy Ball",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "note": "Normal Mode."
+    },
+    {
+      "id": "bw2-grimsley-rematch",
+      "name": "Grimsley (Rematch)",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Postgame",
+      "sprite": "grimsley",
+      "source": "https://www.serebii.net/black2white2/elitefour.shtml",
+      "team": [
+        {
+          "id": 510,
+          "level": 72,
+          "ability": "Unburden",
+          "moves": "Sucker Punch · Fake Out · Aerial Ace · Attract",
+          "item": "Normal Gem"
+        },
+        {
+          "id": 430,
+          "level": 72,
+          "ability": "Super Luck",
+          "moves": "Night Slash · Psychic · Aerial Ace · Haze",
+          "item": "None"
+        },
+        {
+          "id": 560,
+          "level": 72,
+          "ability": "Moxie",
+          "moves": "Head Smash · Crunch · High Jump Kick · Poison Jab",
+          "item": "None"
+        },
+        {
+          "id": 229,
+          "level": 72,
+          "ability": "Flash Fire",
+          "moves": "Thunder Fang · Fire Blast · Sludge Bomb · Crunch",
+          "item": "None"
+        },
+        {
+          "id": 553,
+          "level": 72,
+          "ability": "Intimidate",
+          "moves": "Rock Slide · Earthquake · Crunch · Outrage",
+          "item": "None"
+        },
+        {
+          "id": 625,
+          "level": 74,
+          "ability": "Defiant",
+          "moves": "Guillotine · Night Slash · X-Scissor · Aerial Ace",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "note": "Normal Mode."
+    },
+    {
+      "id": "bw2-caitlin-rematch",
+      "name": "Caitlin (Rematch)",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Postgame",
+      "sprite": "caitlin",
+      "source": "https://www.serebii.net/black2white2/elitefour.shtml",
+      "team": [
+        {
+          "id": 518,
+          "level": 72,
+          "ability": "Synchronize",
+          "moves": "Charge Beam · Dream Eater · Yawn · Reflect",
+          "item": "None"
+        },
+        {
+          "id": 561,
+          "level": 72,
+          "ability": "Wonder Skin",
+          "moves": "Air Slash · Psychic · Flash Cannon · Ice Beam",
+          "item": "None"
+        },
+        {
+          "id": 475,
+          "level": 72,
+          "ability": "Steadfast",
+          "moves": "Close Combat · Leaf Blade · Psycho Cut · Night Slash",
+          "item": "None"
+        },
+        {
+          "id": 579,
+          "level": 72,
+          "ability": "Magic Guard",
+          "moves": "Psychic · Thunder · Recover · Focus Blast",
+          "item": "Leftovers"
+        },
+        {
+          "id": 576,
+          "level": 72,
+          "ability": "Frisk",
+          "moves": "Psychic · Shadow Ball · Flatter · Thunderbolt",
+          "item": "None"
+        },
+        {
+          "id": 376,
+          "level": 74,
+          "ability": "Clear Body",
+          "moves": "Zen Headbutt · Bullet Punch · Earthquake · Hammer Arm",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "note": "Normal Mode."
+    },
+    {
+      "id": "bw2-marshal-rematch",
+      "name": "Marshal (Rematch)",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Postgame",
+      "sprite": "marshal",
+      "source": "https://www.serebii.net/black2white2/elitefour.shtml",
+      "team": [
+        {
+          "id": 538,
+          "level": 72,
+          "ability": "Guts",
+          "moves": "Superpower · Earthquake · Stone Edge · Payback",
+          "item": "None"
+        },
+        {
+          "id": 539,
+          "level": 72,
+          "ability": "Sturdy",
+          "moves": "Close Combat · Retaliate · Stone Edge · Poison Jab",
+          "item": "Muscle Band"
+        },
+        {
+          "id": 308,
+          "level": 72,
+          "ability": "Pure Power",
+          "moves": "High Jump Kick · Fire Punch · Ice Punch · Thunder Punch",
+          "item": "None"
+        },
+        {
+          "id": 448,
+          "level": 72,
+          "ability": "Inner Focus",
+          "moves": "Aura Sphere · Dragon Pulse · Extreme Speed · Shadow Ball",
+          "item": "None"
+        },
+        {
+          "id": 620,
+          "level": 72,
+          "ability": "Regenerator",
+          "moves": "High Jump Kick · U-turn · Acrobatics · Fake Out",
+          "item": "None"
+        },
+        {
+          "id": 534,
+          "level": 74,
+          "ability": "Sheer Force",
+          "moves": "Hammer Arm · Bulk Up · Stone Edge · Earthquake",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "note": "Normal Mode."
+    },
+    {
+      "id": "bw2-iris-rematch",
+      "name": "Iris (Rematch)",
+      "location": "Pokémon League",
+      "category": "Champion",
+      "phase": "Postgame",
+      "sprite": "iris",
+      "source": "https://www.serebii.net/black2white2/elitefour.shtml",
+      "team": [
+        {
+          "id": 635,
+          "level": 76,
+          "ability": "Levitate",
+          "moves": "Fire Blast · Focus Blast · Dragon Pulse · Surf",
+          "item": "None"
+        },
+        {
+          "id": 621,
+          "level": 76,
+          "ability": "Sheer Force",
+          "moves": "Fire Punch · Thunder Punch · Outrage · Focus Blast",
+          "item": "Life Orb"
+        },
+        {
+          "id": 567,
+          "level": 76,
+          "ability": "Defeatist",
+          "moves": "Acrobatics · Stone Edge · Dragon Claw · Endeavor",
+          "item": "None"
+        },
+        {
+          "id": 306,
+          "level": 76,
+          "ability": "Rock Head",
+          "moves": "Earthquake · Double-Edge · Stone Edge · Autotomize",
+          "item": "None"
+        },
+        {
+          "id": 131,
+          "level": 76,
+          "ability": "Water Absorb",
+          "moves": "Hydro Pump · Blizzard · Thunder · Sing",
+          "item": "None"
+        },
+        {
+          "id": 612,
+          "level": 78,
+          "ability": "Mold Breaker",
+          "moves": "Earthquake · Guillotine · Outrage · Dragon Dance",
+          "item": "Focus Sash"
+        }
+      ],
+      "note": "Normal Mode."
+    },
+    {
+      "id": "bw2-cheren-challenge",
+      "name": "Cheren — Challenge Mode",
+      "location": "Aspertia City",
+      "category": "Gym",
+      "phase": "Challenge Mode — Unova",
+      "sprite": "cheren",
+      "source": "https://www.serebii.net/black2white2/gyms.shtml",
+      "team": [
+        {
+          "id": 504,
+          "level": 12,
+          "ability": "Keen Eye",
+          "moves": "Work Up · Bite · Tackle · Detect",
+          "item": "None"
+        },
+        {
+          "id": 519,
+          "level": 12,
+          "ability": "Super Luck",
+          "moves": "Work Up · Quick Attack · Leer · Growl",
+          "item": "None"
+        },
+        {
+          "id": 506,
+          "level": 14,
+          "ability": "Vital Spirit",
+          "moves": "Work Up · Bite · Tackle · Helping Hand",
+          "item": "Oran Berry"
+        }
+      ],
+      "note": "Challenge Mode only; listed levels are displayed in-game levels."
+    },
+    {
+      "id": "bw2-roxie-challenge",
+      "name": "Roxie — Challenge Mode",
+      "location": "Virbank City",
+      "category": "Gym",
+      "phase": "Challenge Mode — Unova",
+      "sprite": "roxie",
+      "source": "https://www.serebii.net/black2white2/gyms.shtml",
+      "team": [
+        {
+          "id": 109,
+          "level": 17,
+          "ability": "Levitate",
+          "moves": "Venoshock · Assurance · Tackle · Smog",
+          "item": "Oran Berry"
+        },
+        {
+          "id": 88,
+          "level": 17,
+          "ability": "Stench",
+          "moves": "Venoshock · Mud-Slap · Disable · Poison Gas",
+          "item": "None"
+        },
+        {
+          "id": 544,
+          "level": 19,
+          "ability": "Poison Point",
+          "moves": "Venoshock · Poison Sting · Protect · Rollout",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "note": "Challenge Mode only; listed levels are displayed in-game levels."
+    },
+    {
+      "id": "bw2-burgh-challenge",
+      "name": "Burgh — Challenge Mode",
+      "location": "Castelia City",
+      "category": "Gym",
+      "phase": "Challenge Mode — Unova",
+      "sprite": "burgh",
+      "source": "https://www.serebii.net/black2white2/gyms.shtml",
+      "team": [
+        {
+          "id": 557,
+          "level": 24,
+          "ability": "Sturdy",
+          "moves": "Struggle Bug · Rock Blast · Faint Attack · Rock Polish",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 616,
+          "level": 24,
+          "ability": "Shell Armor",
+          "moves": "Struggle Bug · Mega Drain · Acid · Curse",
+          "item": "None"
+        },
+        {
+          "id": 588,
+          "level": 24,
+          "ability": "Shed Skin",
+          "moves": "Struggle Bug · Headbutt · Aerial Ace · Endure",
+          "item": "None"
+        },
+        {
+          "id": 542,
+          "level": 26,
+          "ability": "Swarm",
+          "moves": "Struggle Bug · Razor Leaf · Aerial Ace · Grass Whistle",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "note": "Challenge Mode only; listed levels are displayed in-game levels."
+    },
+    {
+      "id": "bw2-elesa-challenge",
+      "name": "Elesa — Challenge Mode",
+      "location": "Nimbasa City",
+      "category": "Gym",
+      "phase": "Challenge Mode — Unova",
+      "sprite": "elesa",
+      "source": "https://www.serebii.net/black2white2/gyms.shtml",
+      "team": [
+        {
+          "id": 587,
+          "level": 30,
+          "ability": "Static",
+          "moves": "Volt Switch · Quick Attack · Pursuit · Aerial Ace",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 180,
+          "level": 30,
+          "ability": "Static",
+          "moves": "Volt Switch · Take Down · Thunder Wave · Confuse Ray",
+          "item": "None"
+        },
+        {
+          "id": 595,
+          "level": 30,
+          "ability": "Unnerve",
+          "moves": "Volt Switch · X-Scissor · Thunder Wave · Energy Ball",
+          "item": "None"
+        },
+        {
+          "id": 523,
+          "level": 32,
+          "ability": "Motor Drive",
+          "moves": "Volt Switch · Flame Charge · Stomp · Pursuit",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "note": "Challenge Mode only; listed levels are displayed in-game levels."
+    },
+    {
+      "id": "bw2-clay-challenge",
+      "name": "Clay — Challenge Mode",
+      "location": "Driftveil City",
+      "category": "Gym",
+      "phase": "Challenge Mode — Unova",
+      "sprite": "clay",
+      "source": "https://www.serebii.net/black2white2/gyms.shtml",
+      "team": [
+        {
+          "id": 552,
+          "level": 34,
+          "ability": "Intimidate",
+          "moves": "Bulldoze · Crunch · Sandstorm · Torment",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 28,
+          "level": 34,
+          "ability": "Sand Veil",
+          "moves": "Bulldoze · Crush Claw · Rock Slide · Hone Claws",
+          "item": "None"
+        },
+        {
+          "id": 95,
+          "level": 34,
+          "ability": "Sturdy",
+          "moves": "Bulldoze · Rock Slide · Explosion · Rock Polish",
+          "item": "None"
+        },
+        {
+          "id": 530,
+          "level": 36,
+          "ability": "Sand Force",
+          "moves": "Bulldoze · Metal Claw · Slash · Rock Slide",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "note": "Challenge Mode only; listed levels are displayed in-game levels."
+    },
+    {
+      "id": "bw2-skyla-challenge",
+      "name": "Skyla — Challenge Mode",
+      "location": "Mistralton City",
+      "category": "Gym",
+      "phase": "Challenge Mode — Unova",
+      "sprite": "skyla",
+      "source": "https://www.serebii.net/black2white2/gyms.shtml",
+      "team": [
+        {
+          "id": 528,
+          "level": 40,
+          "ability": "Unaware",
+          "moves": "Acrobatics · Psychic · Energy Ball · Attract",
+          "item": "None"
+        },
+        {
+          "id": 227,
+          "level": 40,
+          "ability": "Sturdy",
+          "moves": "Aerial Ace · Steel Wing · X-Scissor · Agility",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 561,
+          "level": 40,
+          "ability": "Magic Guard",
+          "moves": "Air Cutter · Psychic · Flash Cannon · Hypnosis",
+          "item": "None"
+        },
+        {
+          "id": 581,
+          "level": 42,
+          "ability": "Big Pecks",
+          "moves": "Air Slash · Surf · Roost · Feather Dance",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "note": "Challenge Mode only; listed levels are displayed in-game levels."
+    },
+    {
+      "id": "bw2-drayden-challenge",
+      "name": "Drayden — Challenge Mode",
+      "location": "Opelucid City",
+      "category": "Gym",
+      "phase": "Challenge Mode — Unova",
+      "sprite": "drayden",
+      "source": "https://www.serebii.net/black2white2/gyms.shtml",
+      "team": [
+        {
+          "id": 621,
+          "level": 50,
+          "ability": "Sheer Force",
+          "moves": "Dragon Tail · Revenge · Rock Slide · Crunch",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 330,
+          "level": 50,
+          "ability": "Levitate",
+          "moves": "Dragon Tail · Crunch · Earth Power · Rock Slide",
+          "item": "None"
+        },
+        {
+          "id": 334,
+          "level": 50,
+          "ability": "Natural Cure",
+          "moves": "Dragon Pulse · Cotton Guard · Sing · Fire Blast",
+          "item": "None"
+        },
+        {
+          "id": 612,
+          "level": 52,
+          "ability": "Mold Breaker",
+          "moves": "Dragon Tail · Shadow Claw · X-Scissor · Dragon Dance",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "note": "Challenge Mode only; listed levels are displayed in-game levels."
+    },
+    {
+      "id": "bw2-marlon-challenge",
+      "name": "Marlon — Challenge Mode",
+      "location": "Humilau City",
+      "category": "Gym",
+      "phase": "Challenge Mode — Unova",
+      "sprite": "marlon",
+      "source": "https://www.serebii.net/black2white2/gyms.shtml",
+      "team": [
+        {
+          "id": 321,
+          "level": 53,
+          "ability": "Water Veil",
+          "moves": "Scald · Rain Dance · Ice Beam · Earthquake",
+          "item": "None"
+        },
+        {
+          "id": 565,
+          "level": 53,
+          "ability": "Sturdy",
+          "moves": "Scald · Rock Slide · Crunch · Shell Smash",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 226,
+          "level": 53,
+          "ability": "Swift Swim",
+          "moves": "Scald · Air Slash · Ice Beam · Confuse Ray",
+          "item": "None"
+        },
+        {
+          "id": 593,
+          "level": 55,
+          "ability": "Cursed Body",
+          "moves": "Scald · Shadow Ball · Energy Ball · Recover",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "note": "Challenge Mode only; listed levels are displayed in-game levels."
+    },
+    {
+      "id": "bw2-shauntal-challenge",
+      "name": "Shauntal — Challenge Mode",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Challenge Mode — Pokémon League",
+      "sprite": "shauntal",
+      "source": "https://www.serebii.net/black2white2/elitefour.shtml",
+      "team": [
+        {
+          "id": 563,
+          "level": 60,
+          "ability": "Mummy",
+          "moves": "Will-O-Wisp · Grass Knot · Psychic · Shadow Ball",
+          "item": "Leftovers"
+        },
+        {
+          "id": 426,
+          "level": 60,
+          "ability": "Unburden",
+          "moves": "Psychic · Thunderbolt · Acrobatics · Shadow Ball",
+          "item": "Flying Gem"
+        },
+        {
+          "id": 623,
+          "level": 60,
+          "ability": "Iron Fist",
+          "moves": "Heavy Slam · Earthquake · Brick Break · Shadow Punch",
+          "item": "Expert Belt"
+        },
+        {
+          "id": 354,
+          "level": 60,
+          "ability": "Insomnia",
+          "moves": "Shadow Claw · Will-O-Wisp · Psychic · Sucker Punch",
+          "item": "Muscle Band"
+        },
+        {
+          "id": 609,
+          "level": 62,
+          "ability": "Flame Body",
+          "moves": "Energy Ball · Fire Blast · Psychic · Shadow Ball",
+          "item": "Choice Scarf"
+        }
+      ],
+      "note": "Challenge Mode only; listed levels are displayed in-game levels."
+    },
+    {
+      "id": "bw2-grimsley-challenge",
+      "name": "Grimsley — Challenge Mode",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Challenge Mode — Pokémon League",
+      "sprite": "grimsley",
+      "source": "https://www.serebii.net/black2white2/elitefour.shtml",
+      "team": [
+        {
+          "id": 510,
+          "level": 60,
+          "ability": "Unburden",
+          "moves": "Night Slash · Fake Out · Aerial Ace · Attract",
+          "item": "Normal Gem"
+        },
+        {
+          "id": 560,
+          "level": 60,
+          "ability": "Moxie",
+          "moves": "Crunch · Brick Break · Poison Jab · Rock Tomb",
+          "item": "Leftovers"
+        },
+        {
+          "id": 553,
+          "level": 60,
+          "ability": "Intimidate",
+          "moves": "Crunch · Dragon Claw · Earthquake · Rock Tomb",
+          "item": "Expert Belt"
+        },
+        {
+          "id": 359,
+          "level": 60,
+          "ability": "Super Luck",
+          "moves": "Night Slash · Psycho Cut · X-Scissor · Swords Dance",
+          "item": "Muscle Band"
+        },
+        {
+          "id": 625,
+          "level": 62,
+          "ability": "Defiant",
+          "moves": "Night Slash · X-Scissor · Metal Claw · Aerial Ace",
+          "item": "Quick Claw"
+        }
+      ],
+      "note": "Challenge Mode only; listed levels are displayed in-game levels."
+    },
+    {
+      "id": "bw2-caitlin-challenge",
+      "name": "Caitlin — Challenge Mode",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Challenge Mode — Pokémon League",
+      "sprite": "caitlin",
+      "source": "https://www.serebii.net/black2white2/elitefour.shtml",
+      "team": [
+        {
+          "id": 518,
+          "level": 60,
+          "ability": "Synchronize",
+          "moves": "Charge Beam · Dream Eater · Hypnosis · Reflect",
+          "item": "Zoom Lens"
+        },
+        {
+          "id": 579,
+          "level": 60,
+          "ability": "Magic Guard",
+          "moves": "Psychic · Energy Ball · Focus Blast · Recover",
+          "item": "Leftovers"
+        },
+        {
+          "id": 561,
+          "level": 60,
+          "ability": "Wonder Skin",
+          "moves": "Psychic · Shadow Ball · Ice Beam · Air Slash",
+          "item": "Expert Belt"
+        },
+        {
+          "id": 576,
+          "level": 60,
+          "ability": "Frisk",
+          "moves": "Psychic · Shadow Ball · Thunderbolt · Calm Mind",
+          "item": "Wise Glasses"
+        },
+        {
+          "id": 376,
+          "level": 62,
+          "ability": "Clear Body",
+          "moves": "Zen Headbutt · Bullet Punch · Hammer Arm · Shadow Ball",
+          "item": "Life Orb"
+        }
+      ],
+      "note": "Challenge Mode only; listed levels are displayed in-game levels."
+    },
+    {
+      "id": "bw2-marshal-challenge",
+      "name": "Marshal — Challenge Mode",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Challenge Mode — Pokémon League",
+      "sprite": "marshal",
+      "source": "https://www.serebii.net/black2white2/elitefour.shtml",
+      "team": [
+        {
+          "id": 538,
+          "level": 60,
+          "ability": "Guts",
+          "moves": "Storm Throw · Bulldoze · Rock Tomb · Payback",
+          "item": "Leftovers"
+        },
+        {
+          "id": 539,
+          "level": 60,
+          "ability": "Sturdy",
+          "moves": "Brick Break · Retaliate · Rock Slide · Payback",
+          "item": "Muscle Band"
+        },
+        {
+          "id": 620,
+          "level": 60,
+          "ability": "Regenerator",
+          "moves": "High Jump Kick · U-turn · Bounce · Retaliate",
+          "item": "Expert Belt"
+        },
+        {
+          "id": 448,
+          "level": 60,
+          "ability": "Inner Focus",
+          "moves": "Aura Sphere · Shadow Ball · Psychic · Calm Mind",
+          "item": "Wise Glasses"
+        },
+        {
+          "id": 534,
+          "level": 62,
+          "ability": "Guts",
+          "moves": "Hammer Arm · Bulk Up · Stone Edge · Earthquake",
+          "item": "Flame Orb"
+        }
+      ],
+      "note": "Challenge Mode only; listed levels are displayed in-game levels."
+    },
+    {
+      "id": "bw2-iris-challenge",
+      "name": "Iris — Challenge Mode",
+      "location": "Pokémon League",
+      "category": "Champion",
+      "phase": "Challenge Mode — Pokémon League",
+      "sprite": "iris",
+      "source": "https://www.serebii.net/black2white2/elitefour.shtml",
+      "team": [
+        {
+          "id": 635,
+          "level": 61,
+          "ability": "Levitate",
+          "moves": "Fire Blast · Focus Blast · Dragon Pulse · Surf",
+          "item": "Wise Glasses"
+        },
+        {
+          "id": 621,
+          "level": 61,
+          "ability": "Sheer Force",
+          "moves": "Fire Punch · Thunder Punch · Outrage · Focus Blast",
+          "item": "Life Orb"
+        },
+        {
+          "id": 567,
+          "level": 61,
+          "ability": "Defeatist",
+          "moves": "Acrobatics · Stone Edge · Dragon Claw · Endeavor",
+          "item": "Flying Gem"
+        },
+        {
+          "id": 306,
+          "level": 61,
+          "ability": "Rock Head",
+          "moves": "Earthquake · Double-Edge · Head Smash · Autotomize",
+          "item": "Muscle Band"
+        },
+        {
+          "id": 131,
+          "level": 61,
+          "ability": "Water Absorb",
+          "moves": "Hydro Pump · Blizzard · Thunder · Sing",
+          "item": "Wide Lens"
+        },
+        {
+          "id": 612,
+          "level": 63,
+          "ability": "Mold Breaker",
+          "moves": "Earthquake · X-Scissor · Outrage · Dragon Dance",
+          "item": "Focus Sash"
+        }
+      ],
+      "note": "Challenge Mode only; listed levels are displayed in-game levels."
+    },
+    {
+      "id": "bw2-shauntal-rematch-challenge",
+      "name": "Shauntal (Rematch) — Challenge Mode",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Challenge Mode — Postgame",
+      "sprite": "shauntal",
+      "source": "https://www.serebii.net/black2white2/elitefour.shtml",
+      "team": [
+        {
+          "id": 563,
+          "level": 77,
+          "ability": "Mummy",
+          "moves": "Shadow Ball · Psychic · Will-O-Wisp · Energy Ball",
+          "item": "Leftovers"
+        },
+        {
+          "id": 94,
+          "level": 77,
+          "ability": "Levitate",
+          "moves": "Shadow Ball · Focus Blast · Sludge Bomb · Dark Pulse",
+          "item": "Expert Belt"
+        },
+        {
+          "id": 478,
+          "level": 77,
+          "ability": "Snow Cloak",
+          "moves": "Shadow Ball · Psychic · Blizzard · Ice Shard",
+          "item": "Wise Glasses"
+        },
+        {
+          "id": 426,
+          "level": 77,
+          "ability": "Unburden",
+          "moves": "Shadow Ball · Psychic · Acrobatics · Thunder",
+          "item": "Flying Gem"
+        },
+        {
+          "id": 623,
+          "level": 77,
+          "ability": "Iron Fist",
+          "moves": "Shadow Punch · Earthquake · Hammer Arm · Stone Edge",
+          "item": "Muscle Band"
+        },
+        {
+          "id": 609,
+          "level": 79,
+          "ability": "Flame Body",
+          "moves": "Shadow Ball · Psychic · Fire Blast · Energy Ball",
+          "item": "Choice Scarf"
+        }
+      ],
+      "note": "Challenge Mode only; listed levels are displayed in-game levels."
+    },
+    {
+      "id": "bw2-grimsley-rematch-challenge",
+      "name": "Grimsley (Rematch) — Challenge Mode",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Challenge Mode — Postgame",
+      "sprite": "grimsley",
+      "source": "https://www.serebii.net/black2white2/elitefour.shtml",
+      "team": [
+        {
+          "id": 430,
+          "level": 77,
+          "ability": "Super Luck",
+          "moves": "Night Slash · Psychic · Aerial Ace · Haze",
+          "item": "Scope Lens"
+        },
+        {
+          "id": 560,
+          "level": 77,
+          "ability": "Moxie",
+          "moves": "Head Smash · Crunch · High Jump Kick · Poison Jab",
+          "item": "Leftovers"
+        },
+        {
+          "id": 553,
+          "level": 77,
+          "ability": "Intimidate",
+          "moves": "Rock Slide · Earthquake · Crunch · Outrage",
+          "item": "Muscle Band"
+        },
+        {
+          "id": 229,
+          "level": 77,
+          "ability": "Flash Fire",
+          "moves": "Thunder Fang · Fire Blast · Sludge Bomb · Crunch",
+          "item": "Wise Glasses"
+        },
+        {
+          "id": 248,
+          "level": 77,
+          "ability": "Sand Stream",
+          "moves": "Dark Pulse · Stone Edge · Fire Blast · Earthquake",
+          "item": "Focus Band"
+        },
+        {
+          "id": 625,
+          "level": 79,
+          "ability": "Defiant",
+          "moves": "Guillotine · X-Scissor · Night Slash · Aerial Ace",
+          "item": "Quick Claw"
+        }
+      ],
+      "note": "Challenge Mode only; listed levels are displayed in-game levels."
+    },
+    {
+      "id": "bw2-caitlin-rematch-challenge",
+      "name": "Caitlin (Rematch) — Challenge Mode",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Challenge Mode — Postgame",
+      "sprite": "caitlin",
+      "source": "https://www.serebii.net/black2white2/elitefour.shtml",
+      "team": [
+        {
+          "id": 518,
+          "level": 77,
+          "ability": "Synchronize",
+          "moves": "Charge Beam · Dream Eater · Hypnosis · Reflect",
+          "item": "Zoom Lens"
+        },
+        {
+          "id": 65,
+          "level": 77,
+          "ability": "Synchronize",
+          "moves": "Psychic · Focus Blast · Shadow Ball · Charge Beam",
+          "item": "Expert Belt"
+        },
+        {
+          "id": 475,
+          "level": 77,
+          "ability": "Steadfast",
+          "moves": "Close Combat · Leaf Blade · Psycho Cut · Night Slash",
+          "item": "Muscle Band"
+        },
+        {
+          "id": 579,
+          "level": 77,
+          "ability": "Magic Guard",
+          "moves": "Psychic · Thunder · Recover · Focus Blast",
+          "item": "Leftovers"
+        },
+        {
+          "id": 576,
+          "level": 77,
+          "ability": "Frisk",
+          "moves": "Psychic · Shadow Ball · Flatter · Thunderbolt",
+          "item": "Wise Glasses"
+        },
+        {
+          "id": 376,
+          "level": 79,
+          "ability": "Clear Body",
+          "moves": "Zen Headbutt · Bullet Punch · Earthquake · Hammer Arm",
+          "item": "Life Orb"
+        }
+      ],
+      "note": "Challenge Mode only; listed levels are displayed in-game levels."
+    },
+    {
+      "id": "bw2-marshal-rematch-challenge",
+      "name": "Marshal (Rematch) — Challenge Mode",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Challenge Mode — Postgame",
+      "sprite": "marshal",
+      "source": "https://www.serebii.net/black2white2/elitefour.shtml",
+      "team": [
+        {
+          "id": 538,
+          "level": 77,
+          "ability": "Guts",
+          "moves": "Superpower · Earthquake · Stone Edge · Payback",
+          "item": "Focus Band"
+        },
+        {
+          "id": 539,
+          "level": 77,
+          "ability": "Sturdy",
+          "moves": "Close Combat · Retaliate · Stone Edge · Poison Jab",
+          "item": "Muscle Band"
+        },
+        {
+          "id": 68,
+          "level": 77,
+          "ability": "No Guard",
+          "moves": "Dynamic Punch · Stone Edge · Dual Chop · Thunder Punch",
+          "item": "Expert Belt"
+        },
+        {
+          "id": 448,
+          "level": 77,
+          "ability": "Inner Focus",
+          "moves": "Aura Sphere · Dragon Pulse · Extreme Speed · Shadow Ball",
+          "item": "Wise Glasses"
+        },
+        {
+          "id": 620,
+          "level": 77,
+          "ability": "Regenerator",
+          "moves": "High Jump Kick · U-turn · Acrobatics · Fake Out",
+          "item": "Eject Button"
+        },
+        {
+          "id": 534,
+          "level": 79,
+          "ability": "Sheer Force",
+          "moves": "Hammer Arm · Bulk Up · Stone Edge · Earthquake",
+          "item": "Flame Orb"
+        }
+      ],
+      "note": "Challenge Mode only; listed levels are displayed in-game levels."
+    },
+    {
+      "id": "bw2-iris-rematch-challenge",
+      "name": "Iris (Rematch) — Challenge Mode",
+      "location": "Pokémon League",
+      "category": "Champion",
+      "phase": "Challenge Mode — Postgame",
+      "sprite": "iris",
+      "source": "https://www.serebii.net/black2white2/elitefour.shtml",
+      "team": [
+        {
+          "id": 635,
+          "level": 81,
+          "ability": "Levitate",
+          "moves": "Fire Blast · Focus Blast · Dragon Pulse · Surf",
+          "item": "Wise Glasses"
+        },
+        {
+          "id": 373,
+          "level": 81,
+          "ability": "Intimidate",
+          "moves": "Fire Blast · Earthquake · Draco Meteor · Crunch",
+          "item": "Life Orb"
+        },
+        {
+          "id": 567,
+          "level": 81,
+          "ability": "Defeatist",
+          "moves": "Acrobatics · Stone Edge · Dragon Claw · Endeavor",
+          "item": "Flying Gem"
+        },
+        {
+          "id": 306,
+          "level": 81,
+          "ability": "Rock Head",
+          "moves": "Earthquake · Double-Edge · Head Smash · Autotomize",
+          "item": "Muscle Band"
+        },
+        {
+          "id": 131,
+          "level": 81,
+          "ability": "Water Absorb",
+          "moves": "Hydro Pump · Blizzard · Thunder · Sing",
+          "item": "Zoom Lens"
+        },
+        {
+          "id": 612,
+          "level": 83,
+          "ability": "Mold Breaker",
+          "moves": "Earthquake · Guillotine · Outrage · Dragon Dance",
+          "item": "Focus Sash"
+        }
+      ],
+      "note": "Challenge Mode only; listed levels are displayed in-game levels."
+    }
+  ]
+}
