@@ -1,0 +1,1109 @@
+{
+  "version": 1,
+  "battles": [
+    {
+      "id": "dp-barry-route203",
+      "name": "Rival Barry — Route 203",
+      "location": "Route 203",
+      "category": "Rival",
+      "phase": "Sinnoh",
+      "sprite": "barry",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Barry_(game)/Diamond_and_Pearl",
+      "variants": {
+        "Turtwig": [
+          {
+            "id": 396,
+            "level": 7,
+            "ability": "Keen Eye",
+            "moves": "Quick Attack · Growl",
+            "item": "None"
+          },
+          {
+            "id": 390,
+            "level": 9,
+            "ability": "Blaze",
+            "moves": "Scratch · Leer",
+            "item": "None"
+          }
+        ],
+        "Chimchar": [
+          {
+            "id": 396,
+            "level": 7,
+            "ability": "Keen Eye",
+            "moves": "Quick Attack · Growl",
+            "item": "None"
+          },
+          {
+            "id": 393,
+            "level": 9,
+            "ability": "Torrent",
+            "moves": "Pound · Growl",
+            "item": "None"
+          }
+        ],
+        "Piplup": [
+          {
+            "id": 396,
+            "level": 7,
+            "ability": "Keen Eye",
+            "moves": "Quick Attack · Growl",
+            "item": "None"
+          },
+          {
+            "id": 387,
+            "level": 9,
+            "ability": "Overgrow",
+            "moves": "Tackle · Withdraw",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dp-roark",
+      "name": "Roark",
+      "location": "Oreburgh City",
+      "category": "Gym",
+      "phase": "Sinnoh",
+      "sprite": "roark",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Roark",
+      "team": [
+        {
+          "id": 74,
+          "level": 12,
+          "ability": "Rock Head",
+          "moves": "Rock Throw · Stealth Rock",
+          "item": "None"
+        },
+        {
+          "id": 95,
+          "level": 12,
+          "ability": "Rock Head",
+          "moves": "Rock Throw · Screech · Stealth Rock",
+          "item": "None"
+        },
+        {
+          "id": 408,
+          "level": 14,
+          "ability": "Mold Breaker",
+          "moves": "Headbutt · Pursuit · Leer",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "dp-mars-windworks",
+      "name": "Commander Mars",
+      "location": "Valley Windworks",
+      "category": "Villain",
+      "phase": "Sinnoh",
+      "sprite": "mars",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Mars",
+      "team": [
+        {
+          "id": 41,
+          "level": 14,
+          "ability": "Inner Focus",
+          "moves": "Bite · Leech Life · Toxic",
+          "item": "None"
+        },
+        {
+          "id": 432,
+          "level": 16,
+          "ability": "Thick Fat",
+          "moves": "Faint Attack · Scratch · Fake Out",
+          "item": "Oran Berry"
+        }
+      ]
+    },
+    {
+      "id": "dp-gardenia",
+      "name": "Gardenia",
+      "location": "Eterna City",
+      "category": "Gym",
+      "phase": "Sinnoh",
+      "sprite": "gardenia",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Gardenia",
+      "team": [
+        {
+          "id": 420,
+          "level": 19,
+          "ability": "Chlorophyll",
+          "moves": "Grass Knot · Leech Seed · Safeguard · Growth",
+          "item": "None"
+        },
+        {
+          "id": 387,
+          "level": 19,
+          "ability": "Overgrow",
+          "moves": "Grass Knot · Razor Leaf · Withdraw · Reflect",
+          "item": "None"
+        },
+        {
+          "id": 407,
+          "level": 22,
+          "ability": "Natural Cure",
+          "moves": "Grass Knot · Magical Leaf · Poison Sting · Stun Spore",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "dp-jupiter-eterna",
+      "name": "Commander Jupiter",
+      "location": "Eterna Galactic Building",
+      "category": "Villain",
+      "phase": "Sinnoh",
+      "sprite": "jupiter",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Jupiter",
+      "team": [
+        {
+          "id": 41,
+          "level": 18,
+          "ability": "Inner Focus",
+          "moves": "Giga Drain · Wing Attack · Bite",
+          "item": "None"
+        },
+        {
+          "id": 435,
+          "level": 20,
+          "ability": "Stench",
+          "moves": "Night Slash · Poison Gas · Screech · SmokeScreen",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "dp-barry-hearthome",
+      "name": "Rival Barry — Hearthome City",
+      "location": "Hearthome City",
+      "category": "Rival",
+      "phase": "Sinnoh",
+      "sprite": "barry",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Barry_(game)/Diamond_and_Pearl",
+      "variants": {
+        "Turtwig": [
+          {
+            "id": 396,
+            "level": 19,
+            "ability": "Keen Eye",
+            "moves": "Endeavor · Double Team · Wing Attack · Quick Attack",
+            "item": "None"
+          },
+          {
+            "id": 418,
+            "level": 20,
+            "ability": "Swift Swim",
+            "moves": "Pursuit · Growl · Water Gun · Quick Attack",
+            "item": "None"
+          },
+          {
+            "id": 315,
+            "level": 20,
+            "ability": "Natural Cure",
+            "moves": "Poison Sting · Stun Spore · Mega Drain · Toxic Spikes",
+            "item": "None"
+          },
+          {
+            "id": 391,
+            "level": 21,
+            "ability": "Blaze",
+            "moves": "Fury Swipes · Leer · Mach Punch · Flame Wheel",
+            "item": "None"
+          }
+        ],
+        "Chimchar": [
+          {
+            "id": 396,
+            "level": 19,
+            "ability": "Keen Eye",
+            "moves": "Endeavor · Double Team · Wing Attack · Quick Attack",
+            "item": "None"
+          },
+          {
+            "id": 77,
+            "level": 20,
+            "ability": "Run Away",
+            "moves": "Tackle · Tail Whip · Growl · Ember",
+            "item": "None"
+          },
+          {
+            "id": 315,
+            "level": 20,
+            "ability": "Natural Cure",
+            "moves": "Poison Sting · Stun Spore · Mega Drain · Leech Seed",
+            "item": "None"
+          },
+          {
+            "id": 394,
+            "level": 21,
+            "ability": "Torrent",
+            "moves": "Peck · Metal Claw · Bubble · Growl",
+            "item": "None"
+          }
+        ],
+        "Piplup": [
+          {
+            "id": 396,
+            "level": 19,
+            "ability": "Keen Eye",
+            "moves": "Endeavor · Double Team · Wing Attack · Quick Attack",
+            "item": "None"
+          },
+          {
+            "id": 418,
+            "level": 20,
+            "ability": "Swift Swim",
+            "moves": "Pursuit · Growl · Water Gun · Quick Attack",
+            "item": "None"
+          },
+          {
+            "id": 77,
+            "level": 20,
+            "ability": "Run Away",
+            "moves": "Tackle · Tail Whip · Growl · Ember",
+            "item": "None"
+          },
+          {
+            "id": 388,
+            "level": 21,
+            "ability": "Overgrow",
+            "moves": "Tackle · Razor Leaf · Withdraw · Absorb",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dp-maylene",
+      "name": "Maylene",
+      "location": "Veilstone City",
+      "category": "Gym",
+      "phase": "Sinnoh",
+      "sprite": "maylene",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Maylene",
+      "team": [
+        {
+          "id": 307,
+          "level": 27,
+          "ability": "Pure Power",
+          "moves": "Drain Punch · Confusion · Detect · Meditate",
+          "item": "None"
+        },
+        {
+          "id": 67,
+          "level": 27,
+          "ability": "Guts",
+          "moves": "Brick Break · Leer · Foresight · Rock Tomb",
+          "item": "None"
+        },
+        {
+          "id": 448,
+          "level": 30,
+          "ability": "Steadfast",
+          "moves": "Drain Punch · Metal Claw · Bone Rush · Force Palm",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "dp-crasherwake",
+      "name": "Crasher Wake",
+      "location": "Pastoria City",
+      "category": "Gym",
+      "phase": "Sinnoh",
+      "sprite": "crasherwake",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Crasher_Wake",
+      "team": [
+        {
+          "id": 130,
+          "level": 27,
+          "ability": "Intimidate",
+          "moves": "Brine · Bite · Dragon Rage · Swagger",
+          "item": "None"
+        },
+        {
+          "id": 195,
+          "level": 27,
+          "ability": "Damp",
+          "moves": "Slam · Mud Bomb · Mud Sport · Tail Whip",
+          "item": "None"
+        },
+        {
+          "id": 419,
+          "level": 30,
+          "ability": "Swift Swim",
+          "moves": "Brine · Ice Fang · Pursuit · Swift",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "dp-barry-pastoria",
+      "name": "Rival Barry — Pastoria City",
+      "location": "Pastoria City",
+      "category": "Rival",
+      "phase": "Sinnoh",
+      "sprite": "barry",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Barry_(game)/Diamond_and_Pearl",
+      "variants": {
+        "Turtwig": [
+          {
+            "id": 396,
+            "level": 26,
+            "ability": "Keen Eye",
+            "moves": "Double Team · Wing Attack · Quick Attack · Endeavor",
+            "item": "None"
+          },
+          {
+            "id": 418,
+            "level": 25,
+            "ability": "Swift Swim",
+            "moves": "Pursuit · Aqua Jet · Quick Attack · Growl",
+            "item": "None"
+          },
+          {
+            "id": 315,
+            "level": 25,
+            "ability": "Natural Cure",
+            "moves": "Poison Sting · Magical Leaf · Mega Drain · Toxic Spikes",
+            "item": "None"
+          },
+          {
+            "id": 391,
+            "level": 28,
+            "ability": "Blaze",
+            "moves": "Mach Punch · Flame Wheel · Fury Swipes · Leer",
+            "item": "None"
+          }
+        ],
+        "Chimchar": [
+          {
+            "id": 396,
+            "level": 26,
+            "ability": "Keen Eye",
+            "moves": "Double Team · Wing Attack · Quick Attack · Endeavor",
+            "item": "None"
+          },
+          {
+            "id": 77,
+            "level": 25,
+            "ability": "Run Away",
+            "moves": "Stomp · Ember · Growl · Tail Whip",
+            "item": "None"
+          },
+          {
+            "id": 315,
+            "level": 25,
+            "ability": "Natural Cure",
+            "moves": "Poison Sting · Magical Leaf · Mega Drain · Leech Seed",
+            "item": "None"
+          },
+          {
+            "id": 394,
+            "level": 28,
+            "ability": "Torrent",
+            "moves": "Peck · Growl · Metal Claw · BubbleBeam",
+            "item": "None"
+          }
+        ],
+        "Piplup": [
+          {
+            "id": 396,
+            "level": 26,
+            "ability": "Keen Eye",
+            "moves": "Double Team · Wing Attack · Quick Attack · Endeavor",
+            "item": "None"
+          },
+          {
+            "id": 418,
+            "level": 25,
+            "ability": "Swift Swim",
+            "moves": "Pursuit · Aqua Jet · Quick Attack · Growl",
+            "item": "None"
+          },
+          {
+            "id": 77,
+            "level": 25,
+            "ability": "Run Away",
+            "moves": "Stomp · Ember · Growl · Tail Whip",
+            "item": "None"
+          },
+          {
+            "id": 388,
+            "level": 28,
+            "ability": "Overgrow",
+            "moves": "Bite · Razor Leaf · Mega Drain · Withdraw",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dp-fantina",
+      "name": "Fantina",
+      "location": "Hearthome City",
+      "category": "Gym",
+      "phase": "Sinnoh",
+      "sprite": "fantina",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Fantina",
+      "team": [
+        {
+          "id": 426,
+          "level": 32,
+          "ability": "Aftermath",
+          "moves": "Ominous Wind · Gust · Astonish · Minimize",
+          "item": "None"
+        },
+        {
+          "id": 94,
+          "level": 34,
+          "ability": "Levitate",
+          "moves": "Shadow Claw · Poison Jab · Confuse Ray · Spite",
+          "item": "None"
+        },
+        {
+          "id": 429,
+          "level": 36,
+          "ability": "Levitate",
+          "moves": "Shadow Ball · Psybeam · Magical Leaf · Confuse Ray",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "dp-byron",
+      "name": "Byron",
+      "location": "Canalave City",
+      "category": "Gym",
+      "phase": "Sinnoh",
+      "sprite": "byron",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Byron",
+      "team": [
+        {
+          "id": 436,
+          "level": 36,
+          "ability": "Levitate",
+          "moves": "Flash Cannon · Extrasensory · Confuse Ray · Hypnosis",
+          "item": "None"
+        },
+        {
+          "id": 208,
+          "level": 36,
+          "ability": "Sturdy",
+          "moves": "Gyro Ball · DragonBreath · Ice Fang · Sandstorm",
+          "item": "None"
+        },
+        {
+          "id": 411,
+          "level": 39,
+          "ability": "Sturdy",
+          "moves": "Flash Cannon · AncientPower · Iron Defense · Rest",
+          "item": "Chesto Berry"
+        }
+      ]
+    },
+    {
+      "id": "dp-saturn-valor",
+      "name": "Commander Saturn",
+      "location": "Valor Cavern",
+      "category": "Villain",
+      "phase": "Sinnoh",
+      "sprite": "saturn",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Saturn",
+      "team": [
+        {
+          "id": 64,
+          "level": 35,
+          "ability": "Synchronize",
+          "moves": "Psychic · Shock Wave · Recover · Embargo",
+          "item": "None"
+        },
+        {
+          "id": 436,
+          "level": 35,
+          "ability": "Levitate",
+          "moves": "Gyro Ball · Shadow Ball · Rock Tomb · Iron Defense",
+          "item": "None"
+        },
+        {
+          "id": 454,
+          "level": 37,
+          "ability": "Anticipation",
+          "moves": "Poison Jab · Revenge · Mud Bomb · Faint Attack",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "dp-mars-verity",
+      "name": "Commander Mars",
+      "location": "Lake Verity",
+      "category": "Villain",
+      "phase": "Sinnoh",
+      "sprite": "mars",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Mars",
+      "team": [
+        {
+          "id": 42,
+          "level": 37,
+          "ability": "Inner Focus",
+          "moves": "Air Cutter · Bite · Toxic · Supersonic",
+          "item": "None"
+        },
+        {
+          "id": 436,
+          "level": 37,
+          "ability": "Levitate",
+          "moves": "Gyro Ball · Extrasensory · Iron Defense · Confuse Ray",
+          "item": "None"
+        },
+        {
+          "id": 432,
+          "level": 39,
+          "ability": "Thick Fat",
+          "moves": "Slash · Faint Attack · Hypnosis · Fake Out",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "dp-candice",
+      "name": "Candice",
+      "location": "Snowpoint City",
+      "category": "Gym",
+      "phase": "Sinnoh",
+      "sprite": "candice",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Candice",
+      "team": [
+        {
+          "id": 459,
+          "level": 38,
+          "ability": "Snow Warning",
+          "moves": "Razor Leaf · Avalanche · Ingrain · Leer",
+          "item": "None"
+        },
+        {
+          "id": 215,
+          "level": 38,
+          "ability": "Inner Focus",
+          "moves": "Faint Attack · Slash · Taunt · Avalanche",
+          "item": "None"
+        },
+        {
+          "id": 308,
+          "level": 40,
+          "ability": "Pure Power",
+          "moves": "Force Palm · Bulk Up · Detect · Ice Punch",
+          "item": "None"
+        },
+        {
+          "id": 460,
+          "level": 42,
+          "ability": "Snow Warning",
+          "moves": "Wood Hammer · Swagger · GrassWhistle · Avalanche",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "dp-cyrus-hq",
+      "name": "Galactic Boss Cyrus",
+      "location": "Galactic HQ",
+      "category": "Villain",
+      "phase": "Sinnoh",
+      "sprite": "cyrus",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Cyrus",
+      "team": [
+        {
+          "id": 198,
+          "level": 40,
+          "ability": "Insomnia",
+          "moves": "Night Shade · Embargo · Drill Peck · Astonish",
+          "item": "None"
+        },
+        {
+          "id": 42,
+          "level": 40,
+          "ability": "Inner Focus",
+          "moves": "Air Cutter · Poison Fang · Supersonic · Bite",
+          "item": "None"
+        },
+        {
+          "id": 215,
+          "level": 43,
+          "ability": "Inner Focus",
+          "moves": "Screech · Ice Punch · Slash · Quick Attack",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "dp-saturn-hq",
+      "name": "Commander Saturn",
+      "location": "Galactic HQ",
+      "category": "Villain",
+      "phase": "Sinnoh",
+      "sprite": "saturn",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Saturn",
+      "team": [
+        {
+          "id": 64,
+          "level": 38,
+          "ability": "Synchronize",
+          "moves": "Psychic · Shock Wave · Recover · Embargo",
+          "item": "None"
+        },
+        {
+          "id": 436,
+          "level": 38,
+          "ability": "Levitate",
+          "moves": "Gyro Ball · Extrasensory · Shadow Ball · Confuse Ray",
+          "item": "None"
+        },
+        {
+          "id": 454,
+          "level": 40,
+          "ability": "Anticipation",
+          "moves": "Poison Jab · Brick Break · X-Scissor · Swagger",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "dp-mars-jupiter",
+      "name": "Mars & Jupiter",
+      "location": "Spear Pillar",
+      "category": "Villain",
+      "phase": "Sinnoh",
+      "sprite": "mars",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Jupiter",
+      "team": [
+        {
+          "id": 436,
+          "level": 41,
+          "ability": "Levitate",
+          "moves": "Gyro Ball · Extrasensory · Light Screen · Confuse Ray",
+          "item": "None"
+        },
+        {
+          "id": 42,
+          "level": 42,
+          "ability": "Inner Focus",
+          "moves": "Air Cutter · Bite · Poison Fang · Confuse Ray",
+          "item": "None"
+        },
+        {
+          "id": 432,
+          "level": 45,
+          "ability": "Thick Fat",
+          "moves": "Slash · Shadow Claw · Aerial Ace · Hypnosis",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 436,
+          "level": 41,
+          "ability": "Levitate",
+          "moves": "Gyro Ball · Extrasensory · Rock Slide · Reflect",
+          "item": "None"
+        },
+        {
+          "id": 42,
+          "level": 41,
+          "ability": "Inner Focus",
+          "moves": "Sludge Bomb · Air Cutter · Giga Drain · Mean Look",
+          "item": "None"
+        },
+        {
+          "id": 435,
+          "level": 46,
+          "ability": "Stench",
+          "moves": "Night Slash · Poison Jab · Flamethrower · SmokeScreen",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "note": "Multi Battle alongside Barry. First three Pokémon belong to Mars; last three to Jupiter."
+    },
+    {
+      "id": "dp-cyrus-spear",
+      "name": "Galactic Boss Cyrus",
+      "location": "Spear Pillar",
+      "category": "Villain",
+      "phase": "Sinnoh",
+      "sprite": "cyrus",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Cyrus",
+      "team": [
+        {
+          "id": 430,
+          "level": 45,
+          "ability": "Insomnia",
+          "moves": "Drill Peck · Dark Pulse · Steel Wing · Embargo",
+          "item": "None"
+        },
+        {
+          "id": 130,
+          "level": 45,
+          "ability": "Intimidate",
+          "moves": "Giga Impact · Aqua Tail · Ice Fang · Earthquake",
+          "item": "None"
+        },
+        {
+          "id": 169,
+          "level": 46,
+          "ability": "Inner Focus",
+          "moves": "Cross Poison · Air Slash · Bite · Confuse Ray",
+          "item": "None"
+        },
+        {
+          "id": 461,
+          "level": 48,
+          "ability": "Pressure",
+          "moves": "Night Slash · Ice Punch · Brick Break · X-Scissor",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "dp-volkner",
+      "name": "Volkner",
+      "location": "Sunyshore City",
+      "category": "Gym",
+      "phase": "Sinnoh",
+      "sprite": "volkner",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Volkner",
+      "team": [
+        {
+          "id": 26,
+          "level": 46,
+          "ability": "Static",
+          "moves": "Charge Beam · Brick Break · Light Screen · Thunder Wave",
+          "item": "None"
+        },
+        {
+          "id": 424,
+          "level": 47,
+          "ability": "Technician",
+          "moves": "Shock Wave · Nasty Plot · Agility · Baton Pass",
+          "item": "None"
+        },
+        {
+          "id": 224,
+          "level": 47,
+          "ability": "Sniper",
+          "moves": "Charge Beam · Octazooka · Aurora Beam · Bullet Seed",
+          "item": "None"
+        },
+        {
+          "id": 405,
+          "level": 49,
+          "ability": "Rivalry",
+          "moves": "Charge Beam · Thunder Wave · Thunder Fang · Crunch",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "dp-aaron",
+      "name": "Aaron",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Pokémon League",
+      "sprite": "aaron",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Aaron_(Elite_Four)",
+      "team": [
+        {
+          "id": 269,
+          "level": 53,
+          "ability": "Shield Dust",
+          "moves": "Toxic · Bug Buzz · Double Team · Light Screen",
+          "item": "None"
+        },
+        {
+          "id": 267,
+          "level": 53,
+          "ability": "Swarm",
+          "moves": "Energy Ball · Bug Buzz · Psychic · Shadow Ball",
+          "item": "None"
+        },
+        {
+          "id": 416,
+          "level": 54,
+          "ability": "Pressure",
+          "moves": "Attack Order · Defend Order · Heal Order · Power Gem",
+          "item": "None"
+        },
+        {
+          "id": 214,
+          "level": 54,
+          "ability": "Swarm",
+          "moves": "Megahorn · Close Combat · Night Slash · Stone Edge",
+          "item": "None"
+        },
+        {
+          "id": 452,
+          "level": 57,
+          "ability": "Battle Armor",
+          "moves": "X-Scissor · Cross Poison · Ice Fang · Aerial Ace",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "dp-bertha",
+      "name": "Bertha",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Pokémon League",
+      "sprite": "bertha",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Bertha",
+      "team": [
+        {
+          "id": 195,
+          "level": 55,
+          "ability": "Damp",
+          "moves": "Dig · Double Team · Protect · Sandstorm",
+          "item": "None"
+        },
+        {
+          "id": 185,
+          "level": 56,
+          "ability": "Sturdy",
+          "moves": "Earthquake · Sucker Punch · Hammer Arm · Sandstorm",
+          "item": "None"
+        },
+        {
+          "id": 76,
+          "level": 56,
+          "ability": "Rock Head",
+          "moves": "Earthquake · Gyro Ball · Brick Break · Sandstorm",
+          "item": "None"
+        },
+        {
+          "id": 340,
+          "level": 55,
+          "ability": "Oblivious",
+          "moves": "Fissure · Aqua Tail · Zen Headbutt · Rock Slide",
+          "item": "None"
+        },
+        {
+          "id": 450,
+          "level": 59,
+          "ability": "Sand Stream",
+          "moves": "Earthquake · Stone Edge · Crunch · Curse",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "dp-flint",
+      "name": "Flint",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Pokémon League",
+      "sprite": "flint",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Flint_(Elite_Four)",
+      "team": [
+        {
+          "id": 78,
+          "level": 58,
+          "ability": "Run Away",
+          "moves": "Flare Blitz · SolarBeam · Bounce · Sunny Day",
+          "item": "None"
+        },
+        {
+          "id": 208,
+          "level": 57,
+          "ability": "Rock Head",
+          "moves": "Fire Fang · Rock Tomb · Screech · Sunny Day",
+          "item": "None"
+        },
+        {
+          "id": 426,
+          "level": 58,
+          "ability": "Aftermath",
+          "moves": "Will-O-Wisp · Ominous Wind · Double Team · Baton Pass",
+          "item": "None"
+        },
+        {
+          "id": 428,
+          "level": 57,
+          "ability": "Cute Charm",
+          "moves": "Fire Punch · Charm · Mirror Coat · Sunny Day",
+          "item": "None"
+        },
+        {
+          "id": 392,
+          "level": 61,
+          "ability": "Blaze",
+          "moves": "Flare Blitz · ThunderPunch · Mach Punch · Earthquake",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "dp-lucian",
+      "name": "Lucian",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Pokémon League",
+      "sprite": "lucian",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Lucian",
+      "team": [
+        {
+          "id": 122,
+          "level": 59,
+          "ability": "Soundproof",
+          "moves": "Psychic · Thunderbolt · Reflect · Light Screen",
+          "item": "None"
+        },
+        {
+          "id": 203,
+          "level": 59,
+          "ability": "Inner Focus",
+          "moves": "Psychic · Shadow Ball · Double Hit · Crunch",
+          "item": "None"
+        },
+        {
+          "id": 308,
+          "level": 60,
+          "ability": "Pure Power",
+          "moves": "Drain Punch · Fire Punch · ThunderPunch · Ice Punch",
+          "item": "None"
+        },
+        {
+          "id": 65,
+          "level": 60,
+          "ability": "Synchronize",
+          "moves": "Psychic · Energy Ball · Focus Blast · Recover",
+          "item": "None"
+        },
+        {
+          "id": 437,
+          "level": 63,
+          "ability": "Levitate",
+          "moves": "Psychic · Gyro Ball · Earthquake · Calm Mind",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "dp-cynthia",
+      "name": "Champion Cynthia",
+      "location": "Pokémon League",
+      "category": "Champion",
+      "phase": "Pokémon League",
+      "sprite": "cynthia",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Cynthia",
+      "team": [
+        {
+          "id": 442,
+          "level": 61,
+          "ability": "Pressure",
+          "moves": "Dark Pulse · Psychic · Silver Wind · Embargo",
+          "item": "None"
+        },
+        {
+          "id": 407,
+          "level": 60,
+          "ability": "Natural Cure",
+          "moves": "Energy Ball · Sludge Bomb · Shadow Ball · Extrasensory",
+          "item": "None"
+        },
+        {
+          "id": 423,
+          "level": 60,
+          "ability": "Sticky Hold",
+          "moves": "Muddy Water · Earthquake · Stone Edge · Sludge Bomb",
+          "item": "None"
+        },
+        {
+          "id": 448,
+          "level": 63,
+          "ability": "Steadfast",
+          "moves": "Aura Sphere · Dragon Pulse · Psychic · Earthquake",
+          "item": "None"
+        },
+        {
+          "id": 350,
+          "level": 63,
+          "ability": "Marvel Scale",
+          "moves": "Surf · Ice Beam · Mirror Coat · Aqua Ring",
+          "item": "None"
+        },
+        {
+          "id": 445,
+          "level": 66,
+          "ability": "Sand Veil",
+          "moves": "Dragon Rush · Earthquake · Brick Break · Giga Impact",
+          "item": "Sitrus Berry"
+        }
+      ]
+    },
+    {
+      "id": "dp-palmer-21",
+      "name": "Tower Tycoon Palmer — 21st battle",
+      "location": "Battle Tower",
+      "category": "Special",
+      "phase": "Battle Tower",
+      "sprite": "palmer",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Palmer",
+      "team": [
+        {
+          "id": 350,
+          "level": 50,
+          "ability": "Marvel Scale",
+          "moves": "Hydro Pump · Dragon Pulse · Recover · Hypnosis",
+          "item": "Salac Berry"
+        },
+        {
+          "id": 464,
+          "level": 50,
+          "ability": "Unverified",
+          "moves": "Rock Wrecker · Ice Beam · Thunderbolt · Flamethrower",
+          "item": "Expert Belt"
+        },
+        {
+          "id": 149,
+          "level": 50,
+          "ability": "Inner Focus",
+          "moves": "Dragon Rush · Aqua Tail · Iron Tail · Stone Edge",
+          "item": "Wide Lens"
+        }
+      ],
+      "note": "Rhyperior’s exact ability is not confirmed; no guessed ability is displayed."
+    },
+    {
+      "id": "dp-palmer-49",
+      "name": "Tower Tycoon Palmer — 49th battle",
+      "location": "Battle Tower",
+      "category": "Special",
+      "phase": "Battle Tower",
+      "sprite": "palmer",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Palmer",
+      "team": [
+        {
+          "id": 486,
+          "level": 50,
+          "ability": "Slow Start",
+          "moves": "Crush Grip · Ice Punch · Stone Edge · Brick Break",
+          "item": "Chople Berry"
+        },
+        {
+          "id": 485,
+          "level": 50,
+          "ability": "Flash Fire",
+          "moves": "Explosion · Magma Storm · Dark Pulse · Flash Cannon",
+          "item": "BrightPowder"
+        },
+        {
+          "id": 488,
+          "level": 50,
+          "ability": "Levitate",
+          "moves": "Calm Mind · Moonlight · Psychic · Shadow Ball",
+          "item": "Leftovers"
+        }
+      ]
+    }
+  ]
+}
