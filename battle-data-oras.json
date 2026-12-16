@@ -1,0 +1,2514 @@
+{
+  "version": 1,
+  "game": "Omega Ruby / Alpha Sapphire",
+  "battles": [
+    {
+      "id": "oras-rival-103",
+      "name": "Brendan / May",
+      "location": "Route 103",
+      "category": "Rival",
+      "phase": "Opening & Rustboro",
+      "sprite": "may",
+      "source": "https://www.serebii.net/omegarubyalphasapphire/rival.shtml",
+      "note": "",
+      "variants": {
+        "Mudkip": [
+          {
+            "id": 252,
+            "level": 5,
+            "ability": "Overgrow",
+            "item": "None",
+            "moves": "Pound"
+          }
+        ],
+        "Treecko": [
+          {
+            "id": 255,
+            "level": 5,
+            "ability": "Blaze",
+            "item": "None",
+            "moves": "Scratch"
+          }
+        ],
+        "Torchic": [
+          {
+            "id": 258,
+            "level": 5,
+            "ability": "Torrent",
+            "item": "None",
+            "moves": "Tackle"
+          }
+        ]
+      },
+      "orasRival": true
+    },
+    {
+      "id": "oras-roxanne",
+      "name": "Roxanne",
+      "location": "Rustboro City",
+      "category": "Gym",
+      "phase": "Opening & Rustboro",
+      "sprite": "roxanne-gen6",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Roxanne",
+      "note": "",
+      "team": [
+        {
+          "id": 74,
+          "level": 12,
+          "ability": "Sturdy",
+          "moves": "Tackle · Defense Curl · Rock Tomb",
+          "item": "None"
+        },
+        {
+          "id": 299,
+          "level": 14,
+          "ability": "Magnet Pull",
+          "moves": "Tackle · Harden · Rock Tomb",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "oras-brawly",
+      "name": "Brawly",
+      "location": "Dewford Town",
+      "category": "Gym",
+      "phase": "Road to Dewford",
+      "sprite": "brawly-gen6",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Brawly",
+      "note": "",
+      "team": [
+        {
+          "id": 66,
+          "level": 14,
+          "ability": "Guts",
+          "moves": "Leer · Karate Chop · Seismic Toss · Bulk Up",
+          "item": "None"
+        },
+        {
+          "id": 296,
+          "level": 16,
+          "ability": "Guts",
+          "moves": "Arm Thrust · Knock Off · Sand Attack · Bulk Up",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "oras-rival-110",
+      "name": "Brendan / May",
+      "location": "Route 110",
+      "category": "Rival",
+      "phase": "Road to Mauville",
+      "sprite": "may",
+      "source": "https://www.serebii.net/omegarubyalphasapphire/rival.shtml",
+      "note": "",
+      "variants": {
+        "Mudkip": [
+          {
+            "id": 218,
+            "level": 18,
+            "ability": "Magma Armor",
+            "item": "None",
+            "moves": "Ember · Rock Throw · Harden · Incinerate"
+          },
+          {
+            "id": 320,
+            "level": 18,
+            "ability": "Water Veil",
+            "item": "None",
+            "moves": "Water Gun · Rollout · Whirlpool · Astonish"
+          },
+          {
+            "id": 253,
+            "level": 20,
+            "ability": "Overgrow",
+            "item": "None",
+            "moves": "Quick Attack · Mega Drain · Fury Cutter · Pursuit"
+          }
+        ],
+        "Treecko": [
+          {
+            "id": 320,
+            "level": 18,
+            "ability": "Water Veil",
+            "item": "None",
+            "moves": "Water Gun · Rollout · Whirlpool · Astonish"
+          },
+          {
+            "id": 285,
+            "level": 18,
+            "ability": "Effect Spore",
+            "item": "None",
+            "moves": "Stun Spore · Leech Seed · Mega Drain · Headbutt"
+          },
+          {
+            "id": 256,
+            "level": 20,
+            "ability": "Blaze",
+            "item": "None",
+            "moves": "Sand Attack · Peck · Double Kick · Flame Charge"
+          }
+        ],
+        "Torchic": [
+          {
+            "id": 285,
+            "level": 18,
+            "ability": "Effect Spore",
+            "item": "None",
+            "moves": "Stun Spore · Leech Seed · Mega Drain · Headbutt"
+          },
+          {
+            "id": 218,
+            "level": 18,
+            "ability": "Magma Armor",
+            "item": "None",
+            "moves": "Ember · Rock Throw · Harden · Incinerate"
+          },
+          {
+            "id": 259,
+            "level": 20,
+            "ability": "Torrent",
+            "item": "None",
+            "moves": "Mud-Slap · Foresight · Mud Shot · Bide"
+          }
+        ]
+      },
+      "orasRival": true
+    },
+    {
+      "id": "oras-wally-mauville",
+      "name": "Wally",
+      "location": "Mauville City",
+      "category": "Rival",
+      "phase": "Road to Mauville",
+      "sprite": "wally",
+      "source": "https://www.serebii.net/omegarubyalphasapphire/wally.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 280,
+          "level": 17,
+          "ability": "Synchronize",
+          "moves": "Confusion · Growl · Double Team · Teleport",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "oras-wattson",
+      "name": "Wattson",
+      "location": "Mauville City",
+      "category": "Gym",
+      "phase": "Road to Mauville",
+      "sprite": "wattson",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Wattson",
+      "note": "",
+      "team": [
+        {
+          "id": 81,
+          "level": 19,
+          "ability": "Sturdy",
+          "moves": "Thunder Wave · Tackle · Volt Switch",
+          "item": "None"
+        },
+        {
+          "id": 100,
+          "level": 19,
+          "ability": "Soundproof",
+          "moves": "Rollout · Charge · Volt Switch",
+          "item": "None"
+        },
+        {
+          "id": 82,
+          "level": 21,
+          "ability": "Magnet Pull",
+          "moves": "Supersonic · Magnet Bomb · Volt Switch",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "oras-tabitha-meteor",
+      "name": "Tabitha",
+      "location": "Meteor Falls",
+      "category": "Villain",
+      "phase": "Mt. Chimney & Lavaridge",
+      "sprite": "tabitha",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Tabitha",
+      "note": "Multi Battle alongside Brendan/May; includes the grunt’s Pokémon.",
+      "versions": [
+        "omegaruby",
+        "oras"
+      ],
+      "team": [
+        {
+          "id": 262,
+          "level": 23,
+          "ability": "Intimidate",
+          "moves": "Odor Sleuth · Roar · Snarl · Swagger",
+          "item": "None"
+        },
+        {
+          "id": 322,
+          "level": 23,
+          "ability": "Oblivious",
+          "moves": "Magnitude · Flame Burst · Amnesia · Lava Plume",
+          "item": "None"
+        },
+        {
+          "id": 109,
+          "level": 23,
+          "ability": "Levitate",
+          "moves": "Assurance · Clear Smog · Sludge · Self-Destruct",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "oras-shelly-meteor",
+      "name": "Shelly",
+      "location": "Meteor Falls",
+      "category": "Villain",
+      "phase": "Mt. Chimney & Lavaridge",
+      "sprite": "shelly",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Shelly",
+      "note": "Multi Battle alongside Brendan/May; includes the grunt’s Pokémon.",
+      "versions": [
+        "alphasapphire",
+        "oras"
+      ],
+      "team": [
+        {
+          "id": 262,
+          "level": 23,
+          "ability": "Quick Feet",
+          "moves": "Odor Sleuth · Roar · Snarl · Swagger",
+          "item": "None"
+        },
+        {
+          "id": 318,
+          "level": 23,
+          "ability": "Rough Skin",
+          "moves": "Aqua Jet · Assurance · Screech · Swagger",
+          "item": "None"
+        },
+        {
+          "id": 88,
+          "level": 23,
+          "ability": "Stench",
+          "moves": "Disable · Sludge · Mud Bomb · Minimize",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "oras-tabitha-chimney",
+      "name": "Tabitha",
+      "location": "Mt. Chimney",
+      "category": "Villain",
+      "phase": "Mt. Chimney & Lavaridge",
+      "sprite": "tabitha",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Tabitha",
+      "note": "",
+      "versions": [
+        "omegaruby",
+        "oras"
+      ],
+      "team": [
+        {
+          "id": 109,
+          "level": 24,
+          "ability": "Levitate",
+          "moves": "Assurance · Clear Smog · Sludge · Self-Destruct",
+          "item": "None"
+        },
+        {
+          "id": 322,
+          "level": 24,
+          "ability": "Oblivious",
+          "moves": "Magnitude · Flame Burst · Amnesia · Lava Plume",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "oras-maxie-chimney",
+      "name": "Maxie",
+      "location": "Mt. Chimney",
+      "category": "Villain",
+      "phase": "Mt. Chimney & Lavaridge",
+      "sprite": "maxie",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Maxie",
+      "note": "",
+      "versions": [
+        "omegaruby",
+        "oras"
+      ],
+      "team": [
+        {
+          "id": 262,
+          "level": 25,
+          "ability": "Intimidate",
+          "moves": "Roar · Snarl · Swagger · Assurance",
+          "item": "None"
+        },
+        {
+          "id": 42,
+          "level": 25,
+          "ability": "Inner Focus",
+          "moves": "Wing Attack · Confuse Ray · Air Cutter · Swift",
+          "item": "None"
+        },
+        {
+          "id": 323,
+          "level": 27,
+          "ability": "Solid Rock",
+          "moves": "Flame Burst · Amnesia · Lava Plume · Earth Power",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "oras-shelly-chimney",
+      "name": "Shelly",
+      "location": "Mt. Chimney",
+      "category": "Villain",
+      "phase": "Mt. Chimney & Lavaridge",
+      "sprite": "shelly",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Shelly",
+      "note": "",
+      "versions": [
+        "alphasapphire",
+        "oras"
+      ],
+      "team": [
+        {
+          "id": 88,
+          "level": 24,
+          "ability": "Sticky Hold",
+          "moves": "Disable · Sludge · Mud Bomb · Minimize",
+          "item": "None"
+        },
+        {
+          "id": 318,
+          "level": 24,
+          "ability": "Rough Skin",
+          "moves": "Aqua Jet · Assurance · Screech · Swagger",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "oras-archie-chimney",
+      "name": "Archie",
+      "location": "Mt. Chimney",
+      "category": "Villain",
+      "phase": "Mt. Chimney & Lavaridge",
+      "sprite": "archie",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Archie",
+      "note": "",
+      "versions": [
+        "alphasapphire",
+        "oras"
+      ],
+      "team": [
+        {
+          "id": 262,
+          "level": 25,
+          "ability": "Quick Feet",
+          "moves": "Roar · Snarl · Swagger · Assurance",
+          "item": "None"
+        },
+        {
+          "id": 42,
+          "level": 25,
+          "ability": "Inner Focus",
+          "moves": "Wing Attack · Confuse Ray · Air Cutter · Swift",
+          "item": "None"
+        },
+        {
+          "id": 319,
+          "level": 27,
+          "ability": "Rough Skin",
+          "moves": "Assurance · Screech · Swagger · Ice Fang",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "oras-flannery",
+      "name": "Flannery",
+      "location": "Lavaridge Town",
+      "category": "Gym",
+      "phase": "Mt. Chimney & Lavaridge",
+      "sprite": "flannery-gen6",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Flannery",
+      "note": "",
+      "team": [
+        {
+          "id": 218,
+          "level": 26,
+          "ability": "Flame Body",
+          "moves": "Overheat · Rock Throw · Light Screen · Sunny Day",
+          "item": "None"
+        },
+        {
+          "id": 322,
+          "level": 26,
+          "ability": "Simple",
+          "moves": "Earth Power · Lava Plume · Amnesia · Sunny Day",
+          "item": "None"
+        },
+        {
+          "id": 324,
+          "level": 28,
+          "ability": "White Smoke",
+          "moves": "Overheat · Body Slam · Curse · Sunny Day",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "oras-norman",
+      "name": "Norman",
+      "location": "Petalburg City",
+      "category": "Gym",
+      "phase": "Road to Petalburg",
+      "sprite": "norman-gen6",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Norman",
+      "note": "",
+      "team": [
+        {
+          "id": 289,
+          "level": 28,
+          "ability": "Truant",
+          "moves": "Retaliate · Yawn · Feint Attack · Encore",
+          "item": "None"
+        },
+        {
+          "id": 288,
+          "level": 28,
+          "ability": "Vital Spirit",
+          "moves": "Encore · Feint Attack · Retaliate · Fury Swipes",
+          "item": "None"
+        },
+        {
+          "id": 289,
+          "level": 30,
+          "ability": "Truant",
+          "moves": "Retaliate · Feint Attack · Swagger · Chip Away",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "oras-courtney-island",
+      "name": "Courtney",
+      "location": "Southern Island",
+      "category": "Villain",
+      "phase": "Southern Island & Fortree",
+      "sprite": "courtney",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Courtney",
+      "note": "Multi Battle alongside Steven; includes the grunt’s Pokémon.",
+      "versions": [
+        "omegaruby",
+        "oras"
+      ],
+      "team": [
+        {
+          "id": 323,
+          "level": 31,
+          "ability": "Solid Rock",
+          "moves": "Lava Plume · Earth Power · Curse · Take Down",
+          "item": "None"
+        },
+        {
+          "id": 109,
+          "level": 29,
+          "ability": "Levitate",
+          "moves": "Sludge · Self-Destruct · Haze · Gyro Ball",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "oras-matt-island",
+      "name": "Matt",
+      "location": "Southern Island",
+      "category": "Villain",
+      "phase": "Southern Island & Fortree",
+      "sprite": "matt",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Matt_(Team_Aqua)",
+      "note": "Multi Battle alongside Steven; includes the grunt’s Pokémon.",
+      "versions": [
+        "alphasapphire",
+        "oras"
+      ],
+      "team": [
+        {
+          "id": 319,
+          "level": 31,
+          "ability": "Rough Skin",
+          "moves": "Swagger · Scary Face · Ice Fang · Slash",
+          "item": "None"
+        },
+        {
+          "id": 88,
+          "level": 29,
+          "ability": "Stench",
+          "moves": "Mud Bomb · Minimize · Fling · Sludge Bomb",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "oras-tabitha-weather",
+      "name": "Tabitha",
+      "location": "Weather Institute",
+      "category": "Villain",
+      "phase": "Southern Island & Fortree",
+      "sprite": "tabitha",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Tabitha",
+      "note": "",
+      "versions": [
+        "omegaruby",
+        "oras"
+      ],
+      "team": [
+        {
+          "id": 323,
+          "level": 32,
+          "ability": "Solid Rock",
+          "moves": "Lava Plume · Earth Power · Curse · Take Down",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "oras-shelly-weather",
+      "name": "Shelly",
+      "location": "Weather Institute",
+      "category": "Villain",
+      "phase": "Southern Island & Fortree",
+      "sprite": "shelly",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Shelly",
+      "note": "",
+      "versions": [
+        "alphasapphire",
+        "oras"
+      ],
+      "team": [
+        {
+          "id": 319,
+          "level": 32,
+          "ability": "Rough Skin",
+          "moves": "Swagger · Ice Fang · Scary Face · Slash",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "oras-rival-119",
+      "name": "Brendan / May",
+      "location": "Route 119",
+      "category": "Rival",
+      "phase": "Southern Island & Fortree",
+      "sprite": "may",
+      "source": "https://www.serebii.net/omegarubyalphasapphire/rival.shtml",
+      "note": "",
+      "variants": {
+        "Mudkip": [
+          {
+            "id": 218,
+            "level": 31,
+            "ability": "Magma Armor",
+            "item": "None",
+            "moves": "Clear Smog · Ancient Power · Flame Burst · Rock Slide"
+          },
+          {
+            "id": 320,
+            "level": 31,
+            "ability": "Water Veil",
+            "item": "None",
+            "moves": "Water Pulse · Mist · Brine · Rest"
+          },
+          {
+            "id": 253,
+            "level": 33,
+            "ability": "Overgrow",
+            "item": "None",
+            "moves": "Pursuit · Leaf Blade · Agility · Slam"
+          }
+        ],
+        "Treecko": [
+          {
+            "id": 320,
+            "level": 31,
+            "ability": "Water Veil",
+            "item": "None",
+            "moves": "Water Pulse · Mist · Brine · Rest"
+          },
+          {
+            "id": 285,
+            "level": 31,
+            "ability": "Effect Spore",
+            "item": "None",
+            "moves": "Poison Powder · Worry Seed · Giga Drain · Growth"
+          },
+          {
+            "id": 256,
+            "level": 33,
+            "ability": "Blaze",
+            "item": "None",
+            "moves": "Double Kick · Flame Charge · Quick Attack · Bulk Up"
+          }
+        ],
+        "Torchic": [
+          {
+            "id": 285,
+            "level": 31,
+            "ability": "Effect Spore",
+            "item": "None",
+            "moves": "Poison Powder · Worry Seed · Giga Drain · Growth"
+          },
+          {
+            "id": 218,
+            "level": 31,
+            "ability": "Magma Armor",
+            "item": "None",
+            "moves": "Clear Smog · Ancient Power · Flame Burst · Rock Slide"
+          },
+          {
+            "id": 259,
+            "level": 33,
+            "ability": "Torrent",
+            "item": "None",
+            "moves": "Bide · Mud Bomb · Rock Slide · Protect"
+          }
+        ]
+      },
+      "orasRival": true
+    },
+    {
+      "id": "oras-winona",
+      "name": "Winona",
+      "location": "Fortree City",
+      "category": "Gym",
+      "phase": "Southern Island & Fortree",
+      "sprite": "winona-gen6",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Winona",
+      "note": "",
+      "team": [
+        {
+          "id": 277,
+          "level": 33,
+          "ability": "Guts",
+          "moves": "Quick Attack · Aerial Ace · Double Team · Endeavor",
+          "item": "None"
+        },
+        {
+          "id": 279,
+          "level": 33,
+          "ability": "Keen Eye",
+          "moves": "Water Pulse · Roost · Protect · Aerial Ace",
+          "item": "None"
+        },
+        {
+          "id": 227,
+          "level": 33,
+          "ability": "Keen Eye",
+          "moves": "Sand Attack · Air Cutter · Steel Wing · Aerial Ace",
+          "item": "None"
+        },
+        {
+          "id": 334,
+          "level": 35,
+          "ability": "Natural Cure",
+          "moves": "Earthquake · Dragon Breath · Cotton Guard · Roost",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "oras-rival-lilycove",
+      "name": "Brendan / May",
+      "location": "Lilycove City",
+      "category": "Rival",
+      "phase": "Mt. Pyre & Lilycove",
+      "sprite": "may",
+      "source": "https://www.serebii.net/omegarubyalphasapphire/rival.shtml",
+      "note": "Lilycove Department Store entrance.",
+      "variants": {
+        "Mudkip": [
+          {
+            "id": 277,
+            "level": 37,
+            "ability": "Guts",
+            "item": "None",
+            "moves": "Double Team · Aerial Ace · Quick Guard · Agility"
+          },
+          {
+            "id": 219,
+            "level": 37,
+            "ability": "Magma Armor",
+            "item": "None",
+            "moves": "Flame Burst · Rock Slide · Lava Plume · Amnesia"
+          },
+          {
+            "id": 321,
+            "level": 37,
+            "ability": "Water Veil",
+            "item": "None",
+            "moves": "Rest · Brine · Water Spout · Amnesia"
+          },
+          {
+            "id": 254,
+            "level": 39,
+            "ability": "Overgrow",
+            "item": "None",
+            "moves": "Agility · Slam · Dual Chop · Detect"
+          }
+        ],
+        "Treecko": [
+          {
+            "id": 277,
+            "level": 37,
+            "ability": "Guts",
+            "item": "None",
+            "moves": "Double Team · Aerial Ace · Quick Guard · Agility"
+          },
+          {
+            "id": 321,
+            "level": 37,
+            "ability": "Water Veil",
+            "item": "None",
+            "moves": "Rest · Brine · Water Spout · Amnesia"
+          },
+          {
+            "id": 286,
+            "level": 37,
+            "ability": "Effect Spore",
+            "item": "None",
+            "moves": "Counter · Mach Punch · Force Palm · Mind Reader"
+          },
+          {
+            "id": 257,
+            "level": 39,
+            "ability": "Blaze",
+            "item": "None",
+            "moves": "Quick Attack · Bulk Up · Blaze Kick · Focus Energy"
+          }
+        ],
+        "Torchic": [
+          {
+            "id": 277,
+            "level": 37,
+            "ability": "Guts",
+            "item": "None",
+            "moves": "Double Team · Aerial Ace · Quick Guard · Agility"
+          },
+          {
+            "id": 286,
+            "level": 37,
+            "ability": "Effect Spore",
+            "item": "None",
+            "moves": "Counter · Mach Punch · Force Palm · Mind Reader"
+          },
+          {
+            "id": 219,
+            "level": 37,
+            "ability": "Magma Armor",
+            "item": "None",
+            "moves": "Flame Burst · Rock Slide · Lava Plume · Amnesia"
+          },
+          {
+            "id": 260,
+            "level": 39,
+            "ability": "Torrent",
+            "item": "None",
+            "moves": "Mud Bomb · Rock Slide · Protect · Muddy Water"
+          }
+        ]
+      },
+      "orasRival": true
+    },
+    {
+      "id": "oras-courtney-pyre",
+      "name": "Courtney",
+      "location": "Mt. Pyre",
+      "category": "Villain",
+      "phase": "Mt. Pyre & Lilycove",
+      "sprite": "courtney",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Courtney",
+      "note": "",
+      "versions": [
+        "omegaruby",
+        "oras"
+      ],
+      "team": [
+        {
+          "id": 323,
+          "level": 38,
+          "ability": "Solid Rock",
+          "moves": "Earth Power · Curse · Take Down · Rock Slide",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "oras-courtney-hideout",
+      "name": "Courtney",
+      "location": "Lilycove — Team Hideout",
+      "category": "Villain",
+      "phase": "Mt. Pyre & Lilycove",
+      "sprite": "courtney",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Courtney",
+      "note": "",
+      "versions": [
+        "omegaruby",
+        "oras"
+      ],
+      "team": [
+        {
+          "id": 323,
+          "level": 39,
+          "ability": "Solid Rock",
+          "moves": "Curse · Take Down · Rock Slide · Yawn",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "oras-matt-pyre",
+      "name": "Matt",
+      "location": "Mt. Pyre",
+      "category": "Villain",
+      "phase": "Mt. Pyre & Lilycove",
+      "sprite": "matt",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Matt_(Team_Aqua)",
+      "note": "",
+      "versions": [
+        "alphasapphire",
+        "oras"
+      ],
+      "team": [
+        {
+          "id": 319,
+          "level": 38,
+          "ability": "Rough Skin",
+          "moves": "Ice Fang · Scary Face · Slash · Poison Fang",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "oras-matt-hideout",
+      "name": "Matt",
+      "location": "Lilycove — Team Hideout",
+      "category": "Villain",
+      "phase": "Mt. Pyre & Lilycove",
+      "sprite": "matt",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Matt_(Team_Aqua)",
+      "note": "",
+      "versions": [
+        "alphasapphire",
+        "oras"
+      ],
+      "team": [
+        {
+          "id": 319,
+          "level": 39,
+          "ability": "Rough Skin",
+          "moves": "Ice Fang · Scary Face · Slash · Poison Fang",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "oras-tate",
+      "name": "Tate and Liza",
+      "location": "Mossdeep City",
+      "category": "Gym",
+      "phase": "Mossdeep & Seafloor Cavern",
+      "sprite": "tateandliza-gen6",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Tate_and_Liza",
+      "note": "Double battle.",
+      "team": [
+        {
+          "id": 337,
+          "level": 45,
+          "ability": "Levitate",
+          "moves": "Light Screen · Psychic · Hypnosis · Calm Mind",
+          "item": "None"
+        },
+        {
+          "id": 338,
+          "level": 45,
+          "ability": "Levitate",
+          "moves": "Sunny Day · Rock Slide · Psychic · Solar Beam",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "oras-maxie-seafloor",
+      "name": "Maxie",
+      "location": "Seafloor Cavern",
+      "category": "Villain",
+      "phase": "Mossdeep & Seafloor Cavern",
+      "sprite": "maxie",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Maxie",
+      "note": "",
+      "versions": [
+        "omegaruby",
+        "oras"
+      ],
+      "team": [
+        {
+          "id": 262,
+          "level": 41,
+          "ability": "Quick Feet",
+          "moves": "Scary Face · Take Down · Taunt · Embargo",
+          "item": "None"
+        },
+        {
+          "id": 110,
+          "level": 41,
+          "ability": "Levitate",
+          "moves": "Haze · Double Hit · Sludge Bomb · Explosion",
+          "item": "None"
+        },
+        {
+          "id": 169,
+          "level": 41,
+          "ability": "Inner Focus",
+          "moves": "Poison Fang · Mean Look · Acrobatics · Haze",
+          "item": "None"
+        },
+        {
+          "id": 323,
+          "level": 43,
+          "ability": "Magma Armor → Sheer Force (Mega)",
+          "moves": "Curse · Take Down · Rock Slide · Yawn",
+          "item": "Cameruptite"
+        }
+      ]
+    },
+    {
+      "id": "oras-archie-seafloor",
+      "name": "Archie",
+      "location": "Seafloor Cavern",
+      "category": "Villain",
+      "phase": "Mossdeep & Seafloor Cavern",
+      "sprite": "archie",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Archie",
+      "note": "",
+      "versions": [
+        "alphasapphire",
+        "oras"
+      ],
+      "team": [
+        {
+          "id": 262,
+          "level": 41,
+          "ability": "Quick Feet",
+          "moves": "Scary Face · Take Down · Taunt · Embargo",
+          "item": "None"
+        },
+        {
+          "id": 89,
+          "level": 41,
+          "ability": "Stench",
+          "moves": "Sludge Wave · Screech · Venom Drench · Gunk Shot",
+          "item": "None"
+        },
+        {
+          "id": 169,
+          "level": 41,
+          "ability": "Inner Focus",
+          "moves": "Poison Fang · Mean Look · Acrobatics · Haze",
+          "item": "None"
+        },
+        {
+          "id": 319,
+          "level": 43,
+          "ability": "Rough Skin → Strong Jaw (Mega)",
+          "moves": "Scary Face · Slash · Poison Fang · Crunch",
+          "item": "Sharpedonite"
+        }
+      ]
+    },
+    {
+      "id": "oras-wallace",
+      "name": "Wallace",
+      "location": "Sootopolis City",
+      "category": "Gym",
+      "phase": "Sootopolis & Victory Road",
+      "sprite": "wallace-gen6",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Wallace",
+      "note": "",
+      "team": [
+        {
+          "id": 370,
+          "level": 44,
+          "ability": "Swift Swim",
+          "moves": "Draining Kiss · Attract · Sweet Kiss · Water Pulse",
+          "item": "None"
+        },
+        {
+          "id": 340,
+          "level": 44,
+          "ability": "Oblivious",
+          "moves": "Earthquake · Zen Headbutt · Waterfall · Mud Sport",
+          "item": "None"
+        },
+        {
+          "id": 364,
+          "level": 44,
+          "ability": "Thick Fat",
+          "moves": "Encore · Waterfall · Aurora Beam · Body Slam",
+          "item": "None"
+        },
+        {
+          "id": 119,
+          "level": 44,
+          "ability": "Swift Swim",
+          "moves": "Waterfall · Rain Dance · Aqua Ring · Horn Drill",
+          "item": "None"
+        },
+        {
+          "id": 350,
+          "level": 46,
+          "ability": "Marvel Scale",
+          "moves": "Hydro Pump · Recover · Ice Beam · Disarming Voice",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "oras-wally-victory",
+      "name": "Wally",
+      "location": "Victory Road",
+      "category": "Rival",
+      "phase": "Sootopolis & Victory Road",
+      "sprite": "wally",
+      "source": "https://www.serebii.net/omegarubyalphasapphire/wally.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 334,
+          "level": 46,
+          "ability": "Natural Cure",
+          "moves": "Aerial Ace · Safeguard · Dragon Pulse · Cotton Guard",
+          "item": "None"
+        },
+        {
+          "id": 301,
+          "level": 46,
+          "ability": "Cute Charm",
+          "moves": "Sing · Disarming Voice · Charm · Feint Attack",
+          "item": "None"
+        },
+        {
+          "id": 315,
+          "level": 46,
+          "ability": "Poison Point",
+          "moves": "Synthesis · Leech Seed · Petal Blizzard · Toxic",
+          "item": "None"
+        },
+        {
+          "id": 82,
+          "level": 46,
+          "ability": "Sturdy",
+          "moves": "Screech · Discharge · Tri Attack · Flash Cannon",
+          "item": "None"
+        },
+        {
+          "id": 475,
+          "level": 48,
+          "ability": "Steadfast → Inner Focus (Mega)",
+          "moves": "Psycho Cut · Close Combat · Slash · Swords Dance",
+          "item": "Galladite"
+        }
+      ]
+    },
+    {
+      "id": "oras-sidney",
+      "name": "Sidney",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Pokémon League",
+      "sprite": "sidney",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Sidney",
+      "note": "",
+      "team": [
+        {
+          "id": 262,
+          "level": 50,
+          "ability": "Intimidate",
+          "moves": "Swagger · Take Down · Sucker Punch · Crunch",
+          "item": "None"
+        },
+        {
+          "id": 275,
+          "level": 50,
+          "ability": "Chlorophyll",
+          "moves": "Fake Out · Feint Attack · Extrasensory · Leaf Blade",
+          "item": "None"
+        },
+        {
+          "id": 332,
+          "level": 50,
+          "ability": "Sand Veil",
+          "moves": "Leech Seed · Payback · Needle Arm · Spiky Shield",
+          "item": "None"
+        },
+        {
+          "id": 319,
+          "level": 50,
+          "ability": "Rough Skin",
+          "moves": "Crunch · Poison Fang · Aqua Jet · Slash",
+          "item": "None"
+        },
+        {
+          "id": 359,
+          "level": 52,
+          "ability": "Super Luck",
+          "moves": "Aerial Ace · Night Slash · Psycho Cut · Slash",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "oras-phoebe",
+      "name": "Phoebe",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Pokémon League",
+      "sprite": "phoebe",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Phoebe",
+      "note": "",
+      "team": [
+        {
+          "id": 356,
+          "level": 51,
+          "ability": "Pressure",
+          "moves": "Shadow Punch · Confuse Ray · Curse · Future Sight",
+          "item": "None"
+        },
+        {
+          "id": 354,
+          "level": 51,
+          "ability": "Insomnia",
+          "moves": "Shadow Ball · Spite · Will-O-Wisp · Feint Attack",
+          "item": "None"
+        },
+        {
+          "id": 302,
+          "level": 51,
+          "ability": "Prankster",
+          "moves": "Shadow Claw · Foul Play · Power Gem · Fake Out",
+          "item": "None"
+        },
+        {
+          "id": 354,
+          "level": 51,
+          "ability": "Insomnia",
+          "moves": "Shadow Ball · Grudge · Toxic · Psychic",
+          "item": "None"
+        },
+        {
+          "id": 477,
+          "level": 53,
+          "ability": "Pressure",
+          "moves": "Hex · Fire Punch · Ice Punch · Thunder Punch",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "oras-glacia",
+      "name": "Glacia",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Pokémon League",
+      "sprite": "glacia",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Glacia",
+      "note": "",
+      "team": [
+        {
+          "id": 362,
+          "level": 52,
+          "ability": "Inner Focus",
+          "moves": "Light Screen · Ice Shard · Hail · Crunch",
+          "item": "None"
+        },
+        {
+          "id": 478,
+          "level": 52,
+          "ability": "Snow Cloak",
+          "moves": "Confuse Ray · Blizzard · Hail · Ominous Wind",
+          "item": "None"
+        },
+        {
+          "id": 362,
+          "level": 52,
+          "ability": "Inner Focus",
+          "moves": "Protect · Ice Shard · Hail · Freeze-Dry",
+          "item": "None"
+        },
+        {
+          "id": 478,
+          "level": 52,
+          "ability": "Snow Cloak",
+          "moves": "Draining Kiss · Blizzard · Hail · Shadow Ball",
+          "item": "None"
+        },
+        {
+          "id": 365,
+          "level": 54,
+          "ability": "Thick Fat",
+          "moves": "Surf · Body Slam · Blizzard · Sheer Cold",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "oras-drake",
+      "name": "Drake",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Pokémon League",
+      "sprite": "drake",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Drake",
+      "note": "",
+      "team": [
+        {
+          "id": 334,
+          "level": 53,
+          "ability": "Natural Cure",
+          "moves": "Aerial Ace · Cotton Guard · Dragon Pulse · Moonblast",
+          "item": "None"
+        },
+        {
+          "id": 330,
+          "level": 53,
+          "ability": "Levitate",
+          "moves": "Earthquake · Dragon Claw · Rock Slide · Supersonic",
+          "item": "None"
+        },
+        {
+          "id": 230,
+          "level": 53,
+          "ability": "Sniper",
+          "moves": "Dragon Pulse · Surf · Yawn · Ice Beam",
+          "item": "None"
+        },
+        {
+          "id": 330,
+          "level": 53,
+          "ability": "Levitate",
+          "moves": "Flamethrower · Boomburst · Dragon Pulse · Screech",
+          "item": "None"
+        },
+        {
+          "id": 373,
+          "level": 55,
+          "ability": "Intimidate",
+          "moves": "Dragon Rush · Zen Headbutt · Crunch · Thunder Fang",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "oras-steven",
+      "name": "Steven",
+      "location": "Pokémon League",
+      "category": "Champion",
+      "phase": "Pokémon League",
+      "sprite": "steven-gen6",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Steven_Stone",
+      "note": "",
+      "team": [
+        {
+          "id": 227,
+          "level": 57,
+          "ability": "Sturdy",
+          "moves": "Toxic · Aerial Ace · Spikes · Steel Wing",
+          "item": "None"
+        },
+        {
+          "id": 344,
+          "level": 57,
+          "ability": "Levitate",
+          "moves": "Reflect · Light Screen · Extrasensory · Earth Power",
+          "item": "None"
+        },
+        {
+          "id": 306,
+          "level": 57,
+          "ability": "Sturdy",
+          "moves": "Stone Edge · Earthquake · Iron Tail · Dragon Claw",
+          "item": "None"
+        },
+        {
+          "id": 346,
+          "level": 57,
+          "ability": "Suction Cups",
+          "moves": "Giga Drain · Ancient Power · Sludge Bomb · Confuse Ray",
+          "item": "None"
+        },
+        {
+          "id": 348,
+          "level": 57,
+          "ability": "Battle Armor",
+          "moves": "X-Scissor · Rock Blast · Metal Claw · Crush Claw",
+          "item": "None"
+        },
+        {
+          "id": 376,
+          "level": 59,
+          "ability": "Clear Body → Tough Claws (Mega)",
+          "moves": "Bullet Punch · Zen Headbutt · Meteor Mash · Giga Impact",
+          "item": "Metagrossite"
+        }
+      ]
+    },
+    {
+      "id": "oras-rival-credits",
+      "name": "Brendan / May",
+      "location": "Route 103",
+      "category": "Rival",
+      "phase": "Pokémon League",
+      "sprite": "may",
+      "source": "https://www.serebii.net/omegarubyalphasapphire/rival.shtml",
+      "note": "Credits battle; optional result, no experience.",
+      "variants": {
+        "Mudkip": [
+          {
+            "id": 277,
+            "level": 48,
+            "ability": "Guts",
+            "item": "None",
+            "moves": "Aerial Ace · Quick Attack · U-turn · Steel Wing"
+          },
+          {
+            "id": 26,
+            "level": 48,
+            "ability": "Static",
+            "item": "None",
+            "moves": "Thunder Wave · Thunderbolt · Quick Attack · Light Screen"
+          },
+          {
+            "id": 219,
+            "level": 48,
+            "ability": "Magma Armor",
+            "item": "None",
+            "moves": "Earth Power · Lava Plume · Body Slam · Rock Slide"
+          },
+          {
+            "id": 321,
+            "level": 48,
+            "ability": "Water Veil",
+            "item": "None",
+            "moves": "Surf · Heavy Slam · Bulldoze · Ice Beam"
+          },
+          {
+            "id": 254,
+            "level": 50,
+            "ability": "Overgrow → Lightning Rod (Mega)",
+            "item": "Sceptilite",
+            "moves": "Leaf Blade · X-Scissor · Dual Chop · Night Slash"
+          }
+        ],
+        "Treecko": [
+          {
+            "id": 277,
+            "level": 48,
+            "ability": "Guts",
+            "item": "None",
+            "moves": "Aerial Ace · Quick Attack · U-turn · Steel Wing"
+          },
+          {
+            "id": 26,
+            "level": 48,
+            "ability": "Static",
+            "item": "None",
+            "moves": "Thunder Wave · Thunderbolt · Quick Attack · Light Screen"
+          },
+          {
+            "id": 321,
+            "level": 48,
+            "ability": "Water Veil",
+            "item": "None",
+            "moves": "Surf · Heavy Slam · Bulldoze · Ice Beam"
+          },
+          {
+            "id": 286,
+            "level": 48,
+            "ability": "Effect Spore",
+            "item": "None",
+            "moves": "Seed Bomb · Force Palm · Venoshock · Rock Tomb"
+          },
+          {
+            "id": 257,
+            "level": 50,
+            "ability": "Blaze → Speed Boost (Mega)",
+            "item": "Blazikenite",
+            "moves": "Blaze Kick · Brick Break · Quick Attack · Shadow Claw"
+          }
+        ],
+        "Torchic": [
+          {
+            "id": 277,
+            "level": 48,
+            "ability": "Guts",
+            "item": "None",
+            "moves": "Aerial Ace · Quick Attack · U-turn · Steel Wing"
+          },
+          {
+            "id": 26,
+            "level": 48,
+            "ability": "Static",
+            "item": "None",
+            "moves": "Thunder Wave · Thunderbolt · Quick Attack · Light Screen"
+          },
+          {
+            "id": 286,
+            "level": 48,
+            "ability": "Effect Spore",
+            "item": "None",
+            "moves": "Seed Bomb · Force Palm · Venoshock · Rock Tomb"
+          },
+          {
+            "id": 219,
+            "level": 48,
+            "ability": "Magma Armor",
+            "item": "None",
+            "moves": "Earth Power · Lava Plume · Body Slam · Rock Slide"
+          },
+          {
+            "id": 260,
+            "level": 50,
+            "ability": "Torrent → Swift Swim (Mega)",
+            "item": "Swampertite",
+            "moves": "Earthquake · Muddy Water · Rock Slide · Brick Break"
+          }
+        ]
+      },
+      "orasRival": true
+    },
+    {
+      "id": "oras-courtney-delta-petalburg",
+      "name": "Courtney",
+      "location": "Petalburg City",
+      "category": "Villain",
+      "phase": "Delta Episode",
+      "sprite": "courtney",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Courtney",
+      "note": "",
+      "versions": [
+        "omegaruby",
+        "oras"
+      ],
+      "team": [
+        {
+          "id": 323,
+          "level": 53,
+          "ability": "Solid Rock",
+          "moves": "Rock Slide · Yawn · Earthquake · Eruption",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "oras-matt-delta-petalburg",
+      "name": "Matt",
+      "location": "Petalburg City",
+      "category": "Villain",
+      "phase": "Delta Episode",
+      "sprite": "matt",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Matt_(Team_Aqua)",
+      "note": "",
+      "versions": [
+        "alphasapphire",
+        "oras"
+      ],
+      "team": [
+        {
+          "id": 319,
+          "level": 53,
+          "ability": "Rough Skin",
+          "moves": "Poison Fang · Crunch · Agility · Skull Bash",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "oras-zinnia-granite",
+      "name": "Zinnia",
+      "location": "Granite Cave",
+      "category": "Postgame",
+      "phase": "Delta Episode",
+      "sprite": "zinnia",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Zinnia",
+      "note": "Delta Episode — after visiting the Space Center.",
+      "team": [
+        {
+          "id": 697,
+          "level": 55,
+          "ability": "Strong Jaw",
+          "moves": "Dragon Claw · Crunch · Earthquake · Stone Edge",
+          "item": "None"
+        },
+        {
+          "id": 334,
+          "level": 55,
+          "ability": "Natural Cure",
+          "moves": "Dragon Pulse · Moonblast · Flamethrower · Hyper Voice",
+          "item": "None"
+        },
+        {
+          "id": 373,
+          "level": 57,
+          "ability": "Intimidate",
+          "moves": "Dragon Claw · Crunch · Fire Fang · Thunder Fang",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "oras-courtney-delta-space",
+      "name": "Courtney",
+      "location": "Mossdeep Space Center",
+      "category": "Villain",
+      "phase": "Delta Episode",
+      "sprite": "courtney",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Courtney",
+      "note": "Multi Battle alongside Steven; includes the grunt’s Pokémon.",
+      "versions": [
+        "omegaruby",
+        "oras"
+      ],
+      "team": [
+        {
+          "id": 323,
+          "level": 55,
+          "ability": "Solid Rock → Sheer Force (Mega)",
+          "moves": "Rock Slide · Yawn · Earthquake · Eruption",
+          "item": "Cameruptite"
+        },
+        {
+          "id": 262,
+          "level": 51,
+          "ability": "Intimidate",
+          "moves": "Taunt · Take Down · Crunch · Sucker Punch",
+          "item": "None"
+        },
+        {
+          "id": 110,
+          "level": 51,
+          "ability": "Levitate",
+          "moves": "Sludge Bomb · Explosion · Destiny Bond · Belch",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "oras-matt-delta-space",
+      "name": "Matt",
+      "location": "Mossdeep Space Center",
+      "category": "Villain",
+      "phase": "Delta Episode",
+      "sprite": "matt",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Matt_(Team_Aqua)",
+      "note": "Multi Battle alongside Steven; includes the grunt’s Pokémon.",
+      "versions": [
+        "alphasapphire",
+        "oras"
+      ],
+      "team": [
+        {
+          "id": 319,
+          "level": 55,
+          "ability": "Rough Skin → Strong Jaw (Mega)",
+          "moves": "Poison Fang · Crunch · Agility · Skull Bash",
+          "item": "Sharpedonite"
+        },
+        {
+          "id": 262,
+          "level": 51,
+          "ability": "Quick Feet",
+          "moves": "Taunt · Take Down · Crunch · Sucker Punch",
+          "item": "None"
+        },
+        {
+          "id": 89,
+          "level": 51,
+          "ability": "Stench",
+          "moves": "Screech · Venom Drench · Gunk Shot · Acid Armor",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "oras-wallace-delta",
+      "name": "Wallace",
+      "location": "Route 131 — Sky Pillar entrance",
+      "category": "Postgame",
+      "phase": "Delta Episode",
+      "sprite": "wallace-gen6",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Wallace",
+      "note": "",
+      "team": [
+        {
+          "id": 321,
+          "level": 55,
+          "ability": "Oblivious",
+          "moves": "Water Spout · Heavy Slam · Earthquake · Blizzard",
+          "item": "None"
+        },
+        {
+          "id": 73,
+          "level": 55,
+          "ability": "Clear Body",
+          "moves": "Sludge Wave · Brine · Rain Dance · Dazzling Gleam",
+          "item": "None"
+        },
+        {
+          "id": 272,
+          "level": 55,
+          "ability": "Swift Swim",
+          "moves": "Fake Out · Scald · Energy Ball · Ice Beam",
+          "item": "None"
+        },
+        {
+          "id": 340,
+          "level": 55,
+          "ability": "Oblivious",
+          "moves": "Earthquake · Muddy Water · Rock Tomb · Rain Dance",
+          "item": "None"
+        },
+        {
+          "id": 130,
+          "level": 55,
+          "ability": "Intimidate",
+          "moves": "Waterfall · Crunch · Ice Fang · Stone Edge",
+          "item": "None"
+        },
+        {
+          "id": 350,
+          "level": 57,
+          "ability": "Marvel Scale",
+          "moves": "Dragon Pulse · Blizzard · Recover · Hydro Pump",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "oras-zinnia-sky",
+      "name": "Zinnia",
+      "location": "Sky Pillar",
+      "category": "Postgame",
+      "phase": "Delta Episode",
+      "sprite": "zinnia",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Zinnia",
+      "note": "",
+      "team": [
+        {
+          "id": 706,
+          "level": 60,
+          "ability": "Sap Sipper",
+          "moves": "Dragon Pulse · Muddy Water · Thunderbolt · Ice Beam",
+          "item": "None"
+        },
+        {
+          "id": 697,
+          "level": 60,
+          "ability": "Strong Jaw",
+          "moves": "Dragon Claw · Crunch · Earthquake · Stone Edge",
+          "item": "None"
+        },
+        {
+          "id": 334,
+          "level": 60,
+          "ability": "Natural Cure",
+          "moves": "Dragon Pulse · Moonblast · Flamethrower · Hyper Voice",
+          "item": "None"
+        },
+        {
+          "id": 715,
+          "level": 60,
+          "ability": "Infiltrator",
+          "moves": "Dragon Pulse · Air Slash · Shadow Ball · Super Fang",
+          "item": "None"
+        },
+        {
+          "id": 373,
+          "level": 62,
+          "ability": "Intimidate → Aerilate (Mega)",
+          "moves": "Dragon Claw · Crunch · Fire Fang · Thunder Fang",
+          "item": "Salamencite"
+        }
+      ]
+    },
+    {
+      "id": "oras-sidney-rematch",
+      "name": "Sidney — Rematch",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Postgame League rematches",
+      "sprite": "sidney",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Sidney",
+      "note": "Available after Delta Episode.",
+      "team": [
+        {
+          "id": 560,
+          "level": 70,
+          "ability": "Intimidate",
+          "moves": "Crunch · Brick Break · Poison Jab · Dragon Claw",
+          "item": "None"
+        },
+        {
+          "id": 275,
+          "level": 70,
+          "ability": "Chlorophyll",
+          "moves": "Fake Out · Feint Attack · Extrasensory · Leaf Blade",
+          "item": "None"
+        },
+        {
+          "id": 571,
+          "level": 70,
+          "ability": "Illusion",
+          "moves": "Night Slash · Shadow Claw · Dark Pulse · Flamethrower",
+          "item": "None"
+        },
+        {
+          "id": 319,
+          "level": 70,
+          "ability": "Rough Skin",
+          "moves": "Crunch · Poison Fang · Aqua Jet · Slash",
+          "item": "None"
+        },
+        {
+          "id": 630,
+          "level": 70,
+          "ability": "Overcoat",
+          "moves": "Brave Bird · Bone Rush · Feint Attack · Tailwind",
+          "item": "None"
+        },
+        {
+          "id": 359,
+          "level": 72,
+          "ability": "Super Luck → Magic Bounce (Mega)",
+          "moves": "Aerial Ace · Night Slash · Psycho Cut · Slash",
+          "item": "Absolite"
+        }
+      ]
+    },
+    {
+      "id": "oras-phoebe-rematch",
+      "name": "Phoebe — Rematch",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Postgame League rematches",
+      "sprite": "phoebe",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Phoebe",
+      "note": "Available after Delta Episode.",
+      "team": [
+        {
+          "id": 354,
+          "level": 71,
+          "ability": "Insomnia",
+          "moves": "Shadow Ball · Grudge · Toxic · Psychic",
+          "item": "None"
+        },
+        {
+          "id": 429,
+          "level": 71,
+          "ability": "Levitate",
+          "moves": "Shadow Ball · Power Gem · Thunderbolt · Pain Split",
+          "item": "None"
+        },
+        {
+          "id": 426,
+          "level": 71,
+          "ability": "Aftermath",
+          "moves": "Phantom Force · Psychic · Icy Wind · Acrobatics",
+          "item": "None"
+        },
+        {
+          "id": 609,
+          "level": 71,
+          "ability": "Flame Body",
+          "moves": "Hex · Flamethrower · Energy Ball · Dark Pulse",
+          "item": "None"
+        },
+        {
+          "id": 477,
+          "level": 71,
+          "ability": "Pressure",
+          "moves": "Hex · Fire Punch · Ice Punch · Thunder Punch",
+          "item": "None"
+        },
+        {
+          "id": 302,
+          "level": 73,
+          "ability": "Prankster → Magic Bounce (Mega)",
+          "moves": "Shadow Claw · Foul Play · Power Gem · Fake Out",
+          "item": "Sablenite"
+        }
+      ]
+    },
+    {
+      "id": "oras-glacia-rematch",
+      "name": "Glacia — Rematch",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Postgame League rematches",
+      "sprite": "glacia",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Glacia",
+      "note": "Available after Delta Episode.",
+      "team": [
+        {
+          "id": 460,
+          "level": 72,
+          "ability": "Snow Warning",
+          "moves": "Blizzard · Wood Hammer · Ice Shard · Earthquake",
+          "item": "None"
+        },
+        {
+          "id": 614,
+          "level": 72,
+          "ability": "Snow Cloak",
+          "moves": "Icicle Crash · Slash · Shadow Claw · Brick Break",
+          "item": "None"
+        },
+        {
+          "id": 478,
+          "level": 72,
+          "ability": "Snow Cloak",
+          "moves": "Draining Kiss · Blizzard · Hail · Shadow Ball",
+          "item": "None"
+        },
+        {
+          "id": 584,
+          "level": 72,
+          "ability": "Ice Body",
+          "moves": "Ice Beam · Mirror Coat · Freeze-Dry · Signal Beam",
+          "item": "None"
+        },
+        {
+          "id": 365,
+          "level": 72,
+          "ability": "Thick Fat",
+          "moves": "Surf · Body Slam · Blizzard · Sheer Cold",
+          "item": "None"
+        },
+        {
+          "id": 362,
+          "level": 74,
+          "ability": "Inner Focus → Refrigerate (Mega)",
+          "moves": "Protect · Ice Shard · Hail · Freeze-Dry",
+          "item": "Glalitite"
+        }
+      ]
+    },
+    {
+      "id": "oras-drake-rematch",
+      "name": "Drake — Rematch",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Postgame League rematches",
+      "sprite": "drake",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Drake",
+      "note": "Available after Delta Episode.",
+      "team": [
+        {
+          "id": 334,
+          "level": 73,
+          "ability": "Natural Cure",
+          "moves": "Aerial Ace · Cotton Guard · Dragon Pulse · Moonblast",
+          "item": "None"
+        },
+        {
+          "id": 691,
+          "level": 73,
+          "ability": "Poison Point",
+          "moves": "Dragon Pulse · Hydro Pump · Sludge Wave · Thunderbolt",
+          "item": "None"
+        },
+        {
+          "id": 230,
+          "level": 73,
+          "ability": "Sniper",
+          "moves": "Dragon Pulse · Surf · Yawn · Ice Beam",
+          "item": "None"
+        },
+        {
+          "id": 330,
+          "level": 73,
+          "ability": "Levitate",
+          "moves": "Flamethrower · Boomburst · Dragon Pulse · Screech",
+          "item": "None"
+        },
+        {
+          "id": 612,
+          "level": 73,
+          "ability": "Mold Breaker",
+          "moves": "Dragon Claw · Earthquake · X-Scissor · Shadow Claw",
+          "item": "None"
+        },
+        {
+          "id": 373,
+          "level": 75,
+          "ability": "Intimidate → Aerilate (Mega)",
+          "moves": "Dragon Rush · Zen Headbutt · Crunch · Thunder Fang",
+          "item": "Salamencite"
+        }
+      ]
+    },
+    {
+      "id": "oras-steven-rematch",
+      "name": "Steven — Rematch",
+      "location": "Pokémon League",
+      "category": "Champion",
+      "phase": "Postgame League rematches",
+      "sprite": "steven-gen6",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Steven_Stone",
+      "note": "Available after Delta Episode.",
+      "team": [
+        {
+          "id": 227,
+          "level": 77,
+          "ability": "Sturdy",
+          "moves": "Toxic · Aerial Ace · Spikes · Steel Wing",
+          "item": "None"
+        },
+        {
+          "id": 344,
+          "level": 77,
+          "ability": "Levitate",
+          "moves": "Reflect · Light Screen · Extrasensory · Earth Power",
+          "item": "None"
+        },
+        {
+          "id": 306,
+          "level": 77,
+          "ability": "Sturdy",
+          "moves": "Stone Edge · Earthquake · Iron Tail · Dragon Claw",
+          "item": "None"
+        },
+        {
+          "id": 703,
+          "level": 77,
+          "ability": "Clear Body",
+          "moves": "Moonblast · Power Gem · Psychic · Earth Power",
+          "item": "None"
+        },
+        {
+          "id": 142,
+          "level": 77,
+          "ability": "Pressure",
+          "moves": "Rock Slide · Ice Fang · Thunder Fang · Fire Fang",
+          "item": "None"
+        },
+        {
+          "id": 376,
+          "level": 79,
+          "ability": "Clear Body → Tough Claws (Mega)",
+          "moves": "Bullet Punch · Zen Headbutt · Meteor Mash · Giga Impact",
+          "item": "Metagrossite"
+        }
+      ]
+    },
+    {
+      "id": "oras-maison-nita-20",
+      "name": "Nita — Single (20)",
+      "location": "Battle Resort",
+      "category": "Facility",
+      "phase": "Battle Maison",
+      "sprite": "nita",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Battle_Maison",
+      "detailSource": "https://www.serebii.net/omegarubyalphasapphire/battlemaison.shtml",
+      "note": "Fixed species, moves and held items; shared with X/Y. Abilities are variable when the facility randomizes them. Battle order can vary.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 432,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Hypnosis · Dream Eater · Shadow Ball · Round",
+          "item": "Big Root"
+        },
+        {
+          "id": 40,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Disarming Voice · Round · Focus Blast · Thunderbolt",
+          "item": "Shell Bell"
+        },
+        {
+          "id": 326,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Psychic · Shadow Ball · Power Gem · Energy Ball",
+          "item": "Wise Glasses"
+        }
+      ]
+    },
+    {
+      "id": "oras-maison-nita-50",
+      "name": "Nita — Super Single (50)",
+      "location": "Battle Resort",
+      "category": "Facility",
+      "phase": "Battle Maison",
+      "sprite": "nita",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Battle_Maison",
+      "detailSource": "https://www.serebii.net/omegarubyalphasapphire/battlemaison.shtml",
+      "note": "Fixed species, moves and held items; shared with X/Y. Abilities are variable when the facility randomizes them. Battle order can vary.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 641,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Substitute · Double Team · Focus Blast · Hurricane",
+          "item": "Yache Berry"
+        },
+        {
+          "id": 642,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Wild Charge · U-turn · Crunch · Sky Drop",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 645,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Earth Power · Extrasensory · Focus Blast · Grass Knot",
+          "item": "Choice Scarf"
+        }
+      ]
+    },
+    {
+      "id": "oras-maison-evelyn-20",
+      "name": "Evelyn — Double (20)",
+      "location": "Battle Resort",
+      "category": "Facility",
+      "phase": "Battle Maison",
+      "sprite": "evelyn",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Battle_Maison",
+      "detailSource": "https://www.serebii.net/omegarubyalphasapphire/battlemaison.shtml",
+      "note": "Fixed species, moves and held items; shared with X/Y. Abilities are variable when the facility randomizes them. Battle order can vary.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 57,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Cross Chop · Stone Edge · Retaliate · Earthquake",
+          "item": "Scope Lens"
+        },
+        {
+          "id": 53,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Round · Fake Out · Power Gem · Dark Pulse",
+          "item": "Life Orb"
+        },
+        {
+          "id": 417,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Volt Switch · U-turn · Super Fang · Light Screen",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 457,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Rain Dance · Surf · Ice Beam · Silver Wind",
+          "item": "Expert Belt"
+        }
+      ]
+    },
+    {
+      "id": "oras-maison-evelyn-50",
+      "name": "Evelyn — Super Double (50)",
+      "location": "Battle Resort",
+      "category": "Facility",
+      "phase": "Battle Maison",
+      "sprite": "evelyn",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Battle_Maison",
+      "detailSource": "https://www.serebii.net/omegarubyalphasapphire/battlemaison.shtml",
+      "note": "Fixed species, moves and held items; shared with X/Y. Abilities are variable when the facility randomizes them. Battle order can vary.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 243,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Thunderbolt · Volt Switch · Shadow Ball · Protect",
+          "item": "Air Balloon"
+        },
+        {
+          "id": 244,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Sacred Fire · Iron Head · Stone Edge · Protect",
+          "item": "Life Orb"
+        },
+        {
+          "id": 245,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Icy Wind · Surf · Blizzard · Protect",
+          "item": "Lum Berry"
+        },
+        {
+          "id": 381,
+          "level": 50,
+          "ability": "Levitate",
+          "moves": "Calm Mind · Luster Purge · Dragon Pulse · Recover",
+          "item": "Lax Incense"
+        }
+      ]
+    },
+    {
+      "id": "oras-maison-dana-20",
+      "name": "Dana — Triple (20)",
+      "location": "Battle Resort",
+      "category": "Facility",
+      "phase": "Battle Maison",
+      "sprite": "dana",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Battle_Maison",
+      "detailSource": "https://www.serebii.net/omegarubyalphasapphire/battlemaison.shtml",
+      "note": "Fixed species, moves and held items; shared with X/Y. Abilities are variable when the facility randomizes them. Battle order can vary.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 221,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Blizzard · Thrash · Earthquake · Hail",
+          "item": "Persim Berry"
+        },
+        {
+          "id": 691,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Waterfall · Facade · Double Team · Poison Tail",
+          "item": "Bright Powder"
+        },
+        {
+          "id": 547,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Energy Ball · Moonblast · Leech Seed · Tailwind",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 82,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Thunderbolt · Flash Cannon · Screech · Metal Sound",
+          "item": "Shuca Berry"
+        },
+        {
+          "id": 203,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Psychic · Thunderbolt · Energy Ball · Dazzling Gleam",
+          "item": "Colbur Berry"
+        },
+        {
+          "id": 219,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Overheat · Earth Power · Gyro Ball · Body Slam",
+          "item": "White Herb"
+        }
+      ]
+    },
+    {
+      "id": "oras-maison-dana-50",
+      "name": "Dana — Super Triple (50)",
+      "location": "Battle Resort",
+      "category": "Facility",
+      "phase": "Battle Maison",
+      "sprite": "dana",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Battle_Maison",
+      "detailSource": "https://www.serebii.net/omegarubyalphasapphire/battlemaison.shtml",
+      "note": "Fixed species, moves and held items; shared with X/Y. Abilities are variable when the facility randomizes them. Battle order can vary.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 144,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Frost Breath · Reflect · Steel Wing · U-turn",
+          "item": "Charti Berry"
+        },
+        {
+          "id": 145,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Thunder · Light Screen · Rain Dance · Drill Peck",
+          "item": "Petaya Berry"
+        },
+        {
+          "id": 146,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Overheat · Air Slash · Tailwind · Will-O-Wisp",
+          "item": "White Herb"
+        },
+        {
+          "id": 377,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Ice Punch · Rock Slide · Drain Punch · Earthquake",
+          "item": "Luminous Moss"
+        },
+        {
+          "id": 378,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Thunder · Blizzard · Focus Blast · Thunder Wave",
+          "item": "Zoom Lens"
+        },
+        {
+          "id": 379,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Rock Polish · Earthquake · Iron Head · Thunder Punch",
+          "item": "King's Rock"
+        }
+      ]
+    },
+    {
+      "id": "oras-maison-morgan-20",
+      "name": "Morgan — Rotation (20)",
+      "location": "Battle Resort",
+      "category": "Facility",
+      "phase": "Battle Maison",
+      "sprite": "morgan",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Battle_Maison",
+      "detailSource": "https://www.serebii.net/omegarubyalphasapphire/battlemaison.shtml",
+      "note": "Fixed species, moves and held items; shared with X/Y. Abilities are variable when the facility randomizes them. Battle order can vary.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 226,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Air Slash · Scald · Wide Guard · Aqua Ring",
+          "item": "Wacan Berry"
+        },
+        {
+          "id": 586,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Horn Leech · Double-Edge · Megahorn · Leech Seed",
+          "item": "Shell Bell"
+        },
+        {
+          "id": 317,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Stockpile · Toxic · Protect · Earthquake",
+          "item": "Black Sludge"
+        },
+        {
+          "id": 707,
+          "level": 50,
+          "ability": "Variable (facility)",
+          "moves": "Flash Cannon · Recycle · Draining Kiss · Metal Sound",
+          "item": "Apicot Berry"
+        }
+      ]
+    },
+    {
+      "id": "oras-maison-morgan-50",
+      "name": "Morgan — Super Rotation (50)",
+      "location": "Battle Resort",
+      "category": "Facility",
+      "phase": "Battle Maison",
+      "sprite": "morgan",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Battle_Maison",
+      "detailSource": "https://www.serebii.net/omegarubyalphasapphire/battlemaison.shtml",
+      "note": "Fixed species, moves and held items; shared with X/Y. Abilities are variable when the facility randomizes them. Battle order can vary.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 638,
+          "level": 50,
+          "ability": "Justified",
+          "moves": "Metal Burst · Sacred Sword · Quick Attack · Iron Head",
+          "item": "Maranga Berry"
+        },
+        {
+          "id": 639,
+          "level": 50,
+          "ability": "Justified",
+          "moves": "Swords Dance · Sacred Sword · Earthquake · Rock Slide",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 640,
+          "level": 50,
+          "ability": "Justified",
+          "moves": "Leaf Blade · Stone Edge · Sacred Sword · Protect",
+          "item": "Coba Berry"
+        },
+        {
+          "id": 380,
+          "level": 50,
+          "ability": "Levitate",
+          "moves": "Calm Mind · Mist Ball · Dragon Pulse · Recover",
+          "item": "Lax Incense"
+        }
+      ]
+    },
+    {
+      "id": "oras-wally-resort",
+      "name": "Wally — First rematch",
+      "location": "Battle Resort",
+      "category": "Postgame",
+      "phase": "Battle Resort rematches",
+      "sprite": "wally",
+      "source": "https://www.serebii.net/omegarubyalphasapphire/wally.shtml",
+      "note": "After 50 consecutive wins in a Super Battle Maison format.",
+      "team": [
+        {
+          "id": 334,
+          "level": 64,
+          "ability": "Natural Cure",
+          "moves": "Aerial Ace · Safeguard · Dragon Pulse · Cotton Guard",
+          "item": "None"
+        },
+        {
+          "id": 301,
+          "level": 64,
+          "ability": "Cute Charm",
+          "moves": "Sing · Disarming Voice · Charm · Feint Attack",
+          "item": "None"
+        },
+        {
+          "id": 407,
+          "level": 64,
+          "ability": "Poison Point",
+          "moves": "Synthesis · Leech Seed · Petal Blizzard · Toxic",
+          "item": "None"
+        },
+        {
+          "id": 462,
+          "level": 64,
+          "ability": "Sturdy",
+          "moves": "Screech · Discharge · Tri Attack · Flash Cannon",
+          "item": "None"
+        },
+        {
+          "id": 475,
+          "level": 66,
+          "ability": "Steadfast → Inner Focus (Mega)",
+          "moves": "Psycho Cut · Close Combat · Slash · Swords Dance",
+          "item": "Galladite"
+        }
+      ]
+    },
+    {
+      "id": "oras-wally-resort-final",
+      "name": "Wally — Strongest rematch",
+      "location": "Battle Resort",
+      "category": "Postgame",
+      "phase": "Battle Resort rematches",
+      "sprite": "wally",
+      "source": "https://www.serebii.net/omegarubyalphasapphire/wally.shtml",
+      "note": "Repeatable; appears after the first rematch.",
+      "team": [
+        {
+          "id": 407,
+          "level": 79,
+          "ability": "Poison Point",
+          "moves": "Shadow Ball · Leech Seed · Petal Blizzard · Poison Jab",
+          "item": "Bright Powder"
+        },
+        {
+          "id": 663,
+          "level": 79,
+          "ability": "Gale Wings",
+          "moves": "Brave Bird · Flare Blitz · Steel Wing · Tailwind",
+          "item": "Life Orb"
+        },
+        {
+          "id": 184,
+          "level": 79,
+          "ability": "Huge Power",
+          "moves": "Aqua Jet · Play Rough · Aqua Tail · Iron Tail",
+          "item": "Assault Vest"
+        },
+        {
+          "id": 462,
+          "level": 79,
+          "ability": "Sturdy",
+          "moves": "Thunder Wave · Discharge · Reflect · Flash Cannon",
+          "item": "Air Balloon"
+        },
+        {
+          "id": 445,
+          "level": 79,
+          "ability": "Rough Skin",
+          "moves": "Dragon Claw · Crunch · Earthquake · Stone Edge",
+          "item": "Rocky Helmet"
+        },
+        {
+          "id": 475,
+          "level": 81,
+          "ability": "Steadfast → Inner Focus (Mega)",
+          "moves": "Psycho Cut · Close Combat · Leaf Blade · Swords Dance",
+          "item": "Galladite"
+        }
+      ]
+    },
+    {
+      "id": "oras-maison-ref-multi",
+      "name": "Multi Battle (20)",
+      "category": "Facility reference",
+      "phase": "Facility references — untracked",
+      "location": "Battle Resort",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Battle_Chatelaine",
+      "note": "Evelyn plus Dana or Morgan; each uses two random Pokémon from her normal team.",
+      "sprite": "evelyn",
+      "referenceOnly": true,
+      "randomTeam": true
+    },
+    {
+      "id": "oras-maison-ref-supermulti",
+      "name": "Super Multi Battle (50)",
+      "category": "Facility reference",
+      "phase": "Facility references — untracked",
+      "location": "Battle Resort",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Battle_Chatelaine",
+      "note": "Nita plus Dana or Morgan; each uses two random Pokémon from her super team.",
+      "sprite": "nita",
+      "referenceOnly": true,
+      "randomTeam": true
+    },
+    {
+      "id": "oras-maison-ref-random",
+      "name": "Battle Maison — ordinary battles",
+      "category": "Facility reference",
+      "phase": "Facility references — untracked",
+      "location": "Battle Resort",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Battle_Chatelaine",
+      "note": "Random opponent teams and possible abilities.",
+      "sprite": "nita",
+      "referenceOnly": true,
+      "randomTeam": true
+    }
+  ]
+}
