@@ -338,7 +338,7 @@
       "location": "Mt. Chimney",
       "category": "Villain",
       "phase": "Mt. Chimney & Lavaridge",
-      "sprite": "maxie",
+      "sprite": "maxie-gen6",
       "source": "https://bulbapedia.bulbagarden.net/wiki/Maxie",
       "note": "",
       "versions": [
@@ -367,7 +367,8 @@
           "moves": "Flame Burst · Amnesia · Lava Plume · Earth Power",
           "item": "None"
         }
-      ]
+      ],
+      "fallbackPortraitUrl": "https://archives.bulbagarden.net/media/upload/b/b4/Maxie_ORAS_OD.png"
     },
     {
       "id": "oras-shelly-chimney",
@@ -405,7 +406,7 @@
       "location": "Mt. Chimney",
       "category": "Villain",
       "phase": "Mt. Chimney & Lavaridge",
-      "sprite": "archie",
+      "sprite": "archie-gen6",
       "source": "https://bulbapedia.bulbagarden.net/wiki/Archie",
       "note": "",
       "versions": [
@@ -434,7 +435,8 @@
           "moves": "Assurance · Screech · Swagger · Ice Fang",
           "item": "None"
         }
-      ]
+      ],
+      "fallbackPortraitUrl": "https://archives.bulbagarden.net/media/upload/b/b9/Archie_ORAS_OD.png"
     },
     {
       "id": "oras-flannery",
@@ -957,7 +959,7 @@
       "location": "Seafloor Cavern",
       "category": "Villain",
       "phase": "Mossdeep & Seafloor Cavern",
-      "sprite": "maxie",
+      "sprite": "maxie-gen6",
       "source": "https://bulbapedia.bulbagarden.net/wiki/Maxie",
       "note": "",
       "versions": [
@@ -993,7 +995,8 @@
           "moves": "Curse · Take Down · Rock Slide · Yawn",
           "item": "Cameruptite"
         }
-      ]
+      ],
+      "fallbackPortraitUrl": "https://archives.bulbagarden.net/media/upload/b/b4/Maxie_ORAS_OD.png"
     },
     {
       "id": "oras-archie-seafloor",
@@ -1001,7 +1004,7 @@
       "location": "Seafloor Cavern",
       "category": "Villain",
       "phase": "Mossdeep & Seafloor Cavern",
-      "sprite": "archie",
+      "sprite": "archie-gen6",
       "source": "https://bulbapedia.bulbagarden.net/wiki/Archie",
       "note": "",
       "versions": [
@@ -1037,7 +1040,8 @@
           "moves": "Scary Face · Slash · Poison Fang · Crunch",
           "item": "Sharpedonite"
         }
-      ]
+      ],
+      "fallbackPortraitUrl": "https://archives.bulbagarden.net/media/upload/b/b9/Archie_ORAS_OD.png"
     },
     {
       "id": "oras-wallace",
@@ -1186,7 +1190,7 @@
       "location": "Pokémon League",
       "category": "Elite Four",
       "phase": "Pokémon League",
-      "sprite": "phoebe",
+      "sprite": "phoebe-gen6",
       "source": "https://bulbapedia.bulbagarden.net/wiki/Phoebe",
       "note": "",
       "team": [
@@ -1225,7 +1229,8 @@
           "moves": "Hex · Fire Punch · Ice Punch · Thunder Punch",
           "item": "None"
         }
-      ]
+      ],
+      "fallbackPortraitUrl": "https://archives.bulbagarden.net/media/upload/f/f7/Phoebe_ORAS_OD.png"
     },
     {
       "id": "oras-glacia",
@@ -1319,7 +1324,8 @@
           "moves": "Dragon Rush · Zen Headbutt · Crunch · Thunder Fang",
           "item": "None"
         }
-      ]
+      ],
+      "portraitUrl": "https://archives.bulbagarden.net/media/upload/3/34/Drake_ORAS_OD.png"
     },
     {
       "id": "oras-steven",
@@ -1813,7 +1819,7 @@
       "location": "Pokémon League",
       "category": "Elite Four",
       "phase": "Postgame League rematches",
-      "sprite": "phoebe",
+      "sprite": "phoebe-gen6",
       "source": "https://bulbapedia.bulbagarden.net/wiki/Phoebe",
       "note": "Available after Delta Episode.",
       "team": [
@@ -1859,7 +1865,8 @@
           "moves": "Shadow Claw · Foul Play · Power Gem · Fake Out",
           "item": "Sablenite"
         }
-      ]
+      ],
+      "fallbackPortraitUrl": "https://archives.bulbagarden.net/media/upload/f/f7/Phoebe_ORAS_OD.png"
     },
     {
       "id": "oras-glacia-rematch",
@@ -1967,7 +1974,8 @@
           "moves": "Dragon Rush · Zen Headbutt · Crunch · Thunder Fang",
           "item": "Salamencite"
         }
-      ]
+      ],
+      "portraitUrl": "https://archives.bulbagarden.net/media/upload/3/34/Drake_ORAS_OD.png"
     },
     {
       "id": "oras-steven-rematch",
