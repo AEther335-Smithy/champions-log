@@ -7554,6 +7554,441 @@
         "note": "Sail Fossil sold in Ultra Moon; all ten fossils can also be found on Isle Aphun in either version.",
         "source": "https://bulbapedia.bulbagarden.net/wiki/Alola_Route_8"
       }
+    ],
+    "19": [
+      {
+        "key": "sp-19-ad2b41e873f2",
+        "cat": "Gifted",
+        "ids": [
+          25
+        ],
+        "location": "Route 1 / Professor Oak’s Lab",
+        "level": "5",
+        "note": "Version-specific partner; cannot evolve.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Partner_Pokémon",
+        "versions": [
+          "letsgopikachu"
+        ]
+      },
+      {
+        "key": "sp-19-8b0bd8eb3285",
+        "cat": "Gifted",
+        "ids": [
+          133
+        ],
+        "location": "Route 1 / Professor Oak’s Lab",
+        "level": "5",
+        "note": "Version-specific partner; cannot evolve.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Partner_Pokémon",
+        "versions": [
+          "letsgoeevee"
+        ]
+      },
+      {
+        "key": "sp-19-1117bcf8b3c7",
+        "cat": "Gifted",
+        "ids": [
+          129
+        ],
+        "location": "Route 4 Pokémon Center",
+        "level": "5",
+        "note": "Purchase for ₽500.",
+        "source": "https://www.serebii.net/letsgopikachueevee/gift.shtml"
+      },
+      {
+        "key": "sp-19-273f56cf80ea",
+        "cat": "Gifted",
+        "ids": [
+          1
+        ],
+        "location": "Cerulean City",
+        "level": "12",
+        "note": "Catch at least 30 Pokémon.",
+        "source": "https://www.serebii.net/letsgopikachueevee/gift.shtml"
+      },
+      {
+        "key": "sp-19-e25447664fba",
+        "cat": "Gifted",
+        "ids": [
+          4
+        ],
+        "location": "Route 24",
+        "level": "14",
+        "note": "Catch at least 50 Pokémon.",
+        "source": "https://www.serebii.net/letsgopikachueevee/gift.shtml"
+      },
+      {
+        "key": "sp-19-fa78c339e0e5",
+        "cat": "Gifted",
+        "ids": [
+          7
+        ],
+        "location": "Vermilion City",
+        "level": "16",
+        "note": "Catch at least 60 Pokémon.",
+        "source": "https://www.serebii.net/letsgopikachueevee/gift.shtml"
+      },
+      {
+        "key": "sp-19-d57587802660",
+        "cat": "Gifted",
+        "ids": [
+          53
+        ],
+        "location": "Vermilion City",
+        "level": "16",
+        "note": "Catch five Growlithe.",
+        "source": "https://www.serebii.net/letsgopikachueevee/gift.shtml",
+        "versions": [
+          "letsgopikachu"
+        ]
+      },
+      {
+        "key": "sp-19-4a4155dc8e3c",
+        "cat": "Gifted",
+        "ids": [
+          59
+        ],
+        "location": "Vermilion City",
+        "level": "16",
+        "note": "Catch five Meowth.",
+        "source": "https://www.serebii.net/letsgopikachueevee/gift.shtml",
+        "versions": [
+          "letsgoeevee"
+        ]
+      },
+      {
+        "key": "sp-19-65cad4d35b45",
+        "cat": "Gifted",
+        "ids": [
+          131
+        ],
+        "location": "Silph Co. 7F",
+        "level": "34",
+        "note": "Gift from employee.",
+        "source": "https://www.serebii.net/letsgopikachueevee/gift.shtml"
+      },
+      {
+        "key": "sp-19-f453a470100b",
+        "cat": "Gifted",
+        "ids": [
+          137
+        ],
+        "location": "Saffron City",
+        "level": "34",
+        "note": "After clearing Silph Co.",
+        "source": "https://www.serebii.net/letsgopikachueevee/gift.shtml"
+      },
+      {
+        "key": "sp-19-65204653fd08",
+        "cat": "Gifted",
+        "ids": [
+          106,
+          107
+        ],
+        "location": "Fighting Dojo",
+        "level": "30",
+        "note": "Choose one after defeating Koichi.",
+        "source": "https://www.serebii.net/letsgopikachueevee/gift.shtml"
+      },
+      {
+        "key": "sp-19-8d79bb6c87a2",
+        "cat": "Gifted",
+        "ids": [
+          138
+        ],
+        "location": "Cinnabar Lab",
+        "level": "44",
+        "note": "Revive Helix Fossil; more fossils found in Cerulean Cave.",
+        "source": "https://www.serebii.net/letsgopikachueevee/gift.shtml"
+      },
+      {
+        "key": "sp-19-555e690c40ae",
+        "cat": "Gifted",
+        "ids": [
+          140
+        ],
+        "location": "Cinnabar Lab",
+        "level": "44",
+        "note": "Revive Dome Fossil; more fossils found in Cerulean Cave.",
+        "source": "https://www.serebii.net/letsgopikachueevee/gift.shtml"
+      },
+      {
+        "key": "sp-19-aeef72e70acb",
+        "cat": "Gifted",
+        "ids": [
+          142
+        ],
+        "location": "Cinnabar Lab",
+        "level": "44",
+        "note": "Revive Old Amber from Pewter Museum or Cerulean Cave.",
+        "source": "https://www.serebii.net/letsgopikachueevee/gift.shtml"
+      },
+      {
+        "key": "sp-19-4266cf31a3d6",
+        "cat": "Legendary",
+        "ids": [
+          144
+        ],
+        "location": "Seafoam Islands B4F",
+        "level": "50",
+        "note": "Timed battle before catching; all stats boosted. Mirror Coat · Agility · Ice Beam · Reflect. Rare sky encounters possible later.",
+        "source": "https://www.serebii.net/letsgopikachueevee/legendary.shtml"
+      },
+      {
+        "key": "sp-19-d24c1bb901e0",
+        "cat": "Legendary",
+        "ids": [
+          145
+        ],
+        "location": "Power Plant",
+        "level": "50",
+        "note": "Timed battle before catching; all stats boosted. Drill Peck · Thunderbolt · Agility · Light Screen. Rare sky encounters possible later.",
+        "source": "https://www.serebii.net/letsgopikachueevee/legendary.shtml"
+      },
+      {
+        "key": "sp-19-fb1da213c133",
+        "cat": "Legendary",
+        "ids": [
+          146
+        ],
+        "location": "Victory Road 3F",
+        "level": "50",
+        "note": "Timed battle before catching; all stats boosted. Air Slash · Flamethrower · Agility · Heat Wave. Rare sky encounters possible later.",
+        "source": "https://www.serebii.net/letsgopikachueevee/legendary.shtml"
+      },
+      {
+        "key": "sp-19-d70e3a172546",
+        "cat": "Legendary",
+        "ids": [
+          150
+        ],
+        "location": "Cerulean Cave B1F",
+        "level": "70",
+        "note": "Timed battle before catching; all stats boosted. Psychic · Recover · Amnesia · Swift. Postgame only.",
+        "source": "https://www.serebii.net/letsgopikachueevee/legendary.shtml"
+      },
+      {
+        "key": "sp-19-a5ab305f24c9",
+        "cat": "Static",
+        "ids": [
+          143
+        ],
+        "location": "Route 12",
+        "level": "34",
+        "note": "Poké Flute; Attack boosted. Yawn · Lick · Headbutt · Rest.",
+        "source": "https://www.serebii.net/letsgopikachueevee/wildbattles.shtml"
+      },
+      {
+        "key": "sp-19-61dc9e94c685",
+        "cat": "Static",
+        "ids": [
+          143
+        ],
+        "location": "Route 16",
+        "level": "34",
+        "note": "Poké Flute; Defense boosted. Yawn · Lick · Headbutt · Rest.",
+        "source": "https://www.serebii.net/letsgopikachueevee/wildbattles.shtml"
+      },
+      {
+        "key": "sp-19-64423f370ddc",
+        "cat": "Static",
+        "ids": [
+          101
+        ],
+        "location": "Power Plant",
+        "level": "42",
+        "note": "Item impostor 1 of 4; Swift · Self-Destruct · Screech · Thunderbolt.",
+        "source": "https://www.serebii.net/letsgopikachueevee/wildbattles.shtml"
+      },
+      {
+        "key": "sp-19-cee78baa4fba",
+        "cat": "Static",
+        "ids": [
+          101
+        ],
+        "location": "Power Plant",
+        "level": "42",
+        "note": "Item impostor 2 of 4; Swift · Self-Destruct · Screech · Thunderbolt.",
+        "source": "https://www.serebii.net/letsgopikachueevee/wildbattles.shtml"
+      },
+      {
+        "key": "sp-19-0716eca8195b",
+        "cat": "Static",
+        "ids": [
+          101
+        ],
+        "location": "Power Plant",
+        "level": "42",
+        "note": "Item impostor 3 of 4; Swift · Self-Destruct · Screech · Thunderbolt.",
+        "source": "https://www.serebii.net/letsgopikachueevee/wildbattles.shtml"
+      },
+      {
+        "key": "sp-19-26f4affcbde4",
+        "cat": "Static",
+        "ids": [
+          101
+        ],
+        "location": "Power Plant",
+        "level": "42",
+        "note": "Item impostor 4 of 4; Swift · Self-Destruct · Screech · Thunderbolt.",
+        "source": "https://www.serebii.net/letsgopikachueevee/wildbattles.shtml"
+      },
+      {
+        "key": "sp-19-cc2a2d0798a1",
+        "cat": "Trade",
+        "ids": [
+          10091
+        ],
+        "location": "Cerulean City Pokémon Center",
+        "level": "12",
+        "note": "Trade Kantonian Rattata; repeatable.",
+        "source": "https://www.serebii.net/letsgopikachueevee/trade.shtml"
+      },
+      {
+        "key": "sp-19-a30c5174bfaf",
+        "cat": "Trade",
+        "ids": [
+          10109
+        ],
+        "location": "Vermilion City Pokémon Center",
+        "level": "16",
+        "note": "Trade Kantonian Geodude; repeatable.",
+        "source": "https://www.serebii.net/letsgopikachueevee/trade.shtml"
+      },
+      {
+        "key": "sp-19-ef8d76bf01da",
+        "cat": "Trade",
+        "ids": [
+          10105
+        ],
+        "location": "Lavender Town Pokémon Center",
+        "level": "25",
+        "note": "Trade Kantonian Diglett; repeatable.",
+        "source": "https://www.serebii.net/letsgopikachueevee/trade.shtml"
+      },
+      {
+        "key": "sp-19-8254ec18e532",
+        "cat": "Trade",
+        "ids": [
+          10101
+        ],
+        "location": "Celadon City Pokémon Center",
+        "level": "27",
+        "note": "Trade Kantonian Sandshrew; repeatable.",
+        "source": "https://www.serebii.net/letsgopikachueevee/trade.shtml",
+        "versions": [
+          "letsgopikachu"
+        ]
+      },
+      {
+        "key": "sp-19-8db92d37a87d",
+        "cat": "Trade",
+        "ids": [
+          10103
+        ],
+        "location": "Celadon City Pokémon Center",
+        "level": "27",
+        "note": "Trade Kantonian Vulpix; repeatable.",
+        "source": "https://www.serebii.net/letsgopikachueevee/trade.shtml",
+        "versions": [
+          "letsgoeevee"
+        ]
+      },
+      {
+        "key": "sp-19-c7e62b9d76fe",
+        "cat": "Trade",
+        "ids": [
+          10100
+        ],
+        "location": "Saffron City Pokémon Center",
+        "level": "30",
+        "note": "Trade Kantonian Raichu; repeatable.",
+        "source": "https://www.serebii.net/letsgopikachueevee/trade.shtml"
+      },
+      {
+        "key": "sp-19-e52acde8b2ab",
+        "cat": "Trade",
+        "ids": [
+          10115
+        ],
+        "location": "Fuchsia City Pokémon Center",
+        "level": "38",
+        "note": "Trade Kantonian Marowak; repeatable.",
+        "source": "https://www.serebii.net/letsgopikachueevee/trade.shtml"
+      },
+      {
+        "key": "sp-19-5d716f6d2fd7",
+        "cat": "Trade",
+        "ids": [
+          10112
+        ],
+        "location": "Cinnabar Island Pokémon Center",
+        "level": "44",
+        "note": "Trade Kantonian Grimer; repeatable.",
+        "source": "https://www.serebii.net/letsgopikachueevee/trade.shtml",
+        "versions": [
+          "letsgopikachu"
+        ]
+      },
+      {
+        "key": "sp-19-81651988cbb2",
+        "cat": "Trade",
+        "ids": [
+          10107
+        ],
+        "location": "Cinnabar Island Pokémon Center",
+        "level": "44",
+        "note": "Trade Kantonian Meowth; repeatable.",
+        "source": "https://www.serebii.net/letsgopikachueevee/trade.shtml",
+        "versions": [
+          "letsgoeevee"
+        ]
+      },
+      {
+        "key": "sp-19-a31942933e06",
+        "cat": "Trade",
+        "ids": [
+          10114
+        ],
+        "location": "Indigo Plateau Pokémon Center",
+        "level": "46",
+        "note": "Trade Kantonian Exeggutor; repeatable.",
+        "source": "https://www.serebii.net/letsgopikachueevee/trade.shtml"
+      },
+      {
+        "key": "sp-19-01c2fcb5f22e",
+        "cat": "Mythical",
+        "ids": [
+          151
+        ],
+        "location": "Mystery Gift — Poké Ball Plus",
+        "level": "1",
+        "note": "One-time gift from eligible unused accessory; cannot transfer Mew from GO.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Poké_Ball_Plus",
+        "event": true
+      },
+      {
+        "key": "sp-19-d6443f11c40f",
+        "cat": "Mythical",
+        "ids": [
+          808
+        ],
+        "location": "GO Park — Fuchsia City",
+        "level": "Variable",
+        "note": "Transfer Meltan from Pokémon GO and catch it in GO Park. Not a native wild encounter.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/GO_Park"
+      },
+      {
+        "key": "sp-19-a31e9d709574",
+        "cat": "Mythical",
+        "ids": [
+          809
+        ],
+        "location": "GO Park — Fuchsia City",
+        "level": "Variable",
+        "note": "Evolve Meltan in Pokémon GO (400 candies), transfer Melmetal and catch it in GO Park.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/GO_Park"
+      }
     ]
   }
 }

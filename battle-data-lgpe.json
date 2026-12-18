@@ -1,0 +1,2379 @@
+{
+  "version": 1,
+  "game": "Let's Go Pikachu / Eevee",
+  "battles": [
+    {
+      "id": "lgpe-trace-lab-letsgopikachu",
+      "name": "Trace",
+      "location": "Pallet Town",
+      "category": "Rival",
+      "phase": "Opening — Pewter City",
+      "sprite": "trace",
+      "source": "https://www.serebii.net/letsgopikachueevee/rival.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 133,
+          "level": 6,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Tackle · Growl"
+        }
+      ],
+      "versions": [
+        "letsgopikachu"
+      ]
+    },
+    {
+      "id": "lgpe-trace-lab-letsgoeevee",
+      "name": "Trace",
+      "location": "Pallet Town",
+      "category": "Rival",
+      "phase": "Opening — Pewter City",
+      "sprite": "trace",
+      "source": "https://www.serebii.net/letsgopikachueevee/rival.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 25,
+          "level": 6,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Thunder Shock · Growl"
+        }
+      ],
+      "versions": [
+        "letsgoeevee"
+      ]
+    },
+    {
+      "id": "lgpe-trace-route22-early-letsgopikachu",
+      "name": "Trace",
+      "location": "Route 22",
+      "category": "Rival",
+      "phase": "Opening — Pewter City",
+      "sprite": "trace",
+      "source": "https://www.serebii.net/letsgopikachueevee/rival.shtml",
+      "note": "Optional early battle.",
+      "team": [
+        {
+          "id": 16,
+          "level": 3,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Tackle · Sand Attack"
+        },
+        {
+          "id": 133,
+          "level": 7,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Tackle · Quick Attack"
+        }
+      ],
+      "versions": [
+        "letsgopikachu"
+      ]
+    },
+    {
+      "id": "lgpe-trace-route22-early-letsgoeevee",
+      "name": "Trace",
+      "location": "Route 22",
+      "category": "Rival",
+      "phase": "Opening — Pewter City",
+      "sprite": "trace",
+      "source": "https://www.serebii.net/letsgopikachueevee/rival.shtml",
+      "note": "Optional early battle.",
+      "team": [
+        {
+          "id": 16,
+          "level": 3,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Tackle · Sand Attack"
+        },
+        {
+          "id": 25,
+          "level": 7,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Thunder Shock · Quick Attack"
+        }
+      ],
+      "versions": [
+        "letsgoeevee"
+      ]
+    },
+    {
+      "id": "lgpe-brock",
+      "name": "Brock",
+      "location": "Pewter City Gym",
+      "category": "Gym",
+      "phase": "Opening — Pewter City",
+      "sprite": "brock-lgpe",
+      "source": "https://www.serebii.net/letsgopikachueevee/gyms.shtml",
+      "note": "Gym badge battle.",
+      "fallbackPortraitSprite": "brock",
+      "team": [
+        {
+          "id": 74,
+          "level": 11,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Tackle"
+        },
+        {
+          "id": 95,
+          "level": 12,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Headbutt · Bind · Rock Throw"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-rocket-moon",
+      "name": "Jessie & James",
+      "location": "Mt. Moon",
+      "category": "Team Rocket",
+      "phase": "Mt. Moon & Cerulean City",
+      "sprite": "jessiejames-gen1",
+      "source": "https://www.serebii.net/letsgopikachueevee/teamrocket.shtml",
+      "note": "Double battle. ",
+      "team": [
+        {
+          "id": 23,
+          "level": 12,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Wrap · Acid"
+        },
+        {
+          "id": 109,
+          "level": 12,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Poison Gas · Tackle"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-trace-cerulean-letsgopikachu",
+      "name": "Trace",
+      "location": "Cerulean City / Route 24",
+      "category": "Rival",
+      "phase": "Mt. Moon & Cerulean City",
+      "sprite": "trace",
+      "source": "https://www.serebii.net/letsgopikachueevee/rival.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 16,
+          "level": 12,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Quick Attack · Sand Attack · Gust"
+        },
+        {
+          "id": 43,
+          "level": 12,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Absorb · Acid · Poison Powder"
+        },
+        {
+          "id": 133,
+          "level": 13,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Quick Attack · Tail Whip · Double Kick"
+        }
+      ],
+      "versions": [
+        "letsgopikachu"
+      ]
+    },
+    {
+      "id": "lgpe-trace-cerulean-letsgoeevee",
+      "name": "Trace",
+      "location": "Cerulean City / Route 24",
+      "category": "Rival",
+      "phase": "Mt. Moon & Cerulean City",
+      "sprite": "trace",
+      "source": "https://www.serebii.net/letsgopikachueevee/rival.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 16,
+          "level": 12,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Quick Attack · Sand Attack · Gust"
+        },
+        {
+          "id": 43,
+          "level": 12,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Absorb · Acid · Poison Powder"
+        },
+        {
+          "id": 25,
+          "level": 13,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Thunder Shock · Double Team · Quick Attack"
+        }
+      ],
+      "versions": [
+        "letsgoeevee"
+      ]
+    },
+    {
+      "id": "lgpe-misty",
+      "name": "Misty",
+      "location": "Cerulean City Gym",
+      "category": "Gym",
+      "phase": "Mt. Moon & Cerulean City",
+      "sprite": "misty-lgpe",
+      "source": "https://www.serebii.net/letsgopikachueevee/gyms.shtml",
+      "note": "Gym badge battle.",
+      "fallbackPortraitSprite": "misty",
+      "team": [
+        {
+          "id": 54,
+          "level": 18,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Water Gun · Confusion"
+        },
+        {
+          "id": 121,
+          "level": 19,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Scald · Psywave · Swift"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-trace-anne-letsgopikachu",
+      "name": "Trace",
+      "location": "S.S. Anne",
+      "category": "Rival",
+      "phase": "Vermilion City & S.S. Anne",
+      "sprite": "trace",
+      "source": "https://www.serebii.net/letsgopikachueevee/rival.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 17,
+          "level": 20,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Quick Attack · Sand Attack · Wing Attack"
+        },
+        {
+          "id": 43,
+          "level": 20,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Razor Leaf · Acid · Sleep Powder"
+        },
+        {
+          "id": 133,
+          "level": 21,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Double Kick · Quick Attack · Bite"
+        }
+      ],
+      "versions": [
+        "letsgopikachu"
+      ]
+    },
+    {
+      "id": "lgpe-trace-anne-letsgoeevee",
+      "name": "Trace",
+      "location": "S.S. Anne",
+      "category": "Rival",
+      "phase": "Vermilion City & S.S. Anne",
+      "sprite": "trace",
+      "source": "https://www.serebii.net/letsgopikachueevee/rival.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 17,
+          "level": 20,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Quick Attack · Sand Attack · Wing Attack"
+        },
+        {
+          "id": 43,
+          "level": 20,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Razor Leaf · Acid · Sleep Powder"
+        },
+        {
+          "id": 25,
+          "level": 21,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Thunder Shock · Quick Attack · Double Kick"
+        }
+      ],
+      "versions": [
+        "letsgoeevee"
+      ]
+    },
+    {
+      "id": "lgpe-mina",
+      "name": "Mina",
+      "location": "Vermilion Port",
+      "category": "Special",
+      "phase": "Vermilion City & S.S. Anne",
+      "sprite": "mina-lgpe",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Mina",
+      "note": "Optional daily battle after the S.S. Anne departs.",
+      "fallbackPortraitSprite": "mina",
+      "team": [
+        {
+          "id": 39,
+          "level": 21,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Sing · Double Slap · Disable"
+        },
+        {
+          "id": 122,
+          "level": 22,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Psywave · Light Screen · Reflect"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-lt-surge",
+      "name": "Lt. Surge",
+      "location": "Vermilion City Gym",
+      "category": "Gym",
+      "phase": "Vermilion City & S.S. Anne",
+      "sprite": "ltsurge",
+      "source": "https://www.serebii.net/letsgopikachueevee/gyms.shtml",
+      "note": "Gym badge battle.",
+      "team": [
+        {
+          "id": 100,
+          "level": 25,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Thunderbolt · Swift · Light Screen"
+        },
+        {
+          "id": 81,
+          "level": 25,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Thunderbolt · Sonic Boom"
+        },
+        {
+          "id": 26,
+          "level": 26,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Thunderbolt · Quick Attack · Double Kick"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-trace-tower-letsgopikachu",
+      "name": "Trace",
+      "location": "Pokémon Tower",
+      "category": "Rival",
+      "phase": "Lavender Town & Celadon City",
+      "sprite": "trace",
+      "source": "https://www.serebii.net/letsgopikachueevee/rival.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 17,
+          "level": 27,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Quick Attack · Wing Attack · Sand Attack"
+        },
+        {
+          "id": 44,
+          "level": 27,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Razor Leaf · Sleep Powder · Acid"
+        },
+        {
+          "id": 135,
+          "level": 28,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Thunder Shock · Quick Attack · Pin Missile"
+        }
+      ],
+      "versions": [
+        "letsgopikachu"
+      ]
+    },
+    {
+      "id": "lgpe-trace-tower-letsgoeevee",
+      "name": "Trace",
+      "location": "Pokémon Tower",
+      "category": "Rival",
+      "phase": "Lavender Town & Celadon City",
+      "sprite": "trace",
+      "source": "https://www.serebii.net/letsgopikachueevee/rival.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 17,
+          "level": 27,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Quick Attack · Wing Attack · Sand Attack"
+        },
+        {
+          "id": 44,
+          "level": 27,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Razor Leaf · Sleep Powder · Acid"
+        },
+        {
+          "id": 26,
+          "level": 28,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Thunder Shock · Quick Attack · Thunder Punch"
+        }
+      ],
+      "versions": [
+        "letsgoeevee"
+      ]
+    },
+    {
+      "id": "lgpe-erika",
+      "name": "Erika",
+      "location": "Celadon City Gym",
+      "category": "Gym",
+      "phase": "Lavender Town & Celadon City",
+      "sprite": "erika-lgpe",
+      "source": "https://www.serebii.net/letsgopikachueevee/gyms.shtml",
+      "note": "Gym badge battle.",
+      "fallbackPortraitSprite": "erika",
+      "team": [
+        {
+          "id": 114,
+          "level": 33,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Mega Drain · Sleep Powder · Bind"
+        },
+        {
+          "id": 70,
+          "level": 33,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Mega Drain · Poison Jab"
+        },
+        {
+          "id": 45,
+          "level": 34,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Mega Drain · Moonblast"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-rocket-hideout",
+      "name": "Jessie & James",
+      "location": "Rocket Hideout",
+      "category": "Team Rocket",
+      "phase": "Lavender Town & Celadon City",
+      "sprite": "jessiejames-gen1",
+      "source": "https://www.serebii.net/letsgopikachueevee/teamrocket.shtml",
+      "note": "Double battle. ",
+      "team": [
+        {
+          "id": 24,
+          "level": 32,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Poison Jab · Glare · Crunch"
+        },
+        {
+          "id": 110,
+          "level": 32,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Toxic · Sludge"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-archer-hideout",
+      "name": "Archer",
+      "location": "Rocket Hideout",
+      "category": "Team Rocket",
+      "phase": "Lavender Town & Celadon City",
+      "sprite": "archer",
+      "source": "https://www.serebii.net/letsgopikachueevee/teamrocket.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 110,
+          "level": 33,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Sludge Bomb · Flamethrower · Dark Pulse"
+        },
+        {
+          "id": 42,
+          "level": 33,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Air Slash · Crunch"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-giovanni-hideout",
+      "name": "Giovanni",
+      "location": "Rocket Hideout",
+      "category": "Team Rocket",
+      "phase": "Lavender Town & Celadon City",
+      "sprite": "giovanni-lgpe",
+      "source": "https://www.serebii.net/letsgopikachueevee/teamrocket.shtml",
+      "note": "",
+      "fallbackPortraitSprite": "giovanni",
+      "team": [
+        {
+          "id": 53,
+          "level": 35,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Slash · Feint · Fake Out"
+        },
+        {
+          "id": 111,
+          "level": 35,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Drill Run · Take Down · Megahorn · Rock Throw"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-rocket-tower",
+      "name": "Jessie & James",
+      "location": "Pokémon Tower",
+      "category": "Team Rocket",
+      "phase": "Pokémon Tower & Silph Co.",
+      "sprite": "jessiejames-gen1",
+      "source": "https://www.serebii.net/letsgopikachueevee/teamrocket.shtml",
+      "note": "Double battle. ",
+      "team": [
+        {
+          "id": 24,
+          "level": 34,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Poison Jab · Glare · Crunch"
+        },
+        {
+          "id": 110,
+          "level": 34,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Dark Pulse · Sludge Bomb"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-blue-silph",
+      "name": "Blue",
+      "location": "Silph Co.",
+      "category": "Special",
+      "phase": "Pokémon Tower & Silph Co.",
+      "sprite": "blue-lgpe",
+      "source": "https://www.serebii.net/letsgopikachueevee/blue.shtml",
+      "note": "",
+      "fallbackPortraitSprite": "blue",
+      "team": [
+        {
+          "id": 103,
+          "level": 38,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Power Whip · Psychic · Light Screen"
+        },
+        {
+          "id": 6,
+          "level": 40,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Heat Wave · Slash · Air Slash"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-archer-silph",
+      "name": "Archer",
+      "location": "Silph Co. 5F",
+      "category": "Team Rocket",
+      "phase": "Pokémon Tower & Silph Co.",
+      "sprite": "archer",
+      "source": "https://www.serebii.net/letsgopikachueevee/teamrocket.shtml",
+      "note": "Multi Battle alongside Trace. The final two opponents belong to the accompanying Grunt.",
+      "team": [
+        {
+          "id": 101,
+          "level": 37,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Self-Destruct · Thunderbolt · Swift"
+        },
+        {
+          "id": 42,
+          "level": 37,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Air Slash · Crunch"
+        },
+        {
+          "id": 110,
+          "level": 37,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Sludge Bomb · Flamethrower · Dark Pulse · Protect"
+        },
+        {
+          "id": 89,
+          "level": 34,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Toxic · Screech · Minimize · Protect"
+        },
+        {
+          "id": 20,
+          "level": 34,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Sucker Punch · Quick Attack"
+        }
+      ],
+      "detailSource": "https://bulbapedia.bulbagarden.net/wiki/Silph_Corporation"
+    },
+    {
+      "id": "lgpe-rocket-silph",
+      "name": "Jessie & James",
+      "location": "Silph Co. 11F",
+      "category": "Team Rocket",
+      "phase": "Pokémon Tower & Silph Co.",
+      "sprite": "jessiejames-gen1",
+      "source": "https://www.serebii.net/letsgopikachueevee/teamrocket.shtml",
+      "note": "Double battle. ",
+      "team": [
+        {
+          "id": 24,
+          "level": 36,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Poison Jab · Glare · Crunch · Rock Slide"
+        },
+        {
+          "id": 110,
+          "level": 36,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Sludge Bomb · Dark Pulse · Flamethrower · Thunderbolt"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-giovanni-silph",
+      "name": "Giovanni",
+      "location": "Silph Co. 11F",
+      "category": "Team Rocket",
+      "phase": "Pokémon Tower & Silph Co.",
+      "sprite": "giovanni-lgpe",
+      "source": "https://www.serebii.net/letsgopikachueevee/teamrocket.shtml",
+      "note": "",
+      "fallbackPortraitSprite": "giovanni",
+      "team": [
+        {
+          "id": 53,
+          "level": 39,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Slash · Feint · Fake Out · Play Rough"
+        },
+        {
+          "id": 111,
+          "level": 39,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Drill Run · Take Down · Megahorn · Rock Throw"
+        },
+        {
+          "id": 31,
+          "level": 39,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Body Slam · Crunch"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-koga",
+      "name": "Koga",
+      "location": "Fuchsia City Gym",
+      "category": "Gym",
+      "phase": "Fuchsia & Saffron Gyms",
+      "sprite": "koga-lgpe",
+      "source": "https://www.serebii.net/letsgopikachueevee/gyms.shtml",
+      "note": "Gym badge battle.",
+      "fallbackPortraitSprite": "koga",
+      "team": [
+        {
+          "id": 110,
+          "level": 43,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Toxic · Protect · Sludge Bomb · Explosion"
+        },
+        {
+          "id": 89,
+          "level": 43,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Toxic · Protect · Sludge Bomb · Moonblast"
+        },
+        {
+          "id": 42,
+          "level": 43,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Toxic · Protect · Fly · Leech Life"
+        },
+        {
+          "id": 49,
+          "level": 44,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Sludge Bomb · Protect · Psychic · Bug Buzz"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-koichi",
+      "name": "Koichi",
+      "location": "Fighting Dojo, Saffron City",
+      "category": "Special",
+      "phase": "Fuchsia & Saffron Gyms",
+      "sprite": "blackbelt",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Fighting_Dojo",
+      "note": "Optional; choose Hitmonlee or Hitmonchan after winning.",
+      "team": [
+        {
+          "id": 62,
+          "level": 34,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Submission · Body Slam · Bubble Beam"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-sabrina",
+      "name": "Sabrina",
+      "location": "Saffron City Gym",
+      "category": "Gym",
+      "phase": "Fuchsia & Saffron Gyms",
+      "sprite": "sabrina-lgpe",
+      "source": "https://www.serebii.net/letsgopikachueevee/gyms.shtml",
+      "note": "Gym badge battle.",
+      "fallbackPortraitSprite": "sabrina",
+      "team": [
+        {
+          "id": 122,
+          "level": 43,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Psychic · Reflect · Light Screen · Double Slap"
+        },
+        {
+          "id": 80,
+          "level": 43,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Psychic · Yawn · Surf · Calm Mind"
+        },
+        {
+          "id": 124,
+          "level": 43,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Psychic · Lovely Kiss · Ice Punch"
+        },
+        {
+          "id": 65,
+          "level": 44,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Psychic · Night Shade"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-blaine",
+      "name": "Blaine",
+      "location": "Cinnabar Island Gym",
+      "category": "Gym",
+      "phase": "Cinnabar & Viridian Gyms",
+      "sprite": "blaine-lgpe",
+      "source": "https://www.serebii.net/letsgopikachueevee/gyms.shtml",
+      "note": "Gym badge battle.",
+      "fallbackPortraitSprite": "blaine",
+      "team": [
+        {
+          "id": 126,
+          "level": 47,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Flamethrower · Low Kick · Confuse Ray"
+        },
+        {
+          "id": 78,
+          "level": 47,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Flare Blitz · Quick Attack · Fury Attack"
+        },
+        {
+          "id": 38,
+          "level": 47,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Fire Blast · Quick Attack"
+        },
+        {
+          "id": 59,
+          "level": 48,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Flare Blitz · Outrage · Crunch"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-giovanni",
+      "name": "Giovanni",
+      "location": "Viridian City Gym",
+      "category": "Gym",
+      "phase": "Cinnabar & Viridian Gyms",
+      "sprite": "giovanni-lgpe",
+      "source": "https://www.serebii.net/letsgopikachueevee/gyms.shtml",
+      "note": "Gym badge battle.",
+      "fallbackPortraitSprite": "giovanni",
+      "team": [
+        {
+          "id": 51,
+          "level": 49,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Earthquake · Sucker Punch · Slash"
+        },
+        {
+          "id": 31,
+          "level": 49,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Earthquake · Super Fang · Crunch"
+        },
+        {
+          "id": 34,
+          "level": 49,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Earthquake · Horn Drill · Megahorn · Poison Jab"
+        },
+        {
+          "id": 112,
+          "level": 50,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Earthquake · Rock Slide · Megahorn"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-trace-route22-late-letsgopikachu",
+      "name": "Trace",
+      "location": "Route 22",
+      "category": "Rival",
+      "phase": "Indigo Plateau",
+      "sprite": "trace",
+      "source": "https://www.serebii.net/letsgopikachueevee/rival.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 18,
+          "level": 50,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Quick Attack · Air Slash · Sand Attack · Roost"
+        },
+        {
+          "id": 45,
+          "level": 50,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Petal Dance · Toxic · Acid"
+        },
+        {
+          "id": 105,
+          "level": 50,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Focus Energy · Bonemerang · Thrash · Swords Dance"
+        },
+        {
+          "id": 135,
+          "level": 51,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Thunder · Quick Attack · Pin Missile · Double Kick"
+        }
+      ],
+      "versions": [
+        "letsgopikachu"
+      ]
+    },
+    {
+      "id": "lgpe-trace-route22-late-letsgoeevee",
+      "name": "Trace",
+      "location": "Route 22",
+      "category": "Rival",
+      "phase": "Indigo Plateau",
+      "sprite": "trace",
+      "source": "https://www.serebii.net/letsgopikachueevee/rival.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 18,
+          "level": 50,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Quick Attack · Air Slash · Sand Attack · Roost"
+        },
+        {
+          "id": 45,
+          "level": 50,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Petal Dance · Toxic · Acid"
+        },
+        {
+          "id": 105,
+          "level": 50,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Focus Energy · Bonemerang · Thrash · Swords Dance"
+        },
+        {
+          "id": 26,
+          "level": 51,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Thunder · Quick Attack · Thunder Punch · Slam"
+        }
+      ],
+      "versions": [
+        "letsgoeevee"
+      ]
+    },
+    {
+      "id": "lgpe-lorelei-league",
+      "name": "Lorelei",
+      "location": "Indigo Plateau",
+      "category": "Elite Four",
+      "phase": "Indigo Plateau",
+      "sprite": "lorelei-lgpe",
+      "source": "https://www.serebii.net/letsgopikachueevee/elitefour.shtml",
+      "note": "",
+      "fallbackPortraitSprite": "lorelei-gen3",
+      "team": [
+        {
+          "id": 87,
+          "level": 51,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Aqua Jet · Ice Shard · Waterfall"
+        },
+        {
+          "id": 124,
+          "level": 51,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Lovely Kiss · Blizzard · Psychic"
+        },
+        {
+          "id": 91,
+          "level": 51,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Ice Beam · Spike Cannon · Hydro Pump"
+        },
+        {
+          "id": 80,
+          "level": 51,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Psychic · Surf · Flamethrower"
+        },
+        {
+          "id": 131,
+          "level": 52,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Hydro Pump · Blizzard · Dragon Pulse"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-bruno-league",
+      "name": "Bruno",
+      "location": "Indigo Plateau",
+      "category": "Elite Four",
+      "phase": "Indigo Plateau",
+      "sprite": "bruno",
+      "source": "https://www.serebii.net/letsgopikachueevee/elitefour.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 95,
+          "level": 52,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Iron Tail · Stealth Rock · Earthquake"
+        },
+        {
+          "id": 106,
+          "level": 52,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Brick Break · Feint · Rock Slide"
+        },
+        {
+          "id": 107,
+          "level": 52,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Ice Punch · Thunder Punch · Fire Punch"
+        },
+        {
+          "id": 62,
+          "level": 52,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Superpower · Waterfall · Body Slam"
+        },
+        {
+          "id": 68,
+          "level": 53,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Earthquake · Superpower · Rock Slide"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-agatha-league",
+      "name": "Agatha",
+      "location": "Indigo Plateau",
+      "category": "Elite Four",
+      "phase": "Indigo Plateau",
+      "sprite": "agatha-lgpe",
+      "source": "https://www.serebii.net/letsgopikachueevee/elitefour.shtml",
+      "note": "",
+      "fallbackPortraitSprite": "agatha-gen3",
+      "team": [
+        {
+          "id": 24,
+          "level": 53,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Glare · Crunch · Poison Jab"
+        },
+        {
+          "id": 94,
+          "level": 53,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Will-O-Wisp · Shadow Ball · Sludge Bomb"
+        },
+        {
+          "id": 42,
+          "level": 53,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Air Slash · Crunch · Quick Attack"
+        },
+        {
+          "id": 110,
+          "level": 53,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Sludge Bomb · Shadow Ball · Thunderbolt"
+        },
+        {
+          "id": 94,
+          "level": 54,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Dazzling Gleam · Shadow Ball · Sludge Bomb"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-lance-league",
+      "name": "Lance",
+      "location": "Indigo Plateau",
+      "category": "Elite Four",
+      "phase": "Indigo Plateau",
+      "sprite": "lance-lgpe",
+      "source": "https://www.serebii.net/letsgopikachueevee/elitefour.shtml",
+      "note": "",
+      "fallbackPortraitSprite": "lance",
+      "team": [
+        {
+          "id": 117,
+          "level": 54,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Hydro Pump · Dragon Pulse · Hyper Beam"
+        },
+        {
+          "id": 142,
+          "level": 54,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Rock Slide · Earthquake · Hyper Beam"
+        },
+        {
+          "id": 130,
+          "level": 54,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Waterfall · Iron Tail · Hyper Beam"
+        },
+        {
+          "id": 6,
+          "level": 54,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Air Slash · Dragon Pulse · Hyper Beam"
+        },
+        {
+          "id": 149,
+          "level": 55,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Outrage · Fire Punch · Hyper Beam"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-trace-champion-letsgopikachu",
+      "name": "Trace",
+      "location": "Indigo Plateau",
+      "category": "Champion",
+      "phase": "Indigo Plateau",
+      "sprite": "trace",
+      "source": "https://www.serebii.net/letsgopikachueevee/rival.shtml",
+      "note": "Trace Mega Evolves Pidgeot.",
+      "team": [
+        {
+          "id": 18,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Quick Attack · Air Slash · Heat Wave",
+          "displayName": "Mega Pidgeot"
+        },
+        {
+          "id": 45,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Solar Beam · Reflect · Sludge Bomb"
+        },
+        {
+          "id": 105,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Fire Punch · Bonemerang · Brick Break"
+        },
+        {
+          "id": 78,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Flare Blitz · Quick Attack · Poison Jab"
+        },
+        {
+          "id": 80,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Psychic · Surf · Light Screen"
+        },
+        {
+          "id": 135,
+          "level": 57,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Thunder · Quick Attack · Pin Missile"
+        }
+      ],
+      "versions": [
+        "letsgopikachu"
+      ]
+    },
+    {
+      "id": "lgpe-trace-champion-letsgoeevee",
+      "name": "Trace",
+      "location": "Indigo Plateau",
+      "category": "Champion",
+      "phase": "Indigo Plateau",
+      "sprite": "trace",
+      "source": "https://www.serebii.net/letsgopikachueevee/rival.shtml",
+      "note": "Trace Mega Evolves Pidgeot.",
+      "team": [
+        {
+          "id": 18,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Quick Attack · Air Slash · Heat Wave",
+          "displayName": "Mega Pidgeot"
+        },
+        {
+          "id": 45,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Solar Beam · Reflect · Sludge Bomb"
+        },
+        {
+          "id": 105,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Fire Punch · Bonemerang · Brick Break"
+        },
+        {
+          "id": 78,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Flare Blitz · Quick Attack · Poison Jab"
+        },
+        {
+          "id": 80,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Psychic · Surf · Light Screen"
+        },
+        {
+          "id": 26,
+          "level": 57,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Thunder · Quick Attack · Iron Tail"
+        }
+      ],
+      "versions": [
+        "letsgoeevee"
+      ]
+    },
+    {
+      "id": "lgpe-brock-rematch",
+      "name": "Brock",
+      "location": "Pewter City Gym",
+      "category": "Gym",
+      "phase": "Postgame — Gym rematches",
+      "sprite": "brock-lgpe",
+      "source": "https://www.serebii.net/letsgopikachueevee/gymrematch.shtml",
+      "note": "Daily rematch.",
+      "fallbackPortraitSprite": "brock",
+      "team": [
+        {
+          "id": 95,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Stealth Rock · Iron Tail · Rock Slide · Earthquake"
+        },
+        {
+          "id": 141,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "X-Scissor · Rock Slide · Aqua Jet · Brick Break"
+        },
+        {
+          "id": 139,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Blizzard · Hydro Pump · Seismic Toss · Reflect"
+        },
+        {
+          "id": 142,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Crunch · Rock Slide · Earthquake · Iron Tail"
+        },
+        {
+          "id": 76,
+          "level": 57,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Earthquake · Rock Slide · Fire Punch · Thunder Punch"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-misty-rematch",
+      "name": "Misty",
+      "location": "Cerulean City Gym",
+      "category": "Gym",
+      "phase": "Postgame — Gym rematches",
+      "sprite": "misty-lgpe",
+      "source": "https://www.serebii.net/letsgopikachueevee/gymrematch.shtml",
+      "note": "Daily rematch.",
+      "fallbackPortraitSprite": "misty",
+      "team": [
+        {
+          "id": 55,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Scald · Psychic · Ice Beam · Light Screen"
+        },
+        {
+          "id": 87,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Aqua Jet · Ice Shard · Waterfall · Iron Tail"
+        },
+        {
+          "id": 121,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Hydro Pump · Dazzling Gleam · Psychic · Thunderbolt"
+        },
+        {
+          "id": 134,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Hydro Pump · Quick Attack · Blizzard · Shadow Ball"
+        },
+        {
+          "id": 130,
+          "level": 57,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Outrage · Crunch · Waterfall · Iron Tail"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-lt-surge-rematch",
+      "name": "Lt. Surge",
+      "location": "Vermilion City Gym",
+      "category": "Gym",
+      "phase": "Postgame — Gym rematches",
+      "sprite": "ltsurge",
+      "source": "https://www.serebii.net/letsgopikachueevee/gymrematch.shtml",
+      "note": "Daily rematch.",
+      "team": [
+        {
+          "id": 101,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Mirror Coat · Explosion · Thunderbolt · Foul Play"
+        },
+        {
+          "id": 135,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Thunder · Shadow Ball · Reflect · Quick Attack"
+        },
+        {
+          "id": 125,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Thunder Punch · Ice Punch · Fire Punch · Brick Break"
+        },
+        {
+          "id": 82,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Thunder · Flash Cannon · Tri Attack · Hyper Beam"
+        },
+        {
+          "id": 26,
+          "level": 57,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Thunder Punch · Iron Tail · Brick Break · Quick Attack"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-erika-rematch",
+      "name": "Erika",
+      "location": "Celadon City Gym",
+      "category": "Gym",
+      "phase": "Postgame — Gym rematches",
+      "sprite": "erika-lgpe",
+      "source": "https://www.serebii.net/letsgopikachueevee/gymrematch.shtml",
+      "note": "Daily rematch.",
+      "fallbackPortraitSprite": "erika",
+      "team": [
+        {
+          "id": 114,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Mega Drain · Sludge Bomb · Reflect · Power Whip"
+        },
+        {
+          "id": 47,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Spore · Leech Life · Brick Break · Solar Beam"
+        },
+        {
+          "id": 71,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Power Whip · Poison Jab · Reflect · Swords Dance"
+        },
+        {
+          "id": 103,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Psychic · Sludge Bomb · Solar Beam · Hyper Beam"
+        },
+        {
+          "id": 45,
+          "level": 57,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Moonblast · Sludge Bomb · Petal Dance · Stun Spore"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-koga-rematch",
+      "name": "Koga",
+      "location": "Fuchsia City Gym",
+      "category": "Gym",
+      "phase": "Postgame — Gym rematches",
+      "sprite": "koga-lgpe",
+      "source": "https://www.serebii.net/letsgopikachueevee/gymrematch.shtml",
+      "note": "Daily rematch.",
+      "fallbackPortraitSprite": "koga",
+      "team": [
+        {
+          "id": 73,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Hydro Pump · Toxic · Sludge Bomb · Mega Drain"
+        },
+        {
+          "id": 42,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Crunch · U-turn · Fly · Leech Life"
+        },
+        {
+          "id": 110,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Fire Blast · Thunder · Sludge Bomb · Toxic"
+        },
+        {
+          "id": 49,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Mega Drain · Sludge Bomb · Psychic · Bug Buzz"
+        },
+        {
+          "id": 89,
+          "level": 57,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Sludge Bomb · Moonblast · Mega Drain · Dark Pulse"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-sabrina-rematch",
+      "name": "Sabrina",
+      "location": "Saffron City Gym",
+      "category": "Gym",
+      "phase": "Postgame — Gym rematches",
+      "sprite": "sabrina-lgpe",
+      "source": "https://www.serebii.net/letsgopikachueevee/gymrematch.shtml",
+      "note": "Daily rematch.",
+      "fallbackPortraitSprite": "sabrina",
+      "team": [
+        {
+          "id": 122,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Psychic · Dazzling Gleam · Reflect · Light Screen"
+        },
+        {
+          "id": 124,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Psychic · Blizzard · Shadow Ball · Lovely Kiss"
+        },
+        {
+          "id": 97,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Dream Eater · Hypnosis · Thunder Punch · Fire Punch"
+        },
+        {
+          "id": 80,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Psychic · Ice Beam · Shadow Ball · Scald"
+        },
+        {
+          "id": 65,
+          "level": 57,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Psychic · Dazzling Gleam · Shadow Ball · Tri Attack"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-blaine-rematch",
+      "name": "Blaine",
+      "location": "Cinnabar Island Gym",
+      "category": "Gym",
+      "phase": "Postgame — Gym rematches",
+      "sprite": "blaine-lgpe",
+      "source": "https://www.serebii.net/letsgopikachueevee/gymrematch.shtml",
+      "note": "Daily rematch.",
+      "fallbackPortraitSprite": "blaine",
+      "team": [
+        {
+          "id": 126,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Fire Punch · Thunder Punch · Brick Break · Will-O-Wisp"
+        },
+        {
+          "id": 78,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Flare Blitz · Quick Attack · Megahorn · Drill Run"
+        },
+        {
+          "id": 38,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Fire Blast · Quick Attack · Dark Pulse · Solar Beam"
+        },
+        {
+          "id": 136,
+          "level": 56,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Flare Blitz · Quick Attack · Superpower · Iron Tail"
+        },
+        {
+          "id": 59,
+          "level": 57,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Flare Blitz · Outrage · Crunch · Play Rough"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-blue-rematch",
+      "name": "Blue",
+      "location": "Viridian City Gym",
+      "category": "Gym",
+      "phase": "Postgame — Gym rematches",
+      "sprite": "blue-lgpe",
+      "source": "https://www.serebii.net/letsgopikachueevee/gymrematch.shtml",
+      "note": "Daily rematch.",
+      "fallbackPortraitSprite": "blue",
+      "team": [
+        {
+          "id": 128,
+          "level": 66,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Double-Edge · Earthquake · Rock Slide · Iron Tail"
+        },
+        {
+          "id": 130,
+          "level": 66,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Waterfall · Crunch · Outrage · Earthquake"
+        },
+        {
+          "id": 142,
+          "level": 66,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Rock Slide · Crunch · Iron Tail · Earthquake"
+        },
+        {
+          "id": 65,
+          "level": 66,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Dazzling Gleam · Reflect · Psychic · Foul Play"
+        },
+        {
+          "id": 103,
+          "level": 66,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Power Whip · Psychic · Stomp · Light Screen"
+        },
+        {
+          "id": 6,
+          "level": 68,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Fire Blast · Hyper Beam · Air Slash · Dragon Pulse",
+          "displayName": "Mega Charizard Y"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-lorelei-rematch",
+      "name": "Lorelei",
+      "location": "Indigo Plateau",
+      "category": "Elite Four",
+      "phase": "Postgame — League rematches",
+      "sprite": "lorelei-lgpe",
+      "source": "https://www.serebii.net/letsgopikachueevee/elitefour.shtml",
+      "note": "",
+      "fallbackPortraitSprite": "lorelei-gen3",
+      "team": [
+        {
+          "id": 87,
+          "level": 61,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Aqua Jet · Ice Shard · Waterfall · Iron Tail"
+        },
+        {
+          "id": 124,
+          "level": 61,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Lovely Kiss · Blizzard · Psychic · Shadow Ball"
+        },
+        {
+          "id": 91,
+          "level": 61,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Blizzard · Spike Cannon · Hydro Pump · Poison Jab"
+        },
+        {
+          "id": 80,
+          "level": 61,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Psychic · Surf · Yawn · Fire Blast"
+        },
+        {
+          "id": 10102,
+          "level": 61,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Ice Shard · Iron Tail · Earthquake · Ice Punch",
+          "displayName": "Alolan Sandslash"
+        },
+        {
+          "id": 131,
+          "level": 62,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Hydro Pump · Blizzard · Dragon Pulse · Thunder"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-bruno-rematch",
+      "name": "Bruno",
+      "location": "Indigo Plateau",
+      "category": "Elite Four",
+      "phase": "Postgame — League rematches",
+      "sprite": "bruno",
+      "source": "https://www.serebii.net/letsgopikachueevee/elitefour.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 95,
+          "level": 62,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Iron Tail · Rock Slide · Stealth Rock · Earthquake"
+        },
+        {
+          "id": 106,
+          "level": 62,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "High Jump Kick · Feint · Rock Slide · Poison Jab"
+        },
+        {
+          "id": 107,
+          "level": 62,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Ice Punch · Feint · Fire Punch · Thunder Punch"
+        },
+        {
+          "id": 62,
+          "level": 62,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Superpower · Waterfall · Body Slam · Earthquake"
+        },
+        {
+          "id": 10111,
+          "level": 62,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Thunder Punch · Rock Slide · Earthquake · Superpower",
+          "displayName": "Alolan Golem"
+        },
+        {
+          "id": 68,
+          "level": 63,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Earthquake · Superpower · Rock Slide · Ice Punch"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-agatha-rematch",
+      "name": "Agatha",
+      "location": "Indigo Plateau",
+      "category": "Elite Four",
+      "phase": "Postgame — League rematches",
+      "sprite": "agatha-lgpe",
+      "source": "https://www.serebii.net/letsgopikachueevee/elitefour.shtml",
+      "note": "",
+      "fallbackPortraitSprite": "agatha-gen3",
+      "team": [
+        {
+          "id": 24,
+          "level": 63,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Glare · Crunch · Poison Jab · Earthquake"
+        },
+        {
+          "id": 94,
+          "level": 63,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Sucker Punch · Will-O-Wisp · Shadow Ball · Sludge Bomb"
+        },
+        {
+          "id": 42,
+          "level": 63,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Air Slash · Crunch · Leech Life · Quick Attack"
+        },
+        {
+          "id": 110,
+          "level": 63,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Sludge Bomb · Shadow Ball · Fire Blast · Thunder"
+        },
+        {
+          "id": 10115,
+          "level": 63,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Flare Blitz · Bonemerang · Shadow Ball · Rock Slide",
+          "displayName": "Alolan Marowak"
+        },
+        {
+          "id": 94,
+          "level": 64,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Sucker Punch · Shadow Ball · Dazzling Gleam · Sludge Bomb"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-lance-rematch",
+      "name": "Lance",
+      "location": "Indigo Plateau",
+      "category": "Elite Four",
+      "phase": "Postgame — League rematches",
+      "sprite": "lance-lgpe",
+      "source": "https://www.serebii.net/letsgopikachueevee/elitefour.shtml",
+      "note": "",
+      "fallbackPortraitSprite": "lance",
+      "team": [
+        {
+          "id": 117,
+          "level": 64,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Hydro Pump · Dragon Pulse · Hyper Beam · Blizzard"
+        },
+        {
+          "id": 142,
+          "level": 64,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Rock Slide · Crunch · Hyper Beam · Earthquake"
+        },
+        {
+          "id": 130,
+          "level": 64,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Waterfall · Iron Tail · Hyper Beam · Crunch"
+        },
+        {
+          "id": 10114,
+          "level": 64,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Dragon Pulse · Mega Drain · Hyper Beam · Psychic",
+          "displayName": "Alolan Exeggutor"
+        },
+        {
+          "id": 6,
+          "level": 64,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Flare Blitz · Dragon Pulse · Hyper Beam · Thunder Punch",
+          "displayName": "Mega Charizard X"
+        },
+        {
+          "id": 149,
+          "level": 65,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Outrage · Fire Punch · Hyper Beam · Iron Tail"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-trace-champion-rematch-letsgopikachu",
+      "name": "Trace",
+      "location": "Indigo Plateau",
+      "category": "Champion",
+      "phase": "Postgame — League rematches",
+      "sprite": "trace",
+      "source": "https://www.serebii.net/letsgopikachueevee/rival.shtml",
+      "note": "League title defense; Trace Mega Evolves Pidgeot.",
+      "team": [
+        {
+          "id": 18,
+          "level": 66,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Quick Attack · Air Slash · Heat Wave · U-turn",
+          "displayName": "Mega Pidgeot"
+        },
+        {
+          "id": 45,
+          "level": 66,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Solar Beam · Reflect · Sludge Bomb · Dazzling Gleam"
+        },
+        {
+          "id": 105,
+          "level": 66,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Brick Break · Earthquake · Fire Punch · Thunder Punch"
+        },
+        {
+          "id": 78,
+          "level": 66,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Flare Blitz · Quick Attack · Poison Jab · Drill Run"
+        },
+        {
+          "id": 80,
+          "level": 66,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Psychic · Surf · Blizzard · Light Screen"
+        },
+        {
+          "id": 135,
+          "level": 67,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Thunder · Quick Attack · Pin Missile · Shadow Ball"
+        }
+      ],
+      "versions": [
+        "letsgopikachu"
+      ]
+    },
+    {
+      "id": "lgpe-trace-champion-rematch-letsgoeevee",
+      "name": "Trace",
+      "location": "Indigo Plateau",
+      "category": "Champion",
+      "phase": "Postgame — League rematches",
+      "sprite": "trace",
+      "source": "https://www.serebii.net/letsgopikachueevee/rival.shtml",
+      "note": "League title defense; Trace Mega Evolves Pidgeot.",
+      "team": [
+        {
+          "id": 18,
+          "level": 66,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Quick Attack · Air Slash · Heat Wave · U-turn",
+          "displayName": "Mega Pidgeot"
+        },
+        {
+          "id": 45,
+          "level": 66,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Solar Beam · Reflect · Sludge Bomb · Dazzling Gleam"
+        },
+        {
+          "id": 105,
+          "level": 66,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Brick Break · Earthquake · Fire Punch · Thunder Punch"
+        },
+        {
+          "id": 78,
+          "level": 66,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Flare Blitz · Quick Attack · Poison Jab · Drill Run"
+        },
+        {
+          "id": 80,
+          "level": 66,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Psychic · Surf · Blizzard · Light Screen"
+        },
+        {
+          "id": 26,
+          "level": 67,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Brick Break · Quick Attack · Thunder · Iron Tail"
+        }
+      ],
+      "versions": [
+        "letsgoeevee"
+      ]
+    },
+    {
+      "id": "lgpe-mina-rematch",
+      "name": "Mina",
+      "location": "Vermilion Port",
+      "category": "Postgame",
+      "phase": "Postgame — Special battles",
+      "sprite": "mina-lgpe",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Mina",
+      "note": "Daily; after entering the Hall of Fame.",
+      "fallbackPortraitSprite": "mina",
+      "team": [
+        {
+          "id": 122,
+          "level": 54,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Psychic · Light Screen · Reflect · Dazzling Gleam"
+        },
+        {
+          "id": 40,
+          "level": 54,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Flamethrower · Thunderbolt · Shadow Ball · Dazzling Gleam"
+        },
+        {
+          "id": 10104,
+          "level": 55,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Blizzard · Dazzling Gleam · Dark Pulse",
+          "displayName": "Alolan Ninetales"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-archer-rematch",
+      "name": "Archer",
+      "location": "Rocket Hideout",
+      "category": "Team Rocket",
+      "phase": "Postgame — Special battles",
+      "sprite": "archer",
+      "source": "https://www.serebii.net/letsgopikachueevee/teamrocket.shtml",
+      "note": "Optional postgame battle.",
+      "team": [
+        {
+          "id": 101,
+          "level": 54,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Thunder · Foul Play · Explosion · Reflect"
+        },
+        {
+          "id": 42,
+          "level": 54,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Air Slash · Crunch · Sludge Bomb · U-turn"
+        },
+        {
+          "id": 126,
+          "level": 54,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Fire Punch · Thunder Punch · Clear Smog · Brick Break"
+        },
+        {
+          "id": 110,
+          "level": 54,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Dark Pulse · Flamethrower · Sludge Bomb · Shadow Ball"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-rocket-route17",
+      "name": "Jessie & James",
+      "location": "Route 17",
+      "category": "Team Rocket",
+      "phase": "Postgame — Special battles",
+      "sprite": "jessiejames-gen1",
+      "source": "https://www.serebii.net/letsgopikachueevee/teamrocket.shtml",
+      "note": "Double battle. Postgame.",
+      "team": [
+        {
+          "id": 24,
+          "level": 52,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Poison Jab · Glare · Crunch · Rock Slide"
+        },
+        {
+          "id": 110,
+          "level": 52,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Sludge Bomb · Dark Pulse · Flamethrower · Thunderbolt"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-green",
+      "name": "Green",
+      "location": "Cerulean Cave",
+      "category": "Postgame",
+      "phase": "Postgame — Special battles",
+      "sprite": "green",
+      "source": "https://www.serebii.net/letsgopikachueevee/green.shtml",
+      "note": "Catch Mewtwo first.",
+      "team": [
+        {
+          "id": 36,
+          "level": 66,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Moonblast · Light Screen · Reflect · Tri Attack"
+        },
+        {
+          "id": 94,
+          "level": 66,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Dark Pulse · Shadow Ball · Sludge Bomb · Will-O-Wisp"
+        },
+        {
+          "id": 115,
+          "level": 66,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Dizzy Punch · Sucker Punch · Thunder Punch · Brick Break"
+        },
+        {
+          "id": 71,
+          "level": 66,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Power Whip · Poison Jab · Sucker Punch · Leech Life"
+        },
+        {
+          "id": 38,
+          "level": 66,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Fire Blast · Dark Pulse · Foul Play · Hyper Beam"
+        },
+        {
+          "id": 9,
+          "level": 68,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Hydro Pump · Flash Cannon · Ice Beam · Fake Out",
+          "displayName": "Mega Blastoise"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-green-rematch",
+      "name": "Green",
+      "location": "Cerulean City",
+      "category": "Postgame",
+      "phase": "Postgame — Special battles",
+      "sprite": "green",
+      "source": "https://www.serebii.net/letsgopikachueevee/green.shtml",
+      "note": "After defeating Green in the cave; returns when you clear the League again.",
+      "team": [
+        {
+          "id": 36,
+          "level": 66,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Moonblast · Light Screen · Reflect · Tri Attack"
+        },
+        {
+          "id": 94,
+          "level": 66,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Dark Pulse · Shadow Ball · Sludge Bomb · Will-O-Wisp"
+        },
+        {
+          "id": 115,
+          "level": 66,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Dizzy Punch · Sucker Punch · Thunder Punch · Brick Break"
+        },
+        {
+          "id": 71,
+          "level": 66,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Power Whip · Poison Jab · Sucker Punch · Leech Life"
+        },
+        {
+          "id": 38,
+          "level": 66,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Fire Blast · Dark Pulse · Foul Play · Hyper Beam"
+        },
+        {
+          "id": 9,
+          "level": 68,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Hydro Pump · Flash Cannon · Ice Beam · Fake Out",
+          "displayName": "Mega Blastoise"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-red",
+      "name": "Red",
+      "location": "Indigo Plateau",
+      "category": "Postgame",
+      "phase": "Postgame — Special battles",
+      "sprite": "red-lgpe",
+      "source": "https://www.serebii.net/letsgopikachueevee/red.shtml",
+      "note": "Defeat six Master Trainers and bring six Pokémon. No bag items in battle. Returns following another League clear.",
+      "fallbackPortraitSprite": "red-gen7",
+      "team": [
+        {
+          "id": 25,
+          "level": 85,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Thunderbolt · Brick Break · Iron Tail · Reflect"
+        },
+        {
+          "id": 68,
+          "level": 85,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Superpower · Fire Blast · Earthquake · Hyper Beam"
+        },
+        {
+          "id": 59,
+          "level": 85,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Heat Wave · Crunch · Will-O-Wisp · Roar"
+        },
+        {
+          "id": 131,
+          "level": 85,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Ice Shard · Waterfall · Body Slam · Megahorn"
+        },
+        {
+          "id": 143,
+          "level": 85,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Toxic · Protect · Rest · Body Slam"
+        },
+        {
+          "id": 3,
+          "level": 85,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Sludge Bomb · Mega Drain · Leech Seed · Amnesia"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-morimoto",
+      "name": "Morimoto",
+      "location": "Celadon Condominiums — Game Freak office",
+      "category": "Postgame",
+      "phase": "Postgame — Special battles",
+      "sprite": "acetrainer",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Appendix:Let%27s_Go,_Pikachu!_and_Let%27s_Go,_Eevee!_walkthrough/Section_18",
+      "note": "Postgame Coach Trainer leader.",
+      "fallbackPortraitSprite": "acetrainer",
+      "team": [
+        {
+          "id": 115,
+          "level": 54,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Fake Out · Sucker Punch · Dizzy Punch · Outrage"
+        },
+        {
+          "id": 136,
+          "level": 54,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Quick Attack · Double Kick · Flare Blitz · Superpower"
+        },
+        {
+          "id": 134,
+          "level": 54,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Quick Attack · Double Kick · Hydro Pump · Blizzard"
+        },
+        {
+          "id": 135,
+          "level": 54,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Quick Attack · Double Kick · Thunder · Shadow Ball"
+        },
+        {
+          "id": 68,
+          "level": 54,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Superpower · Earthquake · Poison Jab · Rock Slide"
+        },
+        {
+          "id": 149,
+          "level": 54,
+          "ability": "No Ability",
+          "item": "None",
+          "moves": "Dragon Pulse · Blizzard · Fire Blast · Thunder"
+        }
+      ]
+    },
+    {
+      "id": "lgpe-master-trainers",
+      "name": "Master Trainers",
+      "location": "Across Kanto",
+      "category": "Facility reference",
+      "phase": "Facility references — untracked",
+      "sprite": "youngster",
+      "source": "https://www.serebii.net/letsgopikachueevee/mastertrainers.shtml",
+      "note": "153 species specialists after becoming Champion; mirror battles or CP checks. Defeat six in battle to unlock Red. Use the reference for individual teams and locations.",
+      "referenceOnly": true,
+      "randomTeam": true,
+      "noPortrait": true
+    }
+  ]
+}
