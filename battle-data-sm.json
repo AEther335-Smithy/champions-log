@@ -297,24 +297,25 @@
           "id": 56,
           "level": 14,
           "moves": "Karate Chop · Pursuit · Focus Energy",
-          "ability": "",
+          "ability": "Anger Point",
           "item": "None"
         },
         {
           "id": 296,
           "level": 14,
           "moves": "Arm Thrust · Sand Attack · Fake Out",
-          "ability": "",
+          "ability": "Thick Fat",
           "item": "None"
         },
         {
           "id": 739,
           "level": 15,
           "moves": "Pursuit · Power-Up Punch · Leer",
-          "ability": "",
+          "ability": "Iron Fist",
           "item": "Fightinium Z"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Hala"
     },
     {
       "id": "sm-ilima-rematch",
@@ -416,7 +417,7 @@
           "id": 41,
           "level": 17,
           "moves": "Bite · Wing Attack",
-          "ability": "",
+          "ability": "Inner Focus",
           "item": "None"
         },
         {
@@ -426,7 +427,8 @@
           "ability": "Battle Armor",
           "item": "None"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Gladion"
     },
     {
       "id": "sm-wishiwashi",
@@ -542,11 +544,12 @@
         {
           "id": 757,
           "level": 20,
-          "moves": "",
-          "ability": "",
+          "moves": "Poison Gas · Venoshock · Taunt · Scratch",
+          "ability": "Corrosion",
           "item": "None"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Wela_Volcano_Park"
     },
     {
       "id": "sm-lurantis",
@@ -569,18 +572,19 @@
         {
           "id": 351,
           "level": 22,
-          "moves": "",
+          "moves": "Sunny Day · Water Gun · Headbutt · Weather Ball",
           "ability": "Forecast",
           "item": "None"
         },
         {
           "id": 732,
           "level": 22,
-          "moves": "",
-          "ability": "",
+          "moves": "Rock Blast · Pluck · Supersonic · Screech",
+          "ability": "Keen Eye",
           "item": "None"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Lush_Jungle"
     },
     {
       "id": "sm-plumeria-memorial",
@@ -596,17 +600,18 @@
           "id": 42,
           "level": 25,
           "moves": "Air Cutter · Confuse Ray",
-          "ability": "",
+          "ability": "Inner Focus",
           "item": "None"
         },
         {
           "id": 757,
           "level": 26,
           "moves": "Flame Burst · Double Slap · Poison Gas",
-          "ability": "",
+          "ability": "Corrosion",
           "item": "None"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Plumeria"
     },
     {
       "id": "sm-olivia",
@@ -622,25 +627,26 @@
           "id": 299,
           "level": 26,
           "moves": "Rock Slide · Spark · Thunder Wave",
-          "ability": "",
+          "ability": "Sturdy",
           "item": "None"
         },
         {
           "id": 525,
           "level": 26,
           "moves": "Rock Blast · Mud-Slap · Headbutt",
-          "ability": "",
+          "ability": "Sturdy",
           "item": "None"
         },
         {
           "id": 745,
           "level": 27,
           "moves": "Bite · Rock Throw",
-          "ability": "",
+          "ability": "Vital Spirit",
           "item": "Rockium Z",
           "displayName": "Lycanroc (Midnight)"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Olivia"
     },
     {
       "id": "sm-nihilego",
@@ -688,7 +694,7 @@
             "id": 136,
             "level": 28,
             "moves": "Fire Fang · Quick Attack",
-            "ability": "",
+            "ability": "Flash Fire",
             "item": "None"
           },
           {
@@ -712,7 +718,7 @@
             "id": 134,
             "level": 28,
             "moves": "Water Pulse · Quick Attack",
-            "ability": "",
+            "ability": "Water Absorb",
             "item": "None"
           },
           {
@@ -736,7 +742,7 @@
             "id": 470,
             "level": 28,
             "moves": "Giga Drain · Quick Attack",
-            "ability": "",
+            "ability": "Leaf Guard",
             "item": "None"
           },
           {
@@ -747,7 +753,8 @@
             "item": "Firium Z"
           }
         ]
-      }
+      },
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Hau"
     },
     {
       "id": "sm-molayne",
@@ -804,18 +811,19 @@
         {
           "id": 737,
           "level": 28,
-          "moves": "",
+          "moves": "String Shot · Vice Grip · Mud-Slap · Thunder Wave",
           "ability": "Battery",
           "item": "None"
         },
         {
           "id": 737,
           "level": 28,
-          "moves": "",
+          "moves": "Bite · Thunder Wave · Mud-Slap · Spark",
           "ability": "Battery",
           "item": "None"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Hokulani_Observatory"
     },
     {
       "id": "sm-guzma-malie",
@@ -838,10 +846,11 @@
           "id": 168,
           "level": 30,
           "moves": "Fell Stinger · Sucker Punch · Shadow Sneak · Infestation",
-          "ability": "",
+          "ability": "Swarm",
           "item": "None"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Guzma"
     },
     {
       "id": "sm-mimikyu",
@@ -864,18 +873,19 @@
         {
           "id": 93,
           "level": 27,
-          "moves": "",
+          "moves": "Hypnosis · Sucker Punch · Night Shade · Lick",
           "ability": "Levitate",
           "item": "None"
         },
         {
           "id": 94,
           "level": 27,
-          "moves": "",
+          "moves": "Shadow Ball · Hypnosis · Night Shade · Shadow Punch",
           "ability": "Cursed Body",
           "item": "None"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Thrifty_Megamart_(Abandoned_Site)"
     },
     {
       "id": "sm-plumeria-aetherhouse",
@@ -891,17 +901,18 @@
           "id": 42,
           "level": 34,
           "moves": "Air Cutter · Confuse Ray · Poison Fang",
-          "ability": "",
+          "ability": "Inner Focus",
           "item": "None"
         },
         {
           "id": 758,
           "level": 35,
           "moves": "Flame Burst · Double Slap · Toxic · Dragon Rage",
-          "ability": "",
+          "ability": "Corrosion",
           "item": "None"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Plumeria"
     },
     {
       "id": "sm-guzma-po",
@@ -924,10 +935,11 @@
           "id": 168,
           "level": 36,
           "moves": "Fell Stinger · Sucker Punch · Shadow Sneak · Infestation",
-          "ability": "",
+          "ability": "Swarm",
           "item": "None"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Guzma"
     },
     {
       "id": "sm-gladion-aetherhouse",
@@ -943,14 +955,14 @@
           "id": 42,
           "level": 37,
           "moves": "Acrobatics · Poison Fang",
-          "ability": "",
+          "ability": "Inner Focus",
           "item": "None"
         },
         {
           "id": 215,
           "level": 37,
           "moves": "Icy Wind · Metal Claw · Feint Attack · Quick Attack",
-          "ability": "",
+          "ability": "Inner Focus",
           "item": "None"
         },
         {
@@ -960,7 +972,8 @@
           "ability": "Battle Armor",
           "item": "None"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Gladion"
     },
     {
       "id": "sm-nanu",
@@ -1010,24 +1023,25 @@
           "id": 80,
           "level": 39,
           "moves": "Yawn · Psychic · Amnesia · Headbutt",
-          "ability": "",
+          "ability": "Oblivious",
           "item": "None"
         },
         {
           "id": 779,
           "level": 39,
           "moves": "Aqua Jet · Crunch · Psychic Fangs",
-          "ability": "",
+          "ability": "Strong Jaw",
           "item": "None"
         },
         {
           "id": 97,
           "level": 40,
           "moves": "Psychic · Hypnosis · Disable · Nightmare",
-          "ability": "",
+          "ability": "Insomnia",
           "item": "None"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Faba"
     },
     {
       "id": "sm-guzma-aether",
@@ -1050,24 +1064,25 @@
           "id": 168,
           "level": 40,
           "moves": "Fell Stinger · Sucker Punch · Shadow Sneak",
-          "ability": "",
+          "ability": "Swarm",
           "item": "None"
         },
         {
           "id": 284,
           "level": 40,
           "moves": "Air Slash · Bug Buzz",
-          "ability": "",
+          "ability": "Intimidate",
           "item": "None"
         },
         {
           "id": 127,
           "level": 40,
           "moves": "Double Hit · Brick Break · X-Scissor",
-          "ability": "",
+          "ability": "Mold Breaker",
           "item": "None"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Guzma"
     },
     {
       "id": "sm-lusamine",
@@ -1083,14 +1098,14 @@
           "id": 36,
           "level": 41,
           "moves": "Moonblast · Cosmic Power · Metronome",
-          "ability": "",
+          "ability": "Magic Guard",
           "item": "None"
         },
         {
           "id": 549,
           "level": 41,
           "moves": "Petal Dance · Teeter Dance · Stun Spore",
-          "ability": "",
+          "ability": "Own Tempo",
           "item": "None"
         },
         {
@@ -1104,17 +1119,18 @@
           "id": 350,
           "level": 41,
           "moves": "Hydro Pump · Safeguard · Flail",
-          "ability": "",
+          "ability": "Marvel Scale",
           "item": "None"
         },
         {
           "id": 760,
           "level": 41,
           "moves": "Baby-Doll Eyes · Hammer Arm · Take Down",
-          "ability": "",
+          "ability": "Fluffy",
           "item": "None"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Lusamine"
     },
     {
       "id": "sm-hapu",
@@ -1152,10 +1168,11 @@
           "id": 750,
           "level": 48,
           "moves": "Heavy Slam · Earthquake · Double Kick · Counter",
-          "ability": "",
+          "ability": "Stamina",
           "item": "Groundium Z"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Hapu"
     },
     {
       "id": "sm-kommoo",
@@ -1178,18 +1195,19 @@
         {
           "id": 783,
           "level": 32,
-          "moves": "",
-          "ability": "",
+          "moves": "Sky Uppercut · Autotomize · Work Up · Bide",
+          "ability": "Bulletproof",
           "item": "None"
         },
         {
           "id": 212,
           "level": 32,
-          "moves": "",
-          "ability": "",
+          "moves": "Metal Claw · Pursuit · Leer · Fury Cutter",
+          "ability": "Technician",
           "item": "None"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Vast_Poni_Canyon"
     },
     {
       "id": "sm-lusamine-ultra",
@@ -1205,14 +1223,14 @@
           "id": 36,
           "level": 50,
           "moves": "Moonblast · Cosmic Power · Metronome · Moonlight",
-          "ability": "",
+          "ability": "Magic Guard",
           "item": "None"
         },
         {
           "id": 549,
           "level": 50,
           "moves": "Petal Dance · Teeter Dance · Stun Spore · Leech Seed",
-          "ability": "",
+          "ability": "Own Tempo",
           "item": "None"
         },
         {
@@ -1226,17 +1244,18 @@
           "id": 350,
           "level": 50,
           "moves": "Hydro Pump · Safeguard · Flail · Recover",
-          "ability": "",
+          "ability": "Marvel Scale",
           "item": "None"
         },
         {
           "id": 760,
           "level": 50,
           "moves": "Baby-Doll Eyes · Hammer Arm · Take Down · Pain Split",
-          "ability": "",
+          "ability": "Fluffy",
           "item": "None"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Lusamine"
     },
     {
       "id": "sm-gladion-lanakila",
@@ -1253,21 +1272,21 @@
             "id": 169,
             "level": 52,
             "moves": "Acrobatics · Cross Poison",
-            "ability": "",
+            "ability": "Inner Focus",
             "item": "None"
           },
           {
             "id": 461,
             "level": 52,
             "moves": "Ice Shard · Night Slash · Metal Claw",
-            "ability": "",
+            "ability": "Pressure",
             "item": "None"
           },
           {
             "id": 448,
             "level": 52,
             "moves": "Aura Sphere · Metal Claw · Quick Attack",
-            "ability": "",
+            "ability": "Inner Focus",
             "item": "Steelium Z"
           },
           {
@@ -1284,21 +1303,21 @@
             "id": 169,
             "level": 52,
             "moves": "Acrobatics · Cross Poison",
-            "ability": "",
+            "ability": "Inner Focus",
             "item": "None"
           },
           {
             "id": 461,
             "level": 52,
             "moves": "Ice Shard · Night Slash · Metal Claw",
-            "ability": "",
+            "ability": "Pressure",
             "item": "None"
           },
           {
             "id": 448,
             "level": 52,
             "moves": "Aura Sphere · Metal Claw · Quick Attack",
-            "ability": "",
+            "ability": "Inner Focus",
             "item": "Steelium Z"
           },
           {
@@ -1315,21 +1334,21 @@
             "id": 169,
             "level": 52,
             "moves": "Acrobatics · Cross Poison",
-            "ability": "",
+            "ability": "Inner Focus",
             "item": "None"
           },
           {
             "id": 461,
             "level": 52,
             "moves": "Ice Shard · Night Slash · Metal Claw",
-            "ability": "",
+            "ability": "Pressure",
             "item": "None"
           },
           {
             "id": 448,
             "level": 52,
             "moves": "Aura Sphere · Metal Claw · Quick Attack",
-            "ability": "",
+            "ability": "Inner Focus",
             "item": "Steelium Z"
           },
           {
@@ -1341,7 +1360,8 @@
             "displayName": "Silvally (Grass)"
           }
         ]
-      }
+      },
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Gladion"
     },
     {
       "id": "sm-hau-lanakila",
@@ -1366,7 +1386,7 @@
             "id": 136,
             "level": 53,
             "moves": "Flare Blitz · Quick Attack · Charm · Baby-Doll Eyes",
-            "ability": "",
+            "ability": "Flash Fire",
             "item": "None"
           },
           {
@@ -1397,7 +1417,7 @@
             "id": 134,
             "level": 53,
             "moves": "Hydro Pump · Quick Attack · Charm · Baby-Doll Eyes",
-            "ability": "",
+            "ability": "Water Absorb",
             "item": "None"
           },
           {
@@ -1428,7 +1448,7 @@
             "id": 470,
             "level": 53,
             "moves": "Leaf Blade · Quick Attack · Charm · Baby-Doll Eyes",
-            "ability": "",
+            "ability": "Leaf Guard",
             "item": "None"
           },
           {
@@ -1446,7 +1466,8 @@
             "item": "Firium Z"
           }
         ]
-      }
+      },
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Hau"
     },
     {
       "id": "sm-hala-league",
@@ -1462,38 +1483,39 @@
           "id": 297,
           "level": 54,
           "moves": "Fake Out · Close Combat · Knock Off",
-          "ability": "",
+          "ability": "Thick Fat",
           "item": "None"
         },
         {
           "id": 57,
           "level": 54,
           "moves": "Cross Chop · Outrage · Punishment · Pursuit",
-          "ability": "",
+          "ability": "Anger Point",
           "item": "None"
         },
         {
           "id": 760,
           "level": 54,
           "moves": "Hammer Arm · Brutal Swing",
-          "ability": "",
+          "ability": "Fluffy",
           "item": "None"
         },
         {
           "id": 62,
           "level": 54,
           "moves": "Waterfall · Submission",
-          "ability": "",
+          "ability": "Water Absorb",
           "item": "None"
         },
         {
           "id": 740,
           "level": 55,
           "moves": "Ice Hammer · Close Combat",
-          "ability": "",
+          "ability": "Iron Fist",
           "item": "Fightinium Z"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Hala"
     },
     {
       "id": "sm-olivia-league",
@@ -1509,21 +1531,21 @@
           "id": 369,
           "level": 54,
           "moves": "Hydro Pump · Ancient Power · Yawn",
-          "ability": "",
+          "ability": "Swift Swim",
           "item": "None"
         },
         {
           "id": 703,
           "level": 54,
           "moves": "Power Gem · Moonblast · Reflect",
-          "ability": "",
+          "ability": "Clear Body",
           "item": "None"
         },
         {
           "id": 10111,
           "level": 54,
           "moves": "Thunder Punch · Rock Blast · Steamroller",
-          "ability": "",
+          "ability": "Sturdy",
           "item": "None",
           "displayName": "Alolan Golem"
         },
@@ -1531,17 +1553,18 @@
           "id": 476,
           "level": 54,
           "moves": "Earth Power · Power Gem · Thunder Wave · Sandstorm",
-          "ability": "",
+          "ability": "Sturdy",
           "item": "None"
         },
         {
           "id": 745,
           "level": 55,
           "moves": "Crunch · Stone Edge · Counter · Rock Climb",
-          "ability": "",
+          "ability": "Keen Eye",
           "item": "Rockium Z"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Olivia"
     },
     {
       "id": "sm-acerola-league",
@@ -1557,14 +1580,14 @@
           "id": 302,
           "level": 54,
           "moves": "Shadow Claw · Zen Headbutt · Confuse Ray · Fake Out",
-          "ability": "",
+          "ability": "Keen Eye",
           "item": "None"
         },
         {
           "id": 426,
           "level": 54,
           "moves": "Ominous Wind · Focus Energy · Amnesia · Baton Pass",
-          "ability": "",
+          "ability": "Aftermath",
           "item": "None"
         },
         {
@@ -1578,17 +1601,18 @@
           "id": 478,
           "level": 54,
           "moves": "Blizzard · Shadow Ball · Confuse Ray · Ice Shard",
-          "ability": "",
+          "ability": "Snow Cloak",
           "item": "None"
         },
         {
           "id": 770,
           "level": 55,
           "moves": "Shadow Ball · Earth Power · Giga Drain · Iron Defense",
-          "ability": "",
+          "ability": "Water Compaction",
           "item": "Ghostium Z"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Acerola"
     },
     {
       "id": "sm-kahili-league",
@@ -1604,38 +1628,39 @@
           "id": 227,
           "level": 54,
           "moves": "Slash · Steel Wing · Feint · Spikes",
-          "ability": "",
+          "ability": "Sturdy",
           "item": "None"
         },
         {
           "id": 169,
           "level": 54,
           "moves": "Air Slash · Swift · Supersonic · Poison Fang",
-          "ability": "",
+          "ability": "Inner Focus",
           "item": "None"
         },
         {
           "id": 741,
           "level": 54,
           "moves": "Revelation Dance · Teeter Dance · Air Slash · Feather Dance",
-          "ability": "",
+          "ability": "Dancer",
           "item": "None"
         },
         {
           "id": 630,
           "level": 54,
           "moves": "Bone Rush · Brave Bird · Punishment · Flatter",
-          "ability": "",
+          "ability": "Big Pecks",
           "item": "None"
         },
         {
           "id": 733,
           "level": 55,
           "moves": "Bullet Seed · Rock Blast · Beak Blast · Screech",
-          "ability": "",
+          "ability": "Skill Link",
           "item": "Flyinium Z"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Kahili"
     },
     {
       "id": "sm-kukui",
@@ -1668,21 +1693,21 @@
             "id": 628,
             "level": 56,
             "moves": "Crush Claw · Brave Bird · Whirlwind · Tailwind",
-            "ability": "",
+            "ability": "Keen Eye",
             "item": "None"
           },
           {
             "id": 462,
             "level": 56,
             "moves": "Thunderbolt · Flash Cannon · Thunder Wave · Mirror Coat",
-            "ability": "",
+            "ability": "Sturdy",
             "item": "None"
           },
           {
             "id": 143,
             "level": 56,
             "moves": "Body Slam · Crunch · Heavy Slam · High Horsepower",
-            "ability": "",
+            "ability": "Thick Fat",
             "item": "None"
           },
           {
@@ -1714,21 +1739,21 @@
             "id": 628,
             "level": 56,
             "moves": "Crush Claw · Brave Bird · Whirlwind · Tailwind",
-            "ability": "",
+            "ability": "Keen Eye",
             "item": "None"
           },
           {
             "id": 462,
             "level": 56,
             "moves": "Thunderbolt · Flash Cannon · Thunder Wave · Mirror Coat",
-            "ability": "",
+            "ability": "Sturdy",
             "item": "None"
           },
           {
             "id": 143,
             "level": 56,
             "moves": "Body Slam · Crunch · Heavy Slam · High Horsepower",
-            "ability": "",
+            "ability": "Thick Fat",
             "item": "None"
           },
           {
@@ -1760,21 +1785,21 @@
             "id": 628,
             "level": 56,
             "moves": "Crush Claw · Brave Bird · Whirlwind · Tailwind",
-            "ability": "",
+            "ability": "Keen Eye",
             "item": "None"
           },
           {
             "id": 462,
             "level": 56,
             "moves": "Thunderbolt · Flash Cannon · Thunder Wave · Mirror Coat",
-            "ability": "",
+            "ability": "Sturdy",
             "item": "None"
           },
           {
             "id": 143,
             "level": 56,
             "moves": "Body Slam · Crunch · Heavy Slam · High Horsepower",
-            "ability": "",
+            "ability": "Thick Fat",
             "item": "None"
           },
           {
@@ -1785,7 +1810,8 @@
             "item": "Grassium Z"
           }
         ]
-      }
+      },
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Professor_Kukui"
     },
     {
       "id": "sm-hala-rematch",
@@ -1801,38 +1827,39 @@
           "id": 297,
           "level": 63,
           "moves": "Fake Out · Close Combat · Knock Off · Heavy Slam",
-          "ability": "",
+          "ability": "Thick Fat",
           "item": "None"
         },
         {
           "id": 57,
           "level": 63,
           "moves": "Cross Chop · Rock Slide · Punishment · Stomping Tantrum",
-          "ability": "",
+          "ability": "Anger Point",
           "item": "None"
         },
         {
           "id": 760,
           "level": 63,
           "moves": "Hammer Arm · Brutal Swing · Dragon Claw · Shadow Claw",
-          "ability": "",
+          "ability": "Fluffy",
           "item": "None"
         },
         {
           "id": 62,
           "level": 63,
           "moves": "Waterfall · Brick Break · Poison Jab · Payback",
-          "ability": "",
+          "ability": "Water Absorb",
           "item": "None"
         },
         {
           "id": 740,
           "level": 63,
           "moves": "Ice Hammer · Close Combat · Stone Edge · Earthquake",
-          "ability": "",
+          "ability": "Iron Fist",
           "item": "Fightinium Z"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Hala"
     },
     {
       "id": "sm-olivia-rematch",
@@ -1848,21 +1875,21 @@
           "id": 369,
           "level": 63,
           "moves": "Head Smash · Waterfall · Yawn · Earthquake",
-          "ability": "",
+          "ability": "Swift Swim",
           "item": "None"
         },
         {
           "id": 703,
           "level": 63,
           "moves": "Power Gem · Moonblast · Reflect · Stealth Rock",
-          "ability": "",
+          "ability": "Clear Body",
           "item": "None"
         },
         {
           "id": 10111,
           "level": 63,
           "moves": "Thunder Punch · Stone Edge · Earthquake · Heavy Slam",
-          "ability": "",
+          "ability": "Sturdy",
           "item": "None",
           "displayName": "Alolan Golem"
         },
@@ -1870,17 +1897,18 @@
           "id": 476,
           "level": 63,
           "moves": "Earth Power · Power Gem · Dazzling Gleam · Flash Cannon",
-          "ability": "",
+          "ability": "Sturdy",
           "item": "None"
         },
         {
           "id": 745,
           "level": 63,
           "moves": "Crunch · Stone Edge · Brick Break · Rock Climb",
-          "ability": "",
+          "ability": "Keen Eye",
           "item": "Rockium Z"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Olivia"
     },
     {
       "id": "sm-acerola-rematch",
@@ -1896,14 +1924,14 @@
           "id": 302,
           "level": 63,
           "moves": "Shadow Claw · Zen Headbutt · Brick Break · Fake Out",
-          "ability": "",
+          "ability": "Keen Eye",
           "item": "None"
         },
         {
           "id": 426,
           "level": 63,
           "moves": "Shadow Ball · Thunderbolt · Psychic · Will-O-Wisp",
-          "ability": "",
+          "ability": "Aftermath",
           "item": "None"
         },
         {
@@ -1917,17 +1945,18 @@
           "id": 478,
           "level": 63,
           "moves": "Blizzard · Shadow Ball · Thunderbolt · Ice Shard",
-          "ability": "",
+          "ability": "Snow Cloak",
           "item": "None"
         },
         {
           "id": 770,
           "level": 63,
           "moves": "Shadow Ball · Earth Power · Sludge Bomb · Giga Drain",
-          "ability": "",
+          "ability": "Water Compaction",
           "item": "Ghostium Z"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Acerola"
     },
     {
       "id": "sm-kahili-rematch",
@@ -1943,38 +1972,39 @@
           "id": 227,
           "level": 63,
           "moves": "Steel Wing · Night Slash · Rock Slide · Spikes",
-          "ability": "",
+          "ability": "Sturdy",
           "item": "None"
         },
         {
           "id": 169,
           "level": 63,
           "moves": "Air Slash · Shadow Ball · Dark Pulse · Sludge Bomb",
-          "ability": "",
+          "ability": "Inner Focus",
           "item": "None"
         },
         {
           "id": 741,
           "level": 63,
           "moves": "Revelation Dance · Teeter Dance · Air Slash · Feather Dance",
-          "ability": "",
+          "ability": "Dancer",
           "item": "None"
         },
         {
           "id": 630,
           "level": 63,
           "moves": "Snarl · Air Slash · Roost · Toxic",
-          "ability": "",
+          "ability": "Big Pecks",
           "item": "None"
         },
         {
           "id": 733,
           "level": 63,
           "moves": "Bullet Seed · Rock Blast · Beak Blast · Brick Break",
-          "ability": "",
+          "ability": "Skill Link",
           "item": "Flyinium Z"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Kahili"
     },
     {
       "id": "sm-defense-hau",
@@ -1999,7 +2029,7 @@
             "id": 136,
             "level": 63,
             "moves": "Flare Blitz · Quick Attack · Charm · Baby-Doll Eyes",
-            "ability": "",
+            "ability": "Flash Fire",
             "item": "None"
           },
           {
@@ -2013,7 +2043,7 @@
             "id": 740,
             "level": 63,
             "moves": "Close Combat · Ice Hammer · Stone Edge · Brutal Swing",
-            "ability": "",
+            "ability": "Iron Fist",
             "item": "None"
           },
           {
@@ -2037,7 +2067,7 @@
             "id": 134,
             "level": 63,
             "moves": "Hydro Pump · Quick Attack · Charm · Baby-Doll Eyes",
-            "ability": "",
+            "ability": "Water Absorb",
             "item": "None"
           },
           {
@@ -2051,7 +2081,7 @@
             "id": 740,
             "level": 63,
             "moves": "Close Combat · Ice Hammer · Stone Edge · Brutal Swing",
-            "ability": "",
+            "ability": "Iron Fist",
             "item": "None"
           },
           {
@@ -2075,7 +2105,7 @@
             "id": 470,
             "level": 63,
             "moves": "Leaf Blade · Quick Attack · Charm · Baby-Doll Eyes",
-            "ability": "",
+            "ability": "Leaf Guard",
             "item": "None"
           },
           {
@@ -2089,7 +2119,7 @@
             "id": 740,
             "level": 63,
             "moves": "Close Combat · Ice Hammer · Stone Edge · Brutal Swing",
-            "ability": "",
+            "ability": "Iron Fist",
             "item": "None"
           },
           {
@@ -2100,7 +2130,8 @@
             "item": "Firium Z"
           }
         ]
-      }
+      },
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Hau"
     },
     {
       "id": "sm-defense-sophocles",
@@ -2115,21 +2146,21 @@
         {
           "id": 777,
           "level": 61,
-          "ability": "",
+          "ability": "Iron Barbs",
           "moves": "Electric Terrain · Zing Zap · Spiky Shield · Fell Stinger",
           "item": "None"
         },
         {
           "id": 462,
           "level": 61,
-          "ability": "",
+          "ability": "Sturdy",
           "moves": "Flash Cannon · Discharge · Tri Attack · Reflect",
           "item": "None"
         },
         {
           "id": 466,
           "level": 61,
-          "ability": "",
+          "ability": "Motor Drive",
           "moves": "Thunder Punch · Giga Impact · Fire Punch · Quick Attack",
           "item": "None"
         },
@@ -2143,12 +2174,13 @@
         {
           "id": 10111,
           "level": 61,
-          "ability": "",
+          "ability": "Sturdy",
           "moves": "Stone Edge · Steamroller · Thunder Punch · Heavy Slam",
           "item": "None",
           "displayName": "Alolan Golem"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Sophocles"
     },
     {
       "id": "sm-defense-ryuki",
@@ -2164,38 +2196,39 @@
           "id": 445,
           "level": 61,
           "moves": "Dragon Claw · Crunch · Earthquake · Poison Jab",
-          "ability": "",
+          "ability": "Sand Veil",
           "item": "None"
         },
         {
           "id": 780,
           "level": 61,
           "moves": "Dragon Pulse · Hyper Voice · Blizzard · Thunder",
-          "ability": "",
+          "ability": "Berserk",
           "item": "None"
         },
         {
           "id": 776,
           "level": 61,
           "moves": "Overheat · Dragon Pulse · Fire Blast · Focus Blast",
-          "ability": "",
+          "ability": "Shell Armor",
           "item": "None"
         },
         {
           "id": 149,
           "level": 61,
           "moves": "Hurricane · Dragon Rush · Fire Punch · Thunder Punch",
-          "ability": "",
+          "ability": "Inner Focus",
           "item": "None"
         },
         {
           "id": 784,
           "level": 61,
           "moves": "Clanging Scales · Focus Blast · Flash Cannon · Flamethrower",
-          "ability": "",
+          "ability": "Bulletproof",
           "item": "None"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Ryuki"
     },
     {
       "id": "sm-defense-gladion",
@@ -2212,28 +2245,28 @@
             "id": 169,
             "level": 63,
             "moves": "Acrobatics · Cross Poison · X-Scissor · Steel Wing",
-            "ability": "",
+            "ability": "Inner Focus",
             "item": "None"
           },
           {
             "id": 461,
             "level": 63,
             "moves": "Ice Shard · Night Slash · Brick Break · Shadow Claw",
-            "ability": "",
+            "ability": "Pressure",
             "item": "None"
           },
           {
             "id": 474,
             "level": 63,
             "moves": "Tri Attack · Dark Pulse · Ice Beam · Thunderbolt",
-            "ability": "",
+            "ability": "Download",
             "item": "None"
           },
           {
             "id": 448,
             "level": 63,
             "moves": "Aura Sphere · Flash Cannon · Extreme Speed · Psychic",
-            "ability": "",
+            "ability": "Inner Focus",
             "item": "Steelium Z"
           },
           {
@@ -2250,28 +2283,28 @@
             "id": 169,
             "level": 63,
             "moves": "Acrobatics · Cross Poison · X-Scissor · Steel Wing",
-            "ability": "",
+            "ability": "Inner Focus",
             "item": "None"
           },
           {
             "id": 461,
             "level": 63,
             "moves": "Ice Shard · Night Slash · Brick Break · Shadow Claw",
-            "ability": "",
+            "ability": "Pressure",
             "item": "None"
           },
           {
             "id": 474,
             "level": 63,
             "moves": "Tri Attack · Dark Pulse · Ice Beam · Thunderbolt",
-            "ability": "",
+            "ability": "Download",
             "item": "None"
           },
           {
             "id": 448,
             "level": 63,
             "moves": "Aura Sphere · Flash Cannon · Extreme Speed · Psychic",
-            "ability": "",
+            "ability": "Inner Focus",
             "item": "Steelium Z"
           },
           {
@@ -2288,28 +2321,28 @@
             "id": 169,
             "level": 63,
             "moves": "Acrobatics · Cross Poison · X-Scissor · Steel Wing",
-            "ability": "",
+            "ability": "Inner Focus",
             "item": "None"
           },
           {
             "id": 461,
             "level": 63,
             "moves": "Ice Shard · Night Slash · Brick Break · Shadow Claw",
-            "ability": "",
+            "ability": "Pressure",
             "item": "None"
           },
           {
             "id": 474,
             "level": 63,
             "moves": "Tri Attack · Dark Pulse · Ice Beam · Thunderbolt",
-            "ability": "",
+            "ability": "Download",
             "item": "None"
           },
           {
             "id": 448,
             "level": 63,
             "moves": "Aura Sphere · Flash Cannon · Extreme Speed · Psychic",
-            "ability": "",
+            "ability": "Inner Focus",
             "item": "Steelium Z"
           },
           {
@@ -2321,7 +2354,8 @@
             "displayName": "Silvally (Grass)"
           }
         ]
-      }
+      },
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Gladion"
     },
     {
       "id": "sm-defense-molayne",
@@ -2337,14 +2371,14 @@
           "id": 227,
           "level": 61,
           "moves": "Night Slash · Steel Wing · Aerial Ace · Spikes",
-          "ability": "",
+          "ability": "Sturdy",
           "item": "None"
         },
         {
           "id": 10102,
           "level": 61,
           "moves": "Icicle Crash · Gyro Ball · Earthquake · Shadow Claw",
-          "ability": "",
+          "ability": "Snow Cloak",
           "item": "None",
           "displayName": "Alolan Sandslash"
         },
@@ -2352,25 +2386,26 @@
           "id": 462,
           "level": 61,
           "moves": "Flash Cannon · Thunderbolt · Tri Attack · Screech",
-          "ability": "",
+          "ability": "Sturdy",
           "item": "None"
         },
         {
           "id": 376,
           "level": 61,
           "moves": "Hammer Arm · Meteor Mash · Bullet Punch · Zen Headbutt",
-          "ability": "",
+          "ability": "Clear Body",
           "item": "None"
         },
         {
           "id": 10106,
           "level": 61,
           "moves": "Earthquake · Iron Head · Sucker Punch · Fissure",
-          "ability": "",
+          "ability": "Tangling Hair",
           "item": "None",
           "displayName": "Alolan Dugtrio"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Molayne"
     },
     {
       "id": "sm-defense-plumeria",
@@ -2386,14 +2421,14 @@
           "id": 94,
           "level": 61,
           "moves": "Shadow Ball · Dark Pulse · Sludge Bomb · Dazzling Gleam",
-          "ability": "",
+          "ability": "Cursed Body",
           "item": "None"
         },
         {
           "id": 10113,
           "level": 61,
           "moves": "Venoshock · Brick Break · Toxic · Rock Slide",
-          "ability": "",
+          "ability": "Poison Touch",
           "item": "None",
           "displayName": "Alolan Muk"
         },
@@ -2401,24 +2436,25 @@
           "id": 169,
           "level": 61,
           "moves": "Leech Life · Fly · Poison Fang · Protect",
-          "ability": "",
+          "ability": "Inner Focus",
           "item": "None"
         },
         {
           "id": 748,
           "level": 61,
           "moves": "Liquidation · Baneful Bunker · Recover · Poison Jab",
-          "ability": "",
+          "ability": "Merciless",
           "item": "None"
         },
         {
           "id": 758,
           "level": 61,
           "moves": "Sludge Bomb · Flamethrower · Dragon Pulse · Protect",
-          "ability": "",
+          "ability": "Corrosion",
           "item": "Poisonium Z"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Plumeria"
     },
     {
       "id": "sm-defense-faba",
@@ -2434,14 +2470,14 @@
           "id": 80,
           "level": 61,
           "moves": "Yawn · Psychic · Amnesia · Ice Beam",
-          "ability": "",
+          "ability": "Own Tempo",
           "item": "None"
         },
         {
           "id": 779,
           "level": 61,
           "moves": "Aqua Jet · Crunch · Psychic Fangs · Screech",
-          "ability": "",
+          "ability": "Strong Jaw",
           "item": "None"
         },
         {
@@ -2456,17 +2492,18 @@
           "id": 65,
           "level": 61,
           "moves": "Psychic · Psyshock · Disable · Dazzling Gleam",
-          "ability": "",
+          "ability": "Synchronize",
           "item": "None"
         },
         {
           "id": 97,
           "level": 61,
           "moves": "Psychic · Hypnosis · Focus Blast · Dream Eater",
-          "ability": "",
+          "ability": "Insomnia",
           "item": "None"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Faba"
     },
     {
       "id": "sm-defense-hapu",
@@ -2482,7 +2519,7 @@
           "id": 10106,
           "level": 63,
           "moves": "Iron Head · Earthquake · Sandstorm · Rock Slide",
-          "ability": "",
+          "ability": "Sand Veil",
           "item": "None",
           "displayName": "Alolan Dugtrio"
         },
@@ -2490,31 +2527,32 @@
           "id": 423,
           "level": 63,
           "moves": "Muddy Water · Mud Bomb · Sludge Wave · Ice Beam",
-          "ability": "",
+          "ability": "Sticky Hold",
           "item": "None"
         },
         {
           "id": 553,
           "level": 63,
           "moves": "Earthquake · Crunch · Dragon Claw · Aerial Ace",
-          "ability": "",
+          "ability": "Intimidate",
           "item": "None"
         },
         {
           "id": 330,
           "level": 63,
           "moves": "Dragon Rush · Earthquake · Stone Edge · Steel Wing",
-          "ability": "",
+          "ability": "Levitate",
           "item": "None"
         },
         {
           "id": 750,
           "level": 63,
           "moves": "Heavy Slam · Earthquake · Payback · Rock Slide",
-          "ability": "",
+          "ability": "Stamina",
           "item": "Groundium Z"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Hapu"
     },
     {
       "id": "sm-defense-tristan",
@@ -2529,21 +2567,21 @@
         {
           "id": 587,
           "level": 59,
-          "ability": "",
+          "ability": "Static",
           "moves": "Volt Switch · Quick Attack · Acrobatics · Thunder Wave",
           "item": "None"
         },
         {
           "id": 319,
           "level": 59,
-          "ability": "",
+          "ability": "Rough Skin",
           "moves": "Aqua Jet · Night Slash · Waterfall · Ice Fang",
           "item": "None"
         },
         {
           "id": 10114,
           "level": 59,
-          "ability": "",
+          "ability": "Frisk",
           "moves": "Wood Hammer · Dragon Hammer · Earthquake · Brutal Swing",
           "item": "None",
           "displayName": "Alolan Exeggutor"
@@ -2551,18 +2589,19 @@
         {
           "id": 467,
           "level": 59,
-          "ability": "",
+          "ability": "Flame Body",
           "moves": "Flamethrower · Focus Blast · Thunderbolt · Will-O-Wisp",
           "item": "None"
         },
         {
           "id": 128,
           "level": 59,
-          "ability": "",
+          "ability": "Intimidate",
           "moves": "Giga Impact · Rock Slide · Earthquake · Pursuit",
           "item": "Normalium Z"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Pokémon_League_(Alola)/Title_Defense"
     },
     {
       "id": "sm-defense-kukui",
@@ -2595,21 +2634,21 @@
             "id": 628,
             "level": 65,
             "moves": "Crush Claw · Brave Bird · Whirlwind · Tailwind",
-            "ability": "",
+            "ability": "Keen Eye",
             "item": "None"
           },
           {
             "id": 462,
             "level": 65,
             "moves": "Thunderbolt · Flash Cannon · Thunder Wave · Mirror Coat",
-            "ability": "",
+            "ability": "Sturdy",
             "item": "None"
           },
           {
             "id": 143,
             "level": 65,
             "moves": "Body Slam · Crunch · Heavy Slam · High Horsepower",
-            "ability": "",
+            "ability": "Thick Fat",
             "item": "None"
           },
           {
@@ -2641,21 +2680,21 @@
             "id": 628,
             "level": 65,
             "moves": "Crush Claw · Brave Bird · Whirlwind · Tailwind",
-            "ability": "",
+            "ability": "Keen Eye",
             "item": "None"
           },
           {
             "id": 462,
             "level": 65,
             "moves": "Thunderbolt · Flash Cannon · Thunder Wave · Mirror Coat",
-            "ability": "",
+            "ability": "Sturdy",
             "item": "None"
           },
           {
             "id": 143,
             "level": 65,
             "moves": "Body Slam · Crunch · Heavy Slam · High Horsepower",
-            "ability": "",
+            "ability": "Thick Fat",
             "item": "None"
           },
           {
@@ -2687,21 +2726,21 @@
             "id": 628,
             "level": 65,
             "moves": "Crush Claw · Brave Bird · Whirlwind · Tailwind",
-            "ability": "",
+            "ability": "Keen Eye",
             "item": "None"
           },
           {
             "id": 462,
             "level": 65,
             "moves": "Thunderbolt · Flash Cannon · Thunder Wave · Mirror Coat",
-            "ability": "",
+            "ability": "Sturdy",
             "item": "None"
           },
           {
             "id": 143,
             "level": 65,
             "moves": "Body Slam · Crunch · Heavy Slam · High Horsepower",
-            "ability": "",
+            "ability": "Thick Fat",
             "item": "None"
           },
           {
@@ -2712,7 +2751,8 @@
             "item": "Grassium Z"
           }
         ]
-      }
+      },
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Professor_Kukui"
     },
     {
       "id": "sm-guzma-rematch",
@@ -2735,31 +2775,32 @@
           "id": 168,
           "level": 63,
           "moves": "Fell Stinger · Sucker Punch · Toxic Thread · Cross Poison",
-          "ability": "",
+          "ability": "Swarm",
           "item": "None"
         },
         {
           "id": 127,
           "level": 63,
           "moves": "Guillotine · Storm Throw · X-Scissor · Stone Edge",
-          "ability": "",
+          "ability": "Mold Breaker",
           "item": "None"
         },
         {
           "id": 284,
           "level": 63,
           "moves": "Air Slash · Bug Buzz · Ice Beam · Energy Ball",
-          "ability": "",
+          "ability": "Intimidate",
           "item": "None"
         },
         {
           "id": 212,
           "level": 63,
           "moves": "X-Scissor · Iron Head · Night Slash · Bullet Punch",
-          "ability": "",
+          "ability": "Technician",
           "item": "None"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Guzma"
     },
     {
       "id": "sm-anabel",
@@ -2781,7 +2822,7 @@
         {
           "id": 461,
           "level": 61,
-          "ability": "",
+          "ability": "Pressure",
           "moves": "Night Slash · Quick Attack · X-Scissor · Brick Break",
           "item": "None"
         },
@@ -2795,18 +2836,19 @@
         {
           "id": 373,
           "level": 61,
-          "ability": "",
+          "ability": "Intimidate",
           "moves": "Dragon Claw · Zen Headbutt · Fire Fang · Thunder Fang",
           "item": "None"
         },
         {
           "id": 143,
           "level": 61,
-          "ability": "",
+          "ability": "Immunity",
           "moves": "Body Slam · Crunch · Heavy Slam · Yawn",
           "item": "None"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Anabel"
     },
     {
       "id": "sm-mina-ub",
@@ -2835,14 +2877,14 @@
         {
           "id": 756,
           "level": 61,
-          "ability": "",
+          "ability": "Effect Spore",
           "moves": "Spore · Moonblast · Dream Eater · Giga Drain",
           "item": "None"
         },
         {
           "id": 40,
           "level": 61,
-          "ability": "",
+          "ability": "Competitive",
           "moves": "Dazzling Gleam · Hyper Voice · Flamethrower · Ice Beam",
           "item": "None"
         },
@@ -2853,7 +2895,8 @@
           "moves": "Pollen Puff · Dazzling Gleam · Psychic · Energy Ball",
           "item": "None"
         }
-      ]
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Mina"
     },
     {
       "id": "sm-nanu-ub",
@@ -2999,20 +3042,21 @@
         {
           "id": 130,
           "level": 65,
-          "ability": "",
+          "ability": "Intimidate",
           "moves": "Aqua Tail · Crunch · Ice Fang · Dragon Dance",
           "item": "None"
         },
         {
           "id": 10114,
           "level": 65,
-          "ability": "",
+          "ability": "Chlorophyll",
           "moves": "Leaf Storm · Psychic · Sludge Bomb · Hypnosis",
           "item": "None",
           "displayName": "Alolan Exeggutor"
         }
       ],
-      "fallbackPortraitSprite": "blue"
+      "fallbackPortraitSprite": "blue",
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Battle_Tree"
     },
     {
       "id": "sm-battle-tree",
