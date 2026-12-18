@@ -1,0 +1,4277 @@
+{
+  "version": 1,
+  "game": "Ultra Sun / Ultra Moon",
+  "battles": [
+    {
+      "id": "usum-hau-route1",
+      "name": "Hau",
+      "location": "Route 1",
+      "category": "Rival",
+      "phase": "Melemele — Opening & first trial",
+      "sprite": "hau",
+      "source": "https://www.serebii.net/ultrasunultramoon/hau.shtml",
+      "note": "",
+      "variants": {
+        "Rowlet": [
+          {
+            "id": 728,
+            "level": 5,
+            "moves": "Pound · Water Gun · Growl",
+            "ability": "Torrent",
+            "item": "None"
+          }
+        ],
+        "Litten": [
+          {
+            "id": 722,
+            "level": 5,
+            "moves": "Tackle · Leafage · Growl",
+            "ability": "Overgrow",
+            "item": "None"
+          }
+        ],
+        "Popplio": [
+          {
+            "id": 725,
+            "level": 5,
+            "moves": "Scratch · Ember · Growl",
+            "ability": "Blaze",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "usum-hau-festival",
+      "name": "Hau",
+      "location": "Iki Town",
+      "category": "Rival",
+      "phase": "Melemele — Opening & first trial",
+      "sprite": "hau",
+      "source": "https://www.serebii.net/ultrasunultramoon/hau.shtml",
+      "note": "",
+      "variants": {
+        "Rowlet": [
+          {
+            "id": 172,
+            "level": 6,
+            "moves": "Thunder Shock · Charm · Tail Whip",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 728,
+            "level": 7,
+            "moves": "Pound · Water Gun · Growl",
+            "ability": "Torrent",
+            "item": "None"
+          }
+        ],
+        "Litten": [
+          {
+            "id": 172,
+            "level": 6,
+            "moves": "Thunder Shock · Charm · Tail Whip",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 722,
+            "level": 7,
+            "moves": "Tackle · Leafage · Growl",
+            "ability": "Overgrow",
+            "item": "None"
+          }
+        ],
+        "Popplio": [
+          {
+            "id": 172,
+            "level": 6,
+            "moves": "Thunder Shock · Charm · Tail Whip",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 725,
+            "level": 7,
+            "moves": "Scratch · Ember · Growl",
+            "ability": "Blaze",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "usum-teacher",
+      "name": "Teacher Emily",
+      "location": "Route 1 — Trainers’ School",
+      "category": "Special",
+      "phase": "Melemele — Opening & first trial",
+      "sprite": "teacher-gen7",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Trainers%27_School_(Alola)",
+      "note": "Starter matchup; move details should be checked against the linked reference.",
+      "variants": {
+        "Rowlet": [
+          {
+            "id": 725,
+            "level": 10,
+            "moves": "",
+            "ability": "Blaze",
+            "item": "None"
+          }
+        ],
+        "Litten": [
+          {
+            "id": 728,
+            "level": 10,
+            "moves": "",
+            "ability": "Torrent",
+            "item": "None"
+          }
+        ],
+        "Popplio": [
+          {
+            "id": 722,
+            "level": 10,
+            "moves": "",
+            "ability": "Overgrow",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "usum-ilima",
+      "name": "Ilima",
+      "location": "Hau’oli City",
+      "category": "Trial Captain",
+      "phase": "Melemele — Opening & first trial",
+      "sprite": "ilima",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Ilima",
+      "note": "",
+      "variants": {
+        "Rowlet": [
+          {
+            "id": 734,
+            "level": 10,
+            "moves": "Tackle · Pursuit · Leer",
+            "ability": "Stakeout",
+            "item": "None"
+          },
+          {
+            "id": 235,
+            "level": 11,
+            "moves": "Ember · Tackle",
+            "ability": "Technician",
+            "item": "None"
+          }
+        ],
+        "Litten": [
+          {
+            "id": 734,
+            "level": 10,
+            "moves": "Tackle · Pursuit · Leer",
+            "ability": "Stakeout",
+            "item": "None"
+          },
+          {
+            "id": 235,
+            "level": 11,
+            "moves": "Water Gun · Tackle",
+            "ability": "Technician",
+            "item": "None"
+          }
+        ],
+        "Popplio": [
+          {
+            "id": 734,
+            "level": 10,
+            "moves": "Tackle · Pursuit · Leer",
+            "ability": "Stakeout",
+            "item": "None"
+          },
+          {
+            "id": 235,
+            "level": 11,
+            "moves": "Leafage · Tackle",
+            "ability": "Technician",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "usum-gumshoos",
+      "name": "Totem Gumshoos",
+      "location": "Verdant Cavern",
+      "category": "Totem",
+      "phase": "Melemele — Opening & first trial",
+      "sprite": "totemgumshoos",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Verdant_Cavern",
+      "note": "Defense +1. Other listed Pokémon are possible SOS allies, not a single trainer roster. Normalium Z",
+      "pokemonPortrait": 735,
+      "team": [
+        {
+          "id": 735,
+          "level": 12,
+          "moves": "Super Fang · Bite · Tackle · Scary Face",
+          "ability": "Adaptability",
+          "item": "Pecha Berry"
+        },
+        {
+          "id": 734,
+          "level": 10,
+          "moves": "Leer · Tackle · Pursuit · Odor Sleuth",
+          "ability": "Stakeout",
+          "item": "None"
+        }
+      ],
+      "versions": [
+        "ultrasun"
+      ]
+    },
+    {
+      "id": "usum-raticate",
+      "name": "Totem Alolan Raticate",
+      "location": "Verdant Cavern",
+      "category": "Totem",
+      "phase": "Melemele — Opening & first trial",
+      "sprite": "totemalolanraticate",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Verdant_Cavern",
+      "note": "Defense +1. Other listed Pokémon are possible SOS allies, not a single trainer roster. Normalium Z",
+      "pokemonPortrait": 10092,
+      "team": [
+        {
+          "id": 10092,
+          "level": 12,
+          "moves": "Super Fang · Bite · Fury Swipes · Scary Face",
+          "ability": "Gluttony",
+          "item": "Pecha Berry",
+          "displayName": "Alolan Raticate"
+        },
+        {
+          "id": 10091,
+          "level": 10,
+          "moves": "Tackle · Tail Whip · Quick Attack · Pursuit",
+          "ability": "Hustle",
+          "item": "None",
+          "displayName": "Alolan Rattata"
+        }
+      ],
+      "versions": [
+        "ultramoon"
+      ]
+    },
+    {
+      "id": "usum-hau-route3",
+      "name": "Hau",
+      "location": "Route 3",
+      "category": "Rival",
+      "phase": "Melemele — Opening & first trial",
+      "sprite": "hau",
+      "source": "https://www.serebii.net/ultrasunultramoon/hau.shtml",
+      "note": "",
+      "variants": {
+        "Rowlet": [
+          {
+            "id": 728,
+            "level": 13,
+            "moves": "Water Gun · Growl · Disarming Voice · Baby-Doll Eyes",
+            "ability": "Torrent",
+            "item": "Sitrus Berry"
+          },
+          {
+            "id": 714,
+            "level": 11,
+            "moves": "Supersonic · Tackle · Absorb · Gust",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 25,
+            "level": 12,
+            "moves": "Thunder Shock · Growl · Play Nice · Quick Attack",
+            "ability": "",
+            "item": "None"
+          }
+        ],
+        "Litten": [
+          {
+            "id": 722,
+            "level": 13,
+            "moves": "Leafage · Growl · Peck · Astonish",
+            "ability": "Overgrow",
+            "item": "Sitrus Berry"
+          },
+          {
+            "id": 714,
+            "level": 11,
+            "moves": "Supersonic · Tackle · Absorb · Gust",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 25,
+            "level": 12,
+            "moves": "Thunder Shock · Growl · Play Nice · Quick Attack",
+            "ability": "",
+            "item": "None"
+          }
+        ],
+        "Popplio": [
+          {
+            "id": 725,
+            "level": 13,
+            "moves": "Ember · Growl · Lick · Leer",
+            "ability": "Blaze",
+            "item": "Sitrus Berry"
+          },
+          {
+            "id": 714,
+            "level": 11,
+            "moves": "Supersonic · Tackle · Absorb · Gust",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 25,
+            "level": 12,
+            "moves": "Thunder Shock · Growl · Play Nice · Quick Attack",
+            "ability": "",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "usum-recon-seaward-dulse",
+      "name": "Dulse",
+      "location": "Seaward Cave",
+      "category": "Villain",
+      "phase": "Melemele — Opening & first trial",
+      "sprite": "dulse",
+      "source": "https://www.serebii.net/ultrasunultramoon/ultrareconsquad.shtml",
+      "note": "Ultra Recon Squad.",
+      "team": [
+        {
+          "id": 676,
+          "level": 13,
+          "moves": "Growl · Sand Attack · Baby-Doll Eyes · Headbutt",
+          "ability": "",
+          "item": "None"
+        }
+      ],
+      "versions": [
+        "ultrasun"
+      ]
+    },
+    {
+      "id": "usum-recon-seaward-soliera",
+      "name": "Soliera",
+      "location": "Seaward Cave",
+      "category": "Villain",
+      "phase": "Melemele — Opening & first trial",
+      "sprite": "soliera",
+      "source": "https://www.serebii.net/ultrasunultramoon/ultrareconsquad.shtml",
+      "note": "Ultra Recon Squad.",
+      "team": [
+        {
+          "id": 676,
+          "level": 13,
+          "moves": "Growl · Sand Attack · Baby-Doll Eyes · Headbutt",
+          "ability": "",
+          "item": "None"
+        }
+      ],
+      "versions": [
+        "ultramoon"
+      ]
+    },
+    {
+      "id": "usum-hala",
+      "name": "Hala",
+      "location": "Iki Town",
+      "category": "Grand Trial",
+      "phase": "Melemele — Opening & first trial",
+      "sprite": "hala",
+      "source": "https://www.serebii.net/ultrasunultramoon/grandtrials.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 66,
+          "level": 15,
+          "moves": "Karate Chop · Revenge · Focus Energy",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 296,
+          "level": 15,
+          "moves": "Arm Thrust · Sand Attack · Fake Out",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 739,
+          "level": 16,
+          "moves": "Pursuit · Power-Up Punch · Leer",
+          "ability": "",
+          "item": "Fightinium Z"
+        }
+      ]
+    },
+    {
+      "id": "usum-dexio-hehea",
+      "name": "Dexio",
+      "location": "Heahea City",
+      "category": "Special",
+      "phase": "Akala — Brooklet Hill",
+      "sprite": "dexio",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Heahea_City",
+      "note": "",
+      "team": [
+        {
+          "id": 439,
+          "level": 15,
+          "moves": "Confusion · Pound",
+          "ability": "Filter",
+          "item": "None"
+        },
+        {
+          "id": 196,
+          "level": 15,
+          "moves": "Psybeam · Quick Attack",
+          "ability": "Synchronize",
+          "item": "None"
+        }
+      ],
+      "versions": [
+        "ultrasun"
+      ]
+    },
+    {
+      "id": "usum-sina-hehea",
+      "name": "Sina",
+      "location": "Heahea City",
+      "category": "Special",
+      "phase": "Akala — Brooklet Hill",
+      "sprite": "sina",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Heahea_City",
+      "note": "",
+      "team": [
+        {
+          "id": 238,
+          "level": 15,
+          "moves": "Powder Snow · Pound",
+          "ability": "Oblivious",
+          "item": "None"
+        },
+        {
+          "id": 471,
+          "level": 15,
+          "moves": "Icy Wind · Quick Attack",
+          "ability": "Snow Cloak",
+          "item": "None"
+        }
+      ],
+      "versions": [
+        "ultramoon"
+      ]
+    },
+    {
+      "id": "usum-hau-paniola",
+      "name": "Hau",
+      "location": "Paniola Town",
+      "category": "Rival",
+      "phase": "Akala — Brooklet Hill",
+      "sprite": "hau",
+      "source": "https://www.serebii.net/ultrasunultramoon/hau.shtml",
+      "note": "",
+      "variants": {
+        "Rowlet": [
+          {
+            "id": 729,
+            "level": 16,
+            "moves": "Aqua Jet · Disarming Voice · Pound",
+            "ability": "Torrent",
+            "item": "Normalium Z"
+          },
+          {
+            "id": 25,
+            "level": 15,
+            "moves": "Electro Ball · Quick Attack",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 714,
+            "level": 14,
+            "moves": "Tackle · Bite",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 133,
+            "level": 14,
+            "moves": "Baby-Doll Eyes · Quick Attack",
+            "ability": "",
+            "item": "None"
+          }
+        ],
+        "Litten": [
+          {
+            "id": 723,
+            "level": 16,
+            "moves": "Razor Leaf · Peck · Tackle",
+            "ability": "Overgrow",
+            "item": "Normalium Z"
+          },
+          {
+            "id": 25,
+            "level": 15,
+            "moves": "Electro Ball · Quick Attack",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 714,
+            "level": 14,
+            "moves": "Tackle · Bite",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 133,
+            "level": 14,
+            "moves": "Baby-Doll Eyes · Quick Attack",
+            "ability": "",
+            "item": "None"
+          }
+        ],
+        "Popplio": [
+          {
+            "id": 726,
+            "level": 16,
+            "moves": "Fire Fang · Lick · Scratch",
+            "ability": "Blaze",
+            "item": "Normalium Z"
+          },
+          {
+            "id": 25,
+            "level": 15,
+            "moves": "Electro Ball · Quick Attack",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 714,
+            "level": 14,
+            "moves": "Tackle · Bite",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 133,
+            "level": 16,
+            "moves": "Baby-Doll Eyes · Quick Attack",
+            "ability": "",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "usum-recon-ranch-dulse",
+      "name": "Dulse",
+      "location": "Paniola Ranch",
+      "category": "Villain",
+      "phase": "Akala — Brooklet Hill",
+      "sprite": "dulse",
+      "source": "https://www.serebii.net/ultrasunultramoon/ultrareconsquad.shtml",
+      "note": "Ultra Recon Squad.",
+      "team": [
+        {
+          "id": 803,
+          "level": 20,
+          "moves": "Acid · Fury Attack · Venoshock · Charm",
+          "ability": "Beast Boost",
+          "item": "None"
+        }
+      ],
+      "versions": [
+        "ultrasun"
+      ]
+    },
+    {
+      "id": "usum-recon-ranch-soliera",
+      "name": "Soliera",
+      "location": "Paniola Ranch",
+      "category": "Villain",
+      "phase": "Akala — Brooklet Hill",
+      "sprite": "soliera",
+      "source": "https://www.serebii.net/ultrasunultramoon/ultrareconsquad.shtml",
+      "note": "Ultra Recon Squad.",
+      "team": [
+        {
+          "id": 803,
+          "level": 20,
+          "moves": "Acid · Fury Attack · Venoshock · Charm",
+          "ability": "Beast Boost",
+          "item": "None"
+        }
+      ],
+      "versions": [
+        "ultramoon"
+      ]
+    },
+    {
+      "id": "usum-gladion-route5",
+      "name": "Gladion",
+      "location": "Route 5",
+      "category": "Rival",
+      "phase": "Akala — Brooklet Hill",
+      "sprite": "gladion",
+      "source": "https://www.serebii.net/ultrasunultramoon/gladion.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 570,
+          "level": 17,
+          "moves": "Feint Attack · Scratch",
+          "ability": "Illusion",
+          "item": "None"
+        },
+        {
+          "id": 772,
+          "level": 18,
+          "moves": "Tackle · Pursuit",
+          "ability": "Battle Armor",
+          "item": "None"
+        },
+        {
+          "id": 41,
+          "level": 17,
+          "moves": "Bite · Wing Attack",
+          "ability": "",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "usum-araquanid",
+      "name": "Totem Araquanid",
+      "location": "Brooklet Hill",
+      "category": "Totem",
+      "phase": "Akala — Brooklet Hill",
+      "sprite": "totemaraquanid",
+      "source": "https://www.serebii.net/ultrasunultramoon/islandtrials.shtml",
+      "note": "Speed +1; rain active. Other listed Pokémon are possible SOS allies, not a single trainer roster. Waterium Z",
+      "pokemonPortrait": 752,
+      "team": [
+        {
+          "id": 752,
+          "level": 20,
+          "moves": "Leech Life · Bubble · Bite · Aurora Beam",
+          "ability": "Water Bubble",
+          "item": "Wacan Berry"
+        },
+        {
+          "id": 284,
+          "level": 18,
+          "moves": "Scary Face · Stun Spore · Tailwind · Bug Bite",
+          "ability": "Intimidate",
+          "item": "None"
+        },
+        {
+          "id": 751,
+          "level": 18,
+          "moves": "Sticky Web · Rain Dance · Bug Bite · Bubble",
+          "ability": "Water Bubble",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "usum-hau-royal",
+      "name": "Hau",
+      "location": "Battle Royal Dome",
+      "category": "Rival",
+      "phase": "Akala — Wela Volcano & Lush Jungle",
+      "sprite": "hau",
+      "source": "https://www.serebii.net/ultrasunultramoon/hau.shtml",
+      "note": "Four-way Battle Royal; Hau is one participant.",
+      "variants": {
+        "Rowlet": [
+          {
+            "id": 729,
+            "level": 20,
+            "moves": "Aqua Jet · Disarming Voice · Pound",
+            "ability": "Torrent",
+            "item": "Normalium Z"
+          }
+        ],
+        "Litten": [
+          {
+            "id": 723,
+            "level": 20,
+            "moves": "Razor Leaf · Peck · Tackle",
+            "ability": "Overgrow",
+            "item": "Normalium Z"
+          }
+        ],
+        "Popplio": [
+          {
+            "id": 726,
+            "level": 20,
+            "moves": "Fire Fang · Lick · Scratch",
+            "ability": "Blaze",
+            "item": "Normalium Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "usum-gladion-royal",
+      "name": "Gladion",
+      "location": "Battle Royal Dome",
+      "category": "Rival",
+      "phase": "Akala — Wela Volcano & Lush Jungle",
+      "sprite": "gladion",
+      "source": "https://www.serebii.net/ultrasunultramoon/gladion.shtml",
+      "note": "Same Battle Royal; only one Pokémon from each opponent.",
+      "team": [
+        {
+          "id": 772,
+          "level": 20,
+          "moves": "Tackle · Pursuit",
+          "ability": "Battle Armor",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "usum-marowak",
+      "name": "Totem Alolan Marowak",
+      "location": "Wela Volcano Park",
+      "category": "Totem",
+      "phase": "Akala — Wela Volcano & Lush Jungle",
+      "sprite": "totemalolanmarowak",
+      "source": "https://www.serebii.net/ultrasunultramoon/islandtrials.shtml",
+      "note": "Speed +2. Other listed Pokémon are possible SOS allies, not a single trainer roster. Firium Z",
+      "pokemonPortrait": 10115,
+      "team": [
+        {
+          "id": 10115,
+          "level": 22,
+          "moves": "Flame Wheel · Detect · Hex · Brick Break",
+          "ability": "Lightning Rod",
+          "item": "Thick Club",
+          "displayName": "Alolan Marowak"
+        },
+        {
+          "id": 758,
+          "level": 20,
+          "moves": "Poison Gas · Venoshock · Flame Burst · Torment",
+          "ability": "Corrosion",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "usum-lurantis",
+      "name": "Totem Lurantis",
+      "location": "Lush Jungle",
+      "category": "Totem",
+      "phase": "Akala — Wela Volcano & Lush Jungle",
+      "sprite": "totemlurantis",
+      "source": "https://www.serebii.net/ultrasunultramoon/islandtrials.shtml",
+      "note": "Speed +2. Other listed Pokémon are possible SOS allies, not a single trainer roster. Grassium Z",
+      "pokemonPortrait": 754,
+      "team": [
+        {
+          "id": 754,
+          "level": 24,
+          "moves": "Low Sweep · X-Scissor · Solar Blade · Synthesis",
+          "ability": "Leaf Guard",
+          "item": "Power Herb"
+        },
+        {
+          "id": 352,
+          "level": 22,
+          "moves": "Sunny Day · Ancient Power · Dizzy Punch · Screech",
+          "ability": "Color Change",
+          "item": "None"
+        },
+        {
+          "id": 764,
+          "level": 22,
+          "moves": "Sunny Day · Floral Healing · Flower Shield · Magical Leaf",
+          "ability": "Triage",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "usum-plumeria-outskirts",
+      "name": "Plumeria",
+      "location": "Akala Outskirts",
+      "category": "Villain",
+      "phase": "Akala — Olivia & Aether visit",
+      "sprite": "plumeria",
+      "source": "https://www.serebii.net/ultrasunultramoon/teamskull.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 42,
+          "level": 26,
+          "moves": "Poison Fang · Wing Attack · Confuse Ray",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 757,
+          "level": 27,
+          "moves": "Flame Burst · Dragon Rage · Poison Gas",
+          "ability": "",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "usum-olivia",
+      "name": "Olivia",
+      "location": "Ruins of Life",
+      "category": "Grand Trial",
+      "phase": "Akala — Olivia & Aether visit",
+      "sprite": "olivia",
+      "source": "https://www.serebii.net/ultrasunultramoon/grandtrials.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 347,
+          "level": 27,
+          "moves": "Bug Bite · Smack Down · Metal Claw",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 345,
+          "level": 27,
+          "moves": "Giga Drain · Ancient Power · Brine",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 745,
+          "level": 28,
+          "moves": "Bite · Rock Tomb",
+          "ability": "",
+          "item": "Rockium Z",
+          "displayName": "Lycanroc (Midnight)"
+        }
+      ]
+    },
+    {
+      "id": "usum-nihilego",
+      "name": "Nihilego",
+      "location": "Aether Paradise",
+      "category": "Special",
+      "phase": "Akala — Olivia & Aether visit",
+      "sprite": "nihilego",
+      "source": "https://www.serebii.net/ultrasunultramoon/aetherfoundation.shtml",
+      "note": "Uncatchable story encounter. Defense aura.",
+      "storyBoss": true,
+      "pokemonPortrait": 793,
+      "team": [
+        {
+          "id": 793,
+          "level": 27,
+          "moves": "Clear Smog · Psywave · Headbutt · Venoshock",
+          "ability": "Beast Boost",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "usum-hau-malie",
+      "name": "Hau",
+      "location": "Malie City",
+      "category": "Rival",
+      "phase": "Ula’ula — Hokulani",
+      "sprite": "hau",
+      "source": "https://www.serebii.net/ultrasunultramoon/hau.shtml",
+      "note": "",
+      "variants": {
+        "Rowlet": [
+          {
+            "id": 729,
+            "level": 30,
+            "moves": "Bubble Beam · Disarming Voice",
+            "ability": "Torrent",
+            "item": "Waterium Z"
+          },
+          {
+            "id": 136,
+            "level": 28,
+            "moves": "Fire Fang · Quick Attack",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 714,
+            "level": 28,
+            "moves": "Wing Attack · Bite",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 128,
+            "level": 28,
+            "moves": "Pursuit · Horn Attack",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 10100,
+            "level": 29,
+            "moves": "Electro Ball · Quick Attack · Psychic",
+            "ability": "Surge Surfer",
+            "item": "None",
+            "displayName": "Alolan Raichu"
+          }
+        ],
+        "Litten": [
+          {
+            "id": 723,
+            "level": 30,
+            "moves": "Razor Leaf · Pluck",
+            "ability": "Overgrow",
+            "item": "Grassium Z"
+          },
+          {
+            "id": 134,
+            "level": 28,
+            "moves": "Water Pulse · Quick Attack",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 714,
+            "level": 28,
+            "moves": "Wing Attack · Bite",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 128,
+            "level": 28,
+            "moves": "Pursuit · Horn Attack",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 10100,
+            "level": 29,
+            "moves": "Electro Ball · Quick Attack · Psychic",
+            "ability": "Surge Surfer",
+            "item": "None",
+            "displayName": "Alolan Raichu"
+          }
+        ],
+        "Popplio": [
+          {
+            "id": 726,
+            "level": 30,
+            "moves": "Fire Fang · Bite",
+            "ability": "Blaze",
+            "item": "Firium Z"
+          },
+          {
+            "id": 470,
+            "level": 28,
+            "moves": "Giga Drain · Quick Attack",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 714,
+            "level": 28,
+            "moves": "Wing Attack · Bite",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 128,
+            "level": 28,
+            "moves": "Pursuit · Horn Attack",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 10100,
+            "level": 29,
+            "moves": "Electro Ball · Quick Attack · Psychic",
+            "ability": "Surge Surfer",
+            "item": "None",
+            "displayName": "Alolan Raichu"
+          }
+        ]
+      }
+    },
+    {
+      "id": "usum-togedemaru",
+      "name": "Totem Togedemaru",
+      "location": "Hokulani Observatory",
+      "category": "Totem",
+      "phase": "Ula’ula — Hokulani",
+      "sprite": "totemtogedemaru",
+      "source": "https://www.serebii.net/ultrasunultramoon/islandtrials.shtml",
+      "note": "Defense +2. Other listed Pokémon are possible SOS allies, not a single trainer roster. Electrium Z",
+      "pokemonPortrait": 777,
+      "team": [
+        {
+          "id": 777,
+          "level": 33,
+          "moves": "Zing Zap · Spiky Shield · Iron Head · Bounce",
+          "ability": "Lightning Rod",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 227,
+          "level": 32,
+          "moves": "Stealth Rock · Steel Wing · Tailwind · Torment",
+          "ability": "Sturdy",
+          "item": "None"
+        },
+        {
+          "id": 702,
+          "level": 31,
+          "moves": "Super Fang · Eerie Impulse · Charm · Discharge",
+          "ability": "Pickup",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "usum-guzma-malie",
+      "name": "Guzma",
+      "location": "Malie Garden",
+      "category": "Villain",
+      "phase": "Ula’ula — Hokulani",
+      "sprite": "guzma",
+      "source": "https://www.serebii.net/ultrasunultramoon/teamskull.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 768,
+          "level": 34,
+          "moves": "Sucker Punch · Razor Shell · First Impression",
+          "ability": "Emergency Exit",
+          "item": "None"
+        },
+        {
+          "id": 284,
+          "level": 34,
+          "moves": "Air Slash · Bug Buzz · Icy Wind",
+          "ability": "",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "usum-mimikyu",
+      "name": "Totem Mimikyu",
+      "location": "Abandoned Thrifty Megamart",
+      "category": "Totem",
+      "phase": "Ula’ula — Ghost trial & Po Town",
+      "sprite": "totemmimikyu",
+      "source": "https://www.serebii.net/ultrasunultramoon/islandtrials.shtml",
+      "note": "All five battle stats +1. Other listed Pokémon are possible SOS allies, not a single trainer roster. Ghostium Z",
+      "pokemonPortrait": 778,
+      "team": [
+        {
+          "id": 778,
+          "level": 35,
+          "moves": "Shadow Claw · Play Rough · Leech Life · Slash",
+          "ability": "Disguise",
+          "item": "Lum Berry"
+        },
+        {
+          "id": 354,
+          "level": 32,
+          "moves": "Screech · Will-O-Wisp · Feint Attack · Curse",
+          "ability": "Insomnia",
+          "item": "None"
+        },
+        {
+          "id": 593,
+          "level": 33,
+          "moves": "Water Pulse · Snore · Spite · Night Shade",
+          "ability": "Cursed Body",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "usum-plumeria-aether",
+      "name": "Plumeria",
+      "location": "Aether House",
+      "category": "Villain",
+      "phase": "Ula’ula — Ghost trial & Po Town",
+      "sprite": "plumeria",
+      "source": "https://www.serebii.net/ultrasunultramoon/teamskull.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 42,
+          "level": 37,
+          "moves": "Wing Attack · Poison Fang",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 758,
+          "level": 38,
+          "moves": "Dragon Pulse · Flamethrower · Sludge Bomb",
+          "ability": "",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "usum-guzma-po",
+      "name": "Guzma",
+      "location": "Shady House",
+      "category": "Villain",
+      "phase": "Ula’ula — Ghost trial & Po Town",
+      "sprite": "guzma",
+      "source": "https://www.serebii.net/ultrasunultramoon/teamskull.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 768,
+          "level": 41,
+          "moves": "Sucker Punch · Razor Shell · First Impression",
+          "ability": "Emergency Exit",
+          "item": "None"
+        },
+        {
+          "id": 284,
+          "level": 41,
+          "moves": "Air Slash · Bug Buzz · Icy Wind",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 127,
+          "level": 41,
+          "moves": "Throat Chop · Storm Throw · X-Scissor",
+          "ability": "",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "usum-gladion-aether",
+      "name": "Gladion",
+      "location": "Aether House",
+      "category": "Rival",
+      "phase": "Ula’ula — Ghost trial & Po Town",
+      "sprite": "gladion",
+      "source": "https://www.serebii.net/ultrasunultramoon/gladion.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 42,
+          "level": 42,
+          "moves": "Acrobatics · Poison Fang · Venoshock",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 571,
+          "level": 42,
+          "moves": "Snarl · Hyper Voice",
+          "ability": "Illusion",
+          "item": "None"
+        },
+        {
+          "id": 772,
+          "level": 43,
+          "moves": "Pursuit · Crush Claw · X-Scissor",
+          "ability": "Battle Armor",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "usum-nanu",
+      "name": "Nanu",
+      "location": "Malie City ferry terminal",
+      "category": "Grand Trial",
+      "phase": "Ula’ula — Ghost trial & Po Town",
+      "sprite": "nanu",
+      "source": "https://www.serebii.net/ultrasunultramoon/grandtrials.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 302,
+          "level": 43,
+          "moves": "Power Gem · Shadow Ball · Fake Out",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 552,
+          "level": 43,
+          "moves": "Crunch · Assurance · Swagger · Earthquake",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 10108,
+          "level": 44,
+          "moves": "Power Gem · Fake Out · Dark Pulse",
+          "ability": "",
+          "item": "Darkinium Z",
+          "displayName": "Alolan Persian"
+        }
+      ]
+    },
+    {
+      "id": "usum-faba",
+      "name": "Faba",
+      "location": "Aether Paradise",
+      "category": "Villain",
+      "phase": "Aether Paradise rescue",
+      "sprite": "faba",
+      "source": "https://www.serebii.net/ultrasunultramoon/aetherfoundation.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 344,
+          "level": 44,
+          "moves": "Earth Power · Extrasensory · Ancient Power · Grass Knot",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 779,
+          "level": 44,
+          "moves": "Aqua Jet · Crunch · Psychic Fangs · Waterfall",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 97,
+          "level": 45,
+          "moves": "Psychic · Hypnosis · Focus Blast · Nightmare",
+          "ability": "",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "usum-guzma-aether",
+      "name": "Guzma",
+      "location": "Aether Paradise",
+      "category": "Villain",
+      "phase": "Aether Paradise rescue",
+      "sprite": "guzma",
+      "source": "https://www.serebii.net/ultrasunultramoon/teamskull.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 768,
+          "level": 45,
+          "moves": "Sucker Punch · Razor Shell · First Impression",
+          "ability": "Emergency Exit",
+          "item": "None"
+        },
+        {
+          "id": 284,
+          "level": 45,
+          "moves": "Air Slash · Bug Buzz · Icy Wind",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 127,
+          "level": 45,
+          "moves": "Throat Chop · Storm Throw · X-Scissor · Stone Edge",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 738,
+          "level": 45,
+          "moves": "Flash Cannon · Thunderbolt · Bug Buzz · Energy Ball",
+          "ability": "Levitate",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "usum-recon-aether-dulse",
+      "name": "Dulse",
+      "location": "Aether Paradise",
+      "category": "Villain",
+      "phase": "Aether Paradise rescue",
+      "sprite": "dulse",
+      "source": "https://www.serebii.net/ultrasunultramoon/ultrareconsquad.shtml",
+      "note": "Ultra Recon Squad.",
+      "team": [
+        {
+          "id": 803,
+          "level": 47,
+          "moves": "Nasty Plot · Poison Jab · Toxic · Fell Stinger",
+          "ability": "Beast Boost",
+          "item": "None"
+        }
+      ],
+      "versions": [
+        "ultrasun"
+      ]
+    },
+    {
+      "id": "usum-recon-aether-soliera",
+      "name": "Soliera",
+      "location": "Aether Paradise",
+      "category": "Villain",
+      "phase": "Aether Paradise rescue",
+      "sprite": "soliera",
+      "source": "https://www.serebii.net/ultrasunultramoon/ultrareconsquad.shtml",
+      "note": "Ultra Recon Squad.",
+      "team": [
+        {
+          "id": 803,
+          "level": 47,
+          "moves": "Nasty Plot · Poison Jab · Toxic · Fell Stinger",
+          "ability": "Beast Boost",
+          "item": "None"
+        }
+      ],
+      "versions": [
+        "ultramoon"
+      ]
+    },
+    {
+      "id": "usum-lusamine",
+      "name": "Lusamine",
+      "location": "Aether Paradise",
+      "category": "Villain",
+      "phase": "Aether Paradise rescue",
+      "sprite": "lusamine",
+      "source": "https://www.serebii.net/ultrasunultramoon/aetherfoundation.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 36,
+          "level": 47,
+          "moves": "Moonblast · Charm · Psychic · Hyper Voice",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 549,
+          "level": 47,
+          "moves": "Petal Dance · Teeter Dance · Stun Spore",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 428,
+          "level": 47,
+          "moves": "Dizzy Punch · Thunder Punch · Ice Punch · Fire Punch",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 350,
+          "level": 47,
+          "moves": "Hydro Pump · Icy Wind · Flail · Dragon Pulse",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 760,
+          "level": 47,
+          "moves": "Zen Headbutt · Drain Punch · Take Down · Dual Chop",
+          "ability": "",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "usum-recon-poni-dulse",
+      "name": "Dulse",
+      "location": "Vast Poni Canyon",
+      "category": "Villain",
+      "phase": "Poni — Vast Poni Canyon",
+      "sprite": "dulse",
+      "source": "https://www.serebii.net/ultrasunultramoon/ultrareconsquad.shtml",
+      "note": "Ultra Recon Squad.",
+      "team": [
+        {
+          "id": 803,
+          "level": 49,
+          "moves": "Nasty Plot · Poison Jab · Toxic · Fell Stinger",
+          "ability": "Beast Boost",
+          "item": "None"
+        }
+      ],
+      "versions": [
+        "ultrasun"
+      ]
+    },
+    {
+      "id": "usum-recon-poni-soliera",
+      "name": "Soliera",
+      "location": "Vast Poni Canyon",
+      "category": "Villain",
+      "phase": "Poni — Vast Poni Canyon",
+      "sprite": "soliera",
+      "source": "https://www.serebii.net/ultrasunultramoon/ultrareconsquad.shtml",
+      "note": "Ultra Recon Squad.",
+      "team": [
+        {
+          "id": 803,
+          "level": 49,
+          "moves": "Nasty Plot · Poison Jab · Toxic · Fell Stinger",
+          "ability": "Beast Boost",
+          "item": "None"
+        }
+      ],
+      "versions": [
+        "ultramoon"
+      ]
+    },
+    {
+      "id": "usum-kommoo",
+      "name": "Totem Kommo-o",
+      "location": "Vast Poni Canyon",
+      "category": "Totem",
+      "phase": "Poni — Vast Poni Canyon",
+      "sprite": "totemkommo-o",
+      "source": "https://www.serebii.net/ultrasunultramoon/islandtrials.shtml",
+      "note": "All five battle stats +1. Other listed Pokémon are possible SOS allies, not a single trainer roster. Dragonium Z",
+      "pokemonPortrait": 784,
+      "team": [
+        {
+          "id": 784,
+          "level": 49,
+          "moves": "Drain Punch · Dragon Claw · Thunder Punch · Poison Jab",
+          "ability": "Soundproof",
+          "item": "Roseli Berry"
+        },
+        {
+          "id": 212,
+          "level": 46,
+          "moves": "Light Screen · Pursuit · Bullet Punch · X-Scissor",
+          "ability": "Technician",
+          "item": "None"
+        },
+        {
+          "id": 715,
+          "level": 48,
+          "moves": "Boomburst · Screech · Dragon Pulse · Air Slash",
+          "ability": "Infiltrator",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "usum-necrozma-ultrasun",
+      "name": "Dusk Mane Necrozma",
+      "location": "Altar of the Sunne",
+      "category": "Special",
+      "phase": "Altar & Ultra Megalopolis",
+      "sprite": "duskmanenecrozma",
+      "source": "https://www.serebii.net/ultrasunultramoon/legendary.shtml",
+      "note": "Uncatchable story battle.",
+      "pokemonPortrait": 800,
+      "storyBoss": true,
+      "team": [
+        {
+          "id": 800,
+          "level": 50,
+          "moves": "Sunsteel Strike · Morning Sun · Psycho Cut · Night Slash",
+          "ability": "Prism Armor",
+          "item": "None",
+          "displayName": "Dusk Mane Necrozma"
+        }
+      ],
+      "versions": [
+        "ultrasun"
+      ]
+    },
+    {
+      "id": "usum-necrozma-ultramoon",
+      "name": "Dawn Wings Necrozma",
+      "location": "Altar of the Moone",
+      "category": "Special",
+      "phase": "Altar & Ultra Megalopolis",
+      "sprite": "dawnwingsnecrozma",
+      "source": "https://www.serebii.net/ultrasunultramoon/legendary.shtml",
+      "note": "Uncatchable story battle.",
+      "pokemonPortrait": 800,
+      "storyBoss": true,
+      "team": [
+        {
+          "id": 800,
+          "level": 50,
+          "moves": "Moongeist Beam · Moonlight · Psychic · Power Gem",
+          "ability": "Prism Armor",
+          "item": "None",
+          "displayName": "Dawn Wings Necrozma"
+        }
+      ],
+      "versions": [
+        "ultramoon"
+      ]
+    },
+    {
+      "id": "usum-ultra-necrozma",
+      "name": "Ultra Necrozma",
+      "location": "Megalo Tower",
+      "category": "Special",
+      "phase": "Altar & Ultra Megalopolis",
+      "sprite": "ultranecrozma",
+      "source": "https://www.serebii.net/ultrasunultramoon/legendary.shtml",
+      "note": "Uncatchable story boss. All five battle stats +1.",
+      "pokemonPortrait": 800,
+      "storyBoss": true,
+      "team": [
+        {
+          "id": 800,
+          "level": 60,
+          "moves": "Photon Geyser · Smart Strike · Power Gem · Dragon Pulse",
+          "ability": "Neuroforce",
+          "item": "None",
+          "displayName": "Ultra Necrozma"
+        }
+      ]
+    },
+    {
+      "id": "usum-mina",
+      "name": "Mina",
+      "location": "Seafolk Village",
+      "category": "Trial Captain",
+      "phase": "Mina’s trial — Petal circuit",
+      "sprite": "mina",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Mina",
+      "note": "Pink Petal.",
+      "team": [
+        {
+          "id": 303,
+          "level": 51,
+          "moves": "Iron Head · Play Rough · Sucker Punch",
+          "ability": "Intimidate",
+          "item": "None"
+        },
+        {
+          "id": 210,
+          "level": 51,
+          "moves": "Stone Edge · Play Rough · Earthquake",
+          "ability": "Intimidate",
+          "item": "None"
+        },
+        {
+          "id": 743,
+          "level": 51,
+          "moves": "Pollen Puff · Dazzling Gleam · Psychic",
+          "ability": "Shield Dust",
+          "item": "Fairium Z"
+        }
+      ]
+    },
+    {
+      "id": "usum-ilima-petal",
+      "name": "Ilima",
+      "location": "Hau’oli Cemetery",
+      "category": "Trial Captain",
+      "phase": "Mina’s trial — Petal circuit",
+      "sprite": "ilima",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Hau%27oli_Cemetery",
+      "note": "Orange Petal.",
+      "team": [
+        {
+          "id": 735,
+          "level": 51,
+          "moves": "Crunch · Hyper Fang · Super Fang",
+          "ability": "Stakeout",
+          "item": "None"
+        },
+        {
+          "id": 235,
+          "level": 51,
+          "moves": "Extreme Speed · Flamethrower · Surf · Energy Ball",
+          "ability": "Technician",
+          "item": "None"
+        },
+        {
+          "id": 775,
+          "level": 51,
+          "moves": "Sucker Punch · Wood Hammer · Slam",
+          "ability": "Comatose",
+          "item": "Normalium Z"
+        }
+      ]
+    },
+    {
+      "id": "usum-mallow-petal",
+      "name": "Mallow",
+      "location": "Lush Jungle",
+      "category": "Trial Captain",
+      "phase": "Mina’s trial — Petal circuit",
+      "sprite": "mallow",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Lush_Jungle",
+      "note": "Green and Blue Petals.",
+      "team": [
+        {
+          "id": 709,
+          "level": 51,
+          "moves": "Horn Leech · Shadow Claw · Leech Seed",
+          "ability": "Natural Cure",
+          "item": "None"
+        },
+        {
+          "id": 756,
+          "level": 51,
+          "moves": "Moonblast · Giga Drain · Spore",
+          "ability": "Effect Spore",
+          "item": "None"
+        },
+        {
+          "id": 763,
+          "level": 51,
+          "moves": "Trop Kick · Low Sweep · U-turn",
+          "ability": "Leaf Guard",
+          "item": "Grassium Z"
+        }
+      ],
+      "versions": [
+        "ultrasun"
+      ]
+    },
+    {
+      "id": "usum-lana-petal",
+      "name": "Lana",
+      "location": "Lush Jungle",
+      "category": "Trial Captain",
+      "phase": "Mina’s trial — Petal circuit",
+      "sprite": "lana",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Lush_Jungle",
+      "note": "Blue and Green Petals.",
+      "team": [
+        {
+          "id": 171,
+          "level": 51,
+          "moves": "Discharge · Hydro Pump · Thunder Wave",
+          "ability": "Volt Absorb",
+          "item": "None"
+        },
+        {
+          "id": 91,
+          "level": 51,
+          "moves": "Spike Cannon · Icicle Crash · Spikes",
+          "ability": "Skill Link",
+          "item": "None"
+        },
+        {
+          "id": 752,
+          "level": 51,
+          "moves": "",
+          "ability": "Water Bubble",
+          "item": "Waterium Z"
+        }
+      ],
+      "versions": [
+        "ultramoon"
+      ]
+    },
+    {
+      "id": "usum-kiawe-petal",
+      "name": "Kiawe",
+      "location": "Wela Volcano Park",
+      "category": "Trial Captain",
+      "phase": "Mina’s trial — Petal circuit",
+      "sprite": "kiawe",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pokémon_Ultra_Sun_and_Ultra_Moon/Part_26",
+      "note": "Red Petal; Hiker David battle follows.",
+      "team": [
+        {
+          "id": 59,
+          "level": 51,
+          "moves": "Crunch · Flare Blitz · Extreme Speed",
+          "ability": "Intimidate",
+          "item": "None"
+        },
+        {
+          "id": 663,
+          "level": 51,
+          "moves": "Quick Attack · Flame Charge · Brave Bird",
+          "ability": "Flame Body",
+          "item": "None"
+        },
+        {
+          "id": 10115,
+          "level": 51,
+          "moves": "Flame Wheel · Shadow Bone · Bonemerang",
+          "ability": "Cursed Body",
+          "item": "Firium Z",
+          "displayName": "Alolan Marowak"
+        }
+      ]
+    },
+    {
+      "id": "usum-sophocles-petal",
+      "name": "Sophocles",
+      "location": "Hokulani Observatory",
+      "category": "Trial Captain",
+      "phase": "Mina’s trial — Petal circuit",
+      "sprite": "sophocles",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pokémon_Ultra_Sun_and_Ultra_Moon/Part_26",
+      "note": "Yellow Petal.",
+      "team": [
+        {
+          "id": 777,
+          "level": 51,
+          "moves": "Spiky Shield · Zing Zap · Fell Stinger",
+          "ability": "Iron Barbs",
+          "item": "None"
+        },
+        {
+          "id": 462,
+          "level": 51,
+          "moves": "Flash Cannon · Discharge · Tri Attack",
+          "ability": "Sturdy",
+          "item": "None"
+        },
+        {
+          "id": 10111,
+          "level": 51,
+          "moves": "Stone Edge · Thunder Punch · Steamroller",
+          "ability": "Sturdy",
+          "item": "Electrium Z",
+          "displayName": "Alolan Golem"
+        }
+      ],
+      "versions": [
+        "ultrasun"
+      ]
+    },
+    {
+      "id": "usum-nanu-petal",
+      "name": "Nanu",
+      "location": "Aether House",
+      "category": "Trial Captain",
+      "phase": "Mina’s trial — Petal circuit",
+      "sprite": "nanu",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Aether_House",
+      "note": "Purple Petal.",
+      "team": [
+        {
+          "id": 302,
+          "level": 52,
+          "moves": "Power Gem · Shadow Ball · Dark Pulse",
+          "ability": "Keen Eye",
+          "item": "None"
+        },
+        {
+          "id": 359,
+          "level": 52,
+          "moves": "Night Slash · Psycho Cut · Sucker Punch",
+          "ability": "Super Luck",
+          "item": "None"
+        },
+        {
+          "id": 10108,
+          "level": 53,
+          "moves": "Power Gem · Fake Out · Dark Pulse",
+          "ability": "Fur Coat",
+          "item": "Darkinium Z",
+          "displayName": "Alolan Persian"
+        }
+      ],
+      "versions": [
+        "ultramoon"
+      ]
+    },
+    {
+      "id": "usum-ribombee",
+      "name": "Totem Ribombee",
+      "location": "Seafolk Village",
+      "category": "Totem",
+      "phase": "Mina’s trial — Petal circuit",
+      "sprite": "totemribombee",
+      "source": "https://www.serebii.net/ultrasunultramoon/islandtrials.shtml",
+      "note": "All five battle stats +2. Other listed Pokémon are possible SOS allies, not a single trainer roster. Fairium Z",
+      "pokemonPortrait": 743,
+      "team": [
+        {
+          "id": 743,
+          "level": 55,
+          "moves": "Bug Buzz · Draining Kiss · Quiver Dance · Dazzling Gleam",
+          "ability": "Shield Dust",
+          "item": "Occa Berry"
+        },
+        {
+          "id": 242,
+          "level": 53,
+          "moves": "Heal Pulse · Light Screen · Helping Hand · Dazzling Gleam",
+          "ability": "Serene Grace",
+          "item": "None"
+        },
+        {
+          "id": 279,
+          "level": 52,
+          "moves": "Stockpile · Scald · Spit Up · Seed Bomb",
+          "ability": "Drizzle",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "usum-hapu",
+      "name": "Hapu",
+      "location": "Exeggutor Island",
+      "category": "Grand Trial",
+      "phase": "Poni — Grand trial",
+      "sprite": "hapu",
+      "source": "https://www.serebii.net/ultrasunultramoon/grandtrials.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 623,
+          "level": 53,
+          "moves": "Hammer Arm · Earthquake · Shadow Punch · Stealth Rock",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 423,
+          "level": 53,
+          "moves": "Muddy Water · Mud Bomb · Recover",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 330,
+          "level": 53,
+          "moves": "Earth Power · Dragon Breath",
+          "ability": "Levitate",
+          "item": "None"
+        },
+        {
+          "id": 750,
+          "level": 54,
+          "moves": "Heavy Slam · Earthquake · Double Kick · Payback",
+          "ability": "",
+          "item": "Groundium Z"
+        }
+      ]
+    },
+    {
+      "id": "usum-gladion-lanakila",
+      "name": "Gladion",
+      "location": "Mount Lanakila",
+      "category": "Rival",
+      "phase": "Mount Lanakila & Pokémon League",
+      "sprite": "gladion",
+      "source": "https://www.serebii.net/ultrasunultramoon/gladion.shtml",
+      "note": "",
+      "variants": {
+        "Rowlet": [
+          {
+            "id": 169,
+            "level": 53,
+            "moves": "Acrobatics · Cross Poison",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 571,
+            "level": 53,
+            "moves": "Night Daze · Hyper Voice · Grass Knot",
+            "ability": "Illusion",
+            "item": "Darkinium Z"
+          },
+          {
+            "id": 773,
+            "level": 55,
+            "moves": "Crunch · Crush Claw · X-Scissor · Multi-Attack",
+            "ability": "RKS System",
+            "item": "Fire Memory",
+            "displayName": "Silvally (Fire)"
+          },
+          {
+            "id": 448,
+            "level": 53,
+            "moves": "Aura Sphere · Metal Claw · Quick Attack",
+            "ability": "",
+            "item": "None"
+          }
+        ],
+        "Litten": [
+          {
+            "id": 169,
+            "level": 53,
+            "moves": "Acrobatics · Cross Poison",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 571,
+            "level": 53,
+            "moves": "Night Daze · Hyper Voice · Grass Knot",
+            "ability": "Illusion",
+            "item": "Darkinium Z"
+          },
+          {
+            "id": 773,
+            "level": 55,
+            "moves": "Crunch · Crush Claw · X-Scissor · Multi-Attack",
+            "ability": "RKS System",
+            "item": "Water Memory",
+            "displayName": "Silvally (Water)"
+          },
+          {
+            "id": 448,
+            "level": 55,
+            "moves": "Aura Sphere · Metal Claw · Quick Attack",
+            "ability": "",
+            "item": "None"
+          }
+        ],
+        "Popplio": [
+          {
+            "id": 169,
+            "level": 53,
+            "moves": "Acrobatics · Cross Poison",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 571,
+            "level": 53,
+            "moves": "Night Daze · Hyper Voice · Grass Knot",
+            "ability": "Illusion",
+            "item": "Darkinium Z"
+          },
+          {
+            "id": 773,
+            "level": 55,
+            "moves": "Crunch · Crush Claw · X-Scissor · Multi-Attack",
+            "ability": "RKS System",
+            "item": "Grass Memory",
+            "displayName": "Silvally (Grass)"
+          },
+          {
+            "id": 448,
+            "level": 53,
+            "moves": "Aura Sphere · Metal Claw · Quick Attack",
+            "ability": "",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "usum-molayne-league",
+      "name": "Molayne",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Mount Lanakila & Pokémon League",
+      "sprite": "molayne",
+      "source": "https://www.serebii.net/ultrasunultramoon/elitefour.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 707,
+          "level": 56,
+          "moves": "Spikes · Thunder Wave · Flash Cannon · Reflect",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 625,
+          "level": 56,
+          "moves": "Night Slash · Iron Head · X-Scissor · Metal Sound",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 462,
+          "level": 56,
+          "moves": "Flash Cannon · Thunderbolt · Tri Attack · Screech",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 376,
+          "level": 56,
+          "moves": "Hammer Arm · Meteor Mash · Bullet Punch · Zen Headbutt",
+          "ability": "Clear Body",
+          "item": "None"
+        },
+        {
+          "id": 10106,
+          "level": 57,
+          "moves": "Earthquake · Iron Head · Sucker Punch · Fissure",
+          "ability": "",
+          "item": "Steelium Z",
+          "displayName": "Alolan Dugtrio"
+        }
+      ]
+    },
+    {
+      "id": "usum-olivia-league",
+      "name": "Olivia",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Mount Lanakila & Pokémon League",
+      "sprite": "olivia",
+      "source": "https://www.serebii.net/ultrasunultramoon/elitefour.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 348,
+          "level": 56,
+          "moves": "Crush Claw · X-Scissor · Rock Blast",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 346,
+          "level": 56,
+          "moves": "Rock Tomb · Energy Ball · Stealth Rock",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 526,
+          "level": 56,
+          "moves": "Stone Edge · Bulldoze · Iron Head",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 476,
+          "level": 56,
+          "moves": "Earth Power · Power Gem · Thunder Wave · Sandstorm",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 745,
+          "level": 57,
+          "moves": "Crunch · Stone Edge · Counter · Rock Climb",
+          "ability": "",
+          "item": "Rockium Z",
+          "displayName": "Lycanroc (Midnight)"
+        }
+      ]
+    },
+    {
+      "id": "usum-acerola-league",
+      "name": "Acerola",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Mount Lanakila & Pokémon League",
+      "sprite": "acerola",
+      "source": "https://www.serebii.net/ultrasunultramoon/elitefour.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 354,
+          "level": 56,
+          "moves": "Shadow Claw · Feint Attack · Infestation · Screech",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 426,
+          "level": 56,
+          "moves": "Ominous Wind · Focus Energy · Amnesia · Baton Pass",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 781,
+          "level": 56,
+          "moves": "Slam · Shadow Ball · Energy Ball · Whirlpool",
+          "ability": "Steelworker",
+          "item": "None"
+        },
+        {
+          "id": 478,
+          "level": 56,
+          "moves": "Blizzard · Shadow Ball · Confuse Ray · Ice Shard",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 770,
+          "level": 57,
+          "moves": "Shadow Ball · Earth Power · Giga Drain · Iron Defense",
+          "ability": "",
+          "item": "Ghostium Z"
+        }
+      ]
+    },
+    {
+      "id": "usum-kahili-league",
+      "name": "Kahili",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Mount Lanakila & Pokémon League",
+      "sprite": "kahili",
+      "source": "https://www.serebii.net/ultrasunultramoon/elitefour.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 628,
+          "level": 56,
+          "moves": "Crush Claw · Brave Bird · Air Slash · Scary Face",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 701,
+          "level": 56,
+          "moves": "Flying Press · Throat Chop · Dual Chop · Poison Jab",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 741,
+          "level": 56,
+          "moves": "Revelation Dance · Teeter Dance · Air Slash · Feather Dance",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 630,
+          "level": 56,
+          "moves": "Bone Rush · Brave Bird · Punishment · Flatter",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 733,
+          "level": 57,
+          "moves": "Bullet Seed · Rock Blast · Beak Blast · Screech",
+          "ability": "",
+          "item": "Flyinium Z"
+        }
+      ]
+    },
+    {
+      "id": "usum-hau-champion",
+      "name": "Hau",
+      "location": "Pokémon League",
+      "category": "Champion",
+      "phase": "Mount Lanakila & Pokémon League",
+      "sprite": "hau",
+      "source": "https://www.serebii.net/ultrasunultramoon/elitefour.shtml",
+      "note": "Final League opponent in Ultra Sun and Ultra Moon.",
+      "variants": {
+        "Rowlet": [
+          {
+            "id": 10100,
+            "level": 59,
+            "moves": "Thunderbolt · Quick Attack · Psychic · Focus Blast",
+            "ability": "Surge Surfer",
+            "item": "None",
+            "displayName": "Alolan Raichu"
+          },
+          {
+            "id": 136,
+            "level": 58,
+            "moves": "Flare Blitz · Quick Attack · Charm · Baby-Doll Eyes",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 128,
+            "level": 58,
+            "moves": "Zen Headbutt · Iron Head · Earthquake · Double-Edge",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 715,
+            "level": 58,
+            "moves": "Dragon Pulse · Air Slash · Dark Pulse · Super Fang",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 740,
+            "level": 59,
+            "moves": "Power-Up Punch · Ice Hammer · Stone Edge · Dizzy Punch",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 730,
+            "level": 60,
+            "moves": "Sparkling Aria · Moonblast · Hyper Voice",
+            "ability": "Torrent",
+            "item": "Waterium Z"
+          }
+        ],
+        "Litten": [
+          {
+            "id": 10100,
+            "level": 59,
+            "moves": "Thunderbolt · Quick Attack · Psychic · Focus Blast",
+            "ability": "Surge Surfer",
+            "item": "None",
+            "displayName": "Alolan Raichu"
+          },
+          {
+            "id": 134,
+            "level": 58,
+            "moves": "Hydro Pump · Quick Attack · Charm · Baby-Doll Eyes",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 128,
+            "level": 58,
+            "moves": "Zen Headbutt · Iron Head · Earthquake · Double-Edge",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 715,
+            "level": 58,
+            "moves": "Dragon Pulse · Air Slash · Dark Pulse · Super Fang",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 740,
+            "level": 59,
+            "moves": "Power-Up Punch · Ice Hammer · Stone Edge · Dizzy Punch",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 724,
+            "level": 60,
+            "moves": "Spirit Shackle · Leaf Blade · Smack Down",
+            "ability": "Overgrow",
+            "item": "Grassium Z"
+          }
+        ],
+        "Popplio": [
+          {
+            "id": 10100,
+            "level": 59,
+            "moves": "Thunderbolt · Quick Attack · Psychic · Focus Blast",
+            "ability": "Surge Surfer",
+            "item": "None",
+            "displayName": "Alolan Raichu"
+          },
+          {
+            "id": 470,
+            "level": 58,
+            "moves": "Leaf Blade · Quick Attack · Charm · Baby-Doll Eyes",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 128,
+            "level": 58,
+            "moves": "Zen Headbutt · Iron Head · Earthquake · Double-Edge",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 715,
+            "level": 58,
+            "moves": "Dragon Pulse · Air Slash · Dark Pulse · Super Fang",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 740,
+            "level": 59,
+            "moves": "Power-Up Punch · Ice Hammer · Stone Edge · Dizzy Punch",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 727,
+            "level": 60,
+            "moves": "Darkest Lariat · Flare Blitz · Earthquake",
+            "ability": "Blaze",
+            "item": "Firium Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "usum-faba-rr",
+      "name": "Faba",
+      "location": "Aether Paradise",
+      "category": "Villain",
+      "phase": "Postgame — Episode Rainbow Rocket",
+      "sprite": "faba",
+      "source": "https://www.serebii.net/ultrasunultramoon/teamrainbowrocket.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 344,
+          "level": 63,
+          "moves": "Earth Power · Extrasensory · Ancient Power · Grass Knot",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 779,
+          "level": 63,
+          "moves": "Aqua Jet · Crunch · Psychic Fangs · Waterfall",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 97,
+          "level": 63,
+          "moves": "Psychic · Hypnosis · Focus Blast · Dream Eater",
+          "ability": "",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "usum-rr-archie",
+      "name": "Archie",
+      "location": "Team Rocket’s Castle",
+      "category": "Villain",
+      "phase": "Postgame — Episode Rainbow Rocket",
+      "sprite": "archie",
+      "source": "https://www.serebii.net/ultrasunultramoon/teamrainbowrocket.shtml",
+      "note": "Episode RR. ",
+      "team": [
+        {
+          "id": 262,
+          "level": 64,
+          "moves": "Crunch · Fire Fang · Thunder Fang · Ice Fang",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 169,
+          "level": 64,
+          "moves": "Air Slash · Toxic · Dark Pulse · Sludge Bomb",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 89,
+          "level": 64,
+          "moves": "Gunk Shot · Fire Punch · Thunder Punch · Ice Punch",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 319,
+          "level": 64,
+          "moves": "Night Slash · Liquidation · Ice Fang · Poison Fang",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 382,
+          "level": 66,
+          "moves": "Hydro Pump · Ice Beam · Ancient Power · Thunder",
+          "ability": "Drizzle",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "usum-rr-maxie",
+      "name": "Maxie",
+      "location": "Team Rocket’s Castle",
+      "category": "Villain",
+      "phase": "Postgame — Episode Rainbow Rocket",
+      "sprite": "maxie",
+      "source": "https://www.serebii.net/ultrasunultramoon/teamrainbowrocket.shtml",
+      "note": "Episode RR. ",
+      "team": [
+        {
+          "id": 262,
+          "level": 64,
+          "moves": "Crunch · Fire Fang · Thunder Fang · Ice Fang",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 169,
+          "level": 64,
+          "moves": "Air Slash · Toxic · Dark Pulse · Sludge Bomb",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 110,
+          "level": 64,
+          "moves": "Sludge Bomb · Thunderbolt · Shadow Ball · Pain Split",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 323,
+          "level": 64,
+          "moves": "Earthquake · Stone Edge · Flamethrower · Flash Cannon",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 383,
+          "level": 66,
+          "moves": "Earthquake · Flamethrower · Ancient Power · Solar Beam",
+          "ability": "Drought",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "usum-rr-cyrus-ultrasun",
+      "name": "Cyrus",
+      "location": "Team Rocket’s Castle",
+      "category": "Villain",
+      "phase": "Postgame — Episode Rainbow Rocket",
+      "sprite": "cyrus",
+      "source": "https://www.serebii.net/ultrasunultramoon/teamrainbowrocket.shtml",
+      "note": "Episode RR. Version-specific Legendary.",
+      "team": [
+        {
+          "id": 229,
+          "level": 65,
+          "moves": "Fire Blast · Dark Pulse · Sludge Bomb · Shadow Ball",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 430,
+          "level": 65,
+          "moves": "Night Slash · Sky Attack · Heat Wave · Icy Wind",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 169,
+          "level": 65,
+          "moves": "Cross Poison · Zen Headbutt · X-Scissor · Super Fang",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 461,
+          "level": 65,
+          "moves": "Night Slash · Quick Attack · Ice Punch · Brick Break",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 483,
+          "level": 67,
+          "moves": "Roar of Time · Flash Cannon · Earth Power · Thunderbolt",
+          "ability": "Pressure",
+          "item": "None"
+        }
+      ],
+      "versions": [
+        "ultrasun"
+      ]
+    },
+    {
+      "id": "usum-rr-cyrus-ultramoon",
+      "name": "Cyrus",
+      "location": "Team Rocket’s Castle",
+      "category": "Villain",
+      "phase": "Postgame — Episode Rainbow Rocket",
+      "sprite": "cyrus",
+      "source": "https://www.serebii.net/ultrasunultramoon/teamrainbowrocket.shtml",
+      "note": "Episode RR. Version-specific Legendary.",
+      "team": [
+        {
+          "id": 229,
+          "level": 65,
+          "moves": "Fire Blast · Dark Pulse · Sludge Bomb · Shadow Ball",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 430,
+          "level": 65,
+          "moves": "Night Slash · Sky Attack · Heat Wave · Icy Wind",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 169,
+          "level": 65,
+          "moves": "Cross Poison · Zen Headbutt · X-Scissor · Super Fang",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 461,
+          "level": 65,
+          "moves": "Night Slash · Quick Attack · Ice Punch · Brick Break",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 484,
+          "level": 67,
+          "moves": "Spacial Rend · Surf · Earth Power · Thunderbolt",
+          "ability": "Pressure",
+          "item": "None"
+        }
+      ],
+      "versions": [
+        "ultramoon"
+      ]
+    },
+    {
+      "id": "usum-rr-lysandre-ultrasun",
+      "name": "Lysandre",
+      "location": "Team Rocket’s Castle",
+      "category": "Villain",
+      "phase": "Postgame — Episode Rainbow Rocket",
+      "sprite": "lysandre",
+      "source": "https://www.serebii.net/ultrasunultramoon/teamrainbowrocket.shtml",
+      "note": "Episode RR. Version-specific Legendary.",
+      "team": [
+        {
+          "id": 620,
+          "level": 65,
+          "moves": "Fake Out · Dual Chop · High Jump Kick · U-turn",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 668,
+          "level": 65,
+          "moves": "Flamethrower · Hyper Voice · Snarl · Will-O-Wisp",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 430,
+          "level": 65,
+          "moves": "Dark Pulse · Heat Wave · Psychic · Shadow Ball",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 130,
+          "level": 65,
+          "moves": "Crunch · Waterfall · Earthquake · Stone Edge",
+          "ability": "",
+          "item": "Gyaradosite"
+        },
+        {
+          "id": 716,
+          "level": 67,
+          "moves": "Geomancy · Moonblast · Thunderbolt · Psyshock",
+          "ability": "Fairy Aura",
+          "item": "None"
+        }
+      ],
+      "versions": [
+        "ultrasun"
+      ]
+    },
+    {
+      "id": "usum-rr-lysandre-ultramoon",
+      "name": "Lysandre",
+      "location": "Team Rocket’s Castle",
+      "category": "Villain",
+      "phase": "Postgame — Episode Rainbow Rocket",
+      "sprite": "lysandre",
+      "source": "https://www.serebii.net/ultrasunultramoon/teamrainbowrocket.shtml",
+      "note": "Episode RR. Version-specific Legendary.",
+      "team": [
+        {
+          "id": 620,
+          "level": 65,
+          "moves": "Fake Out · Dual Chop · High Jump Kick · U-turn",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 668,
+          "level": 65,
+          "moves": "Flamethrower · Hyper Voice · Snarl · Will-O-Wisp",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 430,
+          "level": 65,
+          "moves": "Dark Pulse · Heat Wave · Psychic · Shadow Ball",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 130,
+          "level": 65,
+          "moves": "Crunch · Waterfall · Earthquake · Stone Edge",
+          "ability": "",
+          "item": "Gyaradosite"
+        },
+        {
+          "id": 717,
+          "level": 67,
+          "moves": "Oblivion Wing · Air Slash · Psychic · Shadow Ball",
+          "ability": "Dark Aura",
+          "item": "None"
+        }
+      ],
+      "versions": [
+        "ultramoon"
+      ]
+    },
+    {
+      "id": "usum-rr-ghetsis-ultrasun",
+      "name": "Ghetsis",
+      "location": "Team Rocket’s Castle",
+      "category": "Villain",
+      "phase": "Postgame — Episode Rainbow Rocket",
+      "sprite": "ghetsis",
+      "source": "https://www.serebii.net/ultrasunultramoon/teamrainbowrocket.shtml",
+      "note": "Episode RR. Version-specific Legendary.",
+      "team": [
+        {
+          "id": 563,
+          "level": 66,
+          "moves": "Will-O-Wisp · Shadow Ball · Power Split · Dark Pulse",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 626,
+          "level": 66,
+          "moves": "Head Charge · Poison Jab · Earthquake · Megahorn",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 625,
+          "level": 66,
+          "moves": "Iron Head · Night Slash · Stone Edge · X-Scissor",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 635,
+          "level": 66,
+          "moves": "Dragon Pulse · Hyper Voice · Dark Pulse · Surf",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 644,
+          "level": 68,
+          "moves": "Bolt Strike · Hyper Voice · Dragon Claw · Zen Headbutt",
+          "ability": "Teravolt",
+          "item": "None"
+        }
+      ],
+      "versions": [
+        "ultrasun"
+      ]
+    },
+    {
+      "id": "usum-rr-ghetsis-ultramoon",
+      "name": "Ghetsis",
+      "location": "Team Rocket’s Castle",
+      "category": "Villain",
+      "phase": "Postgame — Episode Rainbow Rocket",
+      "sprite": "ghetsis",
+      "source": "https://www.serebii.net/ultrasunultramoon/teamrainbowrocket.shtml",
+      "note": "Episode RR. Version-specific Legendary.",
+      "team": [
+        {
+          "id": 563,
+          "level": 66,
+          "moves": "Will-O-Wisp · Shadow Ball · Power Split · Dark Pulse",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 626,
+          "level": 66,
+          "moves": "Head Charge · Poison Jab · Earthquake · Megahorn",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 625,
+          "level": 66,
+          "moves": "Iron Head · Night Slash · Stone Edge · X-Scissor",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 635,
+          "level": 66,
+          "moves": "Dragon Pulse · Hyper Voice · Dark Pulse · Surf",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 643,
+          "level": 68,
+          "moves": "Blue Flare · Hyper Voice · Dragon Claw · Zen Headbutt",
+          "ability": "Turboblaze",
+          "item": "None"
+        }
+      ],
+      "versions": [
+        "ultramoon"
+      ]
+    },
+    {
+      "id": "usum-rr-giovanni-ultrasun",
+      "name": "Giovanni",
+      "location": "Team Rocket’s Castle",
+      "category": "Villain",
+      "phase": "Postgame — Episode Rainbow Rocket",
+      "sprite": "giovanni",
+      "source": "https://www.serebii.net/ultrasunultramoon/teamrainbowrocket.shtml",
+      "note": "Episode RR. Version-specific Legendary.",
+      "team": [
+        {
+          "id": 51,
+          "level": 68,
+          "moves": "Sandstorm · Earthquake · Sucker Punch · Stealth Rock",
+          "ability": "Sand Veil",
+          "item": "Smooth Rock"
+        },
+        {
+          "id": 34,
+          "level": 68,
+          "moves": "Earthquake · Poison Jab · Throat Chop · Aqua Tail",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 31,
+          "level": 68,
+          "moves": "Surf · Sludge Wave · Earth Power · Flamethrower",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 464,
+          "level": 68,
+          "moves": "Megahorn · Earthquake · Stone Edge · Thunder Punch",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 150,
+          "level": 70,
+          "moves": "Zen Headbutt · Earthquake · Stone Edge · Drain Punch",
+          "ability": "Steadfast",
+          "item": "Mewtwonite X",
+          "displayName": "Mega Mewtwo X"
+        }
+      ],
+      "versions": [
+        "ultrasun"
+      ]
+    },
+    {
+      "id": "usum-rr-giovanni-ultramoon",
+      "name": "Giovanni",
+      "location": "Team Rocket’s Castle",
+      "category": "Villain",
+      "phase": "Postgame — Episode Rainbow Rocket",
+      "sprite": "giovanni",
+      "source": "https://www.serebii.net/ultrasunultramoon/teamrainbowrocket.shtml",
+      "note": "Episode RR. Version-specific Legendary.",
+      "team": [
+        {
+          "id": 51,
+          "level": 68,
+          "moves": "Sandstorm · Earthquake · Sucker Punch · Stealth Rock",
+          "ability": "Sand Veil",
+          "item": "Smooth Rock"
+        },
+        {
+          "id": 34,
+          "level": 68,
+          "moves": "Earthquake · Poison Jab · Throat Chop · Aqua Tail",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 31,
+          "level": 68,
+          "moves": "Surf · Sludge Wave · Earth Power · Flamethrower",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 464,
+          "level": 68,
+          "moves": "Megahorn · Earthquake · Stone Edge · Thunder Punch",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 150,
+          "level": 70,
+          "moves": "Psystrike · Aura Sphere · Psychic · Ice Beam",
+          "ability": "Insomnia",
+          "item": "Mewtwonite Y",
+          "displayName": "Mega Mewtwo Y"
+        }
+      ],
+      "versions": [
+        "ultramoon"
+      ]
+    },
+    {
+      "id": "usum-molayne-rematch",
+      "name": "Molayne",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Postgame — League rematches",
+      "sprite": "molayne",
+      "source": "https://www.serebii.net/ultrasunultramoon/elitefour.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 707,
+          "level": 66,
+          "moves": "Spikes · Thunder Wave · Flash Cannon · Reflect",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 625,
+          "level": 66,
+          "moves": "Night Slash · Iron Head · X-Scissor · Poison Jab",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 462,
+          "level": 66,
+          "moves": "Flash Cannon · Thunderbolt · Tri Attack · Signal Beam",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 376,
+          "level": 66,
+          "moves": "Hammer Arm · Meteor Mash · Bullet Punch · Zen Headbutt",
+          "ability": "Clear Body",
+          "item": "None"
+        },
+        {
+          "id": 10106,
+          "level": 66,
+          "moves": "Earthquake · Iron Head · Sucker Punch · Stone Edge",
+          "ability": "",
+          "item": "Steelium Z",
+          "displayName": "Alolan Dugtrio"
+        }
+      ]
+    },
+    {
+      "id": "usum-olivia-rematch",
+      "name": "Olivia",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Postgame — League rematches",
+      "sprite": "olivia",
+      "source": "https://www.serebii.net/ultrasunultramoon/elitefour.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 348,
+          "level": 66,
+          "moves": "Crush Claw · X-Scissor · Stone Edge · Liquidation",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 346,
+          "level": 66,
+          "moves": "Stone Edge · Seed Bomb · Sludge Wave · Earth Power",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 526,
+          "level": 66,
+          "moves": "Stone Edge · Earthquake · Iron Head · Throat Chop",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 476,
+          "level": 66,
+          "moves": "Earth Power · Power Gem · Dazzling Gleam · Flash Cannon",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 745,
+          "level": 66,
+          "moves": "Crunch · Stone Edge · Fire Punch · Rock Climb",
+          "ability": "",
+          "item": "Rockium Z",
+          "displayName": "Lycanroc (Midnight)"
+        }
+      ]
+    },
+    {
+      "id": "usum-acerola-rematch",
+      "name": "Acerola",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Postgame — League rematches",
+      "sprite": "acerola",
+      "source": "https://www.serebii.net/ultrasunultramoon/elitefour.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 354,
+          "level": 66,
+          "moves": "Shadow Claw · Sucker Punch · Infestation · Shadow Sneak",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 426,
+          "level": 66,
+          "moves": "Shadow Ball · Thunderbolt · Psychic · Will-O-Wisp",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 781,
+          "level": 66,
+          "moves": "Phantom Force · Heavy Slam · Earthquake · Power Whip",
+          "ability": "Steelworker",
+          "item": "None"
+        },
+        {
+          "id": 478,
+          "level": 66,
+          "moves": "Blizzard · Shadow Ball · Thunderbolt · Ice Shard",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 770,
+          "level": 66,
+          "moves": "Shadow Ball · Earth Power · Sludge Bomb · Giga Drain",
+          "ability": "",
+          "item": "Ghostium Z"
+        }
+      ]
+    },
+    {
+      "id": "usum-kahili-rematch",
+      "name": "Kahili",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Postgame — League rematches",
+      "sprite": "kahili",
+      "source": "https://www.serebii.net/ultrasunultramoon/elitefour.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 628,
+          "level": 66,
+          "moves": "Crush Claw · Brave Bird · Superpower · Scary Face",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 701,
+          "level": 66,
+          "moves": "Flying Press · Throat Chop · Dual Chop · Poison Jab",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 741,
+          "level": 66,
+          "moves": "Revelation Dance · Teeter Dance · Air Slash · Feather Dance",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 630,
+          "level": 66,
+          "moves": "Snarl · Air Slash · Roost · Toxic",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 733,
+          "level": 66,
+          "moves": "Bullet Seed · Rock Blast · Beak Blast · Brick Break",
+          "ability": "",
+          "item": "Flyinium Z"
+        }
+      ]
+    },
+    {
+      "id": "usum-defense-hau",
+      "name": "Hau",
+      "location": "Pokémon League",
+      "category": "Postgame",
+      "phase": "Postgame — Title defense",
+      "sprite": "hau",
+      "source": "https://www.serebii.net/ultrasunultramoon/elitefour.shtml",
+      "note": "Possible title-defense challenger; no fixed order.",
+      "variants": {
+        "Rowlet": [
+          {
+            "id": 10100,
+            "level": 69,
+            "moves": "Thunderbolt · Quick Attack · Psychic · Focus Blast",
+            "ability": "Surge Surfer",
+            "item": "None",
+            "displayName": "Alolan Raichu"
+          },
+          {
+            "id": 136,
+            "level": 68,
+            "moves": "Flare Blitz · Quick Attack · Charm · Baby-Doll Eyes",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 128,
+            "level": 68,
+            "moves": "Zen Headbutt · Iron Head · Earthquake · Double-Edge",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 715,
+            "level": 68,
+            "moves": "Dragon Pulse · Air Slash · Dark Pulse · Super Fang",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 740,
+            "level": 69,
+            "moves": "Power-Up Punch · Ice Hammer · Stone Edge · Dizzy Punch",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 730,
+            "level": 70,
+            "moves": "Sparkling Aria · Moonblast · Hyper Voice",
+            "ability": "Torrent",
+            "item": "Primarium Z"
+          }
+        ],
+        "Litten": [
+          {
+            "id": 10100,
+            "level": 69,
+            "moves": "Thunderbolt · Quick Attack · Psychic · Focus Blast",
+            "ability": "Surge Surfer",
+            "item": "None",
+            "displayName": "Alolan Raichu"
+          },
+          {
+            "id": 134,
+            "level": 68,
+            "moves": "Hydro Pump · Quick Attack · Charm · Baby-Doll Eyes",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 128,
+            "level": 68,
+            "moves": "Zen Headbutt · Iron Head · Earthquake · Double-Edge",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 715,
+            "level": 68,
+            "moves": "Dragon Pulse · Air Slash · Dark Pulse · Super Fang",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 740,
+            "level": 69,
+            "moves": "Power-Up Punch · Ice Hammer · Stone Edge · Dizzy Punch",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 724,
+            "level": 70,
+            "moves": "Spirit Shackle · Leaf Blade · Smack Down",
+            "ability": "Overgrow",
+            "item": "Decidium Z"
+          }
+        ],
+        "Popplio": [
+          {
+            "id": 10100,
+            "level": 69,
+            "moves": "Thunderbolt · Quick Attack · Psychic · Focus Blast",
+            "ability": "Surge Surfer",
+            "item": "None",
+            "displayName": "Alolan Raichu"
+          },
+          {
+            "id": 470,
+            "level": 68,
+            "moves": "Leaf Blade · Quick Attack · Charm · Baby-Doll Eyes",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 128,
+            "level": 68,
+            "moves": "Zen Headbutt · Iron Head · Earthquake · Double-Edge",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 715,
+            "level": 68,
+            "moves": "Dragon Pulse · Air Slash · Dark Pulse · Super Fang",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 740,
+            "level": 69,
+            "moves": "Power-Up Punch · Ice Hammer · Stone Edge · Dizzy Punch",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 727,
+            "level": 70,
+            "moves": "Darkest Lariat · Flare Blitz · Earthquake",
+            "ability": "Blaze",
+            "item": "Incinium Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "usum-defense-ryuki",
+      "name": "Ryuki",
+      "location": "Pokémon League",
+      "category": "Postgame",
+      "phase": "Postgame — Title defense",
+      "sprite": "ryuki",
+      "source": "https://www.serebii.net/ultrasunultramoon/elitefour.shtml",
+      "note": "Possible title-defense challenger; no fixed order.",
+      "team": [
+        {
+          "id": 445,
+          "level": 67,
+          "moves": "Dragon Claw · Crunch · Earthquake · Poison Jab",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 780,
+          "level": 67,
+          "moves": "Dragon Pulse · Hyper Voice · Blizzard · Thunder",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 776,
+          "level": 67,
+          "moves": "Overheat · Dragon Pulse · Fire Blast · Focus Blast",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 149,
+          "level": 67,
+          "moves": "Hurricane · Dragon Rush · Fire Punch · Thunder Punch",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 784,
+          "level": 67,
+          "moves": "Clanging Scales · Focus Blast · Flash Cannon · Flamethrower",
+          "ability": "",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "usum-defense-plumeria",
+      "name": "Plumeria",
+      "location": "Pokémon League",
+      "category": "Postgame",
+      "phase": "Postgame — Title defense",
+      "sprite": "plumeria",
+      "source": "https://www.serebii.net/ultrasunultramoon/elitefour.shtml",
+      "note": "Possible title-defense challenger; no fixed order.",
+      "team": [
+        {
+          "id": 94,
+          "level": 67,
+          "moves": "Shadow Ball · Dark Pulse · Sludge Bomb · Dazzling Gleam",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 10113,
+          "level": 67,
+          "moves": "Venoshock · Brick Break · Toxic · Rock Slide",
+          "ability": "",
+          "item": "None",
+          "displayName": "Alolan Muk"
+        },
+        {
+          "id": 169,
+          "level": 67,
+          "moves": "Leech Life · Fly · Poison Fang · Protect",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 748,
+          "level": 67,
+          "moves": "Liquidation · Baneful Bunker · Recover · Poison Jab",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 758,
+          "level": 67,
+          "moves": "Sludge Bomb · Flamethrower · Dragon Pulse · Protect",
+          "ability": "",
+          "item": "Poisonium Z"
+        }
+      ]
+    },
+    {
+      "id": "usum-defense-hapu",
+      "name": "Hapu",
+      "location": "Pokémon League",
+      "category": "Postgame",
+      "phase": "Postgame — Title defense",
+      "sprite": "hapu",
+      "source": "https://www.serebii.net/ultrasunultramoon/elitefour.shtml",
+      "note": "Possible title-defense challenger; no fixed order.",
+      "team": [
+        {
+          "id": 623,
+          "level": 68,
+          "moves": "Dynamic Punch · Earthquake · Phantom Force · Stone Edge",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 423,
+          "level": 68,
+          "moves": "Muddy Water · Mud Bomb · Sludge Wave · Ice Beam",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 553,
+          "level": 68,
+          "moves": "Earthquake · Crunch · Dragon Claw · Aerial Ace",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 330,
+          "level": 68,
+          "moves": "Dragon Rush · Earthquake · Stone Edge · Steel Wing",
+          "ability": "Levitate",
+          "item": "None"
+        },
+        {
+          "id": 750,
+          "level": 69,
+          "moves": "Heavy Slam · Earthquake · Payback · Rock Slide",
+          "ability": "",
+          "item": "Groundium Z"
+        }
+      ]
+    },
+    {
+      "id": "usum-defense-sophocles",
+      "name": "Sophocles",
+      "location": "Pokémon League",
+      "category": "Postgame",
+      "phase": "Postgame — Title defense",
+      "sprite": "sophocles",
+      "source": "https://www.serebii.net/ultrasunultramoon/elitefour.shtml",
+      "note": "Possible title-defense challenger; no fixed order.",
+      "team": [
+        {
+          "id": 777,
+          "level": 67,
+          "moves": "Electric Terrain · Zing Zap · Spiky Shield · Fell Stinger",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 462,
+          "level": 67,
+          "moves": "Flash Cannon · Discharge · Tri Attack · Reflect",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 466,
+          "level": 67,
+          "moves": "Thunder Punch · Giga Impact · Fire Punch · Quick Attack",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 738,
+          "level": 67,
+          "moves": "Bug Buzz · Thunderbolt · Air Slash · Guillotine",
+          "ability": "Levitate",
+          "item": "None"
+        },
+        {
+          "id": 10111,
+          "level": 67,
+          "moves": "Stone Edge · Steamroller · Thunder Punch · Heavy Slam",
+          "ability": "",
+          "item": "None",
+          "displayName": "Alolan Golem"
+        }
+      ]
+    },
+    {
+      "id": "usum-defense-tristan",
+      "name": "Tristan",
+      "location": "Pokémon League",
+      "category": "Postgame",
+      "phase": "Postgame — Title defense",
+      "sprite": "youngster-gen7",
+      "source": "https://www.serebii.net/ultrasunultramoon/elitefour.shtml",
+      "note": "Possible title-defense challenger; no fixed order.",
+      "team": [
+        {
+          "id": 587,
+          "level": 66,
+          "moves": "Volt Switch · Quick Attack · Acrobatics · Thunder Wave",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 319,
+          "level": 66,
+          "moves": "Aqua Jet · Night Slash · Waterfall · Ice Fang",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 10114,
+          "level": 66,
+          "moves": "Wood Hammer · Dragon Hammer · Earthquake · Brutal Swing",
+          "ability": "",
+          "item": "None",
+          "displayName": "Alolan Exeggutor"
+        },
+        {
+          "id": 467,
+          "level": 66,
+          "moves": "Flamethrower · Focus Blast · Thunderbolt · Will-O-Wisp",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 128,
+          "level": 66,
+          "moves": "Giga Impact · Rock Slide · Earthquake · Pursuit",
+          "ability": "",
+          "item": "Normalium Z"
+        }
+      ]
+    },
+    {
+      "id": "usum-defense-guzma",
+      "name": "Guzma",
+      "location": "Pokémon League",
+      "category": "Postgame",
+      "phase": "Postgame — Title defense",
+      "sprite": "guzma",
+      "source": "https://www.serebii.net/ultrasunultramoon/elitefour.shtml",
+      "note": "Possible title-defense challenger; no fixed order.",
+      "team": [
+        {
+          "id": 768,
+          "level": 68,
+          "moves": "Sucker Punch · Waterfall · First Impression · Brick Break",
+          "ability": "Emergency Exit",
+          "item": "None"
+        },
+        {
+          "id": 738,
+          "level": 68,
+          "moves": "Flash Cannon · Thunderbolt · Bug Buzz · Energy Ball",
+          "ability": "Levitate",
+          "item": "None"
+        },
+        {
+          "id": 127,
+          "level": 68,
+          "moves": "Throat Chop · Storm Throw · X-Scissor · Stone Edge",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 284,
+          "level": 68,
+          "moves": "Air Slash · Bug Buzz · Ice Beam · Energy Ball",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 212,
+          "level": 68,
+          "moves": "X-Scissor · Iron Head · Night Slash · Bullet Punch",
+          "ability": "",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "usum-defense-kukui",
+      "name": "Kukui",
+      "location": "Pokémon League",
+      "category": "Postgame",
+      "phase": "Postgame — Title defense",
+      "sprite": "kukui",
+      "source": "https://www.serebii.net/ultrasunultramoon/elitefour.shtml",
+      "note": "Possible title-defense challenger; no fixed order.",
+      "variants": {
+        "Rowlet": [
+          {
+            "id": 745,
+            "level": 69,
+            "moves": "Stone Edge · Accelerock · Crunch · Stealth Rock",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 10104,
+            "level": 68,
+            "moves": "Dazzling Gleam · Blizzard · Ice Shard · Safeguard",
+            "ability": "",
+            "item": "None",
+            "displayName": "Alolan Ninetales"
+          },
+          {
+            "id": 628,
+            "level": 68,
+            "moves": "Crush Claw · Brave Bird · Whirlwind · Tailwind",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 462,
+            "level": 68,
+            "moves": "Thunderbolt · Flash Cannon · Thunder Wave · Mirror Coat",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 143,
+            "level": 68,
+            "moves": "Body Slam · Crunch · Heavy Slam · High Horsepower",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 727,
+            "level": 68,
+            "moves": "Flare Blitz · Darkest Lariat · Outrage · Cross Chop",
+            "ability": "Blaze",
+            "item": "Firium Z"
+          }
+        ],
+        "Litten": [
+          {
+            "id": 745,
+            "level": 69,
+            "moves": "Stone Edge · Accelerock · Crunch · Stealth Rock",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 10104,
+            "level": 68,
+            "moves": "Dazzling Gleam · Blizzard · Ice Shard · Safeguard",
+            "ability": "",
+            "item": "None",
+            "displayName": "Alolan Ninetales"
+          },
+          {
+            "id": 628,
+            "level": 68,
+            "moves": "Crush Claw · Brave Bird · Whirlwind · Tailwind",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 462,
+            "level": 68,
+            "moves": "Thunderbolt · Flash Cannon · Thunder Wave · Mirror Coat",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 143,
+            "level": 68,
+            "moves": "Body Slam · Crunch · Heavy Slam · High Horsepower",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 730,
+            "level": 68,
+            "moves": "Sparkling Aria · Moonblast · Aqua Jet · Hyper Voice",
+            "ability": "Torrent",
+            "item": "Waterium Z"
+          }
+        ],
+        "Popplio": [
+          {
+            "id": 745,
+            "level": 69,
+            "moves": "Stone Edge · Accelerock · Crunch · Stealth Rock",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 10104,
+            "level": 68,
+            "moves": "Dazzling Gleam · Blizzard · Ice Shard · Safeguard",
+            "ability": "",
+            "item": "None",
+            "displayName": "Alolan Ninetales"
+          },
+          {
+            "id": 628,
+            "level": 68,
+            "moves": "Crush Claw · Brave Bird · Whirlwind · Tailwind",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 462,
+            "level": 68,
+            "moves": "Thunderbolt · Flash Cannon · Thunder Wave · Mirror Coat",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 143,
+            "level": 68,
+            "moves": "Body Slam · Crunch · Heavy Slam · High Horsepower",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 724,
+            "level": 68,
+            "moves": "Leaf Blade · Spirit Shackle · Brave Bird · Sucker Punch",
+            "ability": "Overgrow",
+            "item": "Grassium Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "usum-defense-gladion",
+      "name": "Gladion",
+      "location": "Pokémon League",
+      "category": "Postgame",
+      "phase": "Postgame — Title defense",
+      "sprite": "gladion",
+      "source": "https://www.serebii.net/ultrasunultramoon/elitefour.shtml",
+      "note": "Possible title-defense challenger; no fixed order.",
+      "variants": {
+        "Rowlet": [
+          {
+            "id": 169,
+            "level": 68,
+            "moves": "Acrobatics · Cross Poison · X-Scissor · Steel Wing",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 571,
+            "level": 68,
+            "moves": "Night Daze · Hyper Voice · Grass Knot · Foul Play",
+            "ability": "Illusion",
+            "item": "Darkinium Z"
+          },
+          {
+            "id": 474,
+            "level": 68,
+            "moves": "Tri Attack · Dark Pulse · Ice Beam · Thunderbolt",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 448,
+            "level": 68,
+            "moves": "Aura Sphere · Flash Cannon · Extreme Speed · Psychic",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 3,
+            "level": 68,
+            "moves": "Petal Blizzard · Sludge Bomb · Earthquake · Outrage",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 773,
+            "level": 70,
+            "moves": "Crunch · Crush Claw · X-Scissor · Multi-Attack",
+            "ability": "RKS System",
+            "item": "Fire Memory",
+            "displayName": "Silvally (Fire)"
+          }
+        ],
+        "Litten": [
+          {
+            "id": 169,
+            "level": 68,
+            "moves": "Acrobatics · Cross Poison · X-Scissor · Steel Wing",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 571,
+            "level": 68,
+            "moves": "Night Daze · Hyper Voice · Grass Knot · Foul Play",
+            "ability": "Illusion",
+            "item": "Darkinium Z"
+          },
+          {
+            "id": 474,
+            "level": 68,
+            "moves": "Tri Attack · Dark Pulse · Ice Beam · Thunderbolt",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 448,
+            "level": 68,
+            "moves": "Aura Sphere · Flash Cannon · Extreme Speed · Psychic",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 6,
+            "level": 68,
+            "moves": "Air Slash · Flamethrower · Earthquake · Outrage",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 773,
+            "level": 70,
+            "moves": "Crunch · Crush Claw · X-Scissor · Multi-Attack",
+            "ability": "RKS System",
+            "item": "Water Memory",
+            "displayName": "Silvally (Water)"
+          }
+        ],
+        "Popplio": [
+          {
+            "id": 169,
+            "level": 68,
+            "moves": "Acrobatics · Cross Poison · X-Scissor · Steel Wing",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 571,
+            "level": 68,
+            "moves": "Night Daze · Hyper Voice · Grass Knot · Foul Play",
+            "ability": "Illusion",
+            "item": "Darkinium Z"
+          },
+          {
+            "id": 474,
+            "level": 68,
+            "moves": "Tri Attack · Dark Pulse · Ice Beam · Thunderbolt",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 448,
+            "level": 68,
+            "moves": "Aura Sphere · Flash Cannon · Extreme Speed · Psychic",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 9,
+            "level": 68,
+            "moves": "Surf · Ice Beam · Earthquake · Outrage",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 773,
+            "level": 70,
+            "moves": "Crunch · Crush Claw · X-Scissor · Multi-Attack",
+            "ability": "RKS System",
+            "item": "Grass Memory",
+            "displayName": "Silvally (Grass)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "usum-defense-lusamine",
+      "name": "Lusamine",
+      "location": "Pokémon League",
+      "category": "Postgame",
+      "phase": "Postgame — Title defense",
+      "sprite": "lusamine",
+      "source": "https://www.serebii.net/ultrasunultramoon/elitefour.shtml",
+      "note": "Possible title-defense challenger; no fixed order.",
+      "team": [
+        {
+          "id": 36,
+          "level": 68,
+          "moves": "Moonblast · Charm · Psychic · Hyper Voice",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 549,
+          "level": 68,
+          "moves": "Petal Dance · Teeter Dance · Stun Spore",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 428,
+          "level": 68,
+          "moves": "Dizzy Punch · Thunder Punch · Ice Punch · Fire Punch",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 350,
+          "level": 68,
+          "moves": "Hydro Pump · Icy Wind · Flail · Dragon Pulse",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 760,
+          "level": 68,
+          "moves": "Zen Headbutt · Drain Punch · Take Down · Dual Chop",
+          "ability": "",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "usum-ilima-rematch",
+      "name": "Ilima",
+      "location": "Trainers’ School",
+      "category": "Postgame",
+      "phase": "Postgame — Special battles",
+      "sprite": "ilima",
+      "source": "https://www.serebii.net/ultrasunultramoon/trialcaptains.shtml",
+      "note": "Optional rematch.",
+      "team": [
+        {
+          "id": 735,
+          "level": 60,
+          "moves": "Crunch · Hyper Fang · Super Fang",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 235,
+          "level": 60,
+          "moves": "Extreme Speed · Fire Blast · Hydro Pump · Power Whip",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 775,
+          "level": 60,
+          "moves": "Sucker Punch · Wood Hammer · Slam · Zen Headbutt",
+          "ability": "Comatose",
+          "item": "Normalium Z"
+        }
+      ]
+    },
+    {
+      "id": "usum-lana-rematch",
+      "name": "Lana",
+      "location": "Konikoni City",
+      "category": "Postgame",
+      "phase": "Postgame — Special battles",
+      "sprite": "lana",
+      "source": "https://www.serebii.net/ultrasunultramoon/trialcaptains.shtml",
+      "note": "Optional rematch.",
+      "team": [
+        {
+          "id": 171,
+          "level": 60,
+          "moves": "Discharge · Hydro Pump · Thunder Wave · Icy Wind",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 91,
+          "level": 60,
+          "moves": "Spike Cannon · Icicle Crash · Smart Strike · Spikes",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 752,
+          "level": 60,
+          "moves": "Liquidation · Leech Life · Crunch · Frost Breath",
+          "ability": "",
+          "item": "Waterium Z"
+        }
+      ]
+    },
+    {
+      "id": "usum-kiawe-rematch",
+      "name": "Kiawe",
+      "location": "Royal Avenue",
+      "category": "Postgame",
+      "phase": "Postgame — Special battles",
+      "sprite": "kiawe",
+      "source": "https://www.serebii.net/ultrasunultramoon/trialcaptains.shtml",
+      "note": "Optional rematch.",
+      "team": [
+        {
+          "id": 59,
+          "level": 60,
+          "moves": "Crunch · Flare Blitz · Extreme Speed",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 663,
+          "level": 60,
+          "moves": "Quick Attack · Flare Blitz · Brave Bird",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 10115,
+          "level": 60,
+          "moves": "Flare Blitz · Shadow Bone · Bone Rush",
+          "ability": "",
+          "item": "Firium Z",
+          "displayName": "Alolan Marowak"
+        }
+      ],
+      "versions": [
+        "ultrasun"
+      ]
+    },
+    {
+      "id": "usum-mallow-rematch",
+      "name": "Mallow",
+      "location": "Lush Jungle",
+      "category": "Postgame",
+      "phase": "Postgame — Special battles",
+      "sprite": "mallow",
+      "source": "https://www.serebii.net/ultrasunultramoon/trialcaptains.shtml",
+      "note": "Optional rematch.",
+      "team": [
+        {
+          "id": 709,
+          "level": 60,
+          "moves": "Horn Leech · Shadow Claw · Leech Seed",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 756,
+          "level": 60,
+          "moves": "Moonblast · Giga Drain · Spore · Ingrain",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 763,
+          "level": 60,
+          "moves": "Power Whip · High Jump Kick · Zen Headbutt · U-turn",
+          "ability": "",
+          "item": "Grassium Z"
+        }
+      ],
+      "versions": [
+        "ultramoon"
+      ]
+    },
+    {
+      "id": "usum-gumshoos-rematch",
+      "name": "Totem Gumshoos",
+      "location": "Verdant Cavern",
+      "category": "Totem",
+      "phase": "Postgame — Special battles",
+      "sprite": "totemgumshoos",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Verdant_Cavern",
+      "note": "All five stats +2. Other listed Pokémon are possible SOS allies, not a single trainer roster. Optional after Ilima rematch.",
+      "pokemonPortrait": 735,
+      "team": [
+        {
+          "id": 735,
+          "level": 60,
+          "moves": "Hyper Fang · Ice Fang · Protect · Crunch",
+          "ability": "Adaptability",
+          "item": "Chople Berry"
+        },
+        {
+          "id": 734,
+          "level": 58,
+          "moves": "Yawn · Mud-Slap · Torment · Super Fang",
+          "ability": "Stakeout",
+          "item": "None"
+        }
+      ],
+      "versions": [
+        "ultrasun"
+      ]
+    },
+    {
+      "id": "usum-raticate-rematch",
+      "name": "Totem Alolan Raticate",
+      "location": "Verdant Cavern",
+      "category": "Totem",
+      "phase": "Postgame — Special battles",
+      "sprite": "totemalolanraticate",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Verdant_Cavern",
+      "note": "All five stats +2. Other listed Pokémon are possible SOS allies, not a single trainer roster. Optional after Ilima rematch.",
+      "pokemonPortrait": 10092,
+      "team": [
+        {
+          "id": 10092,
+          "level": 60,
+          "moves": "Hyper Fang · Throat Chop · Protect · Double Team",
+          "ability": "Gluttony",
+          "item": "Chople Berry",
+          "displayName": "Alolan Raticate"
+        },
+        {
+          "id": 10091,
+          "level": 58,
+          "moves": "Super Fang · Tail Whip · Torment · Crunch",
+          "ability": "Hustle",
+          "item": "None",
+          "displayName": "Alolan Rattata"
+        }
+      ],
+      "versions": [
+        "ultramoon"
+      ]
+    },
+    {
+      "id": "usum-faba-rematch",
+      "name": "Faba",
+      "location": "Aether Paradise",
+      "category": "Postgame",
+      "phase": "Postgame — Special battles",
+      "sprite": "faba",
+      "source": "https://www.serebii.net/ultrasunultramoon/aetherfoundation.shtml",
+      "note": "Optional after Episode RR.",
+      "team": [
+        {
+          "id": 344,
+          "level": 63,
+          "moves": "Earth Power · Extrasensory · Ancient Power · Grass Knot",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 779,
+          "level": 63,
+          "moves": "Aqua Jet · Crunch · Psychic Fangs · Screech",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 10100,
+          "level": 63,
+          "moves": "Psychic · Thunderbolt · Quick Attack · Nuzzle",
+          "ability": "Surge Surfer",
+          "item": "None",
+          "displayName": "Alolan Raichu"
+        },
+        {
+          "id": 65,
+          "level": 63,
+          "moves": "Psychic · Psyshock · Disable · Dazzling Gleam",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 97,
+          "level": 63,
+          "moves": "Psychic · Hypnosis · Focus Blast · Dream Eater",
+          "ability": "",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "usum-dexio-poni",
+      "name": "Dexio",
+      "location": "Poni Plains",
+      "category": "Postgame",
+      "phase": "Postgame — Special battles",
+      "sprite": "dexio",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Dexio",
+      "note": "Unlocks Mega Evolution.",
+      "team": [
+        {
+          "id": 196,
+          "level": 60,
+          "moves": "Psychic · Shadow Ball · Dazzling Gleam · Power Swap",
+          "ability": "Synchronize",
+          "item": "None"
+        },
+        {
+          "id": 10100,
+          "level": 60,
+          "moves": "Psychic · Thunderbolt · Light Screen · Reflect",
+          "ability": "Surge Surfer",
+          "item": "None",
+          "displayName": "Alolan Raichu"
+        },
+        {
+          "id": 199,
+          "level": 60,
+          "moves": "Psychic · Power Gem · Ice Beam · Flamethrower",
+          "ability": "Own Tempo",
+          "item": "None"
+        },
+        {
+          "id": 376,
+          "level": 60,
+          "moves": "Meteor Mash · Zen Headbutt · Bullet Punch · Brick Break",
+          "ability": "Clear Body",
+          "item": "None"
+        },
+        {
+          "id": 65,
+          "level": 60,
+          "moves": "Psychic · Psyshock · Focus Blast · Energy Ball",
+          "ability": "Synchronize",
+          "item": "Alakazite"
+        }
+      ]
+    },
+    {
+      "id": "usum-dexio-zygarde",
+      "name": "Dexio",
+      "location": "Route 16 — Aether laboratory",
+      "category": "Postgame",
+      "phase": "Postgame — Special battles",
+      "sprite": "dexio",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Dexio",
+      "note": "After catching Zygarde in Resolution Cave.",
+      "team": [
+        {
+          "id": 196,
+          "level": 63,
+          "moves": "Psychic · Shadow Ball · Dazzling Gleam · Power Swap",
+          "ability": "Synchronize",
+          "item": "None"
+        },
+        {
+          "id": 10100,
+          "level": 63,
+          "moves": "Psychic · Thunderbolt · Light Screen · Reflect",
+          "ability": "Surge Surfer",
+          "item": "None",
+          "displayName": "Alolan Raichu"
+        },
+        {
+          "id": 199,
+          "level": 63,
+          "moves": "Psychic · Power Gem · Ice Beam · Flamethrower",
+          "ability": "Own Tempo",
+          "item": "None"
+        },
+        {
+          "id": 376,
+          "level": 63,
+          "moves": "Meteor Mash · Zen Headbutt · Bullet Punch · Brick Break",
+          "ability": "Clear Body",
+          "item": "None"
+        },
+        {
+          "id": 65,
+          "level": 63,
+          "moves": "Psychic · Psyshock · Focus Blast · Energy Ball",
+          "ability": "Synchronize",
+          "item": "Alakazite"
+        }
+      ]
+    },
+    {
+      "id": "usum-red",
+      "name": "Red",
+      "location": "Battle Tree entrance",
+      "category": "Postgame",
+      "phase": "Postgame — Battle Tree",
+      "sprite": "red-gen7",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Battle_Tree",
+      "note": "Choose Red OR Blue on the first visit, not both.",
+      "team": [
+        {
+          "id": 25,
+          "level": 74,
+          "ability": "Static",
+          "moves": "Volt Tackle · Quick Attack · Light Screen · Nuzzle",
+          "item": "Light Ball"
+        },
+        {
+          "id": 131,
+          "level": 69,
+          "ability": "Water Absorb",
+          "moves": "Surf · Blizzard · Ice Shard · Psychic",
+          "item": "None"
+        },
+        {
+          "id": 143,
+          "level": 69,
+          "ability": "Thick Fat",
+          "moves": "Crunch · Heavy Slam · High Horsepower · Body Slam",
+          "item": "None"
+        },
+        {
+          "id": 3,
+          "level": 70,
+          "ability": "Overgrow",
+          "moves": "Bulldoze · Leech Seed · Leaf Storm · Sludge Bomb",
+          "item": "None"
+        },
+        {
+          "id": 6,
+          "level": 70,
+          "ability": "Blaze",
+          "moves": "Will-O-Wisp · Fire Blast · Air Slash · Focus Blast",
+          "item": "None"
+        },
+        {
+          "id": 9,
+          "level": 70,
+          "ability": "Torrent",
+          "moves": "Hydro Pump · Flash Cannon · Dark Pulse · Ice Beam",
+          "item": "None"
+        }
+      ],
+      "fallbackPortraitSprite": "red"
+    },
+    {
+      "id": "usum-blue",
+      "name": "Blue",
+      "location": "Battle Tree entrance",
+      "category": "Postgame",
+      "phase": "Postgame — Battle Tree",
+      "sprite": "blue-gen7",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Battle_Tree",
+      "note": "Choose Blue OR Red on the first visit, not both.",
+      "team": [
+        {
+          "id": 65,
+          "level": 69,
+          "ability": "Synchronize",
+          "moves": "Psychic · Future Sight · Shadow Ball · Reflect",
+          "item": "None"
+        },
+        {
+          "id": 59,
+          "level": 69,
+          "ability": "Intimidate",
+          "moves": "Extreme Speed · Flare Blitz · Thunder Fang · Bulldoze",
+          "item": "None"
+        },
+        {
+          "id": 68,
+          "level": 69,
+          "ability": "Guts",
+          "moves": "Cross Chop · Bulk Up · Knock Off · Poison Jab",
+          "item": "None"
+        },
+        {
+          "id": 142,
+          "level": 69,
+          "ability": "Pressure",
+          "moves": "Rock Slide · Crunch · Iron Head · Sky Drop",
+          "item": "None"
+        },
+        {
+          "id": 130,
+          "level": 69,
+          "ability": "",
+          "moves": "Aqua Tail · Crunch · Ice Fang · Dragon Dance",
+          "item": "None"
+        },
+        {
+          "id": 103,
+          "level": 69,
+          "ability": "Chlorophyll",
+          "moves": "Leaf Storm · Psychic · Sludge Bomb · Hypnosis",
+          "item": "None"
+        }
+      ],
+      "fallbackPortraitSprite": "blue"
+    },
+    {
+      "id": "usum-battle-tree",
+      "name": "Battle Tree",
+      "location": "Poni Gauntlet",
+      "category": "Facility reference",
+      "phase": "Battle Facilities",
+      "sprite": "red",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Battle_Tree",
+      "note": "Normal courses permit Legendary Pokémon and do not cap player levels; Super courses use standard restrictions.",
+      "referenceOnly": true,
+      "randomTeam": true
+    }
+  ]
+}

@@ -12161,5 +12161,1527 @@
       "note": "Removes known moves.",
       "cost": "Free"
     }
+  ],
+  "18": [
+    {
+      "id": "TM01",
+      "kind": "TM",
+      "name": "Work Up",
+      "type": "Normal",
+      "location": "Route 1 - Trainer School",
+      "category": "Status"
+    },
+    {
+      "id": "TM02",
+      "kind": "TM",
+      "name": "Dragon Claw",
+      "type": "Dragon",
+      "location": "Vast Poni Canyon"
+    },
+    {
+      "id": "TM03",
+      "kind": "TM",
+      "name": "Psyshock",
+      "type": "Psychic",
+      "location": "Lake of the Moone/Lake of the Sunne"
+    },
+    {
+      "id": "TM04",
+      "kind": "TM",
+      "name": "Calm Mind",
+      "type": "Psychic",
+      "location": "Seafolk Village PokéMart",
+      "cost": "$10,000"
+    },
+    {
+      "id": "TM05",
+      "kind": "TM",
+      "name": "Roar",
+      "type": "Normal",
+      "location": "Kala'e Bay"
+    },
+    {
+      "id": "TM06",
+      "kind": "TM",
+      "name": "Toxic",
+      "type": "Poison",
+      "location": "Aether Paradise"
+    },
+    {
+      "id": "TM07",
+      "kind": "TM",
+      "name": "Hail",
+      "type": "Ice",
+      "location": "Royal Avenue - PokéMart",
+      "cost": "$50,000"
+    },
+    {
+      "id": "TM08",
+      "kind": "TM",
+      "name": "Bulk Up",
+      "type": "Fighting",
+      "location": "Royal Avenue"
+    },
+    {
+      "id": "TM09",
+      "kind": "TM",
+      "name": "Venoshock",
+      "type": "Poison",
+      "location": "Konikoni City PokéMart",
+      "cost": "$10,000"
+    },
+    {
+      "id": "TM10",
+      "kind": "TM",
+      "name": "Hidden Power",
+      "type": "Variable",
+      "location": "Paniola Ranch"
+    },
+    {
+      "id": "TM11",
+      "kind": "TM",
+      "name": "Sunny Day",
+      "type": "Fire",
+      "location": "Royal Avenue - PokéMart"
+    },
+    {
+      "id": "TM12",
+      "kind": "TM",
+      "name": "Taunt",
+      "type": "Dark",
+      "location": "Route 13"
+    },
+    {
+      "id": "TM13",
+      "kind": "TM",
+      "name": "Ice Beam",
+      "type": "Ice",
+      "location": "Mount Lanakila"
+    },
+    {
+      "id": "TM14",
+      "kind": "TM",
+      "name": "Blizzard",
+      "type": "Ice",
+      "location": "Seafolk Village PokéMart",
+      "cost": "$30,000"
+    },
+    {
+      "id": "TM15",
+      "kind": "TM",
+      "name": "Hyper Beam",
+      "type": "Normal",
+      "location": "Seafolk Village PokéMart",
+      "cost": "$50,000"
+    },
+    {
+      "id": "TM16",
+      "kind": "TM",
+      "name": "Light Screen",
+      "type": "Psychic",
+      "location": "Heahea City PokéMart",
+      "cost": "$10,000"
+    },
+    {
+      "id": "TM17",
+      "kind": "TM",
+      "name": "Protect",
+      "type": "Normal",
+      "location": "Heahea City PokéMart",
+      "cost": "$10,000"
+    },
+    {
+      "id": "TM18",
+      "kind": "TM",
+      "name": "Rain Dance",
+      "type": "Water",
+      "location": "Royal Avenue - PokéMart"
+    },
+    {
+      "id": "TM19",
+      "kind": "TM",
+      "name": "Roost",
+      "type": "Flying",
+      "location": "Route 3"
+    },
+    {
+      "id": "TM20",
+      "kind": "TM",
+      "name": "Safeguard",
+      "type": "Normal",
+      "location": "Heahea City PokéMart",
+      "cost": "$10,000"
+    },
+    {
+      "id": "TM21",
+      "kind": "TM",
+      "name": "Frustration",
+      "type": "Normal",
+      "location": "Malie City"
+    },
+    {
+      "id": "TM22",
+      "kind": "TM",
+      "name": "Solar Beam",
+      "type": "Grass",
+      "location": "Seafolk Village PokéMart",
+      "cost": "$10,000"
+    },
+    {
+      "id": "TM23",
+      "kind": "TM",
+      "name": "Smack Down",
+      "type": "Rock",
+      "location": "Ten Carat Hill"
+    },
+    {
+      "id": "TM24",
+      "kind": "TM",
+      "name": "Thunderbolt",
+      "type": "Electric",
+      "location": "Sandy Cave"
+    },
+    {
+      "id": "TM25",
+      "kind": "TM",
+      "name": "Thunder",
+      "type": "Electric",
+      "location": "Seafolk Village PokéMart",
+      "cost": "$30,000"
+    },
+    {
+      "id": "TM26",
+      "kind": "TM",
+      "name": "Earthquake",
+      "type": "Ground",
+      "location": "Resolution Cave"
+    },
+    {
+      "id": "TM27",
+      "kind": "TM",
+      "name": "Return",
+      "type": "Normal",
+      "location": "Malie City"
+    },
+    {
+      "id": "TM28",
+      "kind": "TM",
+      "name": "Leech Life",
+      "type": "Bug",
+      "location": "Akala Outskirts",
+      "category": "Physical"
+    },
+    {
+      "id": "TM29",
+      "kind": "TM",
+      "name": "Psychic",
+      "type": "Psychic",
+      "location": "Aether Paradise"
+    },
+    {
+      "id": "TM30",
+      "kind": "TM",
+      "name": "Shadow Ball",
+      "type": "Ghost",
+      "location": "Route 14"
+    },
+    {
+      "id": "TM31",
+      "kind": "TM",
+      "name": "Brick Break",
+      "type": "Fighting",
+      "location": "Verdant Cavern"
+    },
+    {
+      "id": "TM32",
+      "kind": "TM",
+      "name": "Double Team",
+      "type": "Normal",
+      "location": "Route 7"
+    },
+    {
+      "id": "TM33",
+      "kind": "TM",
+      "name": "Reflect",
+      "type": "Psychic",
+      "location": "Heahea City PokéMart",
+      "cost": "$10,000"
+    },
+    {
+      "id": "TM34",
+      "kind": "TM",
+      "name": "Sludge Wave",
+      "type": "Poison",
+      "location": "Seafolk Village PokéMart",
+      "cost": "$10,000"
+    },
+    {
+      "id": "TM35",
+      "kind": "TM",
+      "name": "Flamethrower",
+      "type": "Fire",
+      "location": "Vast Poni Canyon"
+    },
+    {
+      "id": "TM36",
+      "kind": "TM",
+      "name": "Sludge Bomb",
+      "type": "Poison",
+      "location": "Shady House"
+    },
+    {
+      "id": "TM37",
+      "kind": "TM",
+      "name": "Sandstorm",
+      "type": "Rock",
+      "location": "Royal Avenue - PokéMart"
+    },
+    {
+      "id": "TM38",
+      "kind": "TM",
+      "name": "Fire Blast",
+      "type": "Fire",
+      "location": "Seafolk Village PokéMart",
+      "cost": "$30,000"
+    },
+    {
+      "id": "TM39",
+      "kind": "TM",
+      "name": "Rock Tomb",
+      "type": "Rock",
+      "location": "Wela Volcano Park"
+    },
+    {
+      "id": "TM40",
+      "kind": "TM",
+      "name": "Aerial Ace",
+      "type": "Flying",
+      "location": "Konikoni City PokéMart"
+    },
+    {
+      "id": "TM41",
+      "kind": "TM",
+      "name": "Torment",
+      "type": "Dark",
+      "location": "Route 5"
+    },
+    {
+      "id": "TM42",
+      "kind": "TM",
+      "name": "Facade",
+      "type": "Normal",
+      "location": "Malie City PokéMart",
+      "cost": "$10,000"
+    },
+    {
+      "id": "TM43",
+      "kind": "TM",
+      "name": "Flame Charge",
+      "type": "Fire",
+      "location": "Route 8"
+    },
+    {
+      "id": "TM44",
+      "kind": "TM",
+      "name": "Rest",
+      "type": "Psychic",
+      "location": "Royal Avenue - Thrifty Megamart"
+    },
+    {
+      "id": "TM45",
+      "kind": "TM",
+      "name": "Attract",
+      "type": "Normal",
+      "location": "Hano Grand Resort"
+    },
+    {
+      "id": "TM46",
+      "kind": "TM",
+      "name": "Thief",
+      "type": "Dark",
+      "location": "Verdant Cavern"
+    },
+    {
+      "id": "TM47",
+      "kind": "TM",
+      "name": "Low Sweep",
+      "type": "Fighting",
+      "location": "Konikoni City PokéMart"
+    },
+    {
+      "id": "TM48",
+      "kind": "TM",
+      "name": "Round",
+      "type": "Normal",
+      "location": "Hau'oli City"
+    },
+    {
+      "id": "TM49",
+      "kind": "TM",
+      "name": "Echoed Voice",
+      "type": "Normal",
+      "location": "Hau'oli City"
+    },
+    {
+      "id": "TM50",
+      "kind": "TM",
+      "name": "Overheat",
+      "type": "Fire",
+      "location": "Poni Meadow"
+    },
+    {
+      "id": "TM51",
+      "kind": "TM",
+      "name": "Steel Wing",
+      "type": "Steel",
+      "location": "Konikoni City PokéMart"
+    },
+    {
+      "id": "TM52",
+      "kind": "TM",
+      "name": "Focus Blast",
+      "type": "Fighting",
+      "location": "Seafolk Village PokéMart",
+      "cost": "$30,000"
+    },
+    {
+      "id": "TM53",
+      "kind": "TM",
+      "name": "Energy Ball",
+      "type": "Grass",
+      "location": "Route 8"
+    },
+    {
+      "id": "TM54",
+      "kind": "TM",
+      "name": "False Swipe",
+      "type": "Normal",
+      "location": "Iki Town"
+    },
+    {
+      "id": "TM55",
+      "kind": "TM",
+      "name": "Scald",
+      "type": "Water",
+      "location": "Ancient Poni Path"
+    },
+    {
+      "id": "TM56",
+      "kind": "TM",
+      "name": "Fling",
+      "type": "Dark",
+      "location": "Hau'oli Cemetery"
+    },
+    {
+      "id": "TM57",
+      "kind": "TM",
+      "name": "Charge Beam",
+      "type": "Electric",
+      "location": "Brooklet Hill"
+    },
+    {
+      "id": "TM58",
+      "kind": "TM",
+      "name": "Sky Drop",
+      "type": "Flying",
+      "location": "Route 8"
+    },
+    {
+      "id": "TM59",
+      "kind": "TM",
+      "name": "Brutal Swing",
+      "type": "Dark",
+      "location": "Route 5",
+      "category": "Physical"
+    },
+    {
+      "id": "TM60",
+      "kind": "TM",
+      "name": "Quash",
+      "type": "Dark",
+      "location": "Poni Plains"
+    },
+    {
+      "id": "TM61",
+      "kind": "TM",
+      "name": "Will-O-Wisp",
+      "type": "Fire",
+      "location": "Konikoni City"
+    },
+    {
+      "id": "TM62",
+      "kind": "TM",
+      "name": "Acrobatics",
+      "type": "Flying",
+      "location": "Route 15"
+    },
+    {
+      "id": "TM63",
+      "kind": "TM",
+      "name": "Embargo",
+      "type": "Dark",
+      "location": "Blush Mountain"
+    },
+    {
+      "id": "TM64",
+      "kind": "TM",
+      "name": "Explosion",
+      "type": "Normal",
+      "location": "Ten Carat Hill"
+    },
+    {
+      "id": "TM65",
+      "kind": "TM",
+      "name": "Shadow Claw",
+      "type": "Ghost",
+      "location": "Malie City PokéMart"
+    },
+    {
+      "id": "TM66",
+      "kind": "TM",
+      "name": "Payback",
+      "type": "Dark",
+      "location": "Route 11"
+    },
+    {
+      "id": "TM67",
+      "kind": "TM",
+      "name": "Smart Strike",
+      "type": "Steel",
+      "location": "Lush Jungle",
+      "category": "Physical"
+    },
+    {
+      "id": "TM68",
+      "kind": "TM",
+      "name": "Giga Impact",
+      "type": "Normal",
+      "location": "Seafolk Village PokéMart"
+    },
+    {
+      "id": "TM69",
+      "kind": "TM",
+      "name": "Rock Polish",
+      "type": "Rock",
+      "location": "Malie City PokéMart"
+    },
+    {
+      "id": "TM70",
+      "kind": "TM",
+      "name": "Aurora Veil",
+      "type": "Ice",
+      "location": "Heahea City PokéMart",
+      "category": "Status"
+    },
+    {
+      "id": "TM71",
+      "kind": "TM",
+      "name": "Stone Edge",
+      "type": "Rock",
+      "location": "Seafolk Village PokéMart"
+    },
+    {
+      "id": "TM72",
+      "kind": "TM",
+      "name": "Volt Switch",
+      "type": "Electric",
+      "location": "Mount Hokulani"
+    },
+    {
+      "id": "TM73",
+      "kind": "TM",
+      "name": "Thunder Wave",
+      "type": "Electric",
+      "location": "Malie Garden"
+    },
+    {
+      "id": "TM74",
+      "kind": "TM",
+      "name": "Gyro Ball",
+      "type": "Steel",
+      "location": "Route 11"
+    },
+    {
+      "id": "TM75",
+      "kind": "TM",
+      "name": "Swords Dance",
+      "type": "Normal",
+      "location": "Poni Meadow"
+    },
+    {
+      "id": "TM76",
+      "kind": "TM",
+      "name": "Fly",
+      "type": "Flying",
+      "location": "Malie City",
+      "category": "Physical"
+    },
+    {
+      "id": "TM77",
+      "kind": "TM",
+      "name": "Psych Up",
+      "type": "Normal",
+      "location": "Malie City PokéMart"
+    },
+    {
+      "id": "TM78",
+      "kind": "TM",
+      "name": "Bulldoze",
+      "type": "Ground",
+      "location": "Konikoni City PokéMart"
+    },
+    {
+      "id": "TM79",
+      "kind": "TM",
+      "name": "Frost Breath",
+      "type": "Ice",
+      "location": "Seaward Cave"
+    },
+    {
+      "id": "TM80",
+      "kind": "TM",
+      "name": "Rock Slide",
+      "type": "Rock",
+      "location": "Route 17"
+    },
+    {
+      "id": "TM81",
+      "kind": "TM",
+      "name": "X-Scissor",
+      "type": "Bug",
+      "location": "Route 16"
+    },
+    {
+      "id": "TM82",
+      "kind": "TM",
+      "name": "Dragon Tail",
+      "type": "Dragon",
+      "location": "Route 12"
+    },
+    {
+      "id": "TM83",
+      "kind": "TM",
+      "name": "Infestation",
+      "type": "Bug",
+      "location": "Route 3"
+    },
+    {
+      "id": "TM84",
+      "kind": "TM",
+      "name": "Poison Jab",
+      "type": "Poison",
+      "location": "Mount Lanakila"
+    },
+    {
+      "id": "TM85",
+      "kind": "TM",
+      "name": "Dream Eater",
+      "type": "Psychic",
+      "location": "Haina Desert"
+    },
+    {
+      "id": "TM86",
+      "kind": "TM",
+      "name": "Grass Knot",
+      "type": "Grass",
+      "location": "Lush Jungle"
+    },
+    {
+      "id": "TM87",
+      "kind": "TM",
+      "name": "Swagger",
+      "type": "Normal",
+      "location": "Route 2"
+    },
+    {
+      "id": "TM88",
+      "kind": "TM",
+      "name": "Sleep Talk",
+      "type": "Normal",
+      "location": "Paniola Town"
+    },
+    {
+      "id": "TM89",
+      "kind": "TM",
+      "name": "U-turn",
+      "type": "Bug",
+      "location": "Malie City PokéMart"
+    },
+    {
+      "id": "TM90",
+      "kind": "TM",
+      "name": "Substitute",
+      "type": "Normal",
+      "location": "Route 1"
+    },
+    {
+      "id": "TM91",
+      "kind": "TM",
+      "name": "Flash Cannon",
+      "type": "Steel",
+      "location": "Seafolk Village"
+    },
+    {
+      "id": "TM92",
+      "kind": "TM",
+      "name": "Trick Room",
+      "type": "Psychic",
+      "location": "Hano Grand Resort"
+    },
+    {
+      "id": "TM93",
+      "kind": "TM",
+      "name": "Wild Charge",
+      "type": "Electric",
+      "location": "Vast Poni Canyon"
+    },
+    {
+      "id": "TM94",
+      "kind": "TM",
+      "name": "Surf",
+      "type": "Water",
+      "location": "Poni Breaker Coast",
+      "category": "Special"
+    },
+    {
+      "id": "TM95",
+      "kind": "TM",
+      "name": "Snarl",
+      "type": "Dark",
+      "location": "Mount Hokulani"
+    },
+    {
+      "id": "TM96",
+      "kind": "TM",
+      "name": "Nature Power",
+      "type": "Normal",
+      "location": "Route 5"
+    },
+    {
+      "id": "TM97",
+      "kind": "TM",
+      "name": "Dark Pulse",
+      "type": "Dark",
+      "location": "Poni Coast"
+    },
+    {
+      "id": "TM98",
+      "kind": "TM",
+      "name": "Waterfall",
+      "type": "Water",
+      "location": "Poni Breaker Coast",
+      "category": "Physical"
+    },
+    {
+      "id": "TM99",
+      "kind": "TM",
+      "name": "Dazzling Gleam",
+      "type": "Fairy",
+      "location": "Vast Poni Canyon"
+    },
+    {
+      "id": "TM100",
+      "kind": "TM",
+      "name": "Confide",
+      "type": "Normal",
+      "location": "Hau'oli Cemetery"
+    },
+    {
+      "id": "tutor-grass-pledge",
+      "kind": "Tutor",
+      "name": "Grass Pledge",
+      "type": "Grass",
+      "location": "Hau’oli City — mall",
+      "note": "Eligible starter Pokémon; high friendship.",
+      "cost": "Free",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-fire-pledge",
+      "kind": "Tutor",
+      "name": "Fire Pledge",
+      "type": "Fire",
+      "location": "Hau’oli City — mall",
+      "note": "Eligible starter Pokémon; high friendship.",
+      "cost": "Free",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-water-pledge",
+      "kind": "Tutor",
+      "name": "Water Pledge",
+      "type": "Water",
+      "location": "Hau’oli City — mall",
+      "note": "Eligible starter Pokémon; high friendship.",
+      "cost": "Free",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-frenzy-plant",
+      "kind": "Tutor",
+      "name": "Frenzy Plant",
+      "type": "Grass",
+      "location": "Hau’oli City — mall",
+      "note": "Fully evolved Grass starters; high friendship.",
+      "cost": "Free",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-blast-burn",
+      "kind": "Tutor",
+      "name": "Blast Burn",
+      "type": "Fire",
+      "location": "Hau’oli City — mall",
+      "note": "Fully evolved Fire starters; high friendship.",
+      "cost": "Free",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-hydro-cannon",
+      "kind": "Tutor",
+      "name": "Hydro Cannon",
+      "type": "Water",
+      "location": "Hau’oli City — mall",
+      "note": "Fully evolved Water starters; high friendship.",
+      "cost": "Free",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-volt-tackle",
+      "kind": "Tutor",
+      "name": "Volt Tackle",
+      "type": "Service",
+      "location": "Hano Grand Resort",
+      "note": "Pikachu only.",
+      "cost": "Free"
+    },
+    {
+      "id": "tutor-relic-song",
+      "kind": "Tutor",
+      "name": "Relic Song",
+      "type": "Normal",
+      "location": "Hano Grand Resort",
+      "note": "Meloetta only.",
+      "cost": "Free",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-secret-sword",
+      "kind": "Tutor",
+      "name": "Secret Sword",
+      "type": "Fighting",
+      "location": "Hano Grand Resort",
+      "note": "Keldeo only.",
+      "cost": "Free",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-draco-meteor",
+      "kind": "Tutor",
+      "name": "Draco Meteor",
+      "type": "Dragon",
+      "location": "Seafolk Village — Pokémon Center",
+      "note": "Dragon types; high friendship.",
+      "cost": "Free",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-dragon-ascent",
+      "kind": "Tutor",
+      "name": "Dragon Ascent",
+      "type": "Flying",
+      "location": "Seafolk Village — Pokémon Center",
+      "note": "Rayquaza only.",
+      "cost": "Free",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-move-reminder",
+      "kind": "Tutor",
+      "name": "Move Reminder",
+      "type": "Service",
+      "location": "Mount Lanakila — Pokémon Center",
+      "note": "Can teach eligible future level-up moves and relearn eligible moves.",
+      "cost": "1 Heart Scale"
+    },
+    {
+      "id": "tutor-move-deleter",
+      "kind": "Tutor",
+      "name": "Move Deleter",
+      "type": "Service",
+      "location": "Hau’oli City — Pokémon Center",
+      "note": "Removes known moves.",
+      "cost": "Free"
+    },
+    {
+      "id": "tutor-snore",
+      "kind": "Tutor",
+      "name": "Snore",
+      "type": "Normal",
+      "location": "Big Wave Beach",
+      "cost": "4 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-heal-bell",
+      "kind": "Tutor",
+      "name": "Heal Bell",
+      "type": "Normal",
+      "location": "Big Wave Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Status"
+    },
+    {
+      "id": "tutor-electroweb",
+      "kind": "Tutor",
+      "name": "Electroweb",
+      "type": "Electric",
+      "location": "Big Wave Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-defog",
+      "kind": "Tutor",
+      "name": "Defog",
+      "type": "Flying",
+      "location": "Big Wave Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Status"
+    },
+    {
+      "id": "tutor-low-kick",
+      "kind": "Tutor",
+      "name": "Low Kick",
+      "type": "Fighting",
+      "location": "Big Wave Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-uproar",
+      "kind": "Tutor",
+      "name": "Uproar",
+      "type": "Normal",
+      "location": "Big Wave Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-bind",
+      "kind": "Tutor",
+      "name": "Bind",
+      "type": "Normal",
+      "location": "Big Wave Beach",
+      "cost": "4 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-helping-hand",
+      "kind": "Tutor",
+      "name": "Helping Hand",
+      "type": "Normal",
+      "location": "Big Wave Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Status"
+    },
+    {
+      "id": "tutor-shock-wave",
+      "kind": "Tutor",
+      "name": "Shock Wave",
+      "type": "Electric",
+      "location": "Big Wave Beach",
+      "cost": "4 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-block",
+      "kind": "Tutor",
+      "name": "Block",
+      "type": "Normal",
+      "location": "Big Wave Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Status"
+    },
+    {
+      "id": "tutor-last-resort",
+      "kind": "Tutor",
+      "name": "Last Resort",
+      "type": "Normal",
+      "location": "Big Wave Beach",
+      "cost": "12 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-worry-seed",
+      "kind": "Tutor",
+      "name": "Worry Seed",
+      "type": "Grass",
+      "location": "Big Wave Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Status"
+    },
+    {
+      "id": "tutor-covet",
+      "kind": "Tutor",
+      "name": "Covet",
+      "type": "Normal",
+      "location": "Big Wave Beach",
+      "cost": "4 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-bug-bite",
+      "kind": "Tutor",
+      "name": "Bug Bite",
+      "type": "Bug",
+      "location": "Big Wave Beach",
+      "cost": "4 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-snatch",
+      "kind": "Tutor",
+      "name": "Snatch",
+      "type": "Dark",
+      "location": "Big Wave Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Status"
+    },
+    {
+      "id": "tutor-recycle",
+      "kind": "Tutor",
+      "name": "Recycle",
+      "type": "Normal",
+      "location": "Big Wave Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Status"
+    },
+    {
+      "id": "tutor-iron-tail",
+      "kind": "Tutor",
+      "name": "Iron Tail",
+      "type": "Steel",
+      "location": "Heahea Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-spite",
+      "kind": "Tutor",
+      "name": "Spite",
+      "type": "Ghost",
+      "location": "Heahea Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Status"
+    },
+    {
+      "id": "tutor-after-you",
+      "kind": "Tutor",
+      "name": "After You",
+      "type": "Normal",
+      "location": "Heahea Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Status"
+    },
+    {
+      "id": "tutor-giga-drain",
+      "kind": "Tutor",
+      "name": "Giga Drain",
+      "type": "Grass",
+      "location": "Heahea Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-synthesis",
+      "kind": "Tutor",
+      "name": "Synthesis",
+      "type": "Grass",
+      "location": "Heahea Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Status"
+    },
+    {
+      "id": "tutor-ally-switch",
+      "kind": "Tutor",
+      "name": "Ally Switch",
+      "type": "Psychic",
+      "location": "Heahea Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Status"
+    },
+    {
+      "id": "tutor-signal-beam",
+      "kind": "Tutor",
+      "name": "Signal Beam",
+      "type": "Bug",
+      "location": "Heahea Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-gravity",
+      "kind": "Tutor",
+      "name": "Gravity",
+      "type": "Psychic",
+      "location": "Heahea Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Status"
+    },
+    {
+      "id": "tutor-stealth-rock",
+      "kind": "Tutor",
+      "name": "Stealth Rock",
+      "type": "Rock",
+      "location": "Heahea Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Status"
+    },
+    {
+      "id": "tutor-iron-defense",
+      "kind": "Tutor",
+      "name": "Iron Defense",
+      "type": "Steel",
+      "location": "Heahea Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Status"
+    },
+    {
+      "id": "tutor-telekinesis",
+      "kind": "Tutor",
+      "name": "Telekinesis",
+      "type": "Psychic",
+      "location": "Heahea Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Status"
+    },
+    {
+      "id": "tutor-magnet-rise",
+      "kind": "Tutor",
+      "name": "Magnet Rise",
+      "type": "Electric",
+      "location": "Heahea Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Status"
+    },
+    {
+      "id": "tutor-bounce",
+      "kind": "Tutor",
+      "name": "Bounce",
+      "type": "Flying",
+      "location": "Heahea Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-role-play",
+      "kind": "Tutor",
+      "name": "Role Play",
+      "type": "Psychic",
+      "location": "Heahea Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Status"
+    },
+    {
+      "id": "tutor-fire-punch",
+      "kind": "Tutor",
+      "name": "Fire Punch",
+      "type": "Fire",
+      "location": "Heahea Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-water-pulse",
+      "kind": "Tutor",
+      "name": "Water Pulse",
+      "type": "Water",
+      "location": "Heahea Beach",
+      "cost": "4 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-iron-head",
+      "kind": "Tutor",
+      "name": "Iron Head",
+      "type": "Steel",
+      "location": "Ula’ula Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-aqua-tail",
+      "kind": "Tutor",
+      "name": "Aqua Tail",
+      "type": "Water",
+      "location": "Ula’ula Beach",
+      "cost": "12 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-pain-split",
+      "kind": "Tutor",
+      "name": "Pain Split",
+      "type": "Normal",
+      "location": "Ula’ula Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Status"
+    },
+    {
+      "id": "tutor-tailwind",
+      "kind": "Tutor",
+      "name": "Tailwind",
+      "type": "Flying",
+      "location": "Ula’ula Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Status"
+    },
+    {
+      "id": "tutor-thunder-punch",
+      "kind": "Tutor",
+      "name": "Thunder Punch",
+      "type": "Electric",
+      "location": "Ula’ula Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-endeavor",
+      "kind": "Tutor",
+      "name": "Endeavor",
+      "type": "Normal",
+      "location": "Ula’ula Beach",
+      "cost": "16 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-focus-punch",
+      "kind": "Tutor",
+      "name": "Focus Punch",
+      "type": "Fighting",
+      "location": "Ula’ula Beach",
+      "cost": "16 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-icy-wind",
+      "kind": "Tutor",
+      "name": "Icy Wind",
+      "type": "Ice",
+      "location": "Ula’ula Beach",
+      "cost": "12 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-zen-headbutt",
+      "kind": "Tutor",
+      "name": "Zen Headbutt",
+      "type": "Psychic",
+      "location": "Ula’ula Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-seed-bomb",
+      "kind": "Tutor",
+      "name": "Seed Bomb",
+      "type": "Grass",
+      "location": "Ula’ula Beach",
+      "cost": "12 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-laser-focus",
+      "kind": "Tutor",
+      "name": "Laser Focus",
+      "type": "Normal",
+      "location": "Ula’ula Beach",
+      "cost": "12 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Status"
+    },
+    {
+      "id": "tutor-trick",
+      "kind": "Tutor",
+      "name": "Trick",
+      "type": "Psychic",
+      "location": "Ula’ula Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Status"
+    },
+    {
+      "id": "tutor-drill-run",
+      "kind": "Tutor",
+      "name": "Drill Run",
+      "type": "Ground",
+      "location": "Ula’ula Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-magic-coat",
+      "kind": "Tutor",
+      "name": "Magic Coat",
+      "type": "Psychic",
+      "location": "Ula’ula Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Status"
+    },
+    {
+      "id": "tutor-ice-punch",
+      "kind": "Tutor",
+      "name": "Ice Punch",
+      "type": "Ice",
+      "location": "Ula’ula Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-wonder-room",
+      "kind": "Tutor",
+      "name": "Wonder Room",
+      "type": "Psychic",
+      "location": "Ula’ula Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Status"
+    },
+    {
+      "id": "tutor-magic-room",
+      "kind": "Tutor",
+      "name": "Magic Room",
+      "type": "Psychic",
+      "location": "Ula’ula Beach",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Status"
+    },
+    {
+      "id": "tutor-liquidation",
+      "kind": "Tutor",
+      "name": "Liquidation",
+      "type": "Water",
+      "location": "Battle Tree",
+      "cost": "16 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-gastro-acid",
+      "kind": "Tutor",
+      "name": "Gastro Acid",
+      "type": "Poison",
+      "location": "Battle Tree",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Status"
+    },
+    {
+      "id": "tutor-foul-play",
+      "kind": "Tutor",
+      "name": "Foul Play",
+      "type": "Dark",
+      "location": "Battle Tree",
+      "cost": "12 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-super-fang",
+      "kind": "Tutor",
+      "name": "Super Fang",
+      "type": "Normal",
+      "location": "Battle Tree",
+      "cost": "12 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-outrage",
+      "kind": "Tutor",
+      "name": "Outrage",
+      "type": "Dragon",
+      "location": "Battle Tree",
+      "cost": "16 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-sky-attack",
+      "kind": "Tutor",
+      "name": "Sky Attack",
+      "type": "Flying",
+      "location": "Battle Tree",
+      "cost": "16 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-throat-chop",
+      "kind": "Tutor",
+      "name": "Throat Chop",
+      "type": "Dark",
+      "location": "Battle Tree",
+      "cost": "16 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-stomping-tantrum",
+      "kind": "Tutor",
+      "name": "Stomping Tantrum",
+      "type": "Ground",
+      "location": "Battle Tree",
+      "cost": "12 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-skill-swap",
+      "kind": "Tutor",
+      "name": "Skill Swap",
+      "type": "Psychic",
+      "location": "Battle Tree",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Status"
+    },
+    {
+      "id": "tutor-earth-power",
+      "kind": "Tutor",
+      "name": "Earth Power",
+      "type": "Ground",
+      "location": "Battle Tree",
+      "cost": "12 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-gunk-shot",
+      "kind": "Tutor",
+      "name": "Gunk Shot",
+      "type": "Poison",
+      "location": "Battle Tree",
+      "cost": "16 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-dual-chop",
+      "kind": "Tutor",
+      "name": "Dual Chop",
+      "type": "Dragon",
+      "location": "Battle Tree",
+      "cost": "12 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-drain-punch",
+      "kind": "Tutor",
+      "name": "Drain Punch",
+      "type": "Fighting",
+      "location": "Battle Tree",
+      "cost": "8 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-heat-wave",
+      "kind": "Tutor",
+      "name": "Heat Wave",
+      "type": "Fire",
+      "location": "Battle Tree",
+      "cost": "12 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-hyper-voice",
+      "kind": "Tutor",
+      "name": "Hyper Voice",
+      "type": "Normal",
+      "location": "Battle Tree",
+      "cost": "12 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-superpower",
+      "kind": "Tutor",
+      "name": "Superpower",
+      "type": "Fighting",
+      "location": "Battle Tree",
+      "cost": "16 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-knock-off",
+      "kind": "Tutor",
+      "name": "Knock Off",
+      "type": "Dark",
+      "location": "Battle Tree",
+      "cost": "12 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-dragon-pulse",
+      "kind": "Tutor",
+      "name": "Dragon Pulse",
+      "type": "Dragon",
+      "location": "Battle Tree",
+      "cost": "12 BP",
+      "note": "Repeatable; pay BP or Beach Points.",
+      "category": "Special"
+    }
   ]
 }

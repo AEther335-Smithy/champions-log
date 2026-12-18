@@ -6209,6 +6209,1351 @@
         "source": "https://www.serebii.net/sunmoon/gift.shtml",
         "event": true
       }
+    ],
+    "18": [
+      {
+        "key": "sp-18-4916b287f3d4",
+        "cat": "Gifted",
+        "ids": [
+          722,
+          725,
+          728
+        ],
+        "location": "Route 1",
+        "level": "5",
+        "note": "Choose one starter.",
+        "source": "https://www.serebii.net/ultrasunultramoon/gift.shtml"
+      },
+      {
+        "key": "sp-18-09222cd84db5",
+        "cat": "Gifted",
+        "ids": [
+          133
+        ],
+        "location": "Paniola Ranch",
+        "level": "1",
+        "note": "Nursery gift Egg.",
+        "source": "https://www.serebii.net/ultrasunultramoon/gift.shtml"
+      },
+      {
+        "key": "sp-18-13550996be88",
+        "cat": "Gifted",
+        "ids": [
+          137
+        ],
+        "location": "Aether House",
+        "level": "30",
+        "note": "After Episode RR.",
+        "source": "https://www.serebii.net/ultrasunultramoon/gift.shtml"
+      },
+      {
+        "key": "sp-18-29deccaa2dbd",
+        "cat": "Gifted",
+        "ids": [
+          142
+        ],
+        "location": "Seafolk Village",
+        "level": "40",
+        "note": "Gift from Ace Trainer in Huntail boat.",
+        "source": "https://www.serebii.net/ultrasunultramoon/gift.shtml"
+      },
+      {
+        "key": "sp-18-0bd49543f04d",
+        "cat": "Gifted",
+        "ids": [
+          25
+        ],
+        "location": "Heahea City — Surfing Association",
+        "level": "40",
+        "note": "Beat the high score at all four Mantine Surf courses; knows Surf.",
+        "source": "https://www.serebii.net/ultrasunultramoon/gift.shtml"
+      },
+      {
+        "key": "sp-18-e9dde534d222",
+        "cat": "Gifted",
+        "ids": [
+          803
+        ],
+        "location": "Ultra Megalopolis",
+        "level": "40",
+        "note": "Gift after Ultra Necrozma.",
+        "source": "https://www.serebii.net/ultrasunultramoon/gift.shtml"
+      },
+      {
+        "key": "sp-18-9acdc87defbf",
+        "cat": "Gifted",
+        "ids": [
+          772
+        ],
+        "location": "Ancient Poni Path / Aether Paradise",
+        "level": "60",
+        "note": "Wicke gives Type: Null and Memories after becoming Champion.",
+        "source": "https://www.serebii.net/ultrasunultramoon/gift.shtml"
+      },
+      {
+        "key": "sp-18-08f5013636fa",
+        "cat": "Gifted",
+        "ids": [
+          718
+        ],
+        "location": "Route 16 — Aether laboratory",
+        "level": "63",
+        "note": "After catching Zygarde in Resolution Cave and defeating Dexio; 10% Forme.",
+        "source": "https://www.serebii.net/ultrasunultramoon/gift.shtml"
+      },
+      {
+        "key": "sp-18-ff9fa7384847",
+        "cat": "Gifted",
+        "ids": [
+          735
+        ],
+        "location": "Heahea Beach",
+        "level": "20",
+        "note": "Totem-sized gift from Samson Oak at 20 stickers.",
+        "source": "https://www.serebii.net/ultrasunultramoon/gift.shtml",
+        "versions": [
+          "ultrasun"
+        ]
+      },
+      {
+        "key": "sp-18-f61e1c30849e",
+        "cat": "Gifted",
+        "ids": [
+          10092
+        ],
+        "location": "Heahea Beach",
+        "level": "20",
+        "note": "Totem-sized gift from Samson Oak at 20 stickers.",
+        "source": "https://www.serebii.net/ultrasunultramoon/gift.shtml",
+        "versions": [
+          "ultramoon"
+        ]
+      },
+      {
+        "key": "sp-18-060777408cdb",
+        "cat": "Gifted",
+        "ids": [
+          10115
+        ],
+        "location": "Heahea Beach",
+        "level": "25",
+        "note": "Totem-sized gift from Samson Oak at 40 stickers.",
+        "source": "https://www.serebii.net/ultrasunultramoon/gift.shtml",
+        "versions": [
+          "ultrasun"
+        ]
+      },
+      {
+        "key": "sp-18-30ed6336ef53",
+        "cat": "Gifted",
+        "ids": [
+          752
+        ],
+        "location": "Heahea Beach",
+        "level": "25",
+        "note": "Totem-sized gift from Samson Oak at 40 stickers.",
+        "source": "https://www.serebii.net/ultrasunultramoon/gift.shtml",
+        "versions": [
+          "ultramoon"
+        ]
+      },
+      {
+        "key": "sp-18-6c02b209597a",
+        "cat": "Gifted",
+        "ids": [
+          754
+        ],
+        "location": "Heahea Beach",
+        "level": "30",
+        "note": "Totem-sized gift from Samson Oak at 50 stickers.",
+        "source": "https://www.serebii.net/ultrasunultramoon/gift.shtml",
+        "versions": [
+          "ultrasun"
+        ]
+      },
+      {
+        "key": "sp-18-2c39fff25e57",
+        "cat": "Gifted",
+        "ids": [
+          758
+        ],
+        "location": "Heahea Beach",
+        "level": "30",
+        "note": "Totem-sized gift from Samson Oak at 50 stickers.",
+        "source": "https://www.serebii.net/ultrasunultramoon/gift.shtml",
+        "versions": [
+          "ultramoon"
+        ]
+      },
+      {
+        "key": "sp-18-b5ce3e7ef549",
+        "cat": "Gifted",
+        "ids": [
+          738
+        ],
+        "location": "Heahea Beach",
+        "level": "35",
+        "note": "Totem-sized gift from Samson Oak at 70 stickers.",
+        "source": "https://www.serebii.net/ultrasunultramoon/gift.shtml",
+        "versions": [
+          "ultrasun"
+        ]
+      },
+      {
+        "key": "sp-18-08a824488d07",
+        "cat": "Gifted",
+        "ids": [
+          777
+        ],
+        "location": "Heahea Beach",
+        "level": "35",
+        "note": "Totem-sized gift from Samson Oak at 70 stickers.",
+        "source": "https://www.serebii.net/ultrasunultramoon/gift.shtml",
+        "versions": [
+          "ultramoon"
+        ]
+      },
+      {
+        "key": "sp-18-d4ce40e3bfac",
+        "cat": "Gifted",
+        "ids": [
+          778
+        ],
+        "location": "Heahea Beach",
+        "level": "40",
+        "note": "Totem-sized gift from Samson Oak at 80 stickers.",
+        "source": "https://www.serebii.net/ultrasunultramoon/gift.shtml"
+      },
+      {
+        "key": "sp-18-744cce944024",
+        "cat": "Gifted",
+        "ids": [
+          743
+        ],
+        "location": "Heahea Beach",
+        "level": "50",
+        "note": "Totem-sized gift from Samson Oak at 100 stickers.",
+        "source": "https://www.serebii.net/ultrasunultramoon/gift.shtml",
+        "versions": [
+          "ultrasun"
+        ]
+      },
+      {
+        "key": "sp-18-8e4c9190f47b",
+        "cat": "Gifted",
+        "ids": [
+          784
+        ],
+        "location": "Heahea Beach",
+        "level": "50",
+        "note": "Totem-sized gift from Samson Oak at 100 stickers.",
+        "source": "https://www.serebii.net/ultrasunultramoon/gift.shtml",
+        "versions": [
+          "ultramoon"
+        ]
+      },
+      {
+        "key": "sp-18-57eb90c1d8ca",
+        "cat": "Legendary",
+        "ids": [
+          791
+        ],
+        "location": "Mahalo Trail",
+        "level": "60",
+        "note": "Story gift/capture after Ultra Necrozma.",
+        "source": "https://www.serebii.net/ultrasunultramoon/legendary.shtml",
+        "versions": [
+          "ultrasun"
+        ]
+      },
+      {
+        "key": "sp-18-9acf2120856b",
+        "cat": "Legendary",
+        "ids": [
+          792
+        ],
+        "location": "Mahalo Trail",
+        "level": "60",
+        "note": "Story gift/capture after Ultra Necrozma.",
+        "source": "https://www.serebii.net/ultrasunultramoon/legendary.shtml",
+        "versions": [
+          "ultramoon"
+        ]
+      },
+      {
+        "key": "sp-18-b645d6736274",
+        "cat": "Legendary",
+        "ids": [
+          789
+        ],
+        "location": "Lake of the Sunne",
+        "level": "5",
+        "note": "Alternate world; bring Solgaleo.",
+        "source": "https://www.serebii.net/ultrasunultramoon/legendary.shtml",
+        "versions": [
+          "ultrasun"
+        ]
+      },
+      {
+        "key": "sp-18-e721198e489e",
+        "cat": "Legendary",
+        "ids": [
+          789
+        ],
+        "location": "Lake of the Moone",
+        "level": "5",
+        "note": "Alternate world; bring Lunala.",
+        "source": "https://www.serebii.net/ultrasunultramoon/legendary.shtml",
+        "versions": [
+          "ultramoon"
+        ]
+      },
+      {
+        "key": "sp-18-0be3ed6287bd",
+        "cat": "Legendary",
+        "ids": [
+          800
+        ],
+        "location": "Mount Lanakila",
+        "level": "65",
+        "note": "Weakened Necrozma; interact and share Z-Power.",
+        "source": "https://www.serebii.net/ultrasunultramoon/legendary.shtml"
+      },
+      {
+        "key": "sp-18-b5d4ef79aae5",
+        "cat": "Legendary",
+        "ids": [
+          718
+        ],
+        "location": "Resolution Cave",
+        "level": "60",
+        "note": "Postgame; 50% Forme.",
+        "source": "https://www.serebii.net/ultrasunultramoon/legendary.shtml"
+      },
+      {
+        "key": "sp-18-055216c44edc",
+        "cat": "Legendary",
+        "ids": [
+          785
+        ],
+        "location": "Ruins of Conflict",
+        "level": "60",
+        "note": "After becoming Champion.",
+        "source": "https://www.serebii.net/ultrasunultramoon/legendary.shtml"
+      },
+      {
+        "key": "sp-18-85868b789b7a",
+        "cat": "Legendary",
+        "ids": [
+          786
+        ],
+        "location": "Ruins of Life",
+        "level": "60",
+        "note": "After becoming Champion.",
+        "source": "https://www.serebii.net/ultrasunultramoon/legendary.shtml"
+      },
+      {
+        "key": "sp-18-002cfa2faac4",
+        "cat": "Legendary",
+        "ids": [
+          787
+        ],
+        "location": "Ruins of Abundance",
+        "level": "60",
+        "note": "After becoming Champion.",
+        "source": "https://www.serebii.net/ultrasunultramoon/legendary.shtml"
+      },
+      {
+        "key": "sp-18-d1f6487ae99b",
+        "cat": "Legendary",
+        "ids": [
+          788
+        ],
+        "location": "Ruins of Hope",
+        "level": "60",
+        "note": "After becoming Champion.",
+        "source": "https://www.serebii.net/ultrasunultramoon/legendary.shtml"
+      },
+      {
+        "key": "sp-18-f854fef006ea",
+        "cat": "Legendary",
+        "ids": [
+          245
+        ],
+        "location": "Ultra Space Wilds — Blue wormhole",
+        "level": "60",
+        "note": "Requires Entei and Raikou",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml"
+      },
+      {
+        "key": "sp-18-a5e356ea4338",
+        "cat": "Legendary",
+        "ids": [
+          249
+        ],
+        "location": "Ultra Space Wilds — Blue wormhole",
+        "level": "60",
+        "note": "Ultra Moon",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml",
+        "versions": [
+          "ultramoon"
+        ]
+      },
+      {
+        "key": "sp-18-c3322a6ba338",
+        "cat": "Legendary",
+        "ids": [
+          380
+        ],
+        "location": "Ultra Space Wilds — Blue wormhole",
+        "level": "60",
+        "note": "Ultra Moon",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml",
+        "versions": [
+          "ultramoon"
+        ]
+      },
+      {
+        "key": "sp-18-3cc4613edeb4",
+        "cat": "Legendary",
+        "ids": [
+          381
+        ],
+        "location": "Ultra Space Wilds — Blue wormhole",
+        "level": "60",
+        "note": "Ultra Sun",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml",
+        "versions": [
+          "ultrasun"
+        ]
+      },
+      {
+        "key": "sp-18-b105af55f798",
+        "cat": "Legendary",
+        "ids": [
+          382
+        ],
+        "location": "Ultra Space Wilds — Blue wormhole",
+        "level": "60",
+        "note": "Ultra Moon",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml",
+        "versions": [
+          "ultramoon"
+        ]
+      },
+      {
+        "key": "sp-18-a6eb545b2131",
+        "cat": "Legendary",
+        "ids": [
+          480
+        ],
+        "location": "Ultra Space Wilds — Blue wormhole",
+        "level": "60",
+        "note": "Random legendary encounter; obtainable once.",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml"
+      },
+      {
+        "key": "sp-18-777a6af2dbee",
+        "cat": "Legendary",
+        "ids": [
+          481
+        ],
+        "location": "Ultra Space Wilds — Blue wormhole",
+        "level": "60",
+        "note": "Random legendary encounter; obtainable once.",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml"
+      },
+      {
+        "key": "sp-18-e0cb827d4881",
+        "cat": "Legendary",
+        "ids": [
+          482
+        ],
+        "location": "Ultra Space Wilds — Blue wormhole",
+        "level": "60",
+        "note": "Random legendary encounter; obtainable once.",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml"
+      },
+      {
+        "key": "sp-18-c15da5d2214b",
+        "cat": "Legendary",
+        "ids": [
+          646
+        ],
+        "location": "Ultra Space Wilds — Blue wormhole",
+        "level": "60",
+        "note": "Requires Reshiram and Zekrom",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml"
+      },
+      {
+        "key": "sp-18-c63a48ad14ed",
+        "cat": "Legendary",
+        "ids": [
+          150
+        ],
+        "location": "Ultra Space Wilds — Green wormhole",
+        "level": "60",
+        "note": "Random legendary encounter; obtainable once.",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml"
+      },
+      {
+        "key": "sp-18-3c07d393e03c",
+        "cat": "Legendary",
+        "ids": [
+          243
+        ],
+        "location": "Ultra Space Wilds — Green wormhole",
+        "level": "60",
+        "note": "Ultra Sun",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml",
+        "versions": [
+          "ultrasun"
+        ]
+      },
+      {
+        "key": "sp-18-b50c5e0d0801",
+        "cat": "Legendary",
+        "ids": [
+          244
+        ],
+        "location": "Ultra Space Wilds — Green wormhole",
+        "level": "60",
+        "note": "Ultra Moon",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml",
+        "versions": [
+          "ultramoon"
+        ]
+      },
+      {
+        "key": "sp-18-dbf6c1ce3307",
+        "cat": "Legendary",
+        "ids": [
+          483
+        ],
+        "location": "Ultra Space Wilds — Green wormhole",
+        "level": "60",
+        "note": "Ultra Sun",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml",
+        "versions": [
+          "ultrasun"
+        ]
+      },
+      {
+        "key": "sp-18-200e0f408d66",
+        "cat": "Legendary",
+        "ids": [
+          638
+        ],
+        "location": "Ultra Space Wilds — Green wormhole",
+        "level": "60",
+        "note": "Random legendary encounter; obtainable once.",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml"
+      },
+      {
+        "key": "sp-18-eec258886a5b",
+        "cat": "Legendary",
+        "ids": [
+          639
+        ],
+        "location": "Ultra Space Wilds — Green wormhole",
+        "level": "60",
+        "note": "Random legendary encounter; obtainable once.",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml"
+      },
+      {
+        "key": "sp-18-2cf52bada72e",
+        "cat": "Legendary",
+        "ids": [
+          640
+        ],
+        "location": "Ultra Space Wilds — Green wormhole",
+        "level": "60",
+        "note": "Random legendary encounter; obtainable once.",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml"
+      },
+      {
+        "key": "sp-18-8aab48799997",
+        "cat": "Legendary",
+        "ids": [
+          643
+        ],
+        "location": "Ultra Space Wilds — Green wormhole",
+        "level": "60",
+        "note": "Ultra Sun",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml",
+        "versions": [
+          "ultrasun"
+        ]
+      },
+      {
+        "key": "sp-18-2285a9b9127d",
+        "cat": "Legendary",
+        "ids": [
+          644
+        ],
+        "location": "Ultra Space Wilds — Green wormhole",
+        "level": "60",
+        "note": "Ultra Moon",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml",
+        "versions": [
+          "ultramoon"
+        ]
+      },
+      {
+        "key": "sp-18-8e9ccec6bdb5",
+        "cat": "Legendary",
+        "ids": [
+          716
+        ],
+        "location": "Ultra Space Wilds — Green wormhole",
+        "level": "60",
+        "note": "Ultra Sun",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml",
+        "versions": [
+          "ultrasun"
+        ]
+      },
+      {
+        "key": "sp-18-d5193fad596d",
+        "cat": "Legendary",
+        "ids": [
+          144
+        ],
+        "location": "Ultra Space Wilds — Red wormhole",
+        "level": "60",
+        "note": "Random legendary encounter; obtainable once.",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml"
+      },
+      {
+        "key": "sp-18-bc0db4d221e6",
+        "cat": "Legendary",
+        "ids": [
+          145
+        ],
+        "location": "Ultra Space Wilds — Red wormhole",
+        "level": "60",
+        "note": "Random legendary encounter; obtainable once.",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml"
+      },
+      {
+        "key": "sp-18-89adb4d03bab",
+        "cat": "Legendary",
+        "ids": [
+          146
+        ],
+        "location": "Ultra Space Wilds — Red wormhole",
+        "level": "60",
+        "note": "Random legendary encounter; obtainable once.",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml"
+      },
+      {
+        "key": "sp-18-4a08fe559c2b",
+        "cat": "Legendary",
+        "ids": [
+          250
+        ],
+        "location": "Ultra Space Wilds — Red wormhole",
+        "level": "60",
+        "note": "Ultra Sun",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml",
+        "versions": [
+          "ultrasun"
+        ]
+      },
+      {
+        "key": "sp-18-cc375529636f",
+        "cat": "Legendary",
+        "ids": [
+          384
+        ],
+        "location": "Ultra Space Wilds — Red wormhole",
+        "level": "60",
+        "note": "Requires Kyogre and Groudon",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml"
+      },
+      {
+        "key": "sp-18-7ee976cc6254",
+        "cat": "Legendary",
+        "ids": [
+          488
+        ],
+        "location": "Ultra Space Wilds — Red wormhole",
+        "level": "60",
+        "note": "Random legendary encounter; obtainable once.",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml"
+      },
+      {
+        "key": "sp-18-088d17006113",
+        "cat": "Legendary",
+        "ids": [
+          641
+        ],
+        "location": "Ultra Space Wilds — Red wormhole",
+        "level": "60",
+        "note": "Ultra Sun",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml",
+        "versions": [
+          "ultrasun"
+        ]
+      },
+      {
+        "key": "sp-18-10566f1f1912",
+        "cat": "Legendary",
+        "ids": [
+          642
+        ],
+        "location": "Ultra Space Wilds — Red wormhole",
+        "level": "60",
+        "note": "Ultra Moon",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml",
+        "versions": [
+          "ultramoon"
+        ]
+      },
+      {
+        "key": "sp-18-4275f58505d2",
+        "cat": "Legendary",
+        "ids": [
+          645
+        ],
+        "location": "Ultra Space Wilds — Red wormhole",
+        "level": "60",
+        "note": "Requires Tornadus and Thundurus",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml"
+      },
+      {
+        "key": "sp-18-e08fe718212f",
+        "cat": "Legendary",
+        "ids": [
+          717
+        ],
+        "location": "Ultra Space Wilds — Red wormhole",
+        "level": "60",
+        "note": "Ultra Moon",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml",
+        "versions": [
+          "ultramoon"
+        ]
+      },
+      {
+        "key": "sp-18-a1584155cc8b",
+        "cat": "Legendary",
+        "ids": [
+          377
+        ],
+        "location": "Ultra Space Wilds — Yellow wormhole",
+        "level": "60",
+        "note": "Random legendary encounter; obtainable once.",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml"
+      },
+      {
+        "key": "sp-18-cf56bd21e2a0",
+        "cat": "Legendary",
+        "ids": [
+          378
+        ],
+        "location": "Ultra Space Wilds — Yellow wormhole",
+        "level": "60",
+        "note": "Random legendary encounter; obtainable once.",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml"
+      },
+      {
+        "key": "sp-18-bb73cbab4e41",
+        "cat": "Legendary",
+        "ids": [
+          379
+        ],
+        "location": "Ultra Space Wilds — Yellow wormhole",
+        "level": "60",
+        "note": "Random legendary encounter; obtainable once.",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml"
+      },
+      {
+        "key": "sp-18-bf727c6ce150",
+        "cat": "Legendary",
+        "ids": [
+          383
+        ],
+        "location": "Ultra Space Wilds — Yellow wormhole",
+        "level": "60",
+        "note": "Ultra Sun",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml",
+        "versions": [
+          "ultrasun"
+        ]
+      },
+      {
+        "key": "sp-18-c4c2e9099273",
+        "cat": "Legendary",
+        "ids": [
+          484
+        ],
+        "location": "Ultra Space Wilds — Yellow wormhole",
+        "level": "60",
+        "note": "Ultra Moon",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml",
+        "versions": [
+          "ultramoon"
+        ]
+      },
+      {
+        "key": "sp-18-5adef88df167",
+        "cat": "Legendary",
+        "ids": [
+          485
+        ],
+        "location": "Ultra Space Wilds — Yellow wormhole",
+        "level": "60",
+        "note": "Ultra Sun",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml",
+        "versions": [
+          "ultrasun"
+        ]
+      },
+      {
+        "key": "sp-18-65995abe1a0d",
+        "cat": "Legendary",
+        "ids": [
+          486
+        ],
+        "location": "Ultra Space Wilds — Yellow wormhole",
+        "level": "60",
+        "note": "Ultra Moon",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml",
+        "versions": [
+          "ultramoon"
+        ]
+      },
+      {
+        "key": "sp-18-b819c8bf8b8c",
+        "cat": "Legendary",
+        "ids": [
+          487
+        ],
+        "location": "Ultra Space Wilds — Yellow wormhole",
+        "level": "60",
+        "note": "Requires Dialga and Palkia",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrawormholes.shtml"
+      },
+      {
+        "key": "sp-18-1a948f4b0bd0",
+        "cat": "Legendary",
+        "ids": [
+          793
+        ],
+        "location": "Ultra Deep Sea",
+        "level": "60",
+        "note": "White wormhole; repeatable Ultra Beast encounters.",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrabeasts.shtml"
+      },
+      {
+        "key": "sp-18-fdeaa34b393c",
+        "cat": "Legendary",
+        "ids": [
+          794
+        ],
+        "location": "Ultra Jungle",
+        "level": "60",
+        "note": "White wormhole; repeatable Ultra Beast encounters.",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrabeasts.shtml",
+        "versions": [
+          "ultrasun"
+        ]
+      },
+      {
+        "key": "sp-18-e401294dda88",
+        "cat": "Legendary",
+        "ids": [
+          795
+        ],
+        "location": "Ultra Desert",
+        "level": "60",
+        "note": "White wormhole; repeatable Ultra Beast encounters.",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrabeasts.shtml",
+        "versions": [
+          "ultramoon"
+        ]
+      },
+      {
+        "key": "sp-18-1dd07ae06219",
+        "cat": "Legendary",
+        "ids": [
+          796
+        ],
+        "location": "Ultra Plant",
+        "level": "60",
+        "note": "White wormhole; repeatable Ultra Beast encounters.",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrabeasts.shtml"
+      },
+      {
+        "key": "sp-18-b474a959d0dc",
+        "cat": "Legendary",
+        "ids": [
+          797
+        ],
+        "location": "Ultra Crater",
+        "level": "60",
+        "note": "White wormhole; repeatable Ultra Beast encounters.",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrabeasts.shtml",
+        "versions": [
+          "ultramoon"
+        ]
+      },
+      {
+        "key": "sp-18-0541421a92b7",
+        "cat": "Legendary",
+        "ids": [
+          798
+        ],
+        "location": "Ultra Forest",
+        "level": "60",
+        "note": "White wormhole; repeatable Ultra Beast encounters.",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrabeasts.shtml",
+        "versions": [
+          "ultrasun"
+        ]
+      },
+      {
+        "key": "sp-18-ed5f27a80e5a",
+        "cat": "Legendary",
+        "ids": [
+          799
+        ],
+        "location": "Ultra Ruin",
+        "level": "60",
+        "note": "White wormhole; repeatable Ultra Beast encounters.",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrabeasts.shtml"
+      },
+      {
+        "key": "sp-18-f3a116b26372",
+        "cat": "Legendary",
+        "ids": [
+          805
+        ],
+        "location": "Poni Grove",
+        "level": "60",
+        "note": "Postgame Ultra Beast mission; specimen 1 of 2.",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrabeasts.shtml",
+        "versions": [
+          "ultramoon"
+        ]
+      },
+      {
+        "key": "sp-18-3368650985a2",
+        "cat": "Legendary",
+        "ids": [
+          805
+        ],
+        "location": "Poni Grove",
+        "level": "60",
+        "note": "Postgame Ultra Beast mission; specimen 2 of 2.",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrabeasts.shtml",
+        "versions": [
+          "ultramoon"
+        ]
+      },
+      {
+        "key": "sp-18-8adffef07b71",
+        "cat": "Legendary",
+        "ids": [
+          806
+        ],
+        "location": "Poni Grove",
+        "level": "60",
+        "note": "Postgame Ultra Beast mission; specimen 1 of 2.",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrabeasts.shtml",
+        "versions": [
+          "ultrasun"
+        ]
+      },
+      {
+        "key": "sp-18-7231a97c5f2f",
+        "cat": "Legendary",
+        "ids": [
+          806
+        ],
+        "location": "Poni Grove",
+        "level": "60",
+        "note": "Postgame Ultra Beast mission; specimen 2 of 2.",
+        "source": "https://www.serebii.net/ultrasunultramoon/ultrabeasts.shtml",
+        "versions": [
+          "ultrasun"
+        ]
+      },
+      {
+        "key": "sp-18-fa88a7b38abc",
+        "cat": "Static",
+        "ids": [
+          97
+        ],
+        "location": "Hau’oli City Police Station",
+        "level": "29",
+        "note": "Choose one of the three Hypno during police quest.",
+        "source": "https://www.serebii.net/ultrasunultramoon/interactable.shtml"
+      },
+      {
+        "key": "sp-18-891b7ed8eff3",
+        "cat": "Static",
+        "ids": [
+          760
+        ],
+        "location": "Hau’oli City Shopping Mall",
+        "level": "28",
+        "note": "After Akala Grand Trial; costume show.",
+        "source": "https://www.serebii.net/ultrasunultramoon/interactable.shtml"
+      },
+      {
+        "key": "sp-18-52464760904d",
+        "cat": "Static",
+        "ids": [
+          92
+        ],
+        "location": "Trainers’ School",
+        "level": "19",
+        "note": "Nighttime mystery quest.",
+        "source": "https://www.serebii.net/ultrasunultramoon/interactable.shtml",
+        "versions": [
+          "ultrasun"
+        ]
+      },
+      {
+        "key": "sp-18-161cb6ea6388",
+        "cat": "Static",
+        "ids": [
+          425
+        ],
+        "location": "Trainers’ School",
+        "level": "19",
+        "note": "Nighttime mystery quest.",
+        "source": "https://www.serebii.net/ultrasunultramoon/interactable.shtml",
+        "versions": [
+          "ultramoon"
+        ]
+      },
+      {
+        "key": "sp-18-7705cdeab9c0",
+        "cat": "Static",
+        "ids": [
+          592
+        ],
+        "location": "Route 14",
+        "level": "34",
+        "note": "Rescue the trainer from Frillish.",
+        "source": "https://www.serebii.net/ultrasunultramoon/interactable.shtml"
+      },
+      {
+        "key": "sp-18-4cdea9a230e6",
+        "cat": "Static",
+        "ids": [
+          769
+        ],
+        "location": "Route 15",
+        "level": "30",
+        "note": "Sandcastle event.",
+        "source": "https://www.serebii.net/ultrasunultramoon/interactable.shtml",
+        "versions": [
+          "ultramoon"
+        ]
+      },
+      {
+        "key": "sp-18-8ddd63ea4b03",
+        "cat": "Static",
+        "ids": [
+          127
+        ],
+        "location": "Exeggutor Island",
+        "level": "42",
+        "note": "Rescue Exeggutor; Pinsir event.",
+        "source": "https://www.serebii.net/ultrasunultramoon/interactable.shtml"
+      },
+      {
+        "key": "sp-18-46625a78fa64",
+        "cat": "Static",
+        "ids": [
+          101
+        ],
+        "location": "Team Rocket’s Castle",
+        "level": "60",
+        "note": "Disguised as an item during Episode RR.",
+        "source": "https://www.serebii.net/ultrasunultramoon/interactable.shtml"
+      },
+      {
+        "key": "sp-18-f868f9e6bc4b",
+        "cat": "Static",
+        "ids": [
+          132
+        ],
+        "location": "Route 9 / Konikoni City",
+        "level": "29",
+        "note": "Ditto Five quest; member 1 of 5.",
+        "source": "https://www.serebii.net/ultrasunultramoon/interactable.shtml"
+      },
+      {
+        "key": "sp-18-231bfc849fb5",
+        "cat": "Static",
+        "ids": [
+          132
+        ],
+        "location": "Route 9 / Konikoni City",
+        "level": "29",
+        "note": "Ditto Five quest; member 2 of 5.",
+        "source": "https://www.serebii.net/ultrasunultramoon/interactable.shtml"
+      },
+      {
+        "key": "sp-18-0d451cab7e9c",
+        "cat": "Static",
+        "ids": [
+          132
+        ],
+        "location": "Route 9 / Konikoni City",
+        "level": "29",
+        "note": "Ditto Five quest; member 3 of 5.",
+        "source": "https://www.serebii.net/ultrasunultramoon/interactable.shtml"
+      },
+      {
+        "key": "sp-18-b58d5b101c3f",
+        "cat": "Static",
+        "ids": [
+          132
+        ],
+        "location": "Route 9 / Konikoni City",
+        "level": "29",
+        "note": "Ditto Five quest; member 4 of 5.",
+        "source": "https://www.serebii.net/ultrasunultramoon/interactable.shtml"
+      },
+      {
+        "key": "sp-18-8c547d20e7af",
+        "cat": "Static",
+        "ids": [
+          132
+        ],
+        "location": "Route 9 / Konikoni City",
+        "level": "29",
+        "note": "Ditto Five quest; member 5 of 5.",
+        "source": "https://www.serebii.net/ultrasunultramoon/interactable.shtml"
+      },
+      {
+        "key": "sp-18-ee777cc701c8",
+        "cat": "Trade",
+        "ids": [
+          701
+        ],
+        "location": "Route 2",
+        "level": "8",
+        "note": "Trade Spearow.",
+        "source": "https://www.serebii.net/ultrasunultramoon/ingametrade.shtml"
+      },
+      {
+        "key": "sp-18-c5cadd4d4286",
+        "cat": "Trade",
+        "ids": [
+          714
+        ],
+        "location": "Route 5",
+        "level": "19",
+        "note": "Trade Lillipup.",
+        "source": "https://www.serebii.net/ultrasunultramoon/ingametrade.shtml"
+      },
+      {
+        "key": "sp-18-5a6bb21442ac",
+        "cat": "Trade",
+        "ids": [
+          339
+        ],
+        "location": "Royal Avenue",
+        "level": "21",
+        "note": "Trade Tentacool.",
+        "source": "https://www.serebii.net/ultrasunultramoon/ingametrade.shtml"
+      },
+      {
+        "key": "sp-18-52690135608b",
+        "cat": "Trade",
+        "ids": [
+          24
+        ],
+        "location": "Route 8",
+        "level": "22",
+        "note": "Trade Trumbeak.",
+        "source": "https://www.serebii.net/ultrasunultramoon/ingametrade.shtml"
+      },
+      {
+        "key": "sp-18-748ac3471464",
+        "cat": "Trade",
+        "ids": [
+          709
+        ],
+        "location": "Tapu Village",
+        "level": "33",
+        "note": "Trade Phantump; evolves on arrival.",
+        "source": "https://www.serebii.net/ultrasunultramoon/ingametrade.shtml"
+      },
+      {
+        "key": "sp-18-77be8900165a",
+        "cat": "Trade",
+        "ids": [
+          422
+        ],
+        "location": "Seafolk Village",
+        "level": "44",
+        "note": "Trade Granbull; West Sea Shellos.",
+        "source": "https://www.serebii.net/ultrasunultramoon/ingametrade.shtml"
+      },
+      {
+        "key": "sp-18-ba69eac9832a",
+        "cat": "Trade",
+        "ids": [
+          128
+        ],
+        "location": "Poni Gauntlet",
+        "level": "59",
+        "note": "Trade Bewear.",
+        "source": "https://www.serebii.net/ultrasunultramoon/ingametrade.shtml"
+      },
+      {
+        "key": "sp-18-f02502330431",
+        "cat": "Mythical",
+        "ids": [
+          801
+        ],
+        "location": "Hau’oli City — Antiquities of the Ages",
+        "level": "50",
+        "note": "Postgame QR gift.",
+        "source": "https://www.serebii.net/ultrasunultramoon/gift.shtml"
+      },
+      {
+        "key": "sp-18-6b41cfa37033",
+        "cat": "Mythical",
+        "ids": [
+          802
+        ],
+        "location": "Historical distribution",
+        "level": "",
+        "note": "Historical event only; no standard in-game capture.",
+        "source": "https://www.serebii.net/ultrasunultramoon/gift.shtml",
+        "event": true
+      },
+      {
+        "key": "sp-18-8d1fcc356d62",
+        "cat": "Mythical",
+        "ids": [
+          807
+        ],
+        "location": "Historical distribution",
+        "level": "",
+        "note": "Historical event only; no standard in-game capture.",
+        "source": "https://www.serebii.net/ultrasunultramoon/gift.shtml",
+        "event": true
+      },
+      {
+        "key": "sp-18-df041ed996ee",
+        "cat": "Gifted",
+        "ids": [
+          138
+        ],
+        "location": "Route 8 — Fossil Restoration Center",
+        "level": "15",
+        "note": "Helix Fossil sold in Ultra Sun; all ten fossils can also be found on Isle Aphun in either version.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alola_Route_8"
+      },
+      {
+        "key": "sp-18-592dffbe22a7",
+        "cat": "Gifted",
+        "ids": [
+          140
+        ],
+        "location": "Route 8 — Fossil Restoration Center",
+        "level": "15",
+        "note": "Dome Fossil sold in Ultra Moon; all ten fossils can also be found on Isle Aphun in either version.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alola_Route_8"
+      },
+      {
+        "key": "sp-18-f45c6d5c23a7",
+        "cat": "Gifted",
+        "ids": [
+          345
+        ],
+        "location": "Route 8 — Fossil Restoration Center",
+        "level": "15",
+        "note": "Root Fossil sold in Ultra Moon; all ten fossils can also be found on Isle Aphun in either version.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alola_Route_8"
+      },
+      {
+        "key": "sp-18-12cdad0a28a2",
+        "cat": "Gifted",
+        "ids": [
+          347
+        ],
+        "location": "Route 8 — Fossil Restoration Center",
+        "level": "15",
+        "note": "Claw Fossil sold in Ultra Sun; all ten fossils can also be found on Isle Aphun in either version.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alola_Route_8"
+      },
+      {
+        "key": "sp-18-0f29bbbe1bdf",
+        "cat": "Gifted",
+        "ids": [
+          408
+        ],
+        "location": "Route 8 — Fossil Restoration Center",
+        "level": "15",
+        "note": "Skull Fossil sold in Ultra Sun; all ten fossils can also be found on Isle Aphun in either version.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alola_Route_8"
+      },
+      {
+        "key": "sp-18-a02a34e23899",
+        "cat": "Gifted",
+        "ids": [
+          410
+        ],
+        "location": "Route 8 — Fossil Restoration Center",
+        "level": "15",
+        "note": "Armor Fossil sold in Ultra Moon; all ten fossils can also be found on Isle Aphun in either version.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alola_Route_8"
+      },
+      {
+        "key": "sp-18-ac244f37babb",
+        "cat": "Gifted",
+        "ids": [
+          564
+        ],
+        "location": "Route 8 — Fossil Restoration Center",
+        "level": "15",
+        "note": "Cover Fossil sold in Ultra Sun; all ten fossils can also be found on Isle Aphun in either version.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alola_Route_8"
+      },
+      {
+        "key": "sp-18-dd1a650b5fa3",
+        "cat": "Gifted",
+        "ids": [
+          566
+        ],
+        "location": "Route 8 — Fossil Restoration Center",
+        "level": "15",
+        "note": "Plume Fossil sold in Ultra Moon; all ten fossils can also be found on Isle Aphun in either version.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alola_Route_8"
+      },
+      {
+        "key": "sp-18-6a91053fb8fd",
+        "cat": "Gifted",
+        "ids": [
+          696
+        ],
+        "location": "Route 8 — Fossil Restoration Center",
+        "level": "15",
+        "note": "Jaw Fossil sold in Ultra Sun; all ten fossils can also be found on Isle Aphun in either version.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alola_Route_8"
+      },
+      {
+        "key": "sp-18-fa00b03ff826",
+        "cat": "Gifted",
+        "ids": [
+          698
+        ],
+        "location": "Route 8 — Fossil Restoration Center",
+        "level": "15",
+        "note": "Sail Fossil sold in Ultra Moon; all ten fossils can also be found on Isle Aphun in either version.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alola_Route_8"
+      }
     ]
   }
 }
