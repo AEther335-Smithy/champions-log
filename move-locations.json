@@ -827,7 +827,7 @@
       "id": "TM03",
       "kind": "TM",
       "name": "Curse",
-      "type": "Unknown",
+      "type": "???",
       "location": "Celadon Mansion"
     },
     {
@@ -1251,7 +1251,7 @@
       "id": "TM03",
       "kind": "TM",
       "name": "Curse",
-      "type": "Unknown",
+      "type": "???",
       "location": "Celadon Mansion"
     },
     {
@@ -12098,10 +12098,11 @@
       "id": "tutor-volt-tackle",
       "kind": "Tutor",
       "name": "Volt Tackle",
-      "type": "Service",
+      "type": "Electric",
       "location": "Konikoni City",
       "note": "Pikachu only.",
-      "cost": "Free"
+      "cost": "Free",
+      "category": "Physical"
     },
     {
       "id": "tutor-relic-song",
@@ -12950,10 +12951,11 @@
       "id": "tutor-volt-tackle",
       "kind": "Tutor",
       "name": "Volt Tackle",
-      "type": "Service",
+      "type": "Electric",
       "location": "Hano Grand Resort",
       "note": "Pikachu only.",
-      "cost": "Free"
+      "cost": "Free",
+      "category": "Physical"
     },
     {
       "id": "tutor-relic-song",
