@@ -1325,7 +1325,8 @@
           "item": "None"
         }
       ],
-      "portraitUrl": "https://archives.bulbagarden.net/media/upload/3/34/Drake_ORAS_OD.png"
+      "portraitUrl": "https://archives.bulbagarden.net/media/upload/3/3e/Omega_Ruby_Alpha_Sapphire_Drake.png",
+      "fallbackPortraitSprite": "drake-gen3"
     },
     {
       "id": "oras-steven",
@@ -1975,7 +1976,8 @@
           "item": "Salamencite"
         }
       ],
-      "portraitUrl": "https://archives.bulbagarden.net/media/upload/3/34/Drake_ORAS_OD.png"
+      "portraitUrl": "https://archives.bulbagarden.net/media/upload/3/3e/Omega_Ruby_Alpha_Sapphire_Drake.png",
+      "fallbackPortraitSprite": "drake-gen3"
     },
     {
       "id": "oras-steven-rematch",
