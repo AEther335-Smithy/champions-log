@@ -1,0 +1,3030 @@
+{
+  "version": 1,
+  "game": "Sun / Moon",
+  "battles": [
+    {
+      "id": "sm-hau-iki",
+      "name": "Hau",
+      "location": "Iki Town",
+      "category": "Rival",
+      "phase": "Melemele — Opening & first trial",
+      "sprite": "hau",
+      "source": "https://www.serebii.net/sunmoon/hau.shtml",
+      "note": "",
+      "variants": {
+        "Rowlet": [
+          {
+            "id": 728,
+            "level": 5,
+            "moves": "Pound · Water Gun · Growl",
+            "ability": "Torrent",
+            "item": "None"
+          }
+        ],
+        "Litten": [
+          {
+            "id": 722,
+            "level": 5,
+            "moves": "Tackle · Leafage · Growl",
+            "ability": "Overgrow",
+            "item": "None"
+          }
+        ],
+        "Popplio": [
+          {
+            "id": 725,
+            "level": 5,
+            "moves": "Scratch · Ember · Growl",
+            "ability": "Blaze",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm-hau-festival",
+      "name": "Hau",
+      "location": "Iki Town festival",
+      "category": "Rival",
+      "phase": "Melemele — Opening & first trial",
+      "sprite": "hau",
+      "source": "https://www.serebii.net/sunmoon/hau.shtml",
+      "note": "",
+      "variants": {
+        "Rowlet": [
+          {
+            "id": 172,
+            "level": 6,
+            "moves": "Thunder Shock · Charm · Tail Whip",
+            "ability": "Static",
+            "item": "None"
+          },
+          {
+            "id": 728,
+            "level": 7,
+            "moves": "Pound · Water Gun · Growl",
+            "ability": "Torrent",
+            "item": "None"
+          }
+        ],
+        "Litten": [
+          {
+            "id": 172,
+            "level": 6,
+            "moves": "Thunder Shock · Charm · Tail Whip",
+            "ability": "Static",
+            "item": "None"
+          },
+          {
+            "id": 722,
+            "level": 7,
+            "moves": "Tackle · Leafage · Growl",
+            "ability": "Overgrow",
+            "item": "None"
+          }
+        ],
+        "Popplio": [
+          {
+            "id": 172,
+            "level": 6,
+            "moves": "Thunder Shock · Charm · Tail Whip",
+            "ability": "Static",
+            "item": "None"
+          },
+          {
+            "id": 725,
+            "level": 7,
+            "moves": "Scratch · Ember · Growl",
+            "ability": "Blaze",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm-ilima",
+      "name": "Ilima",
+      "location": "Hau’oli City",
+      "category": "Trial Captain",
+      "phase": "Melemele — Opening & first trial",
+      "sprite": "ilima",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Ilima",
+      "note": "",
+      "variants": {
+        "Rowlet": [
+          {
+            "id": 734,
+            "level": 9,
+            "moves": "Tackle · Pursuit · Leer",
+            "ability": "Strong Jaw",
+            "item": "None"
+          },
+          {
+            "id": 235,
+            "level": 10,
+            "moves": "Ember · Tackle",
+            "ability": "Technician",
+            "item": "None"
+          }
+        ],
+        "Litten": [
+          {
+            "id": 734,
+            "level": 9,
+            "moves": "Tackle · Pursuit · Leer",
+            "ability": "Strong Jaw",
+            "item": "None"
+          },
+          {
+            "id": 235,
+            "level": 10,
+            "moves": "Water Gun · Tackle",
+            "ability": "Technician",
+            "item": "None"
+          }
+        ],
+        "Popplio": [
+          {
+            "id": 734,
+            "level": 9,
+            "moves": "Tackle · Pursuit · Leer",
+            "ability": "Strong Jaw",
+            "item": "None"
+          },
+          {
+            "id": 235,
+            "level": 10,
+            "moves": "Leafage · Tackle",
+            "ability": "Technician",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm-gumshoos",
+      "name": "Totem Gumshoos",
+      "location": "Verdant Cavern",
+      "category": "Totem",
+      "phase": "Melemele — Opening & first trial",
+      "sprite": "totemgumshoos",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Verdant_Cavern",
+      "note": "Sun only. Defense +1; second Pokémon is the SOS ally. Reward: Normalium Z.",
+      "pokemonPortrait": 735,
+      "versions": [
+        "sun"
+      ],
+      "team": [
+        {
+          "id": 735,
+          "level": 12,
+          "moves": "Super Fang · Bite · Leer · Scary Face",
+          "ability": "Adaptability",
+          "item": "Pecha Berry"
+        },
+        {
+          "id": 734,
+          "level": 10,
+          "moves": "Leer · Tackle · Pursuit · Bide",
+          "ability": "Stakeout",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "sm-raticate",
+      "name": "Totem Alolan Raticate",
+      "location": "Verdant Cavern",
+      "category": "Totem",
+      "phase": "Melemele — Opening & first trial",
+      "sprite": "totemalolanraticate",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Verdant_Cavern",
+      "note": "Moon only. Defense +1; second Pokémon is the SOS ally. Reward: Normalium Z.",
+      "pokemonPortrait": 10092,
+      "versions": [
+        "moon"
+      ],
+      "team": [
+        {
+          "id": 10092,
+          "level": 12,
+          "moves": "Bite · Tail Whip · Scary Face · Tackle",
+          "ability": "Gluttony",
+          "item": "Pecha Berry",
+          "displayName": "Alolan Raticate"
+        },
+        {
+          "id": 10091,
+          "level": 10,
+          "moves": "Tackle · Focus Energy · Quick Attack · Tail Whip",
+          "ability": "Hustle",
+          "item": "None",
+          "displayName": "Alolan Rattata"
+        }
+      ]
+    },
+    {
+      "id": "sm-hau-route3",
+      "name": "Hau",
+      "location": "Route 3",
+      "category": "Rival",
+      "phase": "Melemele — Opening & first trial",
+      "sprite": "hau",
+      "source": "https://www.serebii.net/sunmoon/hau.shtml",
+      "note": "",
+      "variants": {
+        "Rowlet": [
+          {
+            "id": 25,
+            "level": 13,
+            "moves": "Growl · Play Nice · Quick Attack · Electro Ball",
+            "ability": "Static",
+            "item": "None"
+          },
+          {
+            "id": 728,
+            "level": 14,
+            "moves": "Water Gun · Growl · Disarming Voice · Baby-Doll Eyes",
+            "ability": "Torrent",
+            "item": "None"
+          }
+        ],
+        "Litten": [
+          {
+            "id": 25,
+            "level": 13,
+            "moves": "Growl · Play Nice · Quick Attack · Electro Ball",
+            "ability": "Static",
+            "item": "None"
+          },
+          {
+            "id": 722,
+            "level": 14,
+            "moves": "Leafage · Growl · Peck · Astonish",
+            "ability": "Overgrow",
+            "item": "None"
+          }
+        ],
+        "Popplio": [
+          {
+            "id": 25,
+            "level": 13,
+            "moves": "Growl · Play Nice · Quick Attack · Electro Ball",
+            "ability": "Static",
+            "item": "None"
+          },
+          {
+            "id": 725,
+            "level": 14,
+            "moves": "Ember · Growl · Lick · Leer",
+            "ability": "Blaze",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm-hala",
+      "name": "Hala",
+      "location": "Iki Town",
+      "category": "Grand Trial",
+      "phase": "Melemele — Opening & first trial",
+      "sprite": "hala",
+      "source": "https://www.serebii.net/sunmoon/grandtrials.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 56,
+          "level": 14,
+          "moves": "Karate Chop · Pursuit · Focus Energy",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 296,
+          "level": 14,
+          "moves": "Arm Thrust · Sand Attack · Fake Out",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 739,
+          "level": 15,
+          "moves": "Pursuit · Power-Up Punch · Leer",
+          "ability": "",
+          "item": "Fightinium Z"
+        }
+      ]
+    },
+    {
+      "id": "sm-ilima-rematch",
+      "name": "Ilima",
+      "location": "Trainers’ School",
+      "category": "Trial Captain",
+      "phase": "Melemele — Opening & first trial",
+      "sprite": "ilima",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Ilima",
+      "note": "Optional after Hala; reward Everstone.",
+      "team": [
+        {
+          "id": 735,
+          "level": 15,
+          "moves": "Tackle · Pursuit · Leer",
+          "ability": "Stakeout",
+          "item": "Normalium Z"
+        },
+        {
+          "id": 235,
+          "level": 14,
+          "moves": "Quick Attack · Ember · Water Gun · Leafage",
+          "ability": "Technician",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "sm-hau-paniola",
+      "name": "Hau",
+      "location": "Paniola Town",
+      "category": "Rival",
+      "phase": "Akala — Brooklet Hill",
+      "sprite": "hau",
+      "source": "https://www.serebii.net/sunmoon/hau.shtml",
+      "note": "",
+      "variants": {
+        "Rowlet": [
+          {
+            "id": 25,
+            "level": 16,
+            "moves": "Electro Ball · Quick Attack",
+            "ability": "Static",
+            "item": "None"
+          },
+          {
+            "id": 729,
+            "level": 17,
+            "moves": "Aqua Jet · Disarming Voice · Pound",
+            "ability": "Torrent",
+            "item": "Normalium Z"
+          }
+        ],
+        "Litten": [
+          {
+            "id": 25,
+            "level": 16,
+            "moves": "Electro Ball · Quick Attack",
+            "ability": "Static",
+            "item": "None"
+          },
+          {
+            "id": 723,
+            "level": 17,
+            "moves": "Razor Leaf · Peck · Tackle",
+            "ability": "Overgrow",
+            "item": "Normalium Z"
+          }
+        ],
+        "Popplio": [
+          {
+            "id": 25,
+            "level": 16,
+            "moves": "Electro Ball · Quick Attack",
+            "ability": "Static",
+            "item": "None"
+          },
+          {
+            "id": 726,
+            "level": 17,
+            "moves": "Fire Fang · Lick · Scratch",
+            "ability": "Blaze",
+            "item": "Normalium Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm-gladion-route5",
+      "name": "Gladion",
+      "location": "Route 5",
+      "category": "Rival",
+      "phase": "Akala — Brooklet Hill",
+      "sprite": "gladion",
+      "source": "https://www.serebii.net/sunmoon/gladion.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 41,
+          "level": 17,
+          "moves": "Bite · Wing Attack",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 772,
+          "level": 18,
+          "moves": "Tackle · Pursuit",
+          "ability": "Battle Armor",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "sm-wishiwashi",
+      "name": "Totem Wishiwashi",
+      "location": "Brooklet Hill",
+      "category": "Totem",
+      "phase": "Akala — Brooklet Hill",
+      "sprite": "totemwishiwashi",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Brooklet_Hill",
+      "note": "Defense +1; rain active. Listed allies are possible SOS helpers, not an ordinary trainer team. Waterium Z.",
+      "pokemonPortrait": 746,
+      "team": [
+        {
+          "id": 746,
+          "level": 20,
+          "moves": "Water Gun · Growl · Rain Dance · Soak",
+          "ability": "Schooling",
+          "item": "Sitrus Berry",
+          "displayName": "Wishiwashi (School Form)"
+        },
+        {
+          "id": 746,
+          "level": 18,
+          "moves": "Helping Hand · Feint Attack · Brine · Aqua Ring",
+          "ability": "Schooling",
+          "item": "None"
+        },
+        {
+          "id": 594,
+          "level": 18,
+          "moves": "Helping Hand · Double Slap · Heal Pulse · Water Gun",
+          "ability": "Healer",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "sm-hau-royal",
+      "name": "Hau",
+      "location": "Battle Royal Dome",
+      "category": "Rival",
+      "phase": "Akala — Wela Volcano & Lush Jungle",
+      "sprite": "hau",
+      "source": "https://www.serebii.net/sunmoon/hau.shtml",
+      "note": "Four-way Battle Royal; Hau is one of three opponents.",
+      "variants": {
+        "Rowlet": [
+          {
+            "id": 729,
+            "level": 19,
+            "moves": "Aqua Jet · Disarming Voice · Pound",
+            "ability": "Torrent",
+            "item": "Normalium Z"
+          }
+        ],
+        "Litten": [
+          {
+            "id": 723,
+            "level": 19,
+            "moves": "Razor Leaf · Peck · Tackle",
+            "ability": "Overgrow",
+            "item": "Normalium Z"
+          }
+        ],
+        "Popplio": [
+          {
+            "id": 726,
+            "level": 19,
+            "moves": "Fire Fang · Lick · Scratch",
+            "ability": "Blaze",
+            "item": "Normalium Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm-gladion-royal",
+      "name": "Gladion",
+      "location": "Battle Royal Dome",
+      "category": "Rival",
+      "phase": "Akala — Wela Volcano & Lush Jungle",
+      "sprite": "gladion",
+      "source": "https://www.serebii.net/sunmoon/gladion.shtml",
+      "note": "Same Battle Royal; only one Pokémon per opponent.",
+      "team": [
+        {
+          "id": 772,
+          "level": 19,
+          "moves": "Tackle · Pursuit",
+          "ability": "Battle Armor",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "sm-salazzle",
+      "name": "Totem Salazzle",
+      "location": "Wela Volcano Park",
+      "category": "Totem",
+      "phase": "Akala — Wela Volcano & Lush Jungle",
+      "sprite": "totemsalazzle",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Wela_Volcano_Park",
+      "note": "Sp. Def +1; Salandit is SOS ally. Firium Z.",
+      "pokemonPortrait": 758,
+      "team": [
+        {
+          "id": 758,
+          "level": 22,
+          "moves": "Torment · Venom Drench · Toxic · Flame Burst",
+          "ability": "Corrosion",
+          "item": "Petaya Berry"
+        },
+        {
+          "id": 757,
+          "level": 20,
+          "moves": "",
+          "ability": "",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "sm-lurantis",
+      "name": "Totem Lurantis",
+      "location": "Lush Jungle",
+      "category": "Totem",
+      "phase": "Akala — Wela Volcano & Lush Jungle",
+      "sprite": "totemlurantis",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Lush_Jungle",
+      "note": "Speed +2; Castform or Trumbeak may join via SOS. Grassium Z.",
+      "pokemonPortrait": 754,
+      "team": [
+        {
+          "id": 754,
+          "level": 24,
+          "moves": "Razor Leaf · X-Scissor · Solar Blade · Synthesis",
+          "ability": "Leaf Guard",
+          "item": "Power Herb"
+        },
+        {
+          "id": 351,
+          "level": 22,
+          "moves": "",
+          "ability": "Forecast",
+          "item": "None"
+        },
+        {
+          "id": 732,
+          "level": 22,
+          "moves": "",
+          "ability": "",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "sm-plumeria-memorial",
+      "name": "Plumeria",
+      "location": "Akala Outskirts",
+      "category": "Villain",
+      "phase": "Akala — Olivia & Aether visit",
+      "sprite": "plumeria",
+      "source": "https://www.serebii.net/sunmoon/teamskull.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 42,
+          "level": 25,
+          "moves": "Air Cutter · Confuse Ray",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 757,
+          "level": 26,
+          "moves": "Flame Burst · Double Slap · Poison Gas",
+          "ability": "",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "sm-olivia",
+      "name": "Olivia",
+      "location": "Ruins of Life",
+      "category": "Grand Trial",
+      "phase": "Akala — Olivia & Aether visit",
+      "sprite": "olivia",
+      "source": "https://www.serebii.net/sunmoon/grandtrials.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 299,
+          "level": 26,
+          "moves": "Rock Slide · Spark · Thunder Wave",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 525,
+          "level": 26,
+          "moves": "Rock Blast · Mud-Slap · Headbutt",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 745,
+          "level": 27,
+          "moves": "Bite · Rock Throw",
+          "ability": "",
+          "item": "Rockium Z",
+          "displayName": "Lycanroc (Midnight)"
+        }
+      ]
+    },
+    {
+      "id": "sm-nihilego",
+      "name": "Nihilego",
+      "location": "Aether Paradise",
+      "category": "Special",
+      "phase": "Akala — Olivia & Aether visit",
+      "sprite": "nihilego",
+      "source": "https://www.serebii.net/sunmoon/aetherfoundation.shtml",
+      "note": "Uncatchable story battle; Defense boost.",
+      "spriteId": 793,
+      "portraitUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/793.png",
+      "team": [
+        {
+          "id": 793,
+          "level": 27,
+          "moves": "Clear Smog · Psywave · Headbutt · Venoshock",
+          "ability": "Beast Boost",
+          "item": "None"
+        }
+      ],
+      "pokemonPortrait": 793,
+      "storyBoss": true
+    },
+    {
+      "id": "sm-hau-malie",
+      "name": "Hau",
+      "location": "Malie City",
+      "category": "Rival",
+      "phase": "Ula’ula — Hokulani",
+      "sprite": "hau",
+      "source": "https://www.serebii.net/sunmoon/hau.shtml",
+      "note": "",
+      "variants": {
+        "Rowlet": [
+          {
+            "id": 10100,
+            "level": 28,
+            "moves": "Electro Ball · Quick Attack · Psychic",
+            "ability": "Surge Surfer",
+            "item": "None",
+            "displayName": "Alolan Raichu"
+          },
+          {
+            "id": 136,
+            "level": 28,
+            "moves": "Fire Fang · Quick Attack",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 729,
+            "level": 29,
+            "moves": "Bubble Beam · Disarming Voice",
+            "ability": "Torrent",
+            "item": "Waterium Z"
+          }
+        ],
+        "Litten": [
+          {
+            "id": 10100,
+            "level": 28,
+            "moves": "Electro Ball · Quick Attack · Psychic",
+            "ability": "Surge Surfer",
+            "item": "None",
+            "displayName": "Alolan Raichu"
+          },
+          {
+            "id": 134,
+            "level": 28,
+            "moves": "Water Pulse · Quick Attack",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 723,
+            "level": 29,
+            "moves": "Razor Leaf · Pluck",
+            "ability": "Overgrow",
+            "item": "Grassium Z"
+          }
+        ],
+        "Popplio": [
+          {
+            "id": 10100,
+            "level": 28,
+            "moves": "Electro Ball · Quick Attack · Psychic",
+            "ability": "Surge Surfer",
+            "item": "None",
+            "displayName": "Alolan Raichu"
+          },
+          {
+            "id": 470,
+            "level": 28,
+            "moves": "Giga Drain · Quick Attack",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 726,
+            "level": 29,
+            "moves": "Fire Fang · Bite",
+            "ability": "Blaze",
+            "item": "Firium Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm-molayne",
+      "name": "Molayne",
+      "location": "Mount Hokulani",
+      "category": "Trial Captain",
+      "phase": "Ula’ula — Hokulani",
+      "sprite": "molayne",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Molayne",
+      "note": "",
+      "team": [
+        {
+          "id": 227,
+          "level": 29,
+          "ability": "Sturdy",
+          "moves": "Air Cutter · Metal Claw",
+          "item": "None"
+        },
+        {
+          "id": 375,
+          "level": 29,
+          "ability": "Clear Body",
+          "moves": "Zen Headbutt · Bullet Punch · Pursuit",
+          "item": "None"
+        },
+        {
+          "id": 10106,
+          "level": 30,
+          "ability": "Tangling Hair",
+          "moves": "Metal Claw · Mud Bomb · Sucker Punch",
+          "item": "None",
+          "displayName": "Alolan Dugtrio"
+        }
+      ]
+    },
+    {
+      "id": "sm-vikavolt",
+      "name": "Totem Vikavolt",
+      "location": "Hokulani Observatory",
+      "category": "Totem",
+      "phase": "Ula’ula — Hokulani",
+      "sprite": "totemvikavolt",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Hokulani_Observatory",
+      "note": "All five stats +1; Charjabug allies have Battery. Electrium Z.",
+      "pokemonPortrait": 738,
+      "team": [
+        {
+          "id": 738,
+          "level": 29,
+          "moves": "Vice Grip · Charge · Bug Bite · Spark",
+          "ability": "Levitate",
+          "item": "Occa Berry"
+        },
+        {
+          "id": 737,
+          "level": 28,
+          "moves": "",
+          "ability": "Battery",
+          "item": "None"
+        },
+        {
+          "id": 737,
+          "level": 28,
+          "moves": "",
+          "ability": "Battery",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "sm-guzma-malie",
+      "name": "Guzma",
+      "location": "Malie Garden",
+      "category": "Villain",
+      "phase": "Ula’ula — Hokulani",
+      "sprite": "guzma",
+      "source": "https://www.serebii.net/sunmoon/teamskull.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 768,
+          "level": 31,
+          "moves": "Swords Dance · Razor Shell · First Impression",
+          "ability": "Emergency Exit",
+          "item": "None"
+        },
+        {
+          "id": 168,
+          "level": 30,
+          "moves": "Fell Stinger · Sucker Punch · Shadow Sneak · Infestation",
+          "ability": "",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "sm-mimikyu",
+      "name": "Totem Mimikyu",
+      "location": "Thrifty Megamart",
+      "category": "Totem",
+      "phase": "Ula’ula — Ghost trial & Po Town",
+      "sprite": "totemmimikyu",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Thrifty_Megamart_(Abandoned_Site)",
+      "note": "All five stats +1; possible SOS allies shown. Ghostium Z.",
+      "pokemonPortrait": 778,
+      "team": [
+        {
+          "id": 778,
+          "level": 33,
+          "moves": "Shadow Claw · Play Rough · Astonish · Mimic",
+          "ability": "Disguise",
+          "item": "Lum Berry"
+        },
+        {
+          "id": 93,
+          "level": 27,
+          "moves": "",
+          "ability": "Levitate",
+          "item": "None"
+        },
+        {
+          "id": 94,
+          "level": 27,
+          "moves": "",
+          "ability": "Cursed Body",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "sm-plumeria-aetherhouse",
+      "name": "Plumeria",
+      "location": "Aether House",
+      "category": "Villain",
+      "phase": "Ula’ula — Ghost trial & Po Town",
+      "sprite": "plumeria",
+      "source": "https://www.serebii.net/sunmoon/teamskull.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 42,
+          "level": 34,
+          "moves": "Air Cutter · Confuse Ray · Poison Fang",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 758,
+          "level": 35,
+          "moves": "Flame Burst · Double Slap · Toxic · Dragon Rage",
+          "ability": "",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "sm-guzma-po",
+      "name": "Guzma",
+      "location": "Shady House",
+      "category": "Villain",
+      "phase": "Ula’ula — Ghost trial & Po Town",
+      "sprite": "guzma",
+      "source": "https://www.serebii.net/sunmoon/teamskull.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 768,
+          "level": 37,
+          "moves": "Swords Dance · Razor Shell · First Impression",
+          "ability": "Emergency Exit",
+          "item": "None"
+        },
+        {
+          "id": 168,
+          "level": 36,
+          "moves": "Fell Stinger · Sucker Punch · Shadow Sneak · Infestation",
+          "ability": "",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "sm-gladion-aetherhouse",
+      "name": "Gladion",
+      "location": "Aether House",
+      "category": "Rival",
+      "phase": "Ula’ula — Ghost trial & Po Town",
+      "sprite": "gladion",
+      "source": "https://www.serebii.net/sunmoon/gladion.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 42,
+          "level": 37,
+          "moves": "Acrobatics · Poison Fang",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 215,
+          "level": 37,
+          "moves": "Icy Wind · Metal Claw · Feint Attack · Quick Attack",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 772,
+          "level": 38,
+          "moves": "Pursuit · Crush Claw · X-Scissor",
+          "ability": "Battle Armor",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "sm-nanu",
+      "name": "Nanu",
+      "location": "Malie City ferry terminal",
+      "category": "Grand Trial",
+      "phase": "Ula’ula — Ghost trial & Po Town",
+      "sprite": "nanu",
+      "source": "https://www.serebii.net/sunmoon/grandtrials.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 302,
+          "level": 38,
+          "moves": "Power Gem · Shadow Ball · Fake Out",
+          "ability": "Keen Eye",
+          "item": "None"
+        },
+        {
+          "id": 552,
+          "level": 38,
+          "moves": "Crunch · Assurance · Swagger · Earthquake",
+          "ability": "Intimidate",
+          "item": "None"
+        },
+        {
+          "id": 10108,
+          "level": 39,
+          "moves": "Power Gem · Fake Out · Dark Pulse",
+          "ability": "Fur Coat",
+          "item": "Darkinium Z",
+          "displayName": "Alolan Persian"
+        }
+      ]
+    },
+    {
+      "id": "sm-faba",
+      "name": "Faba",
+      "location": "Aether Paradise",
+      "category": "Villain",
+      "phase": "Aether Paradise rescue",
+      "sprite": "faba",
+      "source": "https://www.serebii.net/sunmoon/aetherfoundation.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 80,
+          "level": 39,
+          "moves": "Yawn · Psychic · Amnesia · Headbutt",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 779,
+          "level": 39,
+          "moves": "Aqua Jet · Crunch · Psychic Fangs",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 97,
+          "level": 40,
+          "moves": "Psychic · Hypnosis · Disable · Nightmare",
+          "ability": "",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "sm-guzma-aether",
+      "name": "Guzma",
+      "location": "Aether Paradise",
+      "category": "Villain",
+      "phase": "Aether Paradise rescue",
+      "sprite": "guzma",
+      "source": "https://www.serebii.net/sunmoon/teamskull.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 768,
+          "level": 41,
+          "moves": "Swords Dance · Razor Shell · First Impression",
+          "ability": "Emergency Exit",
+          "item": "None"
+        },
+        {
+          "id": 168,
+          "level": 40,
+          "moves": "Fell Stinger · Sucker Punch · Shadow Sneak",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 284,
+          "level": 40,
+          "moves": "Air Slash · Bug Buzz",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 127,
+          "level": 40,
+          "moves": "Double Hit · Brick Break · X-Scissor",
+          "ability": "",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "sm-lusamine",
+      "name": "Lusamine",
+      "location": "Aether Paradise",
+      "category": "Villain",
+      "phase": "Aether Paradise rescue",
+      "sprite": "lusamine",
+      "source": "https://www.serebii.net/sunmoon/aetherfoundation.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 36,
+          "level": 41,
+          "moves": "Moonblast · Cosmic Power · Metronome",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 549,
+          "level": 41,
+          "moves": "Petal Dance · Teeter Dance · Stun Spore",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 429,
+          "level": 41,
+          "moves": "Shadow Ball · Mystical Fire · Power Gem",
+          "ability": "Levitate",
+          "item": "None"
+        },
+        {
+          "id": 350,
+          "level": 41,
+          "moves": "Hydro Pump · Safeguard · Flail",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 760,
+          "level": 41,
+          "moves": "Baby-Doll Eyes · Hammer Arm · Take Down",
+          "ability": "",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "sm-hapu",
+      "name": "Hapu",
+      "location": "Vast Poni Canyon",
+      "category": "Grand Trial",
+      "phase": "Poni — Grand trial & canyon",
+      "sprite": "hapu",
+      "source": "https://www.serebii.net/sunmoon/grandtrials.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 10106,
+          "level": 47,
+          "moves": "Iron Head · Earthquake · Sucker Punch · Sandstorm",
+          "ability": "Sand Veil",
+          "item": "None",
+          "displayName": "Alolan Dugtrio"
+        },
+        {
+          "id": 423,
+          "level": 47,
+          "moves": "Muddy Water · Mud Bomb · Recover",
+          "ability": "Sticky Hold",
+          "item": "None"
+        },
+        {
+          "id": 330,
+          "level": 47,
+          "moves": "Earth Power · Dragon Breath",
+          "ability": "Levitate",
+          "item": "None"
+        },
+        {
+          "id": 750,
+          "level": 48,
+          "moves": "Heavy Slam · Earthquake · Double Kick · Counter",
+          "ability": "",
+          "item": "Groundium Z"
+        }
+      ]
+    },
+    {
+      "id": "sm-kommoo",
+      "name": "Totem Kommo-o",
+      "location": "Vast Poni Canyon",
+      "category": "Totem",
+      "phase": "Poni — Grand trial & canyon",
+      "sprite": "totemkommo-o",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Vast_Poni_Canyon",
+      "note": "All five stats +1. SOS allies listed. Dragonium Z.",
+      "pokemonPortrait": 784,
+      "team": [
+        {
+          "id": 784,
+          "level": 45,
+          "moves": "Clanging Scales · Sky Uppercut · Flash Cannon · Protect",
+          "ability": "Soundproof",
+          "item": "Mental Herb"
+        },
+        {
+          "id": 783,
+          "level": 32,
+          "moves": "",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 212,
+          "level": 32,
+          "moves": "",
+          "ability": "",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "sm-lusamine-ultra",
+      "name": "Lusamine",
+      "location": "Ultra Space",
+      "category": "Villain",
+      "phase": "Ultra Space",
+      "sprite": "lusamine",
+      "source": "https://www.serebii.net/sunmoon/aetherfoundation.shtml",
+      "note": "Aura boosts: Clefable Sp. Def, Lilligant Sp. Atk, Mismagius Speed, Milotic Attack, Bewear Defense.",
+      "team": [
+        {
+          "id": 36,
+          "level": 50,
+          "moves": "Moonblast · Cosmic Power · Metronome · Moonlight",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 549,
+          "level": 50,
+          "moves": "Petal Dance · Teeter Dance · Stun Spore · Leech Seed",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 429,
+          "level": 50,
+          "moves": "Shadow Ball · Mystical Fire · Power Gem · Pain Split",
+          "ability": "Levitate",
+          "item": "None"
+        },
+        {
+          "id": 350,
+          "level": 50,
+          "moves": "Hydro Pump · Safeguard · Flail · Recover",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 760,
+          "level": 50,
+          "moves": "Baby-Doll Eyes · Hammer Arm · Take Down · Pain Split",
+          "ability": "",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "sm-gladion-lanakila",
+      "name": "Gladion",
+      "location": "Mount Lanakila",
+      "category": "Rival",
+      "phase": "Mount Lanakila & Pokémon League",
+      "sprite": "gladion",
+      "source": "https://www.serebii.net/sunmoon/gladion.shtml",
+      "note": "",
+      "variants": {
+        "Rowlet": [
+          {
+            "id": 169,
+            "level": 52,
+            "moves": "Acrobatics · Cross Poison",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 461,
+            "level": 52,
+            "moves": "Ice Shard · Night Slash · Metal Claw",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 448,
+            "level": 52,
+            "moves": "Aura Sphere · Metal Claw · Quick Attack",
+            "ability": "",
+            "item": "Steelium Z"
+          },
+          {
+            "id": 773,
+            "level": 53,
+            "moves": "Crunch · Crush Claw · X-Scissor · Multi-Attack",
+            "ability": "RKS System",
+            "item": "Fire Memory",
+            "displayName": "Silvally (Fire)"
+          }
+        ],
+        "Litten": [
+          {
+            "id": 169,
+            "level": 52,
+            "moves": "Acrobatics · Cross Poison",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 461,
+            "level": 52,
+            "moves": "Ice Shard · Night Slash · Metal Claw",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 448,
+            "level": 52,
+            "moves": "Aura Sphere · Metal Claw · Quick Attack",
+            "ability": "",
+            "item": "Steelium Z"
+          },
+          {
+            "id": 773,
+            "level": 53,
+            "moves": "Crunch · Crush Claw · X-Scissor · Multi-Attack",
+            "ability": "RKS System",
+            "item": "Water Memory",
+            "displayName": "Silvally (Water)"
+          }
+        ],
+        "Popplio": [
+          {
+            "id": 169,
+            "level": 52,
+            "moves": "Acrobatics · Cross Poison",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 461,
+            "level": 52,
+            "moves": "Ice Shard · Night Slash · Metal Claw",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 448,
+            "level": 52,
+            "moves": "Aura Sphere · Metal Claw · Quick Attack",
+            "ability": "",
+            "item": "Steelium Z"
+          },
+          {
+            "id": 773,
+            "level": 53,
+            "moves": "Crunch · Crush Claw · X-Scissor · Multi-Attack",
+            "ability": "RKS System",
+            "item": "Grass Memory",
+            "displayName": "Silvally (Grass)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm-hau-lanakila",
+      "name": "Hau",
+      "location": "Mount Lanakila",
+      "category": "Rival",
+      "phase": "Mount Lanakila & Pokémon League",
+      "sprite": "hau",
+      "source": "https://www.serebii.net/sunmoon/hau.shtml",
+      "note": "",
+      "variants": {
+        "Rowlet": [
+          {
+            "id": 10100,
+            "level": 53,
+            "moves": "Thunderbolt · Quick Attack · Psychic · Focus Blast",
+            "ability": "Surge Surfer",
+            "item": "None",
+            "displayName": "Alolan Raichu"
+          },
+          {
+            "id": 136,
+            "level": 53,
+            "moves": "Flare Blitz · Quick Attack · Charm · Baby-Doll Eyes",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 775,
+            "level": 53,
+            "moves": "Wood Hammer · Sucker Punch · Earthquake · Shadow Claw",
+            "ability": "Comatose",
+            "item": "None"
+          },
+          {
+            "id": 730,
+            "level": 54,
+            "moves": "Sparkling Aria · Moonblast · Hyper Voice",
+            "ability": "Torrent",
+            "item": "Waterium Z"
+          }
+        ],
+        "Litten": [
+          {
+            "id": 10100,
+            "level": 53,
+            "moves": "Thunderbolt · Quick Attack · Psychic · Focus Blast",
+            "ability": "Surge Surfer",
+            "item": "None",
+            "displayName": "Alolan Raichu"
+          },
+          {
+            "id": 134,
+            "level": 53,
+            "moves": "Hydro Pump · Quick Attack · Charm · Baby-Doll Eyes",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 775,
+            "level": 53,
+            "moves": "Wood Hammer · Sucker Punch · Earthquake · Shadow Claw",
+            "ability": "Comatose",
+            "item": "None"
+          },
+          {
+            "id": 724,
+            "level": 54,
+            "moves": "Spirit Shackle · Leaf Blade · Smack Down",
+            "ability": "Overgrow",
+            "item": "Grassium Z"
+          }
+        ],
+        "Popplio": [
+          {
+            "id": 10100,
+            "level": 53,
+            "moves": "Thunderbolt · Quick Attack · Psychic · Focus Blast",
+            "ability": "Surge Surfer",
+            "item": "None",
+            "displayName": "Alolan Raichu"
+          },
+          {
+            "id": 470,
+            "level": 53,
+            "moves": "Leaf Blade · Quick Attack · Charm · Baby-Doll Eyes",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 775,
+            "level": 53,
+            "moves": "Wood Hammer · Sucker Punch · Earthquake · Shadow Claw",
+            "ability": "Comatose",
+            "item": "None"
+          },
+          {
+            "id": 727,
+            "level": 54,
+            "moves": "Darkest Lariat · Flare Blitz · Earthquake",
+            "ability": "Blaze",
+            "item": "Firium Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm-hala-league",
+      "name": "Hala",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Mount Lanakila & Pokémon League",
+      "sprite": "hala",
+      "source": "https://www.serebii.net/sunmoon/elitefour.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 297,
+          "level": 54,
+          "moves": "Fake Out · Close Combat · Knock Off",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 57,
+          "level": 54,
+          "moves": "Cross Chop · Outrage · Punishment · Pursuit",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 760,
+          "level": 54,
+          "moves": "Hammer Arm · Brutal Swing",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 62,
+          "level": 54,
+          "moves": "Waterfall · Submission",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 740,
+          "level": 55,
+          "moves": "Ice Hammer · Close Combat",
+          "ability": "",
+          "item": "Fightinium Z"
+        }
+      ]
+    },
+    {
+      "id": "sm-olivia-league",
+      "name": "Olivia",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Mount Lanakila & Pokémon League",
+      "sprite": "olivia",
+      "source": "https://www.serebii.net/sunmoon/elitefour.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 369,
+          "level": 54,
+          "moves": "Hydro Pump · Ancient Power · Yawn",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 703,
+          "level": 54,
+          "moves": "Power Gem · Moonblast · Reflect",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 10111,
+          "level": 54,
+          "moves": "Thunder Punch · Rock Blast · Steamroller",
+          "ability": "",
+          "item": "None",
+          "displayName": "Alolan Golem"
+        },
+        {
+          "id": 476,
+          "level": 54,
+          "moves": "Earth Power · Power Gem · Thunder Wave · Sandstorm",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 745,
+          "level": 55,
+          "moves": "Crunch · Stone Edge · Counter · Rock Climb",
+          "ability": "",
+          "item": "Rockium Z"
+        }
+      ]
+    },
+    {
+      "id": "sm-acerola-league",
+      "name": "Acerola",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Mount Lanakila & Pokémon League",
+      "sprite": "acerola",
+      "source": "https://www.serebii.net/sunmoon/elitefour.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 302,
+          "level": 54,
+          "moves": "Shadow Claw · Zen Headbutt · Confuse Ray · Fake Out",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 426,
+          "level": 54,
+          "moves": "Ominous Wind · Focus Energy · Amnesia · Baton Pass",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 781,
+          "level": 54,
+          "moves": "Slam · Shadow Ball · Energy Ball · Whirlpool",
+          "ability": "Steelworker",
+          "item": "None"
+        },
+        {
+          "id": 478,
+          "level": 54,
+          "moves": "Blizzard · Shadow Ball · Confuse Ray · Ice Shard",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 770,
+          "level": 55,
+          "moves": "Shadow Ball · Earth Power · Giga Drain · Iron Defense",
+          "ability": "",
+          "item": "Ghostium Z"
+        }
+      ]
+    },
+    {
+      "id": "sm-kahili-league",
+      "name": "Kahili",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Mount Lanakila & Pokémon League",
+      "sprite": "kahili",
+      "source": "https://www.serebii.net/sunmoon/elitefour.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 227,
+          "level": 54,
+          "moves": "Slash · Steel Wing · Feint · Spikes",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 169,
+          "level": 54,
+          "moves": "Air Slash · Swift · Supersonic · Poison Fang",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 741,
+          "level": 54,
+          "moves": "Revelation Dance · Teeter Dance · Air Slash · Feather Dance",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 630,
+          "level": 54,
+          "moves": "Bone Rush · Brave Bird · Punishment · Flatter",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 733,
+          "level": 55,
+          "moves": "Bullet Seed · Rock Blast · Beak Blast · Screech",
+          "ability": "",
+          "item": "Flyinium Z"
+        }
+      ]
+    },
+    {
+      "id": "sm-kukui",
+      "name": "Kukui",
+      "location": "Pokémon League",
+      "category": "Champion",
+      "phase": "Mount Lanakila & Pokémon League",
+      "sprite": "kukui",
+      "source": "https://www.serebii.net/sunmoon/elitefour.shtml",
+      "note": "",
+      "variants": {
+        "Rowlet": [
+          {
+            "id": 745,
+            "level": 57,
+            "moves": "Stone Edge · Accelerock · Crunch · Stealth Rock",
+            "ability": "Keen Eye",
+            "item": "None",
+            "displayName": "Lycanroc (Midday)"
+          },
+          {
+            "id": 10104,
+            "level": 56,
+            "moves": "Dazzling Gleam · Blizzard · Ice Shard · Safeguard",
+            "ability": "Snow Cloak",
+            "item": "None",
+            "displayName": "Alolan Ninetales"
+          },
+          {
+            "id": 628,
+            "level": 56,
+            "moves": "Crush Claw · Brave Bird · Whirlwind · Tailwind",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 462,
+            "level": 56,
+            "moves": "Thunderbolt · Flash Cannon · Thunder Wave · Mirror Coat",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 143,
+            "level": 56,
+            "moves": "Body Slam · Crunch · Heavy Slam · High Horsepower",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 727,
+            "level": 58,
+            "moves": "Flare Blitz · Darkest Lariat · Outrage · Cross Chop",
+            "ability": "Blaze",
+            "item": "Firium Z"
+          }
+        ],
+        "Litten": [
+          {
+            "id": 745,
+            "level": 57,
+            "moves": "Stone Edge · Accelerock · Crunch · Stealth Rock",
+            "ability": "Keen Eye",
+            "item": "None",
+            "displayName": "Lycanroc (Midday)"
+          },
+          {
+            "id": 10104,
+            "level": 56,
+            "moves": "Dazzling Gleam · Blizzard · Ice Shard · Safeguard",
+            "ability": "Snow Cloak",
+            "item": "None",
+            "displayName": "Alolan Ninetales"
+          },
+          {
+            "id": 628,
+            "level": 56,
+            "moves": "Crush Claw · Brave Bird · Whirlwind · Tailwind",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 462,
+            "level": 56,
+            "moves": "Thunderbolt · Flash Cannon · Thunder Wave · Mirror Coat",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 143,
+            "level": 56,
+            "moves": "Body Slam · Crunch · Heavy Slam · High Horsepower",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 730,
+            "level": 58,
+            "moves": "Sparkling Aria · Moonblast · Aqua Jet · Hyper Voice",
+            "ability": "Torrent",
+            "item": "Waterium Z"
+          }
+        ],
+        "Popplio": [
+          {
+            "id": 745,
+            "level": 57,
+            "moves": "Stone Edge · Accelerock · Crunch · Stealth Rock",
+            "ability": "Keen Eye",
+            "item": "None",
+            "displayName": "Lycanroc (Midday)"
+          },
+          {
+            "id": 10104,
+            "level": 56,
+            "moves": "Dazzling Gleam · Blizzard · Ice Shard · Safeguard",
+            "ability": "Snow Cloak",
+            "item": "None",
+            "displayName": "Alolan Ninetales"
+          },
+          {
+            "id": 628,
+            "level": 56,
+            "moves": "Crush Claw · Brave Bird · Whirlwind · Tailwind",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 462,
+            "level": 56,
+            "moves": "Thunderbolt · Flash Cannon · Thunder Wave · Mirror Coat",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 143,
+            "level": 56,
+            "moves": "Body Slam · Crunch · Heavy Slam · High Horsepower",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 724,
+            "level": 58,
+            "moves": "Leaf Blade · Spirit Shackle · Brave Bird · Sucker Punch",
+            "ability": "Overgrow",
+            "item": "Grassium Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm-hala-rematch",
+      "name": "Hala",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Postgame — League rematches",
+      "sprite": "hala",
+      "source": "https://www.serebii.net/sunmoon/elitefour.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 297,
+          "level": 63,
+          "moves": "Fake Out · Close Combat · Knock Off · Heavy Slam",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 57,
+          "level": 63,
+          "moves": "Cross Chop · Rock Slide · Punishment · Stomping Tantrum",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 760,
+          "level": 63,
+          "moves": "Hammer Arm · Brutal Swing · Dragon Claw · Shadow Claw",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 62,
+          "level": 63,
+          "moves": "Waterfall · Brick Break · Poison Jab · Payback",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 740,
+          "level": 63,
+          "moves": "Ice Hammer · Close Combat · Stone Edge · Earthquake",
+          "ability": "",
+          "item": "Fightinium Z"
+        }
+      ]
+    },
+    {
+      "id": "sm-olivia-rematch",
+      "name": "Olivia",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Postgame — League rematches",
+      "sprite": "olivia",
+      "source": "https://www.serebii.net/sunmoon/elitefour.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 369,
+          "level": 63,
+          "moves": "Head Smash · Waterfall · Yawn · Earthquake",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 703,
+          "level": 63,
+          "moves": "Power Gem · Moonblast · Reflect · Stealth Rock",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 10111,
+          "level": 63,
+          "moves": "Thunder Punch · Stone Edge · Earthquake · Heavy Slam",
+          "ability": "",
+          "item": "None",
+          "displayName": "Alolan Golem"
+        },
+        {
+          "id": 476,
+          "level": 63,
+          "moves": "Earth Power · Power Gem · Dazzling Gleam · Flash Cannon",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 745,
+          "level": 63,
+          "moves": "Crunch · Stone Edge · Brick Break · Rock Climb",
+          "ability": "",
+          "item": "Rockium Z"
+        }
+      ]
+    },
+    {
+      "id": "sm-acerola-rematch",
+      "name": "Acerola",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Postgame — League rematches",
+      "sprite": "acerola",
+      "source": "https://www.serebii.net/sunmoon/elitefour.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 302,
+          "level": 63,
+          "moves": "Shadow Claw · Zen Headbutt · Brick Break · Fake Out",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 426,
+          "level": 63,
+          "moves": "Shadow Ball · Thunderbolt · Psychic · Will-O-Wisp",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 781,
+          "level": 63,
+          "moves": "Phantom Force · Heavy Slam · Earthquake · Brutal Swing",
+          "ability": "Steelworker",
+          "item": "None"
+        },
+        {
+          "id": 478,
+          "level": 63,
+          "moves": "Blizzard · Shadow Ball · Thunderbolt · Ice Shard",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 770,
+          "level": 63,
+          "moves": "Shadow Ball · Earth Power · Sludge Bomb · Giga Drain",
+          "ability": "",
+          "item": "Ghostium Z"
+        }
+      ]
+    },
+    {
+      "id": "sm-kahili-rematch",
+      "name": "Kahili",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Postgame — League rematches",
+      "sprite": "kahili",
+      "source": "https://www.serebii.net/sunmoon/elitefour.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 227,
+          "level": 63,
+          "moves": "Steel Wing · Night Slash · Rock Slide · Spikes",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 169,
+          "level": 63,
+          "moves": "Air Slash · Shadow Ball · Dark Pulse · Sludge Bomb",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 741,
+          "level": 63,
+          "moves": "Revelation Dance · Teeter Dance · Air Slash · Feather Dance",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 630,
+          "level": 63,
+          "moves": "Snarl · Air Slash · Roost · Toxic",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 733,
+          "level": 63,
+          "moves": "Bullet Seed · Rock Blast · Beak Blast · Brick Break",
+          "ability": "",
+          "item": "Flyinium Z"
+        }
+      ]
+    },
+    {
+      "id": "sm-defense-hau",
+      "name": "Hau",
+      "location": "Pokémon League",
+      "category": "Postgame",
+      "phase": "Postgame — Title defense",
+      "sprite": "hau",
+      "source": "https://www.serebii.net/sunmoon/elitefour.shtml",
+      "note": "Possible Champion title-defense challenger; not a fixed sequence.",
+      "variants": {
+        "Rowlet": [
+          {
+            "id": 10100,
+            "level": 63,
+            "moves": "Thunderbolt · Quick Attack · Psychic · Focus Blast",
+            "ability": "Surge Surfer",
+            "item": "None",
+            "displayName": "Alolan Raichu"
+          },
+          {
+            "id": 136,
+            "level": 63,
+            "moves": "Flare Blitz · Quick Attack · Charm · Baby-Doll Eyes",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 775,
+            "level": 63,
+            "moves": "Wood Hammer · Sucker Punch · Earthquake · Shadow Claw",
+            "ability": "Comatose",
+            "item": "None"
+          },
+          {
+            "id": 740,
+            "level": 63,
+            "moves": "Close Combat · Ice Hammer · Stone Edge · Brutal Swing",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 730,
+            "level": 63,
+            "moves": "Sparkling Aria · Moonblast · Hyper Voice",
+            "ability": "Torrent",
+            "item": "Waterium Z"
+          }
+        ],
+        "Litten": [
+          {
+            "id": 10100,
+            "level": 63,
+            "moves": "Thunderbolt · Quick Attack · Psychic · Focus Blast",
+            "ability": "Surge Surfer",
+            "item": "None",
+            "displayName": "Alolan Raichu"
+          },
+          {
+            "id": 134,
+            "level": 63,
+            "moves": "Hydro Pump · Quick Attack · Charm · Baby-Doll Eyes",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 775,
+            "level": 63,
+            "moves": "Wood Hammer · Sucker Punch · Earthquake · Shadow Claw",
+            "ability": "Comatose",
+            "item": "None"
+          },
+          {
+            "id": 740,
+            "level": 63,
+            "moves": "Close Combat · Ice Hammer · Stone Edge · Brutal Swing",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 724,
+            "level": 63,
+            "moves": "Spirit Shackle · Leaf Blade · Smack Down",
+            "ability": "Overgrow",
+            "item": "Grassium Z"
+          }
+        ],
+        "Popplio": [
+          {
+            "id": 10100,
+            "level": 63,
+            "moves": "Thunderbolt · Quick Attack · Psychic · Focus Blast",
+            "ability": "Surge Surfer",
+            "item": "None",
+            "displayName": "Alolan Raichu"
+          },
+          {
+            "id": 470,
+            "level": 63,
+            "moves": "Leaf Blade · Quick Attack · Charm · Baby-Doll Eyes",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 775,
+            "level": 63,
+            "moves": "Wood Hammer · Sucker Punch · Earthquake · Shadow Claw",
+            "ability": "Comatose",
+            "item": "None"
+          },
+          {
+            "id": 740,
+            "level": 63,
+            "moves": "Close Combat · Ice Hammer · Stone Edge · Brutal Swing",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 727,
+            "level": 63,
+            "moves": "Darkest Lariat · Flare Blitz · Earthquake",
+            "ability": "Blaze",
+            "item": "Firium Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm-defense-sophocles",
+      "name": "Sophocles",
+      "location": "Pokémon League",
+      "category": "Postgame",
+      "phase": "Postgame — Title defense",
+      "sprite": "sophocles",
+      "source": "https://www.serebii.net/sunmoon/elitefour.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 777,
+          "level": 61,
+          "ability": "",
+          "moves": "Electric Terrain · Zing Zap · Spiky Shield · Fell Stinger",
+          "item": "None"
+        },
+        {
+          "id": 462,
+          "level": 61,
+          "ability": "",
+          "moves": "Flash Cannon · Discharge · Tri Attack · Reflect",
+          "item": "None"
+        },
+        {
+          "id": 466,
+          "level": 61,
+          "ability": "",
+          "moves": "Thunder Punch · Giga Impact · Fire Punch · Quick Attack",
+          "item": "None"
+        },
+        {
+          "id": 738,
+          "level": 61,
+          "ability": "Levitate",
+          "moves": "Bug Buzz · Thunderbolt · Air Slash · Guillotine",
+          "item": "None"
+        },
+        {
+          "id": 10111,
+          "level": 61,
+          "ability": "",
+          "moves": "Stone Edge · Steamroller · Thunder Punch · Heavy Slam",
+          "item": "None",
+          "displayName": "Alolan Golem"
+        }
+      ]
+    },
+    {
+      "id": "sm-defense-ryuki",
+      "name": "Ryuki",
+      "location": "Pokémon League",
+      "category": "Postgame",
+      "phase": "Postgame — Title defense",
+      "sprite": "ryuki",
+      "source": "https://www.serebii.net/sunmoon/elitefour.shtml",
+      "note": "Possible Champion title-defense challenger; not a fixed sequence.",
+      "team": [
+        {
+          "id": 445,
+          "level": 61,
+          "moves": "Dragon Claw · Crunch · Earthquake · Poison Jab",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 780,
+          "level": 61,
+          "moves": "Dragon Pulse · Hyper Voice · Blizzard · Thunder",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 776,
+          "level": 61,
+          "moves": "Overheat · Dragon Pulse · Fire Blast · Focus Blast",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 149,
+          "level": 61,
+          "moves": "Hurricane · Dragon Rush · Fire Punch · Thunder Punch",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 784,
+          "level": 61,
+          "moves": "Clanging Scales · Focus Blast · Flash Cannon · Flamethrower",
+          "ability": "",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "sm-defense-gladion",
+      "name": "Gladion",
+      "location": "Pokémon League",
+      "category": "Postgame",
+      "phase": "Postgame — Title defense",
+      "sprite": "gladion",
+      "source": "https://www.serebii.net/sunmoon/elitefour.shtml",
+      "note": "Possible Champion title-defense challenger; not a fixed sequence.",
+      "variants": {
+        "Rowlet": [
+          {
+            "id": 169,
+            "level": 63,
+            "moves": "Acrobatics · Cross Poison · X-Scissor · Steel Wing",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 461,
+            "level": 63,
+            "moves": "Ice Shard · Night Slash · Brick Break · Shadow Claw",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 474,
+            "level": 63,
+            "moves": "Tri Attack · Dark Pulse · Ice Beam · Thunderbolt",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 448,
+            "level": 63,
+            "moves": "Aura Sphere · Flash Cannon · Extreme Speed · Psychic",
+            "ability": "",
+            "item": "Steelium Z"
+          },
+          {
+            "id": 773,
+            "level": 63,
+            "moves": "Crunch · Crush Claw · X-Scissor · Multi-Attack",
+            "ability": "RKS System",
+            "item": "Fire Memory",
+            "displayName": "Silvally (Fire)"
+          }
+        ],
+        "Litten": [
+          {
+            "id": 169,
+            "level": 63,
+            "moves": "Acrobatics · Cross Poison · X-Scissor · Steel Wing",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 461,
+            "level": 63,
+            "moves": "Ice Shard · Night Slash · Brick Break · Shadow Claw",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 474,
+            "level": 63,
+            "moves": "Tri Attack · Dark Pulse · Ice Beam · Thunderbolt",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 448,
+            "level": 63,
+            "moves": "Aura Sphere · Flash Cannon · Extreme Speed · Psychic",
+            "ability": "",
+            "item": "Steelium Z"
+          },
+          {
+            "id": 773,
+            "level": 63,
+            "moves": "Crunch · Crush Claw · X-Scissor · Multi-Attack",
+            "ability": "RKS System",
+            "item": "Water Memory",
+            "displayName": "Silvally (Water)"
+          }
+        ],
+        "Popplio": [
+          {
+            "id": 169,
+            "level": 63,
+            "moves": "Acrobatics · Cross Poison · X-Scissor · Steel Wing",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 461,
+            "level": 63,
+            "moves": "Ice Shard · Night Slash · Brick Break · Shadow Claw",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 474,
+            "level": 63,
+            "moves": "Tri Attack · Dark Pulse · Ice Beam · Thunderbolt",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 448,
+            "level": 63,
+            "moves": "Aura Sphere · Flash Cannon · Extreme Speed · Psychic",
+            "ability": "",
+            "item": "Steelium Z"
+          },
+          {
+            "id": 773,
+            "level": 63,
+            "moves": "Crunch · Crush Claw · X-Scissor · Multi-Attack",
+            "ability": "RKS System",
+            "item": "Grass Memory",
+            "displayName": "Silvally (Grass)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm-defense-molayne",
+      "name": "Molayne",
+      "location": "Pokémon League",
+      "category": "Postgame",
+      "phase": "Postgame — Title defense",
+      "sprite": "molayne",
+      "source": "https://www.serebii.net/sunmoon/elitefour.shtml",
+      "note": "Possible Champion title-defense challenger; not a fixed sequence.",
+      "team": [
+        {
+          "id": 227,
+          "level": 61,
+          "moves": "Night Slash · Steel Wing · Aerial Ace · Spikes",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 10102,
+          "level": 61,
+          "moves": "Icicle Crash · Gyro Ball · Earthquake · Shadow Claw",
+          "ability": "",
+          "item": "None",
+          "displayName": "Alolan Sandslash"
+        },
+        {
+          "id": 462,
+          "level": 61,
+          "moves": "Flash Cannon · Thunderbolt · Tri Attack · Screech",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 376,
+          "level": 61,
+          "moves": "Hammer Arm · Meteor Mash · Bullet Punch · Zen Headbutt",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 10106,
+          "level": 61,
+          "moves": "Earthquake · Iron Head · Sucker Punch · Fissure",
+          "ability": "",
+          "item": "None",
+          "displayName": "Alolan Dugtrio"
+        }
+      ]
+    },
+    {
+      "id": "sm-defense-plumeria",
+      "name": "Plumeria",
+      "location": "Pokémon League",
+      "category": "Postgame",
+      "phase": "Postgame — Title defense",
+      "sprite": "plumeria",
+      "source": "https://www.serebii.net/sunmoon/elitefour.shtml",
+      "note": "Possible Champion title-defense challenger; not a fixed sequence.",
+      "team": [
+        {
+          "id": 94,
+          "level": 61,
+          "moves": "Shadow Ball · Dark Pulse · Sludge Bomb · Dazzling Gleam",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 10113,
+          "level": 61,
+          "moves": "Venoshock · Brick Break · Toxic · Rock Slide",
+          "ability": "",
+          "item": "None",
+          "displayName": "Alolan Muk"
+        },
+        {
+          "id": 169,
+          "level": 61,
+          "moves": "Leech Life · Fly · Poison Fang · Protect",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 748,
+          "level": 61,
+          "moves": "Liquidation · Baneful Bunker · Recover · Poison Jab",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 758,
+          "level": 61,
+          "moves": "Sludge Bomb · Flamethrower · Dragon Pulse · Protect",
+          "ability": "",
+          "item": "Poisonium Z"
+        }
+      ]
+    },
+    {
+      "id": "sm-defense-faba",
+      "name": "Faba",
+      "location": "Pokémon League",
+      "category": "Postgame",
+      "phase": "Postgame — Title defense",
+      "sprite": "faba",
+      "source": "https://www.serebii.net/sunmoon/elitefour.shtml",
+      "note": "Possible Champion title-defense challenger; not a fixed sequence.",
+      "team": [
+        {
+          "id": 80,
+          "level": 61,
+          "moves": "Yawn · Psychic · Amnesia · Ice Beam",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 779,
+          "level": 61,
+          "moves": "Aqua Jet · Crunch · Psychic Fangs · Screech",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 10100,
+          "level": 61,
+          "moves": "Psychic · Thunderbolt · Quick Attack · Nuzzle",
+          "ability": "Surge Surfer",
+          "item": "None",
+          "displayName": "Alolan Raichu"
+        },
+        {
+          "id": 65,
+          "level": 61,
+          "moves": "Psychic · Psyshock · Disable · Dazzling Gleam",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 97,
+          "level": 61,
+          "moves": "Psychic · Hypnosis · Focus Blast · Dream Eater",
+          "ability": "",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "sm-defense-hapu",
+      "name": "Hapu",
+      "location": "Pokémon League",
+      "category": "Postgame",
+      "phase": "Postgame — Title defense",
+      "sprite": "hapu",
+      "source": "https://www.serebii.net/sunmoon/elitefour.shtml",
+      "note": "Possible Champion title-defense challenger; not a fixed sequence.",
+      "team": [
+        {
+          "id": 10106,
+          "level": 63,
+          "moves": "Iron Head · Earthquake · Sandstorm · Rock Slide",
+          "ability": "",
+          "item": "None",
+          "displayName": "Alolan Dugtrio"
+        },
+        {
+          "id": 423,
+          "level": 63,
+          "moves": "Muddy Water · Mud Bomb · Sludge Wave · Ice Beam",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 553,
+          "level": 63,
+          "moves": "Earthquake · Crunch · Dragon Claw · Aerial Ace",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 330,
+          "level": 63,
+          "moves": "Dragon Rush · Earthquake · Stone Edge · Steel Wing",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 750,
+          "level": 63,
+          "moves": "Heavy Slam · Earthquake · Payback · Rock Slide",
+          "ability": "",
+          "item": "Groundium Z"
+        }
+      ]
+    },
+    {
+      "id": "sm-defense-tristan",
+      "name": "Tristan",
+      "location": "Pokémon League",
+      "category": "Postgame",
+      "phase": "Postgame — Title defense",
+      "sprite": "youngster-gen7",
+      "source": "https://www.serebii.net/sunmoon/elitefour.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 587,
+          "level": 59,
+          "ability": "",
+          "moves": "Volt Switch · Quick Attack · Acrobatics · Thunder Wave",
+          "item": "None"
+        },
+        {
+          "id": 319,
+          "level": 59,
+          "ability": "",
+          "moves": "Aqua Jet · Night Slash · Waterfall · Ice Fang",
+          "item": "None"
+        },
+        {
+          "id": 10114,
+          "level": 59,
+          "ability": "",
+          "moves": "Wood Hammer · Dragon Hammer · Earthquake · Brutal Swing",
+          "item": "None",
+          "displayName": "Alolan Exeggutor"
+        },
+        {
+          "id": 467,
+          "level": 59,
+          "ability": "",
+          "moves": "Flamethrower · Focus Blast · Thunderbolt · Will-O-Wisp",
+          "item": "None"
+        },
+        {
+          "id": 128,
+          "level": 59,
+          "ability": "",
+          "moves": "Giga Impact · Rock Slide · Earthquake · Pursuit",
+          "item": "Normalium Z"
+        }
+      ]
+    },
+    {
+      "id": "sm-defense-kukui",
+      "name": "Kukui",
+      "location": "Pokémon League",
+      "category": "Postgame",
+      "phase": "Postgame — Title defense",
+      "sprite": "kukui",
+      "source": "https://www.serebii.net/sunmoon/elitefour.shtml",
+      "note": "Possible title-defense opponent.",
+      "variants": {
+        "Rowlet": [
+          {
+            "id": 745,
+            "level": 65,
+            "moves": "Stone Edge · Accelerock · Crunch · Stealth Rock",
+            "ability": "Keen Eye",
+            "item": "None",
+            "displayName": "Lycanroc (Midday)"
+          },
+          {
+            "id": 10104,
+            "level": 65,
+            "moves": "Dazzling Gleam · Blizzard · Ice Shard · Safeguard",
+            "ability": "Snow Cloak",
+            "item": "None",
+            "displayName": "Alolan Ninetales"
+          },
+          {
+            "id": 628,
+            "level": 65,
+            "moves": "Crush Claw · Brave Bird · Whirlwind · Tailwind",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 462,
+            "level": 65,
+            "moves": "Thunderbolt · Flash Cannon · Thunder Wave · Mirror Coat",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 143,
+            "level": 65,
+            "moves": "Body Slam · Crunch · Heavy Slam · High Horsepower",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 727,
+            "level": 65,
+            "moves": "Flare Blitz · Darkest Lariat · Outrage · Cross Chop",
+            "ability": "Blaze",
+            "item": "Firium Z"
+          }
+        ],
+        "Litten": [
+          {
+            "id": 745,
+            "level": 65,
+            "moves": "Stone Edge · Accelerock · Crunch · Stealth Rock",
+            "ability": "Keen Eye",
+            "item": "None",
+            "displayName": "Lycanroc (Midday)"
+          },
+          {
+            "id": 10104,
+            "level": 65,
+            "moves": "Dazzling Gleam · Blizzard · Ice Shard · Safeguard",
+            "ability": "Snow Cloak",
+            "item": "None",
+            "displayName": "Alolan Ninetales"
+          },
+          {
+            "id": 628,
+            "level": 65,
+            "moves": "Crush Claw · Brave Bird · Whirlwind · Tailwind",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 462,
+            "level": 65,
+            "moves": "Thunderbolt · Flash Cannon · Thunder Wave · Mirror Coat",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 143,
+            "level": 65,
+            "moves": "Body Slam · Crunch · Heavy Slam · High Horsepower",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 730,
+            "level": 65,
+            "moves": "Sparkling Aria · Moonblast · Aqua Jet · Hyper Voice",
+            "ability": "Torrent",
+            "item": "Waterium Z"
+          }
+        ],
+        "Popplio": [
+          {
+            "id": 745,
+            "level": 65,
+            "moves": "Stone Edge · Accelerock · Crunch · Stealth Rock",
+            "ability": "Keen Eye",
+            "item": "None",
+            "displayName": "Lycanroc (Midday)"
+          },
+          {
+            "id": 10104,
+            "level": 65,
+            "moves": "Dazzling Gleam · Blizzard · Ice Shard · Safeguard",
+            "ability": "Snow Cloak",
+            "item": "None",
+            "displayName": "Alolan Ninetales"
+          },
+          {
+            "id": 628,
+            "level": 65,
+            "moves": "Crush Claw · Brave Bird · Whirlwind · Tailwind",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 462,
+            "level": 65,
+            "moves": "Thunderbolt · Flash Cannon · Thunder Wave · Mirror Coat",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 143,
+            "level": 65,
+            "moves": "Body Slam · Crunch · Heavy Slam · High Horsepower",
+            "ability": "",
+            "item": "None"
+          },
+          {
+            "id": 724,
+            "level": 65,
+            "moves": "Leaf Blade · Spirit Shackle · Brave Bird · Sucker Punch",
+            "ability": "Overgrow",
+            "item": "Grassium Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm-guzma-rematch",
+      "name": "Guzma",
+      "location": "Hau’oli City beachfront",
+      "category": "Postgame",
+      "phase": "Postgame — Special battles",
+      "sprite": "guzma",
+      "source": "https://www.serebii.net/sunmoon/teamskull.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 768,
+          "level": 63,
+          "moves": "Sucker Punch · Waterfall · First Impression",
+          "ability": "Emergency Exit",
+          "item": "None"
+        },
+        {
+          "id": 168,
+          "level": 63,
+          "moves": "Fell Stinger · Sucker Punch · Toxic Thread · Cross Poison",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 127,
+          "level": 63,
+          "moves": "Guillotine · Storm Throw · X-Scissor · Stone Edge",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 284,
+          "level": 63,
+          "moves": "Air Slash · Bug Buzz · Ice Beam · Energy Ball",
+          "ability": "",
+          "item": "None"
+        },
+        {
+          "id": 212,
+          "level": 63,
+          "moves": "X-Scissor · Iron Head · Night Slash · Bullet Punch",
+          "ability": "",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "sm-anabel",
+      "name": "Anabel",
+      "location": "Route 8 motel",
+      "category": "Postgame",
+      "phase": "Postgame — Ultra Beast missions",
+      "sprite": "anabel",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Anabel",
+      "note": "",
+      "team": [
+        {
+          "id": 65,
+          "level": 61,
+          "ability": "Inner Focus",
+          "moves": "Psychic · Focus Blast · Psyshock · Disable",
+          "item": "None"
+        },
+        {
+          "id": 461,
+          "level": 61,
+          "ability": "",
+          "moves": "Night Slash · Quick Attack · X-Scissor · Brick Break",
+          "item": "None"
+        },
+        {
+          "id": 429,
+          "level": 61,
+          "ability": "Levitate",
+          "moves": "Shadow Ball · Dazzling Gleam · Energy Ball · Thunderbolt",
+          "item": "None"
+        },
+        {
+          "id": 373,
+          "level": 61,
+          "ability": "",
+          "moves": "Dragon Claw · Zen Headbutt · Fire Fang · Thunder Fang",
+          "item": "None"
+        },
+        {
+          "id": 143,
+          "level": 61,
+          "ability": "",
+          "moves": "Body Slam · Crunch · Heavy Slam · Yawn",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "sm-mina-ub",
+      "name": "Mina",
+      "location": "Route 8 motel",
+      "category": "Postgame",
+      "phase": "Postgame — Ultra Beast missions",
+      "sprite": "mina",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Mina",
+      "note": "",
+      "team": [
+        {
+          "id": 707,
+          "level": 61,
+          "ability": "Prankster",
+          "moves": "Dazzling Gleam · Flash Cannon · Reflect · Light Screen",
+          "item": "None"
+        },
+        {
+          "id": 210,
+          "level": 61,
+          "ability": "Intimidate",
+          "moves": "Crunch · Play Rough · Earthquake · Stone Edge",
+          "item": "None"
+        },
+        {
+          "id": 756,
+          "level": 61,
+          "ability": "",
+          "moves": "Spore · Moonblast · Dream Eater · Giga Drain",
+          "item": "None"
+        },
+        {
+          "id": 40,
+          "level": 61,
+          "ability": "",
+          "moves": "Dazzling Gleam · Hyper Voice · Flamethrower · Ice Beam",
+          "item": "None"
+        },
+        {
+          "id": 743,
+          "level": 61,
+          "ability": "Shield Dust",
+          "moves": "Pollen Puff · Dazzling Gleam · Psychic · Energy Ball",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "id": "sm-nanu-ub",
+      "name": "Nanu",
+      "location": "Seafolk Village",
+      "category": "Postgame",
+      "phase": "Postgame — Ultra Beast missions",
+      "sprite": "nanu",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Nanu",
+      "note": "",
+      "team": [
+        {
+          "id": 302,
+          "level": 63,
+          "ability": "Keen Eye",
+          "moves": "Power Gem · Shadow Ball · Dark Pulse · Toxic",
+          "item": "None"
+        },
+        {
+          "id": 553,
+          "level": 63,
+          "ability": "Intimidate",
+          "moves": "Crunch · Aerial Ace · Dragon Claw · Earthquake",
+          "item": "None"
+        },
+        {
+          "id": 430,
+          "level": 63,
+          "ability": "Insomnia",
+          "moves": "Aerial Ace · Sucker Punch · Psychic · Snarl",
+          "item": "None"
+        },
+        {
+          "id": 359,
+          "level": 63,
+          "ability": "Super Luck",
+          "moves": "Psycho Cut · Sucker Punch · Aerial Ace · Night Slash",
+          "item": "None"
+        },
+        {
+          "id": 10108,
+          "level": 63,
+          "ability": "Fur Coat",
+          "moves": "Power Gem · Fake Out · Dark Pulse",
+          "item": "Darkinium Z",
+          "displayName": "Alolan Persian"
+        }
+      ]
+    },
+    {
+      "id": "sm-red",
+      "name": "Red",
+      "location": "Battle Tree entrance",
+      "category": "Postgame",
+      "phase": "Postgame — Battle Tree",
+      "sprite": "red-gen7",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Red_(game)",
+      "note": "Choose Red OR Blue on the first visit, not both.",
+      "team": [
+        {
+          "id": 25,
+          "level": 70,
+          "ability": "Static",
+          "moves": "Volt Tackle · Quick Attack · Light Screen · Nuzzle",
+          "item": "Light Ball"
+        },
+        {
+          "id": 131,
+          "level": 69,
+          "ability": "Water Absorb",
+          "moves": "Surf · Blizzard · Ice Shard · Psychic",
+          "item": "None"
+        },
+        {
+          "id": 143,
+          "level": 69,
+          "ability": "Thick Fat",
+          "moves": "Crunch · Heavy Slam · High Horsepower · Body Slam",
+          "item": "None"
+        },
+        {
+          "id": 3,
+          "level": 66,
+          "ability": "Overgrow",
+          "moves": "Bulldoze · Leech Seed · Leaf Storm · Sludge Bomb",
+          "item": "None"
+        },
+        {
+          "id": 6,
+          "level": 66,
+          "ability": "Blaze",
+          "moves": "Will-O-Wisp · Fire Blast · Air Slash · Focus Blast",
+          "item": "None"
+        },
+        {
+          "id": 9,
+          "level": 66,
+          "ability": "Torrent",
+          "moves": "Hydro Pump · Flash Cannon · Dark Pulse · Ice Beam",
+          "item": "None"
+        }
+      ],
+      "fallbackPortraitSprite": "red"
+    },
+    {
+      "id": "sm-blue",
+      "name": "Blue",
+      "location": "Battle Tree entrance",
+      "category": "Postgame",
+      "phase": "Postgame — Battle Tree",
+      "sprite": "blue-gen7",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Blue_(game)",
+      "note": "Choose Blue OR Red on the first visit, not both.",
+      "team": [
+        {
+          "id": 65,
+          "level": 65,
+          "ability": "Synchronize",
+          "moves": "Psychic · Future Sight · Shadow Ball · Reflect",
+          "item": "None"
+        },
+        {
+          "id": 59,
+          "level": 65,
+          "ability": "Intimidate",
+          "moves": "Extreme Speed · Flare Blitz · Thunder Fang · Bulldoze",
+          "item": "None"
+        },
+        {
+          "id": 68,
+          "level": 65,
+          "ability": "Guts",
+          "moves": "Cross Chop · Bulk Up · Knock Off · Poison Jab",
+          "item": "None"
+        },
+        {
+          "id": 142,
+          "level": 65,
+          "ability": "Pressure",
+          "moves": "Rock Slide · Crunch · Iron Head · Sky Drop",
+          "item": "None"
+        },
+        {
+          "id": 130,
+          "level": 65,
+          "ability": "",
+          "moves": "Aqua Tail · Crunch · Ice Fang · Dragon Dance",
+          "item": "None"
+        },
+        {
+          "id": 10114,
+          "level": 65,
+          "ability": "",
+          "moves": "Leaf Storm · Psychic · Sludge Bomb · Hypnosis",
+          "item": "None",
+          "displayName": "Alolan Exeggutor"
+        }
+      ],
+      "fallbackPortraitSprite": "blue"
+    },
+    {
+      "id": "sm-battle-tree",
+      "name": "Battle Tree",
+      "location": "Poni Gauntlet",
+      "category": "Facility reference",
+      "phase": "Battle Facilities",
+      "sprite": "red",
+      "source": "https://www.serebii.net/sunmoon/battletree.shtml",
+      "note": "Random and fixed-format Battle Tree battles; 20th/50th Battle Legends use variable teams.",
+      "referenceOnly": true,
+      "randomTeam": true
+    }
+  ]
+}
