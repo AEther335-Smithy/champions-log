@@ -7989,6 +7989,1299 @@
         "note": "Evolve Meltan in Pokémon GO (400 candies), transfer Melmetal and catch it in GO Park.",
         "source": "https://bulbapedia.bulbagarden.net/wiki/GO_Park"
       }
+    ],
+    "20": [
+      {
+        "key": "sp-20-131fbc48aa76",
+        "cat": "Gifted",
+        "ids": [
+          810,
+          813,
+          816
+        ],
+        "location": "Postwick",
+        "level": "5",
+        "note": "Choose one starter; shiny locked.",
+        "source": "https://www.serebii.net/swordshield/gift.shtml"
+      },
+      {
+        "key": "sp-20-d9d80b5d69b7",
+        "cat": "Gifted",
+        "ids": [
+          25
+        ],
+        "location": "Meetup Spot",
+        "level": "10",
+        "note": "Let’s Go Pikachu save data; Gigantamax Factor.",
+        "source": "https://www.serebii.net/swordshield/gift.shtml"
+      },
+      {
+        "key": "sp-20-388ca9a4a3f1",
+        "cat": "Gifted",
+        "ids": [
+          133
+        ],
+        "location": "Meetup Spot",
+        "level": "10",
+        "note": "Let’s Go Eevee save data; Gigantamax Factor.",
+        "source": "https://www.serebii.net/swordshield/gift.shtml"
+      },
+      {
+        "key": "sp-20-3471b9f06abf",
+        "cat": "Gifted",
+        "ids": [
+          848
+        ],
+        "location": "Route 5 Nursery",
+        "level": "1",
+        "note": "Gift from breeder.",
+        "source": "https://www.serebii.net/swordshield/gift.shtml"
+      },
+      {
+        "key": "sp-20-588f5193c5a8",
+        "cat": "Gifted",
+        "ids": [
+          772
+        ],
+        "location": "Battle Tower",
+        "level": "50",
+        "note": "Gift after becoming Champion; comes with all memories.",
+        "source": "https://www.serebii.net/swordshield/gift.shtml"
+      },
+      {
+        "key": "sp-20-b9c04e27cb6b",
+        "cat": "Gifted",
+        "ids": [
+          4
+        ],
+        "location": "Postwick — Hop’s house",
+        "level": "5",
+        "note": "Leon’s gift after becoming Champion; Gigantamax Factor.",
+        "source": "https://www.serebii.net/swordshield/gift.shtml"
+      },
+      {
+        "key": "sp-20-ec75402a8ca0",
+        "cat": "Gifted",
+        "ids": [
+          891
+        ],
+        "location": "Master Dojo",
+        "level": "10",
+        "note": "After completing the three trials; evolve at one tower.",
+        "source": "https://www.serebii.net/swordshield/gift.shtml"
+      },
+      {
+        "key": "sp-20-15bc9a920a83",
+        "cat": "Gifted",
+        "ids": [
+          137
+        ],
+        "location": "Master Dojo",
+        "level": "25",
+        "note": "Hyde’s gift after finishing the Isle of Armor story.",
+        "source": "https://www.serebii.net/swordshield/gift.shtml"
+      },
+      {
+        "key": "sp-20-bca9785624d9",
+        "cat": "Gifted",
+        "ids": [
+          789
+        ],
+        "location": "Freezington",
+        "level": "5",
+        "note": "Save village from Glastrier or Spectrier; after becoming Champion.",
+        "source": "https://www.serebii.net/swordshield/gift.shtml"
+      },
+      {
+        "key": "sp-20-f81816d28500",
+        "cat": "Gifted",
+        "ids": [
+          803
+        ],
+        "location": "Max Lair",
+        "level": "20",
+        "note": "After opening the Ultra Beast storyline and capturing five Ultra Beasts in Dynamax Adventures.",
+        "source": "https://www.serebii.net/swordshield/gift.shtml"
+      },
+      {
+        "key": "sp-20-5ab16cf537e1",
+        "cat": "Gifted",
+        "ids": [
+          1,
+          7
+        ],
+        "location": "Master Dojo",
+        "level": "5",
+        "note": "Choose Bulbasaur or Squirtle after first trial; Gigantamax Factor.",
+        "source": "https://www.serebii.net/swordshield/gift.shtml"
+      },
+      {
+        "key": "sp-20-c513020ecca6",
+        "cat": "Gifted",
+        "ids": [
+          880
+        ],
+        "location": "Route 6 — Cara Liss",
+        "level": "10",
+        "note": "Restore Fossilized Bird + Fossilized Drake.",
+        "source": "https://www.serebii.net/swordshield/gift.shtml"
+      },
+      {
+        "key": "sp-20-8a291e37f3e5",
+        "cat": "Gifted",
+        "ids": [
+          881
+        ],
+        "location": "Route 6 — Cara Liss",
+        "level": "10",
+        "note": "Restore Fossilized Bird + Fossilized Dino.",
+        "source": "https://www.serebii.net/swordshield/gift.shtml"
+      },
+      {
+        "key": "sp-20-6f5f1324af74",
+        "cat": "Gifted",
+        "ids": [
+          882
+        ],
+        "location": "Route 6 — Cara Liss",
+        "level": "10",
+        "note": "Restore Fossilized Fish + Fossilized Drake.",
+        "source": "https://www.serebii.net/swordshield/gift.shtml"
+      },
+      {
+        "key": "sp-20-8764cbdd847b",
+        "cat": "Gifted",
+        "ids": [
+          883
+        ],
+        "location": "Route 6 — Cara Liss",
+        "level": "10",
+        "note": "Restore Fossilized Fish + Fossilized Dino.",
+        "source": "https://www.serebii.net/swordshield/gift.shtml"
+      },
+      {
+        "key": "sp-20-cfae4776a25e",
+        "cat": "Gifted",
+        "ids": [
+          10107
+        ],
+        "location": "Fields of Honor",
+        "level": "5",
+        "note": "Diglett hunt reward — return 5 Diglett.",
+        "source": "https://www.serebii.net/swordshield/gift.shtml"
+      },
+      {
+        "key": "sp-20-07098db9d54c",
+        "cat": "Gifted",
+        "ids": [
+          79
+        ],
+        "location": "Fields of Honor",
+        "level": "10",
+        "note": "Diglett hunt reward — return 10 Diglett.",
+        "source": "https://www.serebii.net/swordshield/gift.shtml"
+      },
+      {
+        "key": "sp-20-bef853e37f6b",
+        "cat": "Gifted",
+        "ids": [
+          10103
+        ],
+        "location": "Fields of Honor",
+        "level": "5",
+        "note": "Diglett hunt reward — return 20 Diglett.",
+        "source": "https://www.serebii.net/swordshield/gift.shtml"
+      },
+      {
+        "key": "sp-20-ab30704d6bca",
+        "cat": "Gifted",
+        "ids": [
+          10101
+        ],
+        "location": "Fields of Honor",
+        "level": "5",
+        "note": "Diglett hunt reward — return 30 Diglett.",
+        "source": "https://www.serebii.net/swordshield/gift.shtml"
+      },
+      {
+        "key": "sp-20-70e98801d141",
+        "cat": "Gifted",
+        "ids": [
+          10100
+        ],
+        "location": "Fields of Honor",
+        "level": "30",
+        "note": "Diglett hunt reward — return 40 Diglett.",
+        "source": "https://www.serebii.net/swordshield/gift.shtml"
+      },
+      {
+        "key": "sp-20-401e8ddb9aa1",
+        "cat": "Gifted",
+        "ids": [
+          10115
+        ],
+        "location": "Fields of Honor",
+        "level": "30",
+        "note": "Diglett hunt reward — return 50 Diglett.",
+        "source": "https://www.serebii.net/swordshield/gift.shtml"
+      },
+      {
+        "key": "sp-20-feb8e213da3b",
+        "cat": "Gifted",
+        "ids": [
+          10114
+        ],
+        "location": "Fields of Honor",
+        "level": "30",
+        "note": "Diglett hunt reward — return 75 Diglett.",
+        "source": "https://www.serebii.net/swordshield/gift.shtml"
+      },
+      {
+        "key": "sp-20-5f54bde1f0f7",
+        "cat": "Gifted",
+        "ids": [
+          10105
+        ],
+        "location": "Fields of Honor",
+        "level": "20",
+        "note": "Diglett hunt reward — return 151 Diglett.",
+        "source": "https://www.serebii.net/swordshield/gift.shtml"
+      },
+      {
+        "key": "sp-20-c82d15d4f870",
+        "cat": "Gifted",
+        "ids": [
+          722,
+          725,
+          728
+        ],
+        "location": "Fields of Honor",
+        "level": "5",
+        "note": "100 Diglett; Rowlet if Grookey, Litten if Scorbunny, Popplio if Sobble.",
+        "source": "https://www.serebii.net/swordshield/gift.shtml"
+      },
+      {
+        "key": "sp-20-8367c9bb281e",
+        "cat": "Legendary",
+        "ids": [
+          890
+        ],
+        "location": "Energy Plant",
+        "level": "60",
+        "note": "Guaranteed capture after defeating Eternamax Eternatus.",
+        "source": "https://www.serebii.net/swordshield/legendary.shtml"
+      },
+      {
+        "key": "sp-20-6f65b052ed86",
+        "cat": "Legendary",
+        "ids": [
+          888
+        ],
+        "location": "Energy Plant",
+        "level": "70",
+        "note": "After royal brothers quest; holds Rusted Sword.",
+        "source": "https://www.serebii.net/swordshield/legendary.shtml",
+        "versions": [
+          "sword"
+        ]
+      },
+      {
+        "key": "sp-20-4de71902c343",
+        "cat": "Legendary",
+        "ids": [
+          889
+        ],
+        "location": "Energy Plant",
+        "level": "70",
+        "note": "After royal brothers quest; holds Rusted Shield.",
+        "source": "https://www.serebii.net/swordshield/legendary.shtml",
+        "versions": [
+          "shield"
+        ]
+      },
+      {
+        "key": "sp-20-72dc6be4bcca",
+        "cat": "Legendary",
+        "ids": [
+          377
+        ],
+        "location": "Rock Peak Ruins",
+        "level": "70",
+        "note": "Lead Pokémon holds Everstone.",
+        "source": "https://www.serebii.net/swordshield/legendary.shtml"
+      },
+      {
+        "key": "sp-20-a5e247e930e4",
+        "cat": "Legendary",
+        "ids": [
+          378
+        ],
+        "location": "Iceberg Ruins",
+        "level": "70",
+        "note": "Lead Cryogonal.",
+        "source": "https://www.serebii.net/swordshield/legendary.shtml"
+      },
+      {
+        "key": "sp-20-436f12f83c7c",
+        "cat": "Legendary",
+        "ids": [
+          379
+        ],
+        "location": "Iron Ruins",
+        "level": "70",
+        "note": "Whistle in front of door.",
+        "source": "https://www.serebii.net/swordshield/legendary.shtml"
+      },
+      {
+        "key": "sp-20-149be0ef1f9e",
+        "cat": "Legendary",
+        "ids": [
+          894
+        ],
+        "location": "Split-Decision Ruins",
+        "level": "70",
+        "note": "Regirock, Regice and Registeel in party; choose this or Regidrago.",
+        "source": "https://www.serebii.net/swordshield/legendary.shtml"
+      },
+      {
+        "key": "sp-20-33fe04f08d2a",
+        "cat": "Legendary",
+        "ids": [
+          895
+        ],
+        "location": "Split-Decision Ruins",
+        "level": "70",
+        "note": "Regirock, Regice and Registeel in party; choose this or Regieleki.",
+        "source": "https://www.serebii.net/swordshield/legendary.shtml"
+      },
+      {
+        "key": "sp-20-184acf71bae2",
+        "cat": "Legendary",
+        "ids": [
+          486
+        ],
+        "location": "Giant’s Bed",
+        "level": "100",
+        "note": "All five Regis in party; interact with inactive den.",
+        "source": "https://www.serebii.net/swordshield/legendary.shtml"
+      },
+      {
+        "key": "sp-20-a9f21d7b997e",
+        "cat": "Legendary",
+        "ids": [
+          10169
+        ],
+        "location": "Crown Tundra",
+        "level": "70",
+        "note": "Roaming; identify real bird among illusions after Dyna Tree Hill.",
+        "source": "https://www.serebii.net/swordshield/legendary.shtml"
+      },
+      {
+        "key": "sp-20-c52deb838ad8",
+        "cat": "Legendary",
+        "ids": [
+          10170
+        ],
+        "location": "Wild Area",
+        "level": "70",
+        "note": "Roaming; chase after Dyna Tree Hill.",
+        "source": "https://www.serebii.net/swordshield/legendary.shtml"
+      },
+      {
+        "key": "sp-20-6f0e970a52de",
+        "cat": "Legendary",
+        "ids": [
+          10171
+        ],
+        "location": "Isle of Armor",
+        "level": "70",
+        "note": "Roaming; intercept flight path after Dyna Tree Hill.",
+        "source": "https://www.serebii.net/swordshield/legendary.shtml"
+      },
+      {
+        "key": "sp-20-945a86fd147f",
+        "cat": "Legendary",
+        "ids": [
+          638
+        ],
+        "location": "Frigid Sea",
+        "level": "70",
+        "note": "Gather 50 matching footprints and report to Sonia.",
+        "source": "https://www.serebii.net/swordshield/legendary.shtml"
+      },
+      {
+        "key": "sp-20-5a44ecd5afc8",
+        "cat": "Legendary",
+        "ids": [
+          639
+        ],
+        "location": "Lakeside Cave",
+        "level": "70",
+        "note": "Gather 50 matching footprints and report to Sonia.",
+        "source": "https://www.serebii.net/swordshield/legendary.shtml"
+      },
+      {
+        "key": "sp-20-bef9eb79d38c",
+        "cat": "Legendary",
+        "ids": [
+          640
+        ],
+        "location": "Giant’s Bed",
+        "level": "70",
+        "note": "Gather 50 matching footprints and report to Sonia.",
+        "source": "https://www.serebii.net/swordshield/legendary.shtml"
+      },
+      {
+        "key": "sp-20-cbec5553ec6a",
+        "cat": "Mythical",
+        "ids": [
+          647
+        ],
+        "location": "Ballimere Lake",
+        "level": "65",
+        "note": "Camp and cook curry near pot with all three Swords of Justice in party.",
+        "source": "https://www.serebii.net/swordshield/legendary.shtml"
+      },
+      {
+        "key": "sp-20-f1e88e09c7a6",
+        "cat": "Legendary",
+        "ids": [
+          898,
+          896
+        ],
+        "location": "Crown Shrine",
+        "level": "80 / 75",
+        "note": "Choose Iceroot Carrot; catch Ice Rider Calyrex and separate Glastrier.",
+        "source": "https://www.serebii.net/swordshield/legendary.shtml"
+      },
+      {
+        "key": "sp-20-a87113d6f27e",
+        "cat": "Legendary",
+        "ids": [
+          898,
+          897
+        ],
+        "location": "Crown Shrine",
+        "level": "80 / 75",
+        "note": "Choose Shaderoot Carrot; catch Shadow Rider Calyrex and separate Spectrier.",
+        "source": "https://www.serebii.net/swordshield/legendary.shtml"
+      },
+      {
+        "key": "sp-20-a41da6869e07",
+        "cat": "Static",
+        "ids": [
+          10164
+        ],
+        "location": "Wedgehurst Station",
+        "level": "12",
+        "note": "Available with game update even without DLC.",
+        "source": "https://www.serebii.net/swordshield/interactable.shtml"
+      },
+      {
+        "key": "sp-20-b32b285b2e55",
+        "cat": "Static",
+        "ids": [
+          321
+        ],
+        "location": "Workout Sea",
+        "level": "80",
+        "note": "Large fixed overworld encounter.",
+        "source": "https://www.serebii.net/swordshield/interactable.shtml"
+      },
+      {
+        "key": "sp-20-e8e1f70d68db",
+        "cat": "Static",
+        "ids": [
+          442
+        ],
+        "location": "Ballimere Lake",
+        "level": "72",
+        "note": "Interact with gravestone; speak to 32 online players and return.",
+        "source": "https://www.serebii.net/swordshield/interactable.shtml"
+      },
+      {
+        "key": "sp-20-715e7e5a4cf1",
+        "cat": "Trade",
+        "ids": [
+          819
+        ],
+        "location": "Motostoke",
+        "level": "10",
+        "note": "Trade Bunnelby.",
+        "source": "https://www.serebii.net/swordshield/ingametrade.shtml"
+      },
+      {
+        "key": "sp-20-19ff083e78c2",
+        "cat": "Trade",
+        "ids": [
+          52
+        ],
+        "location": "Turffield",
+        "level": "18",
+        "note": "Trade Galarian Meowth.",
+        "source": "https://www.serebii.net/swordshield/ingametrade.shtml"
+      },
+      {
+        "key": "sp-20-4316d5fd4f21",
+        "cat": "Trade",
+        "ids": [
+          546
+        ],
+        "location": "Hulbury",
+        "level": "23",
+        "note": "Trade Minccino.",
+        "source": "https://www.serebii.net/swordshield/ingametrade.shtml"
+      },
+      {
+        "key": "sp-20-35ed0f2ea5cb",
+        "cat": "Trade",
+        "ids": [
+          175
+        ],
+        "location": "Hammerlocke",
+        "level": "25",
+        "note": "Trade Toxel.",
+        "source": "https://www.serebii.net/swordshield/ingametrade.shtml"
+      },
+      {
+        "key": "sp-20-2546b5d4310c",
+        "cat": "Trade",
+        "ids": [
+          856
+        ],
+        "location": "Stow-on-Side",
+        "level": "30",
+        "note": "Trade Maractus.",
+        "source": "https://www.serebii.net/swordshield/ingametrade.shtml",
+        "versions": [
+          "sword"
+        ]
+      },
+      {
+        "key": "sp-20-d809d63ee11e",
+        "cat": "Trade",
+        "ids": [
+          859
+        ],
+        "location": "Stow-on-Side",
+        "level": "30",
+        "note": "Trade Maractus.",
+        "source": "https://www.serebii.net/swordshield/ingametrade.shtml",
+        "versions": [
+          "shield"
+        ]
+      },
+      {
+        "key": "sp-20-a9b2985272f6",
+        "cat": "Trade",
+        "ids": [
+          562
+        ],
+        "location": "Ballonlea",
+        "level": "36",
+        "note": "Trade Galarian Yamask.",
+        "source": "https://www.serebii.net/swordshield/ingametrade.shtml"
+      },
+      {
+        "key": "sp-20-a19874514560",
+        "cat": "Trade",
+        "ids": [
+          538
+        ],
+        "location": "Circhester",
+        "level": "37",
+        "note": "Trade Vanillish.",
+        "source": "https://www.serebii.net/swordshield/ingametrade.shtml",
+        "versions": [
+          "sword"
+        ]
+      },
+      {
+        "key": "sp-20-0b8473b76d04",
+        "cat": "Trade",
+        "ids": [
+          539
+        ],
+        "location": "Circhester",
+        "level": "37",
+        "note": "Trade Vanillish.",
+        "source": "https://www.serebii.net/swordshield/ingametrade.shtml",
+        "versions": [
+          "shield"
+        ]
+      },
+      {
+        "key": "sp-20-491200bd719b",
+        "cat": "Trade",
+        "ids": [
+          122
+        ],
+        "location": "Spikemuth",
+        "level": "40",
+        "note": "Trade Obstagoon.",
+        "source": "https://www.serebii.net/swordshield/ingametrade.shtml"
+      },
+      {
+        "key": "sp-20-5aa4c6f2c8e1",
+        "cat": "Trade",
+        "ids": [
+          884
+        ],
+        "location": "Wyndon",
+        "level": "50",
+        "note": "Trade Frosmoth.",
+        "source": "https://www.serebii.net/swordshield/ingametrade.shtml"
+      },
+      {
+        "key": "sp-20-81c2773f6d5f",
+        "cat": "Trade",
+        "ids": [
+          10107
+        ],
+        "location": "Isle of Armor — roaming Regina",
+        "level": "15",
+        "note": "Repeatable rotating regional-form trade; offer Meowth.",
+        "source": "https://www.serebii.net/swordshield/ingametrade.shtml"
+      },
+      {
+        "key": "sp-20-ae91e1aa350b",
+        "cat": "Trade",
+        "ids": [
+          83
+        ],
+        "location": "Isle of Armor — roaming Regina",
+        "level": "15",
+        "note": "Repeatable rotating regional-form trade; offer Farfetch’d.",
+        "source": "https://www.serebii.net/swordshield/ingametrade.shtml",
+        "versions": [
+          "sword"
+        ]
+      },
+      {
+        "key": "sp-20-fb95199425f8",
+        "cat": "Trade",
+        "ids": [
+          222
+        ],
+        "location": "Isle of Armor — roaming Regina",
+        "level": "15",
+        "note": "Repeatable rotating regional-form trade; offer Corsola.",
+        "source": "https://www.serebii.net/swordshield/ingametrade.shtml",
+        "versions": [
+          "shield"
+        ]
+      },
+      {
+        "key": "sp-20-84e1fdaaf88a",
+        "cat": "Trade",
+        "ids": [
+          77
+        ],
+        "location": "Isle of Armor — roaming Regina",
+        "level": "15",
+        "note": "Repeatable rotating regional-form trade; offer Ponyta.",
+        "source": "https://www.serebii.net/swordshield/ingametrade.shtml",
+        "versions": [
+          "shield"
+        ]
+      },
+      {
+        "key": "sp-20-041551859cf6",
+        "cat": "Trade",
+        "ids": [
+          122
+        ],
+        "location": "Isle of Armor — roaming Regina",
+        "level": "15",
+        "note": "Repeatable rotating regional-form trade; offer Mr. Mime.",
+        "source": "https://www.serebii.net/swordshield/ingametrade.shtml"
+      },
+      {
+        "key": "sp-20-7eed2b994a5a",
+        "cat": "Trade",
+        "ids": [
+          554
+        ],
+        "location": "Isle of Armor — roaming Regina",
+        "level": "15",
+        "note": "Repeatable rotating regional-form trade; offer Darumaka.",
+        "source": "https://www.serebii.net/swordshield/ingametrade.shtml",
+        "versions": [
+          "sword"
+        ]
+      },
+      {
+        "key": "sp-20-4a98fd21ef4c",
+        "cat": "Trade",
+        "ids": [
+          263
+        ],
+        "location": "Isle of Armor — roaming Regina",
+        "level": "15",
+        "note": "Repeatable rotating regional-form trade; offer Zigzagoon.",
+        "source": "https://www.serebii.net/swordshield/ingametrade.shtml"
+      },
+      {
+        "key": "sp-20-b8123a985125",
+        "cat": "Trade",
+        "ids": [
+          618
+        ],
+        "location": "Isle of Armor — roaming Regina",
+        "level": "15",
+        "note": "Repeatable rotating regional-form trade; offer Stunfisk.",
+        "source": "https://www.serebii.net/swordshield/ingametrade.shtml"
+      },
+      {
+        "key": "sp-20-6cbc25e2ee44",
+        "cat": "Trade",
+        "ids": [
+          110
+        ],
+        "location": "Isle of Armor — roaming Regina",
+        "level": "15",
+        "note": "Repeatable rotating regional-form trade; offer Weezing.",
+        "source": "https://www.serebii.net/swordshield/ingametrade.shtml"
+      },
+      {
+        "key": "sp-20-67d0c1f5538f",
+        "cat": "Trade",
+        "ids": [
+          10114
+        ],
+        "location": "Isle of Armor — roaming Regina",
+        "level": "15",
+        "note": "Repeatable rotating regional-form trade; offer Exeggutor.",
+        "source": "https://www.serebii.net/swordshield/ingametrade.shtml"
+      },
+      {
+        "key": "sp-20-eff7d1672bf7",
+        "cat": "Trade",
+        "ids": [
+          10115
+        ],
+        "location": "Isle of Armor — roaming Regina",
+        "level": "15",
+        "note": "Repeatable rotating regional-form trade; offer Marowak.",
+        "source": "https://www.serebii.net/swordshield/ingametrade.shtml"
+      },
+      {
+        "key": "sp-20-0bcfbb418b5a",
+        "cat": "Legendary",
+        "ids": [
+          144
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Available in either version.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-a189b8801d9d",
+        "cat": "Legendary",
+        "ids": [
+          145
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Available in either version.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-403d71f5dcff",
+        "cat": "Legendary",
+        "ids": [
+          146
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Available in either version.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-10e35490bee8",
+        "cat": "Legendary",
+        "ids": [
+          150
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Available in either version.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-01c97854b8a3",
+        "cat": "Legendary",
+        "ids": [
+          243
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Available in either version.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-41a4e8e21da2",
+        "cat": "Legendary",
+        "ids": [
+          244
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Available in either version.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-edda395217bc",
+        "cat": "Legendary",
+        "ids": [
+          245
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Available in either version.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-926d1418a393",
+        "cat": "Legendary",
+        "ids": [
+          249
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Native Shield path; Sword can join a Shield host.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-1b73ad86aa5a",
+        "cat": "Legendary",
+        "ids": [
+          250
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Native Sword path; Shield can join a Sword host.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-0a2f8c920376",
+        "cat": "Legendary",
+        "ids": [
+          380
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Native Shield path; Sword can join a Shield host.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-40b02ad14132",
+        "cat": "Legendary",
+        "ids": [
+          381
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Native Sword path; Shield can join a Sword host.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-012366e057c9",
+        "cat": "Legendary",
+        "ids": [
+          382
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Native Shield path; Sword can join a Shield host.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-2ffdb8fd425a",
+        "cat": "Legendary",
+        "ids": [
+          383
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Native Sword path; Shield can join a Sword host.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-021d4c45a18d",
+        "cat": "Legendary",
+        "ids": [
+          384
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Available in either version.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-5001f63c50c1",
+        "cat": "Legendary",
+        "ids": [
+          480
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Available in either version.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-e67b081b22ad",
+        "cat": "Legendary",
+        "ids": [
+          481
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Available in either version.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-d9e34487294a",
+        "cat": "Legendary",
+        "ids": [
+          482
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Available in either version.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-5fb320f0207f",
+        "cat": "Legendary",
+        "ids": [
+          483
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Native Sword path; Shield can join a Sword host.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-6e0ed09c0ea5",
+        "cat": "Legendary",
+        "ids": [
+          484
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Native Shield path; Sword can join a Shield host.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-c681fde18fea",
+        "cat": "Legendary",
+        "ids": [
+          487
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Available in either version.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-796fcb79af78",
+        "cat": "Legendary",
+        "ids": [
+          485
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Available in either version.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-69b6a71d5d91",
+        "cat": "Legendary",
+        "ids": [
+          488
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Available in either version.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-9f9f42c30702",
+        "cat": "Legendary",
+        "ids": [
+          641
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Native Sword path; Shield can join a Sword host.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-ecf7a456e8bf",
+        "cat": "Legendary",
+        "ids": [
+          642
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Native Shield path; Sword can join a Shield host.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-73609c39721b",
+        "cat": "Legendary",
+        "ids": [
+          645
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Available in either version.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-7007578488b4",
+        "cat": "Legendary",
+        "ids": [
+          643
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Native Sword path; Shield can join a Sword host.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-b96092bff3b8",
+        "cat": "Legendary",
+        "ids": [
+          644
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Native Shield path; Sword can join a Shield host.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-55554b1600f5",
+        "cat": "Legendary",
+        "ids": [
+          646
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Available in either version.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-95972e64ad65",
+        "cat": "Legendary",
+        "ids": [
+          716
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Native Sword path; Shield can join a Sword host.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-b809c6d1b5b3",
+        "cat": "Legendary",
+        "ids": [
+          717
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Native Shield path; Sword can join a Shield host.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-d88e742a5eb4",
+        "cat": "Legendary",
+        "ids": [
+          718
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Available in either version.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-d2db1161964c",
+        "cat": "Legendary",
+        "ids": [
+          785
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Available in either version.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-cff0f197ab7b",
+        "cat": "Legendary",
+        "ids": [
+          786
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Available in either version.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-80dd91470289",
+        "cat": "Legendary",
+        "ids": [
+          787
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Available in either version.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-3d1b363bdead",
+        "cat": "Legendary",
+        "ids": [
+          788
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Available in either version.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-8975a62d53c0",
+        "cat": "Legendary",
+        "ids": [
+          791
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Native Sword path; Shield can join a Sword host.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-78d6ccc782d8",
+        "cat": "Legendary",
+        "ids": [
+          792
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Native Shield path; Sword can join a Shield host.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-8ecb5fbf4997",
+        "cat": "Legendary",
+        "ids": [
+          800
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Available in either version.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-ccfd36d0b261",
+        "cat": "Legendary",
+        "ids": [
+          793
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Ultra Beasts unlocked after three legendary clues and fourth clue.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-ca0a45e06bac",
+        "cat": "Legendary",
+        "ids": [
+          794
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Ultra Beasts unlocked after three legendary clues and fourth clue.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-c45ee3571817",
+        "cat": "Legendary",
+        "ids": [
+          795
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Ultra Beasts unlocked after three legendary clues and fourth clue.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-24c84f67fae4",
+        "cat": "Legendary",
+        "ids": [
+          796
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Ultra Beasts unlocked after three legendary clues and fourth clue.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-b54498864bf9",
+        "cat": "Legendary",
+        "ids": [
+          797
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Ultra Beasts unlocked after three legendary clues and fourth clue.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-c1de35cad1a4",
+        "cat": "Legendary",
+        "ids": [
+          798
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Ultra Beasts unlocked after three legendary clues and fourth clue.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-75c2e265b97b",
+        "cat": "Legendary",
+        "ids": [
+          799
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Ultra Beasts unlocked after three legendary clues and fourth clue.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-0ae1903bb544",
+        "cat": "Legendary",
+        "ids": [
+          805
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Ultra Beasts unlocked after three legendary clues and fourth clue.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      },
+      {
+        "key": "sp-20-d84042549f41",
+        "cat": "Legendary",
+        "ids": [
+          806
+        ],
+        "location": "Max Lair — Dynamax Adventures",
+        "level": "70",
+        "note": "Dynamax Adventure final boss; one capture per save. Ultra Beasts unlocked after three legendary clues and fourth clue.",
+        "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
+      }
     ]
   }
 }

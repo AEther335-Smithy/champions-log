@@ -1,0 +1,6271 @@
+{
+  "version": 1,
+  "game": "Sword / Shield",
+  "battles": [
+    {
+      "id": "swsh-hop-postwick",
+      "name": "Hop",
+      "location": "Postwick",
+      "category": "Rival",
+      "phase": "Opening — Turffield",
+      "sprite": "hop",
+      "source": "https://www.serebii.net/swordshield/hop.shtml",
+      "note": "",
+      "variants": {
+        "Grookey": [
+          {
+            "id": 831,
+            "level": 3,
+            "ability": "Run Away",
+            "item": "None",
+            "moves": "Tackle"
+          },
+          {
+            "id": 816,
+            "level": 5,
+            "ability": "Torrent",
+            "item": "None",
+            "moves": "Pound · Growl"
+          }
+        ],
+        "Scorbunny": [
+          {
+            "id": 831,
+            "level": 3,
+            "ability": "Run Away",
+            "item": "None",
+            "moves": "Tackle"
+          },
+          {
+            "id": 810,
+            "level": 5,
+            "ability": "Overgrow",
+            "item": "None",
+            "moves": "Scratch · Growl"
+          }
+        ],
+        "Sobble": [
+          {
+            "id": 831,
+            "level": 3,
+            "ability": "Run Away",
+            "item": "None",
+            "moves": "Tackle"
+          },
+          {
+            "id": 813,
+            "level": 5,
+            "ability": "Blaze",
+            "item": "None",
+            "moves": "Tackle · Growl"
+          }
+        ]
+      }
+    },
+    {
+      "id": "swsh-hop-route2",
+      "name": "Hop",
+      "location": "Route 2",
+      "category": "Rival",
+      "phase": "Opening — Turffield",
+      "sprite": "hop",
+      "source": "https://www.serebii.net/swordshield/hop.shtml",
+      "note": "",
+      "variants": {
+        "Grookey": [
+          {
+            "id": 831,
+            "level": 6,
+            "ability": "Run Away",
+            "item": "None",
+            "moves": "Tackle · Growl"
+          },
+          {
+            "id": 821,
+            "level": 5,
+            "ability": "Unnerve",
+            "item": "None",
+            "moves": "Leer · Peck"
+          },
+          {
+            "id": 816,
+            "level": 8,
+            "ability": "Torrent",
+            "item": "None",
+            "moves": "Pound · Growl · Water Gun"
+          }
+        ],
+        "Scorbunny": [
+          {
+            "id": 831,
+            "level": 6,
+            "ability": "Run Away",
+            "item": "None",
+            "moves": "Tackle · Growl"
+          },
+          {
+            "id": 821,
+            "level": 5,
+            "ability": "Unnerve",
+            "item": "None",
+            "moves": "Leer · Peck"
+          },
+          {
+            "id": 810,
+            "level": 8,
+            "ability": "Overgrow",
+            "item": "None",
+            "moves": "Scratch · Growl · Branch Poke"
+          }
+        ],
+        "Sobble": [
+          {
+            "id": 831,
+            "level": 6,
+            "ability": "Run Away",
+            "item": "None",
+            "moves": "Tackle · Growl"
+          },
+          {
+            "id": 821,
+            "level": 5,
+            "ability": "Unnerve",
+            "item": "None",
+            "moves": "Leer · Peck"
+          },
+          {
+            "id": 813,
+            "level": 8,
+            "ability": "Blaze",
+            "item": "None",
+            "moves": "Tackle · Growl · Ember"
+          }
+        ]
+      }
+    },
+    {
+      "id": "swsh-hop-motostoke",
+      "name": "Hop",
+      "location": "Motostoke",
+      "category": "Rival",
+      "phase": "Opening — Turffield",
+      "sprite": "hop",
+      "source": "https://www.serebii.net/swordshield/hop.shtml",
+      "note": "",
+      "variants": {
+        "Grookey": [
+          {
+            "id": 831,
+            "level": 11,
+            "ability": "Run Away",
+            "item": "None",
+            "moves": "Tackle · Growl"
+          },
+          {
+            "id": 821,
+            "level": 12,
+            "ability": "Unnerve",
+            "item": "None",
+            "moves": "Peck · Leer"
+          },
+          {
+            "id": 816,
+            "level": 14,
+            "ability": "Torrent",
+            "item": "None",
+            "moves": "Pound · Growl · Water Gun · Bind"
+          }
+        ],
+        "Scorbunny": [
+          {
+            "id": 831,
+            "level": 11,
+            "ability": "Run Away",
+            "item": "None",
+            "moves": "Tackle · Growl"
+          },
+          {
+            "id": 821,
+            "level": 12,
+            "ability": "Unnerve",
+            "item": "None",
+            "moves": "Peck · Leer"
+          },
+          {
+            "id": 810,
+            "level": 14,
+            "ability": "Overgrow",
+            "item": "None",
+            "moves": "Scratch · Growl · Branch Poke · Taunt"
+          }
+        ],
+        "Sobble": [
+          {
+            "id": 831,
+            "level": 11,
+            "ability": "Run Away",
+            "item": "None",
+            "moves": "Tackle · Growl"
+          },
+          {
+            "id": 821,
+            "level": 12,
+            "ability": "Unnerve",
+            "item": "None",
+            "moves": "Peck · Leer"
+          },
+          {
+            "id": 813,
+            "level": 14,
+            "ability": "Blaze",
+            "item": "None",
+            "moves": "Tackle · Growl · Ember · Quick Attack"
+          }
+        ]
+      }
+    },
+    {
+      "id": "swsh-bede-mine",
+      "name": "Bede",
+      "location": "Galar Mine",
+      "category": "Rival",
+      "phase": "Opening — Turffield",
+      "sprite": "bede",
+      "source": "https://www.serebii.net/swordshield/bede.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 577,
+          "level": 13,
+          "ability": "Magic Guard",
+          "item": "None",
+          "moves": "Endeavor · Confusion"
+        },
+        {
+          "id": 574,
+          "level": 15,
+          "ability": "Competitive",
+          "item": "None",
+          "moves": "Psybeam · Tickle · Pound"
+        },
+        {
+          "id": 856,
+          "level": 16,
+          "ability": "Anticipation",
+          "item": "None",
+          "moves": "Confusion · Round · Disarming Voice"
+        }
+      ]
+    },
+    {
+      "id": "swsh-milo",
+      "name": "Milo",
+      "location": "Turffield Stadium",
+      "category": "Gym",
+      "phase": "Opening — Turffield",
+      "sprite": "milo",
+      "source": "https://www.serebii.net/swordshield/gyms.shtml",
+      "note": "Grass Badge; TM10 Magical Leaf.",
+      "team": [
+        {
+          "id": 829,
+          "level": 19,
+          "ability": "Regenerator",
+          "item": "None",
+          "moves": "Magical Leaf · Round · Rapid Spin"
+        },
+        {
+          "id": 830,
+          "level": 20,
+          "ability": "Regenerator",
+          "item": "None",
+          "moves": "Magical Leaf · Leafage · Round",
+          "displayName": "Eldegoss (Dynamax)"
+        }
+      ]
+    },
+    {
+      "id": "swsh-hop-route5",
+      "name": "Hop",
+      "location": "Route 5",
+      "category": "Rival",
+      "phase": "Hulbury & Motostoke",
+      "sprite": "hop",
+      "source": "https://www.serebii.net/swordshield/hop.shtml",
+      "note": "",
+      "variants": {
+        "Grookey": [
+          {
+            "id": 831,
+            "level": 18,
+            "ability": "Run Away",
+            "item": "None",
+            "moves": "Tackle · Growl · Defense Curl · Double Kick"
+          },
+          {
+            "id": 822,
+            "level": 19,
+            "ability": "Unnerve",
+            "item": "None",
+            "moves": "Leer · Peck · Fury Attack · Pluck"
+          },
+          {
+            "id": 817,
+            "level": 21,
+            "ability": "Torrent",
+            "item": "None",
+            "moves": "Round · Growl · Water Pulse · Bind"
+          }
+        ],
+        "Scorbunny": [
+          {
+            "id": 831,
+            "level": 18,
+            "ability": "Run Away",
+            "item": "None",
+            "moves": "Tackle · Growl · Defense Curl · Double Kick"
+          },
+          {
+            "id": 822,
+            "level": 19,
+            "ability": "Unnerve",
+            "item": "None",
+            "moves": "Leer · Peck · Fury Attack · Pluck"
+          },
+          {
+            "id": 811,
+            "level": 21,
+            "ability": "Overgrow",
+            "item": "None",
+            "moves": "Round · Razor Leaf · Double Hit · Screech"
+          }
+        ],
+        "Sobble": [
+          {
+            "id": 831,
+            "level": 18,
+            "ability": "Run Away",
+            "item": "None",
+            "moves": "Tackle · Growl · Defense Curl · Double Kick"
+          },
+          {
+            "id": 822,
+            "level": 19,
+            "ability": "Unnerve",
+            "item": "None",
+            "moves": "Leer · Peck · Fury Attack · Pluck"
+          },
+          {
+            "id": 814,
+            "level": 21,
+            "ability": "Blaze",
+            "item": "None",
+            "moves": "Round · Growl · Double Kick · Flame Charge"
+          }
+        ]
+      }
+    },
+    {
+      "id": "swsh-nessa",
+      "name": "Nessa",
+      "location": "Hulbury Stadium",
+      "category": "Gym",
+      "phase": "Hulbury & Motostoke",
+      "sprite": "nessa",
+      "source": "https://www.serebii.net/swordshield/gyms.shtml",
+      "note": "Water Badge; TM36 Whirlpool.",
+      "team": [
+        {
+          "id": 118,
+          "level": 22,
+          "ability": "Swift Swim",
+          "item": "None",
+          "moves": "Water Pulse · Whirlpool · Horn Attack · Agility"
+        },
+        {
+          "id": 846,
+          "level": 23,
+          "ability": "Swift Swim",
+          "item": "None",
+          "moves": "Aqua Jet · Bite · Whirlpool · Fury Attack"
+        },
+        {
+          "id": 834,
+          "level": 24,
+          "ability": "Swift Swim",
+          "item": "None",
+          "moves": "Razor Shell · Water Gun · Bite · Headbutt",
+          "displayName": "Drednaw (Dynamax)"
+        }
+      ]
+    },
+    {
+      "id": "swsh-bede-mine2",
+      "name": "Bede",
+      "location": "Galar Mine No. 2",
+      "category": "Rival",
+      "phase": "Hulbury & Motostoke",
+      "sprite": "bede",
+      "source": "https://www.serebii.net/swordshield/bede.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 577,
+          "level": 21,
+          "ability": "Magic Guard",
+          "item": "None",
+          "moves": "Psyshock · Psybeam · Endeavor"
+        },
+        {
+          "id": 574,
+          "level": 22,
+          "ability": "Competitive",
+          "item": "None",
+          "moves": "Psyshock · Rock Tomb · Psybeam"
+        },
+        {
+          "id": 10162,
+          "level": 22,
+          "ability": "Pastel Veil",
+          "item": "None",
+          "moves": "Confusion · Fairy Wind",
+          "displayName": "Galarian Ponyta"
+        },
+        {
+          "id": 856,
+          "level": 23,
+          "ability": "Anticipation",
+          "item": "None",
+          "moves": "Psybeam · Disarming Voice"
+        }
+      ]
+    },
+    {
+      "id": "swsh-marnie-motostoke",
+      "name": "Marnie",
+      "location": "Motostoke — Budew Drop Inn",
+      "category": "Rival",
+      "phase": "Hulbury & Motostoke",
+      "sprite": "marnie",
+      "source": "https://www.serebii.net/swordshield/marnie.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 453,
+          "level": 24,
+          "ability": "Dry Skin",
+          "item": "None",
+          "moves": "Poison Sting · Venoshock · Revenge · Sucker Punch"
+        },
+        {
+          "id": 559,
+          "level": 24,
+          "ability": "Shed Skin",
+          "item": "None",
+          "moves": "Beat Up · Headbutt · Low Kick"
+        },
+        {
+          "id": 877,
+          "level": 26,
+          "ability": "Hunger Switch",
+          "item": "None",
+          "moves": "Bite · Quick Attack · Thunder Shock"
+        }
+      ]
+    },
+    {
+      "id": "swsh-kabu",
+      "name": "Kabu",
+      "location": "Motostoke Stadium",
+      "category": "Gym",
+      "phase": "Hulbury & Motostoke",
+      "sprite": "kabu",
+      "source": "https://www.serebii.net/swordshield/gyms.shtml",
+      "note": "Fire Badge; TM38 Will-O-Wisp.",
+      "team": [
+        {
+          "id": 38,
+          "level": 25,
+          "ability": "Flash Fire",
+          "item": "None",
+          "moves": "Will-O-Wisp · Fire Spin · Quick Attack · Ember"
+        },
+        {
+          "id": 59,
+          "level": 25,
+          "ability": "Intimidate",
+          "item": "None",
+          "moves": "Will-O-Wisp · Flame Wheel · Bite · Agility"
+        },
+        {
+          "id": 851,
+          "level": 27,
+          "ability": "Flash Fire",
+          "item": "None",
+          "moves": "Flame Wheel · Coil · Bug Bite · Smokescreen",
+          "displayName": "Centiskorch (Gigantamax)"
+        }
+      ]
+    },
+    {
+      "id": "swsh-hop-stow",
+      "name": "Hop",
+      "location": "Stow-on-Side",
+      "category": "Rival",
+      "phase": "Stow-on-Side & Ballonlea",
+      "sprite": "hop",
+      "source": "https://www.serebii.net/swordshield/hop.shtml",
+      "note": "",
+      "variants": {
+        "Grookey": [
+          {
+            "id": 845,
+            "level": 28,
+            "ability": "Gulp Missile",
+            "item": "None",
+            "moves": "Dive · Fury Attack · Pluck"
+          },
+          {
+            "id": 848,
+            "level": 29,
+            "ability": "Static",
+            "item": "None",
+            "moves": "Tearful Look · Nuzzle · Flail · Acid"
+          },
+          {
+            "id": 843,
+            "level": 30,
+            "ability": "Shed Skin",
+            "item": "None",
+            "moves": "Glare · Dig · Brutal Swing"
+          },
+          {
+            "id": 817,
+            "level": 33,
+            "ability": "Torrent",
+            "item": "None",
+            "moves": "Water Pulse · Sucker Punch · Round · Tearful Look"
+          }
+        ],
+        "Scorbunny": [
+          {
+            "id": 845,
+            "level": 29,
+            "ability": "Gulp Missile",
+            "item": "None",
+            "moves": "Dive · Fury Attack · Pluck"
+          },
+          {
+            "id": 848,
+            "level": 29,
+            "ability": "Static",
+            "item": "None",
+            "moves": "Tearful Look · Nuzzle · Flail · Acid"
+          },
+          {
+            "id": 843,
+            "level": 30,
+            "ability": "Shed Skin",
+            "item": "None",
+            "moves": "Glare · Dig · Brutal Swing"
+          },
+          {
+            "id": 811,
+            "level": 33,
+            "ability": "Overgrow",
+            "item": "None",
+            "moves": "Knock Off · Razor Leaf · Screech · Round"
+          }
+        ],
+        "Sobble": [
+          {
+            "id": 845,
+            "level": 29,
+            "ability": "Gulp Missile",
+            "item": "None",
+            "moves": "Dive · Fury Attack · Pluck"
+          },
+          {
+            "id": 848,
+            "level": 29,
+            "ability": "Static",
+            "item": "None",
+            "moves": "Tearful Look · Nuzzle · Flail · Acid"
+          },
+          {
+            "id": 843,
+            "level": 30,
+            "ability": "Shed Skin",
+            "item": "None",
+            "moves": "Glare · Dig · Brutal Swing"
+          },
+          {
+            "id": 814,
+            "level": 33,
+            "ability": "Blaze",
+            "item": "None",
+            "moves": "Flame Charge · Agility · Round · Double Kick"
+          }
+        ]
+      }
+    },
+    {
+      "id": "swsh-bea",
+      "name": "Bea",
+      "location": "Stow-on-Side Stadium",
+      "category": "Gym",
+      "phase": "Stow-on-Side & Ballonlea",
+      "sprite": "bea",
+      "source": "https://www.serebii.net/swordshield/gyms.shtml",
+      "note": "Fighting Badge; TM42 Revenge.",
+      "team": [
+        {
+          "id": 237,
+          "level": 34,
+          "ability": "Technician",
+          "item": "None",
+          "moves": "Triple Kick · Quick Attack · Counter · Revenge"
+        },
+        {
+          "id": 675,
+          "level": 34,
+          "ability": "Mold Breaker",
+          "item": "None",
+          "moves": "Bullet Punch · Circle Throw · Night Slash · Work Up"
+        },
+        {
+          "id": 865,
+          "level": 35,
+          "ability": "Steadfast",
+          "item": "None",
+          "moves": "Detect · Swords Dance · Brutal Swing · Revenge"
+        },
+        {
+          "id": 68,
+          "level": 36,
+          "ability": "Guts",
+          "item": "None",
+          "moves": "Scary Face · Revenge · Knock Off · Strength",
+          "displayName": "Machamp (Gigantamax)"
+        }
+      ],
+      "versions": [
+        "sword"
+      ]
+    },
+    {
+      "id": "swsh-allister",
+      "name": "Allister",
+      "location": "Stow-on-Side Stadium",
+      "category": "Gym",
+      "phase": "Stow-on-Side & Ballonlea",
+      "sprite": "allister",
+      "source": "https://www.serebii.net/swordshield/gyms.shtml",
+      "note": "Ghost Badge; TM77 Hex.",
+      "team": [
+        {
+          "id": 10179,
+          "level": 34,
+          "ability": "Wandering Spirit",
+          "item": "None",
+          "moves": "Brutal Swing · Hex · Disable",
+          "displayName": "Galarian Yamask"
+        },
+        {
+          "id": 778,
+          "level": 34,
+          "ability": "Disguise",
+          "item": "None",
+          "moves": "Shadow Sneak · Baby-Doll Eyes · Hone Claws · Slash"
+        },
+        {
+          "id": 864,
+          "level": 35,
+          "ability": "Weak Armor",
+          "item": "None",
+          "moves": "Ancient Power · Curse · Hex"
+        },
+        {
+          "id": 94,
+          "level": 36,
+          "ability": "Cursed Body",
+          "item": "None",
+          "moves": "Venoshock · Hex · Hypnosis · Payback",
+          "displayName": "Gengar (Gigantamax)"
+        }
+      ],
+      "versions": [
+        "shield"
+      ]
+    },
+    {
+      "id": "swsh-bede-stow",
+      "name": "Bede",
+      "location": "Stow-on-Side",
+      "category": "Rival",
+      "phase": "Stow-on-Side & Ballonlea",
+      "sprite": "bede",
+      "source": "https://www.serebii.net/swordshield/bede.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 578,
+          "level": 32,
+          "ability": "Magic Guard",
+          "item": "None",
+          "moves": "Light Screen · Reflect · Psyshock · Psybeam"
+        },
+        {
+          "id": 575,
+          "level": 32,
+          "ability": "Competitive",
+          "item": "None",
+          "moves": "Fake Tears · Psybeam · Rock Tomb"
+        },
+        {
+          "id": 10162,
+          "level": 33,
+          "ability": "Pastel Veil",
+          "item": "None",
+          "moves": "Fairy Wind · Psybeam · Agility",
+          "displayName": "Galarian Ponyta"
+        },
+        {
+          "id": 857,
+          "level": 35,
+          "ability": "Anticipation",
+          "item": "None",
+          "moves": "Dazzling Gleam · Psybeam"
+        }
+      ]
+    },
+    {
+      "id": "swsh-opal",
+      "name": "Opal",
+      "location": "Ballonlea Stadium",
+      "category": "Gym",
+      "phase": "Stow-on-Side & Ballonlea",
+      "sprite": "opal",
+      "source": "https://www.serebii.net/swordshield/gyms.shtml",
+      "note": "Fairy Badge; TM87 Draining Kiss. Quiz answers alter your Pokémon stats.",
+      "team": [
+        {
+          "id": 10167,
+          "level": 36,
+          "ability": "Levitate",
+          "item": "None",
+          "moves": "Sludge · Fairy Wind · Tackle",
+          "displayName": "Galarian Weezing"
+        },
+        {
+          "id": 303,
+          "level": 36,
+          "ability": "Intimidate",
+          "item": "None",
+          "moves": "Draining Kiss · Crunch · Iron Defense · Astonish"
+        },
+        {
+          "id": 468,
+          "level": 37,
+          "ability": "Hustle",
+          "item": "None",
+          "moves": "Air Slash · Draining Kiss · Ancient Power"
+        },
+        {
+          "id": 869,
+          "level": 38,
+          "ability": "Sweet Veil",
+          "item": "None",
+          "moves": "Draining Kiss · Acid Armor · Sweet Kiss",
+          "displayName": "Alcremie (Gigantamax)"
+        }
+      ]
+    },
+    {
+      "id": "swsh-hop-hammerlocke",
+      "name": "Hop",
+      "location": "Hammerlocke",
+      "category": "Rival",
+      "phase": "Stow-on-Side & Ballonlea",
+      "sprite": "hop",
+      "source": "https://www.serebii.net/swordshield/hop.shtml",
+      "note": "",
+      "variants": {
+        "Grookey": [
+          {
+            "id": 709,
+            "level": 34,
+            "ability": "Natural Cure",
+            "item": "None",
+            "moves": "Horn Leech · Shadow Claw · Confuse Ray"
+          },
+          {
+            "id": 631,
+            "level": 34,
+            "ability": "Flash Fire",
+            "item": "None",
+            "moves": "Fire Lash · Bug Bite · Slash · Lick"
+          },
+          {
+            "id": 143,
+            "level": 35,
+            "ability": "Thick Fat",
+            "item": "None",
+            "moves": "Body Slam · Stockpile · Heavy Slam"
+          },
+          {
+            "id": 836,
+            "level": 35,
+            "ability": "Strong Jaw",
+            "item": "None",
+            "moves": "Spark · Crunch · Roar · Nuzzle"
+          },
+          {
+            "id": 818,
+            "level": 37,
+            "ability": "Torrent",
+            "item": "None",
+            "moves": "Snipe Shot · Sucker Punch · Tearful Look · Whirlpool"
+          }
+        ],
+        "Scorbunny": [
+          {
+            "id": 709,
+            "level": 34,
+            "ability": "Natural Cure",
+            "item": "None",
+            "moves": "Horn Leech · Shadow Claw · Confuse Ray"
+          },
+          {
+            "id": 631,
+            "level": 34,
+            "ability": "Flash Fire",
+            "item": "None",
+            "moves": "Fire Lash · Bug Bite · Slash · Lick"
+          },
+          {
+            "id": 143,
+            "level": 35,
+            "ability": "Thick Fat",
+            "item": "None",
+            "moves": "Body Slam · Stockpile · Heavy Slam"
+          },
+          {
+            "id": 836,
+            "level": 35,
+            "ability": "Strong Jaw",
+            "item": "None",
+            "moves": "Spark · Crunch · Roar · Nuzzle"
+          },
+          {
+            "id": 812,
+            "level": 37,
+            "ability": "Overgrow",
+            "item": "None",
+            "moves": "Drum Beating · Knock Off · Slam · Brutal Swing"
+          }
+        ],
+        "Sobble": [
+          {
+            "id": 709,
+            "level": 34,
+            "ability": "Natural Cure",
+            "item": "None",
+            "moves": "Horn Leech · Shadow Claw · Confuse Ray"
+          },
+          {
+            "id": 631,
+            "level": 34,
+            "ability": "Flash Fire",
+            "item": "None",
+            "moves": "Fire Lash · Bug Bite · Slash · Lick"
+          },
+          {
+            "id": 143,
+            "level": 35,
+            "ability": "Thick Fat",
+            "item": "None",
+            "moves": "Body Slam · Stockpile · Heavy Slam"
+          },
+          {
+            "id": 836,
+            "level": 35,
+            "ability": "Strong Jaw",
+            "item": "None",
+            "moves": "Spark · Crunch · Roar · Nuzzle"
+          },
+          {
+            "id": 815,
+            "level": 37,
+            "ability": "Blaze",
+            "item": "None",
+            "moves": "Pyro Ball · Headbutt · Acrobatics · Agility"
+          }
+        ]
+      }
+    },
+    {
+      "id": "swsh-gordie",
+      "name": "Gordie",
+      "location": "Circhester Stadium",
+      "category": "Gym",
+      "phase": "Circhester & Spikemuth",
+      "sprite": "gordie",
+      "source": "https://www.serebii.net/swordshield/gyms.shtml",
+      "note": "Rock Badge; TM48 Rock Tomb.",
+      "team": [
+        {
+          "id": 689,
+          "level": 40,
+          "ability": "Tough Claws",
+          "item": "None",
+          "moves": "Shell Smash · Rock Tomb · Razor Shell"
+        },
+        {
+          "id": 213,
+          "level": 40,
+          "ability": "Contrary",
+          "item": "None",
+          "moves": "Power Split · Stone Edge · Struggle Bug · Rock Tomb"
+        },
+        {
+          "id": 874,
+          "level": 41,
+          "ability": "Power Spot",
+          "item": "None",
+          "moves": "Stealth Rock · Rock Tomb · Body Slam · Wonder Room"
+        },
+        {
+          "id": 839,
+          "level": 42,
+          "ability": "Steam Engine",
+          "item": "None",
+          "moves": "Tar Shot · Stealth Rock · Heat Crash · Rock Tomb",
+          "displayName": "Coalossal (Gigantamax)"
+        }
+      ],
+      "versions": [
+        "sword"
+      ]
+    },
+    {
+      "id": "swsh-melony",
+      "name": "Melony",
+      "location": "Circhester Stadium",
+      "category": "Gym",
+      "phase": "Circhester & Spikemuth",
+      "sprite": "melony",
+      "source": "https://www.serebii.net/swordshield/gyms.shtml",
+      "note": "Ice Badge; TM27 Icy Wind.",
+      "team": [
+        {
+          "id": 873,
+          "level": 40,
+          "ability": "Shield Dust",
+          "item": "None",
+          "moves": "Icy Wind · Feather Dance · Bug Buzz · Hail"
+        },
+        {
+          "id": 10177,
+          "level": 40,
+          "ability": "Zen Mode",
+          "item": "None",
+          "moves": "Icicle Crash · Headbutt · Taunt · Fire Fang",
+          "displayName": "Galarian Darmanitan"
+        },
+        {
+          "id": 875,
+          "level": 41,
+          "ability": "Ice Face",
+          "item": "None",
+          "moves": "Amnesia · Freeze-Dry · Hail · Icy Wind"
+        },
+        {
+          "id": 131,
+          "level": 42,
+          "ability": "Shell Armor",
+          "item": "None",
+          "moves": "Icy Wind · Ice Beam · Surf · Sing",
+          "displayName": "Lapras (Gigantamax)"
+        }
+      ],
+      "versions": [
+        "shield"
+      ]
+    },
+    {
+      "id": "swsh-hop-circhester",
+      "name": "Hop",
+      "location": "Circhester",
+      "category": "Rival",
+      "phase": "Circhester & Spikemuth",
+      "sprite": "hop",
+      "source": "https://www.serebii.net/swordshield/hop.shtml",
+      "note": "",
+      "variants": {
+        "Grookey": [
+          {
+            "id": 832,
+            "level": 40,
+            "ability": "Steadfast",
+            "item": "None",
+            "moves": "Double Kick · Take Down · Growl · Defense Curl"
+          },
+          {
+            "id": 823,
+            "level": 40,
+            "ability": "Unnerve",
+            "item": "None",
+            "moves": "Drill Peck · Scary Face · Pluck · Fury Attack"
+          },
+          {
+            "id": 871,
+            "level": 39,
+            "ability": "Lightning Rod",
+            "item": "None",
+            "moves": "Spark · Bubble Beam · Curse"
+          },
+          {
+            "id": 143,
+            "level": 39,
+            "ability": "Thick Fat",
+            "item": "None",
+            "moves": "Heavy Slam · Body Slam · Crunch"
+          },
+          {
+            "id": 818,
+            "level": 41,
+            "ability": "Torrent",
+            "item": "None",
+            "moves": "Snipe Shot · Tearful Look · Sucker Punch · Liquidation"
+          }
+        ],
+        "Scorbunny": [
+          {
+            "id": 832,
+            "level": 40,
+            "ability": "Steadfast",
+            "item": "None",
+            "moves": "Double Kick · Take Down · Growl · Defense Curl"
+          },
+          {
+            "id": 823,
+            "level": 40,
+            "ability": "Unnerve",
+            "item": "None",
+            "moves": "Drill Peck · Scary Face · Pluck · Fury Attack"
+          },
+          {
+            "id": 871,
+            "level": 39,
+            "ability": "Lightning Rod",
+            "item": "None",
+            "moves": "Spark · Bubble Beam · Curse"
+          },
+          {
+            "id": 143,
+            "level": 39,
+            "ability": "Thick Fat",
+            "item": "None",
+            "moves": "Heavy Slam · Body Slam · Crunch"
+          },
+          {
+            "id": 812,
+            "level": 41,
+            "ability": "Overgrow",
+            "item": "None",
+            "moves": "Drum Beating · Double Hit · Brick Break · Knock Off"
+          }
+        ],
+        "Sobble": [
+          {
+            "id": 832,
+            "level": 40,
+            "ability": "Steadfast",
+            "item": "None",
+            "moves": "Double Kick · Take Down · Growl · Defense Curl"
+          },
+          {
+            "id": 823,
+            "level": 40,
+            "ability": "Unnerve",
+            "item": "None",
+            "moves": "Drill Peck · Scary Face · Pluck · Fury Attack"
+          },
+          {
+            "id": 871,
+            "level": 39,
+            "ability": "Lightning Rod",
+            "item": "None",
+            "moves": "Spark · Bubble Beam · Curse"
+          },
+          {
+            "id": 143,
+            "level": 39,
+            "ability": "Thick Fat",
+            "item": "None",
+            "moves": "Heavy Slam · Body Slam · Crunch"
+          },
+          {
+            "id": 815,
+            "level": 41,
+            "ability": "Blaze",
+            "item": "None",
+            "moves": "Pyro Ball · Counter · Mega Kick · Double Kick"
+          }
+        ]
+      }
+    },
+    {
+      "id": "swsh-marnie-route9",
+      "name": "Marnie",
+      "location": "Route 9 — Spikemuth entrance",
+      "category": "Rival",
+      "phase": "Circhester & Spikemuth",
+      "sprite": "marnie",
+      "source": "https://www.serebii.net/swordshield/marnie.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 510,
+          "level": 42,
+          "ability": "Prankster",
+          "item": "None",
+          "moves": "Fake Out · Torment · Nasty Plot · Sucker Punch"
+        },
+        {
+          "id": 454,
+          "level": 43,
+          "ability": "Dry Skin",
+          "item": "None",
+          "moves": "Venoshock · Sucker Punch · Swagger · Poison Jab"
+        },
+        {
+          "id": 560,
+          "level": 43,
+          "ability": "Shed Skin",
+          "item": "None",
+          "moves": "Brick Break · Scary Face · Crunch · Swagger"
+        },
+        {
+          "id": 877,
+          "level": 44,
+          "ability": "Hunger Switch",
+          "item": "None",
+          "moves": "Quick Attack · Torment · Spark · Bite"
+        }
+      ]
+    },
+    {
+      "id": "swsh-piers",
+      "name": "Piers",
+      "location": "Spikemuth",
+      "category": "Gym",
+      "phase": "Circhester & Spikemuth",
+      "sprite": "piers",
+      "source": "https://www.serebii.net/swordshield/gyms.shtml",
+      "note": "Dark Badge; TM85 Snarl. No Dynamax.",
+      "team": [
+        {
+          "id": 560,
+          "level": 44,
+          "ability": "Intimidate",
+          "item": "None",
+          "moves": "Fake Out · Sand Attack · Brick Break · Payback"
+        },
+        {
+          "id": 687,
+          "level": 45,
+          "ability": "Contrary",
+          "item": "None",
+          "moves": "Night Slash · Foul Play · Psycho Cut · Payback"
+        },
+        {
+          "id": 435,
+          "level": 45,
+          "ability": "Aftermath",
+          "item": "None",
+          "moves": "Sucker Punch · Screech · Toxic · Snarl"
+        },
+        {
+          "id": 862,
+          "level": 46,
+          "ability": "Reckless",
+          "item": "None",
+          "moves": "Obstruct · Throat Chop · Counter · Shadow Claw"
+        }
+      ]
+    },
+    {
+      "id": "swsh-raihan",
+      "name": "Raihan",
+      "location": "Hammerlocke Stadium",
+      "category": "Gym",
+      "phase": "Hammerlocke & Wyndon",
+      "sprite": "raihan",
+      "source": "https://www.serebii.net/swordshield/gyms.shtml",
+      "note": "Dragon Badge; TM99 Breaking Swipe. Double battle.",
+      "team": [
+        {
+          "id": 526,
+          "level": 46,
+          "ability": "Sand Stream",
+          "item": "None",
+          "moves": "Stealth Rock · Sand Tomb · Rock Blast · Body Press"
+        },
+        {
+          "id": 330,
+          "level": 47,
+          "ability": "Levitate",
+          "item": "None",
+          "moves": "Thunder Punch · Breaking Swipe · Crunch · Steel Wing"
+        },
+        {
+          "id": 844,
+          "level": 46,
+          "ability": "Sand Spit",
+          "item": "None",
+          "moves": "Protect · Glare · Fire Fang · Earth Power"
+        },
+        {
+          "id": 884,
+          "level": 48,
+          "ability": "Heavy Metal",
+          "item": "None",
+          "moves": "Breaking Swipe · Body Press · Stone Edge · Iron Head",
+          "displayName": "Duraludon (Gigantamax)"
+        }
+      ]
+    },
+    {
+      "id": "swsh-marnie-cup",
+      "name": "Marnie",
+      "location": "Wyndon — semifinal",
+      "category": "Champion Cup",
+      "phase": "Wyndon — Champion Cup",
+      "sprite": "marnie",
+      "source": "https://www.serebii.net/swordshield/championcup.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 510,
+          "level": 47,
+          "ability": "Prankster",
+          "item": "None",
+          "moves": "Fake Out · Torment · Nasty Plot · Snarl"
+        },
+        {
+          "id": 454,
+          "level": 47,
+          "ability": "Dry Skin",
+          "item": "None",
+          "moves": "Venoshock · Sucker Punch · Swagger · Toxic"
+        },
+        {
+          "id": 560,
+          "level": 47,
+          "ability": "Shed Skin",
+          "item": "None",
+          "moves": "Swagger · Scary Face · Brick Break · Crunch"
+        },
+        {
+          "id": 877,
+          "level": 48,
+          "ability": "Hunger Switch",
+          "item": "None",
+          "moves": "Bullet Seed · Torment · Spark · Bite"
+        },
+        {
+          "id": 861,
+          "level": 49,
+          "ability": "Prankster",
+          "item": "None",
+          "moves": "Spirit Break · Darkest Lariat · Bulk Up · Torment",
+          "displayName": "Grimmsnarl (Gigantamax)"
+        }
+      ]
+    },
+    {
+      "id": "swsh-hop-cup",
+      "name": "Hop",
+      "location": "Wyndon — semifinal",
+      "category": "Champion Cup",
+      "phase": "Wyndon — Champion Cup",
+      "sprite": "hop",
+      "source": "https://www.serebii.net/swordshield/championcup.shtml",
+      "note": "",
+      "variants": {
+        "Grookey": [
+          {
+            "id": 832,
+            "level": 48,
+            "ability": "Steadfast",
+            "item": "None",
+            "moves": "Cotton Guard · Reversal · Body Slam · Zen Headbutt"
+          },
+          {
+            "id": 823,
+            "level": 48,
+            "ability": "Unnerve",
+            "item": "None",
+            "moves": "Steel Wing · Drill Peck · Scary Face · Swagger"
+          },
+          {
+            "id": 871,
+            "level": 47,
+            "ability": "Lightning Rod",
+            "item": "None",
+            "moves": "Thunderbolt · Poison Jab · Curse"
+          },
+          {
+            "id": 143,
+            "level": 47,
+            "ability": "Thick Fat",
+            "item": "None",
+            "moves": "Heavy Slam · High Horsepower · Hammer Arm"
+          },
+          {
+            "id": 818,
+            "level": 49,
+            "ability": "Torrent",
+            "item": "None",
+            "moves": "Snipe Shot · Mud Shot · Icy Wind · Dark Pulse"
+          }
+        ],
+        "Scorbunny": [
+          {
+            "id": 832,
+            "level": 48,
+            "ability": "Steadfast",
+            "item": "None",
+            "moves": "Cotton Guard · Reversal · Body Slam · Zen Headbutt"
+          },
+          {
+            "id": 823,
+            "level": 48,
+            "ability": "Unnerve",
+            "item": "None",
+            "moves": "Steel Wing · Drill Peck · Scary Face · Swagger"
+          },
+          {
+            "id": 871,
+            "level": 47,
+            "ability": "Lightning Rod",
+            "item": "None",
+            "moves": "Thunderbolt · Poison Jab · Curse"
+          },
+          {
+            "id": 143,
+            "level": 47,
+            "ability": "Thick Fat",
+            "item": "None",
+            "moves": "Heavy Slam · High Horsepower · Hammer Arm"
+          },
+          {
+            "id": 812,
+            "level": 49,
+            "ability": "Overgrow",
+            "item": "None",
+            "moves": "Drum Beating · High Horsepower · Snarl · Uproar"
+          }
+        ],
+        "Sobble": [
+          {
+            "id": 832,
+            "level": 48,
+            "ability": "Steadfast",
+            "item": "None",
+            "moves": "Cotton Guard · Reversal · Body Slam · Zen Headbutt"
+          },
+          {
+            "id": 823,
+            "level": 48,
+            "ability": "Unnerve",
+            "item": "None",
+            "moves": "Steel Wing · Drill Peck · Scary Face · Swagger"
+          },
+          {
+            "id": 871,
+            "level": 47,
+            "ability": "Lightning Rod",
+            "item": "None",
+            "moves": "Thunderbolt · Poison Jab · Curse"
+          },
+          {
+            "id": 143,
+            "level": 47,
+            "ability": "Thick Fat",
+            "item": "None",
+            "moves": "Heavy Slam · High Horsepower · Hammer Arm"
+          },
+          {
+            "id": 815,
+            "level": 49,
+            "ability": "Blaze",
+            "item": "None",
+            "moves": "Pyro Ball · Counter · Gunk Shot · Bounce"
+          }
+        ]
+      }
+    },
+    {
+      "id": "swsh-oleana",
+      "name": "Oleana",
+      "location": "Rose Tower",
+      "category": "Villain",
+      "phase": "Wyndon — Champion Cup",
+      "sprite": "oleana",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Oleana",
+      "note": "",
+      "team": [
+        {
+          "id": 478,
+          "level": 50,
+          "ability": "Snow Cloak",
+          "item": "None",
+          "moves": "Hex · Icy Wind · Will-O-Wisp · Double Team"
+        },
+        {
+          "id": 763,
+          "level": 50,
+          "ability": "Queenly Majesty",
+          "item": "None",
+          "moves": "Trop Kick · Stomp · Attract · Acrobatics"
+        },
+        {
+          "id": 758,
+          "level": 50,
+          "ability": "Corrosion",
+          "item": "None",
+          "moves": "Venoshock · Incinerate · Poison Gas · Dragon Pulse"
+        },
+        {
+          "id": 350,
+          "level": 51,
+          "ability": "Competitive",
+          "item": "None",
+          "moves": "Surf · Safeguard · Aqua Ring · Recover"
+        },
+        {
+          "id": 569,
+          "level": 52,
+          "ability": "Weak Armor",
+          "item": "None",
+          "moves": "Gunk Shot · Stomping Tantrum · Rock Blast · Toxic Spikes",
+          "displayName": "Garbodor (Gigantamax)"
+        }
+      ]
+    },
+    {
+      "id": "swsh-bede-cup",
+      "name": "Bede",
+      "location": "Wyndon — finals",
+      "category": "Champion Cup",
+      "phase": "Wyndon — Champion Cup",
+      "sprite": "bede",
+      "source": "https://www.serebii.net/swordshield/championcup.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 303,
+          "level": 51,
+          "ability": "Intimidate",
+          "item": "None",
+          "moves": "Play Rough · Iron Head · Crunch"
+        },
+        {
+          "id": 282,
+          "level": 51,
+          "ability": "Synchronize",
+          "item": "None",
+          "moves": "Dazzling Gleam · Psychic · Calm Mind · Wish"
+        },
+        {
+          "id": 10163,
+          "level": 52,
+          "ability": "Pastel Veil",
+          "item": "None",
+          "moves": "Psycho Cut · Take Down · Dazzling Gleam · Quick Attack",
+          "displayName": "Galarian Rapidash"
+        },
+        {
+          "id": 858,
+          "level": 53,
+          "ability": "Anticipation",
+          "item": "None",
+          "moves": "Psychic · Dazzling Gleam · Calm Mind · Mystical Fire",
+          "displayName": "Hatterene (Gigantamax)"
+        }
+      ]
+    },
+    {
+      "id": "swsh-nessa-cup",
+      "name": "Nessa",
+      "location": "Wyndon — finals",
+      "category": "Champion Cup",
+      "phase": "Wyndon — Champion Cup",
+      "sprite": "nessa",
+      "source": "https://www.serebii.net/swordshield/championcup.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 768,
+          "level": 51,
+          "ability": "Emergency Exit",
+          "item": "None",
+          "moves": "First Impression · Liquidation · Swords Dance · Shadow Claw"
+        },
+        {
+          "id": 279,
+          "level": 51,
+          "ability": "Drizzle",
+          "item": "None",
+          "moves": "Roost · Air Slash · Water Pulse · Tailwind"
+        },
+        {
+          "id": 847,
+          "level": 52,
+          "ability": "Swift Swim",
+          "item": "None",
+          "moves": "Liquidation · Throat Chop · Ice Fang · Drill Run"
+        },
+        {
+          "id": 119,
+          "level": 52,
+          "ability": "Swift Swim",
+          "item": "None",
+          "moves": "Smart Strike · Megahorn · Aqua Ring · Waterfall"
+        },
+        {
+          "id": 834,
+          "level": 53,
+          "ability": "Shell Armor",
+          "item": "None",
+          "moves": "Liquidation · Jaw Lock · Rock Tomb · Crunch",
+          "displayName": "Drednaw (Gigantamax)"
+        }
+      ]
+    },
+    {
+      "id": "swsh-bea-cup",
+      "name": "Bea",
+      "location": "Wyndon — finals",
+      "category": "Champion Cup",
+      "phase": "Wyndon — Champion Cup",
+      "sprite": "bea",
+      "source": "https://www.serebii.net/swordshield/championcup.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 701,
+          "level": 52,
+          "ability": "Limber",
+          "item": "None",
+          "moves": "Flying Press · High Jump Kick · Bounce"
+        },
+        {
+          "id": 853,
+          "level": 52,
+          "ability": "Limber",
+          "item": "None",
+          "moves": "Octolock · Submission · Bind · Mega Punch"
+        },
+        {
+          "id": 865,
+          "level": 53,
+          "ability": "Steadfast",
+          "item": "None",
+          "moves": "Leaf Blade · Slam · Brick Break · Brutal Swing"
+        },
+        {
+          "id": 870,
+          "level": 53,
+          "ability": "Battle Armor",
+          "item": "None",
+          "moves": "No Retreat · Bulk Up · Close Combat · Rock Tomb"
+        },
+        {
+          "id": 68,
+          "level": 54,
+          "ability": "Guts",
+          "item": "None",
+          "moves": "Cross Chop · Revenge · Fire Punch · Strength",
+          "displayName": "Machamp (Gigantamax)"
+        }
+      ],
+      "versions": [
+        "sword"
+      ]
+    },
+    {
+      "id": "swsh-allister-cup",
+      "name": "Allister",
+      "location": "Wyndon — finals",
+      "category": "Champion Cup",
+      "phase": "Wyndon — Champion Cup",
+      "sprite": "allister",
+      "source": "https://www.serebii.net/swordshield/championcup.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 477,
+          "level": 52,
+          "ability": "Pressure",
+          "item": "None",
+          "moves": "Shadow Punch · Thunder Punch · Rock Tomb · Disable"
+        },
+        {
+          "id": 609,
+          "level": 52,
+          "ability": "Flash Fire",
+          "item": "None",
+          "moves": "Shadow Ball · Mystical Fire · Will-O-Wisp"
+        },
+        {
+          "id": 864,
+          "level": 53,
+          "ability": "Weak Armor",
+          "item": "None",
+          "moves": "Hex · Strength Sap · Ancient Power · Amnesia"
+        },
+        {
+          "id": 855,
+          "level": 53,
+          "ability": "Weak Armor",
+          "item": "None",
+          "moves": "Shadow Ball · Protect · Nasty Plot · Giga Drain"
+        },
+        {
+          "id": 94,
+          "level": 54,
+          "ability": "Cursed Body",
+          "item": "None",
+          "moves": "Shadow Ball · Sludge Bomb · Dark Pulse · Hypnosis",
+          "displayName": "Gengar (Gigantamax)"
+        }
+      ],
+      "versions": [
+        "shield"
+      ]
+    },
+    {
+      "id": "swsh-raihan-cup",
+      "name": "Raihan",
+      "location": "Wyndon — finals",
+      "category": "Champion Cup",
+      "phase": "Wyndon — Champion Cup",
+      "sprite": "raihan",
+      "source": "https://www.serebii.net/swordshield/championcup.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 324,
+          "level": 53,
+          "ability": "Drought",
+          "item": "None",
+          "moves": "Lava Plume · Body Press · Solar Beam · Yawn"
+        },
+        {
+          "id": 706,
+          "level": 54,
+          "ability": "Sap Sipper",
+          "item": "None",
+          "moves": "Rain Dance · Surf · Thunder · Muddy Water"
+        },
+        {
+          "id": 776,
+          "level": 54,
+          "ability": "Shell Armor",
+          "item": "None",
+          "moves": "Sunny Day · Dragon Pulse · Shell Trap · Fire Blast"
+        },
+        {
+          "id": 330,
+          "level": 54,
+          "ability": "Levitate",
+          "item": "None",
+          "moves": "Sandstorm · Dragon Claw · Earthquake · Crunch"
+        },
+        {
+          "id": 884,
+          "level": 55,
+          "ability": "Light Metal",
+          "item": "None",
+          "moves": "Dragon Claw · Body Press · Stone Edge · Iron Head",
+          "displayName": "Duraludon (Gigantamax)"
+        }
+      ]
+    },
+    {
+      "id": "swsh-rose",
+      "name": "Rose",
+      "location": "Hammerlocke — Energy Plant",
+      "category": "Villain",
+      "phase": "Darkest Day & Champion",
+      "sprite": "rose",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Rose",
+      "note": "",
+      "team": [
+        {
+          "id": 589,
+          "level": 55,
+          "ability": "Shell Armor",
+          "item": "None",
+          "moves": "Drill Run · Iron Head · Megahorn · Swords Dance"
+        },
+        {
+          "id": 598,
+          "level": 55,
+          "ability": "Iron Barbs",
+          "item": "None",
+          "moves": "Gyro Ball · Power Whip · Body Press · Curse"
+        },
+        {
+          "id": 863,
+          "level": 55,
+          "ability": "Tough Claws",
+          "item": "None",
+          "moves": "Iron Head · Screech · Shadow Claw · Throat Chop"
+        },
+        {
+          "id": 601,
+          "level": 56,
+          "ability": "Minus",
+          "item": "None",
+          "moves": "Gear Grind · Shift Gear · Wild Charge · Assurance"
+        },
+        {
+          "id": 879,
+          "level": 57,
+          "ability": "Sheer Force",
+          "item": "None",
+          "moves": "Heavy Slam · Iron Head · High Horsepower · Zen Headbutt",
+          "displayName": "Copperajah (Gigantamax)"
+        }
+      ]
+    },
+    {
+      "id": "swsh-eternatus",
+      "name": "Eternatus",
+      "location": "Energy Plant",
+      "category": "Special",
+      "phase": "Darkest Day & Champion",
+      "sprite": "eternatus",
+      "source": "https://www.serebii.net/swordshield/legendary.shtml",
+      "note": "First encounter; cannot capture yet.",
+      "pokemonPortrait": 890,
+      "team": [
+        {
+          "id": 890,
+          "level": 60,
+          "ability": "Pressure",
+          "item": "None",
+          "moves": "Cross Poison · Dragon Pulse · Flamethrower · Dynamax Cannon"
+        }
+      ],
+      "storyBoss": true
+    },
+    {
+      "id": "swsh-eternamax",
+      "name": "Eternamax Eternatus",
+      "location": "Energy Plant",
+      "category": "Special",
+      "phase": "Darkest Day & Champion",
+      "sprite": "eternamaxeternatus",
+      "source": "https://www.serebii.net/swordshield/legendary.shtml",
+      "note": "Scripted Max Raid with Hop, Zacian and Zamazenta; capture after victory.",
+      "pokemonPortrait": 890,
+      "team": [
+        {
+          "id": 890,
+          "level": 60,
+          "ability": "Pressure",
+          "item": "None",
+          "moves": "Cross Poison · Dragon Pulse · Flamethrower · Dynamax Cannon",
+          "displayName": "Eternamax Eternatus"
+        }
+      ],
+      "storyBoss": true
+    },
+    {
+      "id": "swsh-leon",
+      "name": "Leon",
+      "location": "Wyndon Stadium",
+      "category": "Champion",
+      "phase": "Darkest Day & Champion",
+      "sprite": "leon",
+      "source": "https://www.serebii.net/swordshield/championcup.shtml",
+      "note": "",
+      "variants": {
+        "Grookey": [
+          {
+            "id": 681,
+            "level": 62,
+            "ability": "Stance Change",
+            "item": "None",
+            "moves": "King's Shield · Shadow Ball · Sacred Sword · Flash Cannon"
+          },
+          {
+            "id": 887,
+            "level": 62,
+            "ability": "Clear Body",
+            "item": "None",
+            "moves": "Shadow Ball · Flamethrower · Thunderbolt · Dragon Breath"
+          },
+          {
+            "id": 612,
+            "level": 63,
+            "ability": "Mold Breaker",
+            "item": "None",
+            "moves": "Poison Jab · Iron Tail · Outrage · Earthquake"
+          },
+          {
+            "id": 537,
+            "level": 64,
+            "ability": "Water Absorb",
+            "item": "None",
+            "moves": "Toxic · Drain Punch · Liquidation · Earthquake"
+          },
+          {
+            "id": 815,
+            "level": 64,
+            "ability": "Blaze",
+            "item": "None",
+            "moves": "Pyro Ball · Feint · Acrobatics · Quick Attack"
+          },
+          {
+            "id": 6,
+            "level": 65,
+            "ability": "Blaze",
+            "item": "None",
+            "moves": "Fire Blast · Air Slash · Solar Beam · Ancient Power",
+            "displayName": "Charizard (Gigantamax)"
+          }
+        ],
+        "Scorbunny": [
+          {
+            "id": 681,
+            "level": 62,
+            "ability": "Stance Change",
+            "item": "None",
+            "moves": "King's Shield · Shadow Ball · Sacred Sword · Flash Cannon"
+          },
+          {
+            "id": 887,
+            "level": 62,
+            "ability": "Clear Body",
+            "item": "None",
+            "moves": "Shadow Ball · Flamethrower · Thunderbolt · Dragon Breath"
+          },
+          {
+            "id": 612,
+            "level": 63,
+            "ability": "Mold Breaker",
+            "item": "None",
+            "moves": "Poison Jab · Iron Tail · Outrage · Earthquake"
+          },
+          {
+            "id": 866,
+            "level": 64,
+            "ability": "Tangled Feet",
+            "item": "None",
+            "moves": "Teeter Dance · Psychic · Freeze-Dry · Thunderbolt"
+          },
+          {
+            "id": 818,
+            "level": 64,
+            "ability": "Torrent",
+            "item": "None",
+            "moves": "Snipe Shot · Dark Pulse · Mud Shot · Tearful Look"
+          },
+          {
+            "id": 6,
+            "level": 65,
+            "ability": "Blaze",
+            "item": "None",
+            "moves": "Fire Blast · Air Slash · Solar Beam · Ancient Power",
+            "displayName": "Charizard (Gigantamax)"
+          }
+        ],
+        "Sobble": [
+          {
+            "id": 681,
+            "level": 62,
+            "ability": "Stance Change",
+            "item": "None",
+            "moves": "King's Shield · Shadow Ball · Sacred Sword · Flash Cannon"
+          },
+          {
+            "id": 887,
+            "level": 62,
+            "ability": "Clear Body",
+            "item": "None",
+            "moves": "Shadow Ball · Flamethrower · Thunderbolt · Dragon Breath"
+          },
+          {
+            "id": 612,
+            "level": 63,
+            "ability": "Mold Breaker",
+            "item": "None",
+            "moves": "Poison Jab · Iron Tail · Outrage · Earthquake"
+          },
+          {
+            "id": 464,
+            "level": 64,
+            "ability": "Solid Rock",
+            "item": "None",
+            "moves": "Earthquake · Stone Edge · Megahorn · Heat Crash"
+          },
+          {
+            "id": 812,
+            "level": 64,
+            "ability": "Overgrow",
+            "item": "None",
+            "moves": "Drum Beating · Knock Off · High Horsepower · Endeavor"
+          },
+          {
+            "id": 6,
+            "level": 65,
+            "ability": "Blaze",
+            "item": "None",
+            "moves": "Fire Blast · Air Slash · Solar Beam · Ancient Power",
+            "displayName": "Charizard (Gigantamax)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "swsh-hop-weald",
+      "name": "Hop",
+      "location": "Slumbering Weald",
+      "category": "Postgame",
+      "phase": "Postgame — Royal brothers",
+      "sprite": "hop",
+      "source": "https://www.serebii.net/swordshield/hop.shtml",
+      "note": "",
+      "variants": {
+        "Grookey": [
+          {
+            "id": 832,
+            "level": 59,
+            "ability": "Steadfast",
+            "item": "None",
+            "moves": "Cotton Guard · Double Kick · Double-Edge · Headbutt"
+          },
+          {
+            "id": 823,
+            "level": 59,
+            "ability": "Unnerve",
+            "item": "None",
+            "moves": "Steel Wing · Drill Peck · Scary Face · Brave Bird"
+          },
+          {
+            "id": 871,
+            "level": 58,
+            "ability": "Lightning Rod",
+            "item": "None",
+            "moves": "Zing Zap · Poison Jab · Bubble Beam · Fury Attack"
+          },
+          {
+            "id": 143,
+            "level": 58,
+            "ability": "Thick Fat",
+            "item": "None",
+            "moves": "Hammer Arm · High Horsepower · Heavy Slam · Crunch"
+          },
+          {
+            "id": 845,
+            "level": 58,
+            "ability": "Gulp Missile",
+            "item": "None",
+            "moves": "Dive · Drill Peck · Throat Chop · Steel Wing"
+          },
+          {
+            "id": 818,
+            "level": 60,
+            "ability": "Torrent",
+            "item": "None",
+            "moves": "Snipe Shot · Sucker Punch · Liquidation · U-turn",
+            "displayName": "Inteleon (Dynamax)"
+          }
+        ],
+        "Scorbunny": [
+          {
+            "id": 832,
+            "level": 59,
+            "ability": "Steadfast",
+            "item": "None",
+            "moves": "Cotton Guard · Double Kick · Double-Edge · Headbutt"
+          },
+          {
+            "id": 823,
+            "level": 59,
+            "ability": "Unnerve",
+            "item": "None",
+            "moves": "Steel Wing · Drill Peck · Scary Face · Brave Bird"
+          },
+          {
+            "id": 871,
+            "level": 58,
+            "ability": "Lightning Rod",
+            "item": "None",
+            "moves": "Zing Zap · Poison Jab · Bubble Beam · Fury Attack"
+          },
+          {
+            "id": 143,
+            "level": 58,
+            "ability": "Thick Fat",
+            "item": "None",
+            "moves": "Hammer Arm · High Horsepower · Heavy Slam · Crunch"
+          },
+          {
+            "id": 845,
+            "level": 58,
+            "ability": "Gulp Missile",
+            "item": "None",
+            "moves": "Dive · Drill Peck · Throat Chop · Steel Wing"
+          },
+          {
+            "id": 812,
+            "level": 60,
+            "ability": "Overgrow",
+            "item": "None",
+            "moves": "Drum Beating · Slam · Knock Off · Uproar",
+            "displayName": "Rillaboom (Dynamax)"
+          }
+        ],
+        "Sobble": [
+          {
+            "id": 832,
+            "level": 59,
+            "ability": "Steadfast",
+            "item": "None",
+            "moves": "Cotton Guard · Double Kick · Double-Edge · Headbutt"
+          },
+          {
+            "id": 823,
+            "level": 59,
+            "ability": "Unnerve",
+            "item": "None",
+            "moves": "Steel Wing · Drill Peck · Scary Face · Brave Bird"
+          },
+          {
+            "id": 871,
+            "level": 58,
+            "ability": "Lightning Rod",
+            "item": "None",
+            "moves": "Zing Zap · Poison Jab · Bubble Beam · Fury Attack"
+          },
+          {
+            "id": 143,
+            "level": 58,
+            "ability": "Thick Fat",
+            "item": "None",
+            "moves": "Hammer Arm · High Horsepower · Heavy Slam · Crunch"
+          },
+          {
+            "id": 845,
+            "level": 58,
+            "ability": "Gulp Missile",
+            "item": "None",
+            "moves": "Dive · Drill Peck · Throat Chop · Steel Wing"
+          },
+          {
+            "id": 815,
+            "level": 60,
+            "ability": "Blaze",
+            "item": "None",
+            "moves": "Double-Edge · Headbutt · Pyro Ball · Agility",
+            "displayName": "Cinderace (Dynamax)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "swsh-sordward-weald",
+      "name": "Sordward",
+      "location": "Slumbering Weald",
+      "category": "Villain",
+      "phase": "Postgame — Royal brothers",
+      "sprite": "sordward",
+      "source": "https://www.serebii.net/swordshield/sordwardshielbert.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 865,
+          "level": 60,
+          "ability": "Steadfast",
+          "item": "None",
+          "moves": "Leaf Blade · Slam · Meteor Assault · Swords Dance"
+        },
+        {
+          "id": 768,
+          "level": 60,
+          "ability": "Emergency Exit",
+          "item": "None",
+          "moves": "First Impression · Liquidation · X-Scissor · Sucker Punch"
+        },
+        {
+          "id": 680,
+          "level": 60,
+          "ability": "No Guard",
+          "item": "None",
+          "moves": "Sacred Sword · Iron Head · Night Slash · Swords Dance"
+        },
+        {
+          "id": 625,
+          "level": 60,
+          "ability": "Defiant",
+          "item": "None",
+          "moves": "Iron Head · Night Slash · Swords Dance · Stone Edge"
+        }
+      ],
+      "versions": [
+        "sword"
+      ]
+    },
+    {
+      "id": "swsh-shielbert-weald",
+      "name": "Shielbert",
+      "location": "Slumbering Weald",
+      "category": "Villain",
+      "phase": "Postgame — Royal brothers",
+      "sprite": "shielbert",
+      "source": "https://www.serebii.net/swordshield/sordwardshielbert.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 865,
+          "level": 60,
+          "ability": "Steadfast",
+          "item": "None",
+          "moves": "Leaf Blade · Slam · Meteor Assault · Iron Defense"
+        },
+        {
+          "id": 437,
+          "level": 60,
+          "ability": "Levitate",
+          "item": "None",
+          "moves": "Light Screen · Extrasensory · Gyro Ball · Hypnosis"
+        },
+        {
+          "id": 870,
+          "level": 60,
+          "ability": "Battle Armor",
+          "item": "None",
+          "moves": "No Retreat · First Impression · Close Combat · Megahorn"
+        },
+        {
+          "id": 601,
+          "level": 60,
+          "ability": "Plus",
+          "item": "None",
+          "moves": "Gear Grind · Shift Gear · Protect · Wild Charge"
+        }
+      ],
+      "versions": [
+        "shield"
+      ]
+    },
+    {
+      "id": "swsh-raid-tsareena",
+      "name": "Dynamax Tsareena",
+      "location": "Turffield Stadium",
+      "category": "Special",
+      "phase": "Postgame — Royal brothers",
+      "sprite": "dynamaxtsareena",
+      "source": "https://www.serebii.net/swordshield/sordwardshielbert.shtml",
+      "note": "Royal brothers story raid; cannot catch.",
+      "pokemonPortrait": 763,
+      "team": [
+        {
+          "id": 763,
+          "level": 62,
+          "ability": "Queenly Majesty",
+          "item": "None",
+          "moves": "Power Whip · High Jump Kick · Play Rough · Zen Headbutt",
+          "displayName": "Tsareena (Dynamax)"
+        }
+      ],
+      "storyBoss": true
+    },
+    {
+      "id": "swsh-raid-gyarados",
+      "name": "Dynamax Gyarados",
+      "location": "Hulbury Stadium",
+      "category": "Special",
+      "phase": "Postgame — Royal brothers",
+      "sprite": "dynamaxgyarados",
+      "source": "https://www.serebii.net/swordshield/sordwardshielbert.shtml",
+      "note": "Royal brothers story raid; cannot catch.",
+      "pokemonPortrait": 130,
+      "team": [
+        {
+          "id": 130,
+          "level": 62,
+          "ability": "Intimidate",
+          "item": "None",
+          "moves": "Waterfall · Stone Edge · Crunch · Avalanche",
+          "displayName": "Gyarados (Dynamax)"
+        }
+      ],
+      "storyBoss": true
+    },
+    {
+      "id": "swsh-raid-torkoal",
+      "name": "Dynamax Torkoal",
+      "location": "Motostoke Stadium",
+      "category": "Special",
+      "phase": "Postgame — Royal brothers",
+      "sprite": "dynamaxtorkoal",
+      "source": "https://www.serebii.net/swordshield/sordwardshielbert.shtml",
+      "note": "Royal brothers story raid; cannot catch.",
+      "pokemonPortrait": 324,
+      "team": [
+        {
+          "id": 324,
+          "level": 62,
+          "ability": "Drought",
+          "item": "None",
+          "moves": "Lava Plume · Earthquake · Body Press · Iron Tail",
+          "displayName": "Torkoal (Dynamax)"
+        }
+      ],
+      "storyBoss": true
+    },
+    {
+      "id": "swsh-brothers-double",
+      "name": "Sordward & Shielbert",
+      "location": "Wedgehurst — Sonia’s lab",
+      "category": "Villain",
+      "phase": "Postgame — Royal brothers",
+      "sprite": "sordward-shielbert",
+      "source": "https://www.serebii.net/swordshield/sordwardshielbert.shtml",
+      "note": "Multi Battle alongside Hop.",
+      "team": [
+        {
+          "id": 768,
+          "level": 62,
+          "ability": "Emergency Exit",
+          "item": "None",
+          "moves": "First Impression · Liquidation · X-Scissor · Sucker Punch"
+        },
+        {
+          "id": 680,
+          "level": 62,
+          "ability": "No Guard",
+          "item": "None",
+          "moves": "Sacred Sword · Iron Head · Night Slash · Shadow Claw"
+        },
+        {
+          "id": 625,
+          "level": 62,
+          "ability": "Defiant",
+          "item": "None",
+          "moves": "Iron Head · Night Slash · Stone Edge · Swords Dance"
+        },
+        {
+          "id": 437,
+          "level": 62,
+          "ability": "Levitate",
+          "item": "None",
+          "moves": "Light Screen · Extrasensory · Gyro Ball · Hypnosis"
+        },
+        {
+          "id": 870,
+          "level": 60,
+          "ability": "Battle Armor",
+          "item": "None",
+          "moves": "No Retreat · First Impression · Close Combat · Megahorn"
+        },
+        {
+          "id": 601,
+          "level": 60,
+          "ability": "Plus",
+          "item": "None",
+          "moves": "Gear Grind · Shift Gear · Protect · Wild Charge"
+        }
+      ]
+    },
+    {
+      "id": "swsh-raid-conkeldurr",
+      "name": "Dynamax Conkeldurr",
+      "location": "Stow-on-Side Stadium",
+      "category": "Special",
+      "phase": "Postgame — Royal brothers",
+      "sprite": "dynamaxconkeldurr",
+      "source": "https://www.serebii.net/swordshield/sordwardshielbert.shtml",
+      "note": "Royal brothers story raid; cannot catch.",
+      "pokemonPortrait": 534,
+      "team": [
+        {
+          "id": 534,
+          "level": 62,
+          "ability": "Iron Fist",
+          "item": "None",
+          "moves": "Thunder Punch · Ice Punch · Hammer Arm · Stone Edge",
+          "displayName": "Conkeldurr (Dynamax)"
+        }
+      ],
+      "versions": [
+        "sword"
+      ],
+      "storyBoss": true
+    },
+    {
+      "id": "swsh-raid-dusknoir",
+      "name": "Dynamax Dusknoir",
+      "location": "Stow-on-Side Stadium",
+      "category": "Special",
+      "phase": "Postgame — Royal brothers",
+      "sprite": "dynamaxdusknoir",
+      "source": "https://www.serebii.net/swordshield/sordwardshielbert.shtml",
+      "note": "Royal brothers story raid; cannot catch.",
+      "pokemonPortrait": 477,
+      "team": [
+        {
+          "id": 477,
+          "level": 62,
+          "ability": "Pressure",
+          "item": "None",
+          "moves": "Ice Punch · Earthquake · Thunder Punch · Shadow Punch",
+          "displayName": "Dusknoir (Dynamax)"
+        }
+      ],
+      "versions": [
+        "shield"
+      ],
+      "storyBoss": true
+    },
+    {
+      "id": "swsh-bede-ballonlea",
+      "name": "Bede",
+      "location": "Ballonlea Stadium",
+      "category": "Postgame",
+      "phase": "Postgame — Royal brothers",
+      "sprite": "bede",
+      "source": "https://www.serebii.net/swordshield/bede.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 303,
+          "level": 61,
+          "ability": "Intimidate",
+          "item": "None",
+          "moves": "Play Rough · Fake Tears · Iron Head · Crunch"
+        },
+        {
+          "id": 282,
+          "level": 61,
+          "ability": "Synchronize",
+          "item": "None",
+          "moves": "Dazzling Gleam · Psychic · Future Sight · Magical Leaf"
+        },
+        {
+          "id": 10163,
+          "level": 62,
+          "ability": "Pastel Veil",
+          "item": "None",
+          "moves": "Smart Strike · Psycho Cut · Dazzling Gleam · Stomp",
+          "displayName": "Galarian Rapidash"
+        },
+        {
+          "id": 858,
+          "level": 63,
+          "ability": "Anticipation",
+          "item": "None",
+          "moves": "Psychic · Calm Mind · Dazzling Gleam · Mystical Fire"
+        }
+      ]
+    },
+    {
+      "id": "swsh-raid-gigalith",
+      "name": "Dynamax Gigalith",
+      "location": "Circhester Stadium",
+      "category": "Special",
+      "phase": "Postgame — Royal brothers",
+      "sprite": "dynamaxgigalith",
+      "source": "https://www.serebii.net/swordshield/sordwardshielbert.shtml",
+      "note": "Royal brothers story raid; cannot catch.",
+      "pokemonPortrait": 526,
+      "team": [
+        {
+          "id": 526,
+          "level": 62,
+          "ability": "Sand Force",
+          "item": "None",
+          "moves": "Rock Slide · Earthquake · Stone Edge · Throat Chop",
+          "displayName": "Gigalith (Dynamax)"
+        }
+      ],
+      "versions": [
+        "sword"
+      ],
+      "storyBoss": true
+    },
+    {
+      "id": "swsh-raid-froslass",
+      "name": "Dynamax Froslass",
+      "location": "Circhester Stadium",
+      "category": "Special",
+      "phase": "Postgame — Royal brothers",
+      "sprite": "dynamaxfroslass",
+      "source": "https://www.serebii.net/swordshield/sordwardshielbert.shtml",
+      "note": "Royal brothers story raid; cannot catch.",
+      "pokemonPortrait": 478,
+      "team": [
+        {
+          "id": 478,
+          "level": 62,
+          "ability": "Snow Cloak",
+          "item": "None",
+          "moves": "Icy Wind · Shadow Ball · Thunder · Psychic",
+          "displayName": "Froslass (Dynamax)"
+        }
+      ],
+      "versions": [
+        "shield"
+      ],
+      "storyBoss": true
+    },
+    {
+      "id": "swsh-raid-haxorus",
+      "name": "Dynamax Haxorus",
+      "location": "Hammerlocke Stadium",
+      "category": "Special",
+      "phase": "Postgame — Royal brothers",
+      "sprite": "dynamaxhaxorus",
+      "source": "https://www.serebii.net/swordshield/sordwardshielbert.shtml",
+      "note": "Royal brothers story raid; cannot catch.",
+      "pokemonPortrait": 612,
+      "team": [
+        {
+          "id": 612,
+          "level": 62,
+          "ability": "Mold Breaker",
+          "item": "None",
+          "moves": "Outrage · Earthquake · Iron Tail · Giga Impact",
+          "displayName": "Haxorus (Dynamax)"
+        }
+      ],
+      "storyBoss": true
+    },
+    {
+      "id": "swsh-sordward-energy",
+      "name": "Sordward",
+      "location": "Energy Plant",
+      "category": "Villain",
+      "phase": "Postgame — Royal brothers",
+      "sprite": "sordward",
+      "source": "https://www.serebii.net/swordshield/sordwardshielbert.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 865,
+          "level": 64,
+          "ability": "Steadfast",
+          "item": "None",
+          "moves": "Leaf Blade · Slam · Meteor Assault · Swords Dance"
+        },
+        {
+          "id": 768,
+          "level": 64,
+          "ability": "Emergency Exit",
+          "item": "None",
+          "moves": "First Impression · Liquidation · X-Scissor · Sucker Punch"
+        },
+        {
+          "id": 680,
+          "level": 64,
+          "ability": "No Guard",
+          "item": "None",
+          "moves": "Sacred Sword · Iron Head · Night Slash · Swords Dance"
+        },
+        {
+          "id": 625,
+          "level": 64,
+          "ability": "Defiant",
+          "item": "None",
+          "moves": "Iron Head · Night Slash · Swords Dance · Stone Edge"
+        }
+      ],
+      "versions": [
+        "sword"
+      ]
+    },
+    {
+      "id": "swsh-shielbert-energy",
+      "name": "Shielbert",
+      "location": "Energy Plant",
+      "category": "Villain",
+      "phase": "Postgame — Royal brothers",
+      "sprite": "shielbert",
+      "source": "https://www.serebii.net/swordshield/sordwardshielbert.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 865,
+          "level": 64,
+          "ability": "Steadfast",
+          "item": "None",
+          "moves": "Leaf Blade · Slam · Meteor Assault · Iron Defense"
+        },
+        {
+          "id": 437,
+          "level": 64,
+          "ability": "Levitate",
+          "item": "None",
+          "moves": "Light Screen · Extrasensory · Gyro Ball · Hypnosis"
+        },
+        {
+          "id": 870,
+          "level": 64,
+          "ability": "Battle Armor",
+          "item": "None",
+          "moves": "No Retreat · First Impression · Close Combat · Megahorn"
+        },
+        {
+          "id": 601,
+          "level": 64,
+          "ability": "Plus",
+          "item": "None",
+          "moves": "Gear Grind · Shift Gear · Protect · Wild Charge"
+        }
+      ],
+      "versions": [
+        "shield"
+      ]
+    },
+    {
+      "id": "swsh-zamazenta-story",
+      "name": "Zamazenta",
+      "location": "Energy Plant",
+      "category": "Special",
+      "phase": "Postgame — Royal brothers",
+      "sprite": "zamazenta",
+      "source": "https://www.serebii.net/swordshield/sordwardshielbert.shtml",
+      "note": "Enraged opposite-version legendary; cannot catch.",
+      "pokemonPortrait": 889,
+      "team": [
+        {
+          "id": 889,
+          "level": 70,
+          "ability": "Dauntless Shield",
+          "item": "None",
+          "moves": "Play Rough · Iron Defense · Crunch · Iron Head"
+        }
+      ],
+      "versions": [
+        "sword"
+      ],
+      "storyBoss": true
+    },
+    {
+      "id": "swsh-zacian-story",
+      "name": "Zacian",
+      "location": "Energy Plant",
+      "category": "Special",
+      "phase": "Postgame — Royal brothers",
+      "sprite": "zacian",
+      "source": "https://www.serebii.net/swordshield/sordwardshielbert.shtml",
+      "note": "Enraged opposite-version legendary; cannot catch.",
+      "pokemonPortrait": 888,
+      "team": [
+        {
+          "id": 888,
+          "level": 70,
+          "ability": "Intrepid Sword",
+          "item": "None",
+          "moves": "Sacred Sword · Swords Dance · Iron Head · Crunch"
+        }
+      ],
+      "versions": [
+        "shield"
+      ],
+      "storyBoss": true
+    },
+    {
+      "id": "swsh-hop-final-sword",
+      "name": "Hop",
+      "location": "Slumbering Weald",
+      "category": "Postgame",
+      "phase": "Postgame — Royal brothers",
+      "sprite": "hop",
+      "source": "https://www.serebii.net/swordshield/hop.shtml",
+      "note": "",
+      "variants": {
+        "Grookey": [
+          {
+            "id": 832,
+            "level": 69,
+            "ability": "Steadfast",
+            "item": "None",
+            "moves": "Cotton Guard · Double Kick · Double-Edge · Headbutt"
+          },
+          {
+            "id": 143,
+            "level": 68,
+            "ability": "Thick Fat",
+            "item": "None",
+            "moves": "Hammer Arm · Earthquake · Heavy Slam · Crunch"
+          },
+          {
+            "id": 871,
+            "level": 68,
+            "ability": "Lightning Rod",
+            "item": "None",
+            "moves": "Zing Zap · Poison Jab · Liquidation · Recover"
+          },
+          {
+            "id": 823,
+            "level": 69,
+            "ability": "Unnerve",
+            "item": "None",
+            "moves": "Steel Wing · Drill Peck · Swagger · Light Screen"
+          },
+          {
+            "id": 818,
+            "level": 70,
+            "ability": "Torrent",
+            "item": "None",
+            "moves": "Snipe Shot · Sucker Punch · Ice Beam · Dark Pulse"
+          },
+          {
+            "id": 889,
+            "level": 70,
+            "ability": "Dauntless Shield",
+            "item": "Rusted Shield",
+            "moves": "Crunch · Behemoth Bash · Psychic Fangs · Play Rough"
+          }
+        ],
+        "Scorbunny": [
+          {
+            "id": 832,
+            "level": 69,
+            "ability": "Steadfast",
+            "item": "None",
+            "moves": "Cotton Guard · Double Kick · Double-Edge · Headbutt"
+          },
+          {
+            "id": 143,
+            "level": 68,
+            "ability": "Thick Fat",
+            "item": "None",
+            "moves": "Hammer Arm · Earthquake · Heavy Slam · Crunch"
+          },
+          {
+            "id": 871,
+            "level": 68,
+            "ability": "Lightning Rod",
+            "item": "None",
+            "moves": "Zing Zap · Poison Jab · Liquidation · Recover"
+          },
+          {
+            "id": 823,
+            "level": 69,
+            "ability": "Unnerve",
+            "item": "None",
+            "moves": "Steel Wing · Drill Peck · Swagger · Light Screen"
+          },
+          {
+            "id": 812,
+            "level": 70,
+            "ability": "Overgrow",
+            "item": "None",
+            "moves": "Drum Beating · Slam · Knock Off · High Horsepower"
+          },
+          {
+            "id": 889,
+            "level": 70,
+            "ability": "Dauntless Shield",
+            "item": "Rusted Shield",
+            "moves": "Crunch · Behemoth Bash · Psychic Fangs · Play Rough"
+          }
+        ],
+        "Sobble": [
+          {
+            "id": 832,
+            "level": 69,
+            "ability": "Steadfast",
+            "item": "None",
+            "moves": "Cotton Guard · Double Kick · Double-Edge · Headbutt"
+          },
+          {
+            "id": 143,
+            "level": 68,
+            "ability": "Thick Fat",
+            "item": "None",
+            "moves": "Hammer Arm · Earthquake · Heavy Slam · Crunch"
+          },
+          {
+            "id": 871,
+            "level": 68,
+            "ability": "Lightning Rod",
+            "item": "None",
+            "moves": "Zing Zap · Poison Jab · Liquidation · Recover"
+          },
+          {
+            "id": 823,
+            "level": 69,
+            "ability": "Unnerve",
+            "item": "None",
+            "moves": "Steel Wing · Drill Peck · Swagger · Light Screen"
+          },
+          {
+            "id": 815,
+            "level": 70,
+            "ability": "Blaze",
+            "item": "None",
+            "moves": "Gunk Shot · Iron Head · Pyro Ball · Zen Headbutt"
+          },
+          {
+            "id": 889,
+            "level": 70,
+            "ability": "Dauntless Shield",
+            "item": "Rusted Shield",
+            "moves": "Crunch · Behemoth Bash · Psychic Fangs · Play Rough"
+          }
+        ]
+      },
+      "versions": [
+        "sword"
+      ]
+    },
+    {
+      "id": "swsh-hop-final-shield",
+      "name": "Hop",
+      "location": "Slumbering Weald",
+      "category": "Postgame",
+      "phase": "Postgame — Royal brothers",
+      "sprite": "hop",
+      "source": "https://www.serebii.net/swordshield/hop.shtml",
+      "note": "",
+      "variants": {
+        "Grookey": [
+          {
+            "id": 832,
+            "level": 69,
+            "ability": "Steadfast",
+            "item": "None",
+            "moves": "Cotton Guard · Double Kick · Double-Edge · Headbutt"
+          },
+          {
+            "id": 143,
+            "level": 68,
+            "ability": "Thick Fat",
+            "item": "None",
+            "moves": "Hammer Arm · Earthquake · Heavy Slam · Crunch"
+          },
+          {
+            "id": 871,
+            "level": 68,
+            "ability": "Lightning Rod",
+            "item": "None",
+            "moves": "Zing Zap · Poison Jab · Liquidation · Recover"
+          },
+          {
+            "id": 823,
+            "level": 69,
+            "ability": "Unnerve",
+            "item": "None",
+            "moves": "Steel Wing · Drill Peck · Swagger · Light Screen"
+          },
+          {
+            "id": 818,
+            "level": 70,
+            "ability": "Torrent",
+            "item": "None",
+            "moves": "Snipe Shot · Sucker Punch · Ice Beam · Dark Pulse"
+          },
+          {
+            "id": 888,
+            "level": 70,
+            "ability": "Intrepid Sword",
+            "item": "Rusted Sword",
+            "moves": "Crunch · Behemoth Blade · Wild Charge · Close Combat",
+            "displayName": "Zacian (Dynamax)"
+          }
+        ],
+        "Scorbunny": [
+          {
+            "id": 832,
+            "level": 69,
+            "ability": "Steadfast",
+            "item": "None",
+            "moves": "Cotton Guard · Double Kick · Double-Edge · Headbutt"
+          },
+          {
+            "id": 143,
+            "level": 68,
+            "ability": "Thick Fat",
+            "item": "None",
+            "moves": "Hammer Arm · Earthquake · Heavy Slam · Crunch"
+          },
+          {
+            "id": 871,
+            "level": 68,
+            "ability": "Lightning Rod",
+            "item": "None",
+            "moves": "Zing Zap · Poison Jab · Liquidation · Recover"
+          },
+          {
+            "id": 823,
+            "level": 69,
+            "ability": "Unnerve",
+            "item": "None",
+            "moves": "Steel Wing · Drill Peck · Swagger · Light Screen"
+          },
+          {
+            "id": 812,
+            "level": 70,
+            "ability": "Overgrow",
+            "item": "None",
+            "moves": "Drum Beating · Slam · Knock Off · High Horsepower"
+          },
+          {
+            "id": 888,
+            "level": 70,
+            "ability": "Intrepid Sword",
+            "item": "Rusted Sword",
+            "moves": "Crunch · Behemoth Blade · Wild Charge · Close Combat"
+          }
+        ],
+        "Sobble": [
+          {
+            "id": 832,
+            "level": 69,
+            "ability": "Steadfast",
+            "item": "None",
+            "moves": "Cotton Guard · Double Kick · Double-Edge · Headbutt"
+          },
+          {
+            "id": 143,
+            "level": 68,
+            "ability": "Thick Fat",
+            "item": "None",
+            "moves": "Hammer Arm · Earthquake · Heavy Slam · Crunch"
+          },
+          {
+            "id": 871,
+            "level": 68,
+            "ability": "Lightning Rod",
+            "item": "None",
+            "moves": "Zing Zap · Poison Jab · Liquidation · Recover"
+          },
+          {
+            "id": 823,
+            "level": 69,
+            "ability": "Unnerve",
+            "item": "None",
+            "moves": "Steel Wing · Drill Peck · Swagger · Light Screen"
+          },
+          {
+            "id": 815,
+            "level": 70,
+            "ability": "Blaze",
+            "item": "None",
+            "moves": "Gunk Shot · Iron Head · Pyro Ball · Zen Headbutt"
+          },
+          {
+            "id": 888,
+            "level": 70,
+            "ability": "Intrepid Sword",
+            "item": "Rusted Sword",
+            "moves": "Crunch · Behemoth Blade · Wild Charge · Close Combat"
+          }
+        ]
+      },
+      "versions": [
+        "shield"
+      ]
+    },
+    {
+      "id": "swsh-marnie-rematch",
+      "name": "Marnie",
+      "location": "Spikemuth",
+      "category": "Postgame",
+      "phase": "Postgame — Royal brothers",
+      "sprite": "marnie",
+      "source": "https://www.serebii.net/swordshield/marnie.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 510,
+          "level": 59,
+          "ability": "Prankster",
+          "item": "None",
+          "moves": "Fake Out · Torment · Nasty Plot · Snarl"
+        },
+        {
+          "id": 454,
+          "level": 59,
+          "ability": "Dry Skin",
+          "item": "None",
+          "moves": "Drain Punch · Gunk Shot · Earthquake · Poison Jab"
+        },
+        {
+          "id": 560,
+          "level": 59,
+          "ability": "Shed Skin",
+          "item": "None",
+          "moves": "Ice Punch · Thunder Punch · Drain Punch · Crunch"
+        },
+        {
+          "id": 877,
+          "level": 60,
+          "ability": "Hunger Switch",
+          "item": "None",
+          "moves": "Aura Wheel · Seed Bomb · Torment · Quick Attack"
+        },
+        {
+          "id": 861,
+          "level": 60,
+          "ability": "Prankster",
+          "item": "None",
+          "moves": "Spirit Break · Darkest Lariat · Bulk Up · Play Rough"
+        }
+      ]
+    },
+    {
+      "id": "swsh-morimoto",
+      "name": "Morimoto",
+      "location": "Circhester — Hotel Ionia",
+      "category": "Postgame",
+      "phase": "Postgame — Royal brothers",
+      "sprite": "policeman-gen8",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Circhester",
+      "note": "Double Battle; daily after becoming Champion. First win awards the Oval Charm.",
+      "team": [
+        {
+          "id": 864,
+          "level": 65,
+          "ability": "Perish Body",
+          "item": "None",
+          "moves": "Disable · Strength Sap · Mirror Coat · Shadow Ball"
+        },
+        {
+          "id": 853,
+          "level": 65,
+          "ability": "Limber",
+          "item": "None",
+          "moves": "Detect · Octolock · Dig · Body Slam"
+        },
+        {
+          "id": 874,
+          "level": 65,
+          "ability": "Power Spot",
+          "item": "None",
+          "moves": "Stealth Rock · Heavy Slam · Stone Edge · Rest"
+        },
+        {
+          "id": 887,
+          "level": 65,
+          "ability": "Clear Body",
+          "item": "None",
+          "moves": "Dragon Darts · Thunder Wave · Protect · Shadow Ball"
+        },
+        {
+          "id": 839,
+          "level": 65,
+          "ability": "Flash Fire",
+          "item": "None",
+          "moves": "Tar Shot · Flare Blitz · Stone Edge · Body Press"
+        },
+        {
+          "id": 143,
+          "level": 65,
+          "ability": "Immunity",
+          "item": "None",
+          "moves": "High Horsepower · Giga Impact · Superpower · Gunk Shot",
+          "displayName": "Snorlax (Dynamax)"
+        }
+      ]
+    },
+    {
+      "id": "swsh-milo-cup-base-sword",
+      "name": "Milo",
+      "location": "Wyndon Stadium",
+      "category": "Postgame",
+      "phase": "Postgame — Champion Cup rematches",
+      "sprite": "milo",
+      "source": "https://www.serebii.net/swordshield/championcuprematch.shtml",
+      "note": "Repeatable Champion Cup invitation.",
+      "team": [
+        {
+          "id": 275,
+          "level": 60,
+          "ability": "Early Bird",
+          "item": "None",
+          "moves": "Leaf Blade · Throat Chop · Body Slam · Fake Out"
+        },
+        {
+          "id": 830,
+          "level": 60,
+          "ability": "Regenerator",
+          "item": "None",
+          "moves": "Giga Drain · Cotton Guard · Protect · Hyper Voice"
+        },
+        {
+          "id": 182,
+          "level": 61,
+          "ability": "Chlorophyll",
+          "item": "None",
+          "moves": "Sunny Day · Solar Beam · Sludge Bomb · Moonblast"
+        },
+        {
+          "id": 421,
+          "level": 61,
+          "ability": "Flower Gift",
+          "item": "None",
+          "moves": "Sunny Day · Solar Beam · Dazzling Gleam · Weather Ball"
+        },
+        {
+          "id": 841,
+          "level": 62,
+          "ability": "Ripen",
+          "item": "None",
+          "moves": "Grav Apple · Dragon Rush · Dragon Dance · Acrobatics",
+          "displayName": "Flapple (Gigantamax)"
+        }
+      ],
+      "versions": [
+        "sword"
+      ]
+    },
+    {
+      "id": "swsh-milo-cup-base-shield",
+      "name": "Milo",
+      "location": "Wyndon Stadium",
+      "category": "Postgame",
+      "phase": "Postgame — Champion Cup rematches",
+      "sprite": "milo",
+      "source": "https://www.serebii.net/swordshield/championcuprematch.shtml",
+      "note": "Repeatable Champion Cup invitation.",
+      "team": [
+        {
+          "id": 272,
+          "level": 60,
+          "ability": "Rain Dish",
+          "item": "None",
+          "moves": "Seed Bomb · Waterfall · Body Slam · Fake Out"
+        },
+        {
+          "id": 830,
+          "level": 60,
+          "ability": "Regenerator",
+          "item": "None",
+          "moves": "Giga Drain · Cotton Guard · Protect · Hyper Voice"
+        },
+        {
+          "id": 182,
+          "level": 61,
+          "ability": "Chlorophyll",
+          "item": "None",
+          "moves": "Sunny Day · Solar Beam · Sludge Bomb · Moonblast"
+        },
+        {
+          "id": 421,
+          "level": 61,
+          "ability": "Flower Gift",
+          "item": "None",
+          "moves": "Sunny Day · Solar Beam · Dazzling Gleam · Weather Ball"
+        },
+        {
+          "id": 842,
+          "level": 62,
+          "ability": "Thick Fat",
+          "item": "None",
+          "moves": "Apple Acid · Dragon Pulse · Iron Defense · Recover",
+          "displayName": "Appletun (Gigantamax)"
+        }
+      ],
+      "versions": [
+        "shield"
+      ]
+    },
+    {
+      "id": "swsh-nessa-cup-base",
+      "name": "Nessa",
+      "location": "Wyndon Stadium",
+      "category": "Postgame",
+      "phase": "Postgame — Champion Cup rematches",
+      "sprite": "nessa",
+      "source": "https://www.serebii.net/swordshield/championcuprematch.shtml",
+      "note": "Repeatable Champion Cup invitation.",
+      "team": [
+        {
+          "id": 768,
+          "level": 60,
+          "ability": "Emergency Exit",
+          "item": "None",
+          "moves": "First Impression · Liquidation · Swords Dance · Shadow Claw"
+        },
+        {
+          "id": 279,
+          "level": 60,
+          "ability": "Drizzle",
+          "item": "None",
+          "moves": "Roost · Hurricane · Water Pulse · Tailwind"
+        },
+        {
+          "id": 195,
+          "level": 61,
+          "ability": "Damp",
+          "item": "None",
+          "moves": "Earthquake · Scald · Ice Punch · Toxic"
+        },
+        {
+          "id": 748,
+          "level": 61,
+          "ability": "Merciless",
+          "item": "None",
+          "moves": "Baneful Bunker · Recover · Venoshock · Liquidation"
+        },
+        {
+          "id": 834,
+          "level": 62,
+          "ability": "Shell Armor",
+          "item": "None",
+          "moves": "Liquidation · Jaw Lock · Rock Tomb · Crunch",
+          "displayName": "Drednaw (Gigantamax)"
+        }
+      ]
+    },
+    {
+      "id": "swsh-kabu-cup-base",
+      "name": "Kabu",
+      "location": "Wyndon Stadium",
+      "category": "Postgame",
+      "phase": "Postgame — Champion Cup rematches",
+      "sprite": "kabu",
+      "source": "https://www.serebii.net/swordshield/championcuprematch.shtml",
+      "note": "Repeatable Champion Cup invitation.",
+      "team": [
+        {
+          "id": 324,
+          "level": 60,
+          "ability": "Drought",
+          "item": "None",
+          "moves": "Heat Crash · Stealth Rock · Body Press · Earthquake"
+        },
+        {
+          "id": 38,
+          "level": 60,
+          "ability": "Flash Fire",
+          "item": "None",
+          "moves": "Extrasensory · Fire Blast · Solar Beam · Quick Attack"
+        },
+        {
+          "id": 59,
+          "level": 61,
+          "ability": "Intimidate",
+          "item": "None",
+          "moves": "Extreme Speed · Flare Blitz · Play Rough · Iron Head"
+        },
+        {
+          "id": 758,
+          "level": 61,
+          "ability": "Corrosion",
+          "item": "None",
+          "moves": "Flamethrower · Dragon Pulse · Sludge Wave · Foul Play"
+        },
+        {
+          "id": 851,
+          "level": 62,
+          "ability": "Flash Fire",
+          "item": "None",
+          "moves": "Fire Lash · Lunge · Crunch · Power Whip",
+          "displayName": "Centiskorch (Gigantamax)"
+        }
+      ]
+    },
+    {
+      "id": "swsh-bea-cup-base-sword",
+      "name": "Bea",
+      "location": "Wyndon Stadium",
+      "category": "Postgame",
+      "phase": "Postgame — Champion Cup rematches",
+      "sprite": "bea",
+      "source": "https://www.serebii.net/swordshield/championcuprematch.shtml",
+      "note": "Repeatable Champion Cup invitation.",
+      "team": [
+        {
+          "id": 701,
+          "level": 60,
+          "ability": "Limber",
+          "item": "None",
+          "moves": "Flying Press · Swords Dance · High Jump Kick · Poison Jab"
+        },
+        {
+          "id": 853,
+          "level": 60,
+          "ability": "Limber",
+          "item": "None",
+          "moves": "Octolock · Detect · Liquidation · Close Combat"
+        },
+        {
+          "id": 865,
+          "level": 61,
+          "ability": "Steadfast",
+          "item": "None",
+          "moves": "Leaf Blade · Meteor Assault · Knock Off · First Impression"
+        },
+        {
+          "id": 870,
+          "level": 61,
+          "ability": "Battle Armor",
+          "item": "None",
+          "moves": "No Retreat · Megahorn · Close Combat · Throat Chop"
+        },
+        {
+          "id": 68,
+          "level": 62,
+          "ability": "Guts",
+          "item": "None",
+          "moves": "Fire Punch · Knock Off · Cross Chop · Ice Punch",
+          "displayName": "Machamp (Gigantamax)"
+        }
+      ],
+      "versions": [
+        "sword"
+      ]
+    },
+    {
+      "id": "swsh-allister-cup-base-shield",
+      "name": "Allister",
+      "location": "Wyndon Stadium",
+      "category": "Postgame",
+      "phase": "Postgame — Champion Cup rematches",
+      "sprite": "allister",
+      "source": "https://www.serebii.net/swordshield/championcuprematch.shtml",
+      "note": "Repeatable Champion Cup invitation.",
+      "team": [
+        {
+          "id": 477,
+          "level": 60,
+          "ability": "Pressure",
+          "item": "None",
+          "moves": "Shadow Punch · Fire Punch · Ice Punch · Disable"
+        },
+        {
+          "id": 609,
+          "level": 60,
+          "ability": "Flash Fire",
+          "item": "None",
+          "moves": "Shadow Ball · Heat Wave · Energy Ball · Will-O-Wisp"
+        },
+        {
+          "id": 864,
+          "level": 61,
+          "ability": "Weak Armor",
+          "item": "None",
+          "moves": "Hex · Strength Sap · Ancient Power · Amnesia"
+        },
+        {
+          "id": 867,
+          "level": 61,
+          "ability": "Wandering Spirit",
+          "item": "None",
+          "moves": "Earthquake · Shadow Claw · Disable · Rock Tomb"
+        },
+        {
+          "id": 94,
+          "level": 62,
+          "ability": "Cursed Body",
+          "item": "None",
+          "moves": "Shadow Ball · Sludge Bomb · Dark Pulse · Hypnosis",
+          "displayName": "Gengar (Gigantamax)"
+        }
+      ],
+      "versions": [
+        "shield"
+      ]
+    },
+    {
+      "id": "swsh-bede-cup-base",
+      "name": "Bede",
+      "location": "Wyndon Stadium",
+      "category": "Postgame",
+      "phase": "Postgame — Champion Cup rematches",
+      "sprite": "bede",
+      "source": "https://www.serebii.net/swordshield/championcuprematch.shtml",
+      "note": "Repeatable Champion Cup invitation.",
+      "team": [
+        {
+          "id": 303,
+          "level": 61,
+          "ability": "Intimidate",
+          "item": "None",
+          "moves": "Iron Head · Fake Tears · Crunch · Play Rough"
+        },
+        {
+          "id": 282,
+          "level": 61,
+          "ability": "Synchronize",
+          "item": "None",
+          "moves": "Shadow Ball · Energy Ball · Psychic · Dazzling Gleam"
+        },
+        {
+          "id": 10163,
+          "level": 62,
+          "ability": "Pastel Veil",
+          "item": "None",
+          "moves": "Zen Headbutt · Smart Strike · Dazzling Gleam · Drill Run",
+          "displayName": "Galarian Rapidash"
+        },
+        {
+          "id": 700,
+          "level": 62,
+          "ability": "Cute Charm",
+          "item": "None",
+          "moves": "Moonblast · Light Screen · Shadow Ball · Psyshock"
+        },
+        {
+          "id": 858,
+          "level": 63,
+          "ability": "Anticipation",
+          "item": "None",
+          "moves": "Psychic · Calm Mind · Dazzling Gleam · Mystical Fire",
+          "displayName": "Hatterene (Gigantamax)"
+        }
+      ]
+    },
+    {
+      "id": "swsh-gordie-cup-base-sword",
+      "name": "Gordie",
+      "location": "Wyndon Stadium",
+      "category": "Postgame",
+      "phase": "Postgame — Champion Cup rematches",
+      "sprite": "gordie",
+      "source": "https://www.serebii.net/swordshield/championcuprematch.shtml",
+      "note": "Repeatable Champion Cup invitation.",
+      "team": [
+        {
+          "id": 689,
+          "level": 60,
+          "ability": "Tough Claws",
+          "item": "None",
+          "moves": "Shell Smash · Stone Edge · Earthquake · Liquidation"
+        },
+        {
+          "id": 213,
+          "level": 60,
+          "ability": "Contrary",
+          "item": "None",
+          "moves": "Sticky Web · Stealth Rock · Gastro Acid · Rock Tomb"
+        },
+        {
+          "id": 874,
+          "level": 61,
+          "ability": "Power Spot",
+          "item": "None",
+          "moves": "Stealth Rock · Rock Tomb · Body Press · Wonder Room"
+        },
+        {
+          "id": 248,
+          "level": 61,
+          "ability": "Sand Stream",
+          "item": "None",
+          "moves": "Crunch · Stone Edge · Body Press · Ice Punch"
+        },
+        {
+          "id": 839,
+          "level": 62,
+          "ability": "Steam Engine",
+          "item": "None",
+          "moves": "Tar Shot · Earthquake · Flare Blitz · Stone Edge",
+          "displayName": "Coalossal (Gigantamax)"
+        }
+      ],
+      "versions": [
+        "sword"
+      ]
+    },
+    {
+      "id": "swsh-melony-cup-base-shield",
+      "name": "Melony",
+      "location": "Wyndon Stadium",
+      "category": "Postgame",
+      "phase": "Postgame — Champion Cup rematches",
+      "sprite": "melony",
+      "source": "https://www.serebii.net/swordshield/championcuprematch.shtml",
+      "note": "Repeatable Champion Cup invitation.",
+      "team": [
+        {
+          "id": 873,
+          "level": 60,
+          "ability": "Shield Dust",
+          "item": "None",
+          "moves": "Hurricane · Blizzard · Tailwind · Hail"
+        },
+        {
+          "id": 866,
+          "level": 60,
+          "ability": "Screen Cleaner",
+          "item": "None",
+          "moves": "Freeze-Dry · Psychic · Energy Ball · Nasty Plot"
+        },
+        {
+          "id": 875,
+          "level": 61,
+          "ability": "Ice Face",
+          "item": "None",
+          "moves": "Hail · Freeze-Dry · Surf · Rest"
+        },
+        {
+          "id": 10177,
+          "level": 61,
+          "ability": "Zen Mode",
+          "item": "None",
+          "moves": "Flare Blitz · Icicle Crash · Stone Edge · Earthquake",
+          "displayName": "Galarian Darmanitan"
+        },
+        {
+          "id": 131,
+          "level": 62,
+          "ability": "Shell Armor",
+          "item": "None",
+          "moves": "Blizzard · Hydro Pump · Thunder · Life Dew",
+          "displayName": "Lapras (Gigantamax)"
+        }
+      ],
+      "versions": [
+        "shield"
+      ]
+    },
+    {
+      "id": "swsh-marnie-cup-base",
+      "name": "Marnie",
+      "location": "Wyndon Stadium",
+      "category": "Postgame",
+      "phase": "Postgame — Champion Cup rematches",
+      "sprite": "marnie",
+      "source": "https://www.serebii.net/swordshield/championcuprematch.shtml",
+      "note": "Repeatable Champion Cup invitation.",
+      "team": [
+        {
+          "id": 510,
+          "level": 59,
+          "ability": "Prankster",
+          "item": "None",
+          "moves": "Fake Out · Torment · Nasty Plot · Snarl"
+        },
+        {
+          "id": 454,
+          "level": 59,
+          "ability": "Dry Skin",
+          "item": "None",
+          "moves": "Drain Punch · Gunk Shot · Earthquake · Poison Jab"
+        },
+        {
+          "id": 560,
+          "level": 59,
+          "ability": "Shed Skin",
+          "item": "None",
+          "moves": "Ice Punch · Thunder Punch · Drain Punch · Crunch"
+        },
+        {
+          "id": 877,
+          "level": 60,
+          "ability": "Hunger Switch",
+          "item": "None",
+          "moves": "Aura Wheel · Seed Bomb · Torment · Quick Attack"
+        },
+        {
+          "id": 861,
+          "level": 60,
+          "ability": "Prankster",
+          "item": "None",
+          "moves": "Spirit Break · Darkest Lariat · Bulk Up · Play Rough",
+          "displayName": "Grimmsnarl (Gigantamax)"
+        }
+      ]
+    },
+    {
+      "id": "swsh-piers-cup-base",
+      "name": "Piers",
+      "location": "Wyndon Stadium",
+      "category": "Postgame",
+      "phase": "Postgame — Champion Cup rematches",
+      "sprite": "piers",
+      "source": "https://www.serebii.net/swordshield/championcuprematch.shtml",
+      "note": "Repeatable Champion Cup invitation.",
+      "team": [
+        {
+          "id": 560,
+          "level": 60,
+          "ability": "Moxie",
+          "item": "None",
+          "moves": "Fake Out · Sand Attack · Brick Break · Payback"
+        },
+        {
+          "id": 687,
+          "level": 60,
+          "ability": "Contrary",
+          "item": "None",
+          "moves": "Night Slash · Foul Play · Psycho Cut · Payback"
+        },
+        {
+          "id": 435,
+          "level": 61,
+          "ability": "Aftermath",
+          "item": "None",
+          "moves": "Sucker Punch · Screech · Toxic · Snarl"
+        },
+        {
+          "id": 849,
+          "level": 61,
+          "ability": "Punk Rock",
+          "item": "None",
+          "moves": "Overdrive · Sludge Bomb · Taunt · Venom Drench"
+        },
+        {
+          "id": 862,
+          "level": 62,
+          "ability": "Reckless",
+          "item": "None",
+          "moves": "Obstruct · Throat Chop · Counter · Shadow Claw"
+        }
+      ]
+    },
+    {
+      "id": "swsh-raihan-cup-base",
+      "name": "Raihan",
+      "location": "Wyndon Stadium",
+      "category": "Postgame",
+      "phase": "Postgame — Champion Cup rematches",
+      "sprite": "raihan",
+      "source": "https://www.serebii.net/swordshield/championcuprematch.shtml",
+      "note": "Repeatable Champion Cup invitation.",
+      "team": [
+        {
+          "id": 324,
+          "level": 60,
+          "ability": "Drought",
+          "item": "None",
+          "moves": "Lava Plume · Body Press · Solar Beam · Gyro Ball"
+        },
+        {
+          "id": 706,
+          "level": 60,
+          "ability": "Sap Sipper",
+          "item": "None",
+          "moves": "Life Dew · Thunder · Hydro Pump · Sludge Bomb"
+        },
+        {
+          "id": 776,
+          "level": 61,
+          "ability": "Shell Armor",
+          "item": "None",
+          "moves": "Sunny Day · Dragon Pulse · Shell Trap · Fire Blast"
+        },
+        {
+          "id": 330,
+          "level": 61,
+          "ability": "Levitate",
+          "item": "None",
+          "moves": "Sandstorm · Dragon Claw · Earthquake · Crunch"
+        },
+        {
+          "id": 884,
+          "level": 62,
+          "ability": "Light Metal",
+          "item": "None",
+          "moves": "Dragon Claw · Iron Head · Stone Edge · Body Press",
+          "displayName": "Duraludon (Gigantamax)"
+        }
+      ]
+    },
+    {
+      "id": "swsh-hop-cup-rematch-sword",
+      "name": "Hop",
+      "location": "Wyndon Stadium",
+      "category": "Postgame",
+      "phase": "Postgame — Champion Cup rematches",
+      "sprite": "hop",
+      "source": "https://www.serebii.net/swordshield/championcuprematch.shtml",
+      "note": "",
+      "variants": {
+        "Grookey": [
+          {
+            "id": 832,
+            "level": 69,
+            "ability": "Steadfast",
+            "item": "None",
+            "moves": "Cotton Guard · Double Kick · Double-Edge · Headbutt"
+          },
+          {
+            "id": 143,
+            "level": 68,
+            "ability": "Thick Fat",
+            "item": "None",
+            "moves": "Hammer Arm · Earthquake · Heavy Slam · Crunch"
+          },
+          {
+            "id": 818,
+            "level": 70,
+            "ability": "Torrent",
+            "item": "None",
+            "moves": "Snipe Shot · Sucker Punch · Ice Beam · Dark Pulse"
+          },
+          {
+            "id": 823,
+            "level": 70,
+            "ability": "Unnerve",
+            "item": "None",
+            "moves": "Steel Wing · Drill Peck · Light Screen · Swagger"
+          },
+          {
+            "id": 889,
+            "level": 70,
+            "ability": "Dauntless Shield",
+            "item": "Rusted Shield",
+            "moves": "Crunch · Behemoth Bash · Iron Defense · Play Rough",
+            "displayName": "Zamazenta (Gigantamax)"
+          }
+        ],
+        "Scorbunny": [
+          {
+            "id": 832,
+            "level": 69,
+            "ability": "Steadfast",
+            "item": "None",
+            "moves": "Cotton Guard · Double Kick · Double-Edge · Headbutt"
+          },
+          {
+            "id": 143,
+            "level": 68,
+            "ability": "Thick Fat",
+            "item": "None",
+            "moves": "Hammer Arm · Earthquake · Heavy Slam · Crunch"
+          },
+          {
+            "id": 812,
+            "level": 70,
+            "ability": "Overgrow",
+            "item": "None",
+            "moves": "Drum Beating · Slam · Knock Off · High Horsepower"
+          },
+          {
+            "id": 823,
+            "level": 70,
+            "ability": "Unnerve",
+            "item": "None",
+            "moves": "Steel Wing · Drill Peck · Light Screen · Swagger"
+          },
+          {
+            "id": 889,
+            "level": 70,
+            "ability": "Dauntless Shield",
+            "item": "Rusted Shield",
+            "moves": "Crunch · Behemoth Bash · Iron Defense · Play Rough",
+            "displayName": "Zamazenta (Gigantamax)"
+          }
+        ],
+        "Sobble": [
+          {
+            "id": 832,
+            "level": 69,
+            "ability": "Steadfast",
+            "item": "None",
+            "moves": "Cotton Guard · Double Kick · Double-Edge · Headbutt"
+          },
+          {
+            "id": 143,
+            "level": 68,
+            "ability": "Thick Fat",
+            "item": "None",
+            "moves": "Hammer Arm · Earthquake · Heavy Slam · Crunch"
+          },
+          {
+            "id": 815,
+            "level": 70,
+            "ability": "Blaze",
+            "item": "None",
+            "moves": "Gunk Shot · Iron Head · Pyro Ball · Low Sweep"
+          },
+          {
+            "id": 823,
+            "level": 70,
+            "ability": "Unnerve",
+            "item": "None",
+            "moves": "Steel Wing · Drill Peck · Swagger · Light Screen"
+          },
+          {
+            "id": 889,
+            "level": 70,
+            "ability": "Dauntless Shield",
+            "item": "Rusted Shield",
+            "moves": "Crunch · Behemoth Bash · Iron Defense · Play Rough",
+            "displayName": "Zamazenta (Gigantamax)"
+          }
+        ]
+      },
+      "versions": [
+        "sword"
+      ]
+    },
+    {
+      "id": "swsh-hop-cup-rematch-shield",
+      "name": "Hop",
+      "location": "Wyndon Stadium",
+      "category": "Postgame",
+      "phase": "Postgame — Champion Cup rematches",
+      "sprite": "hop",
+      "source": "https://www.serebii.net/swordshield/championcuprematch.shtml",
+      "note": "",
+      "variants": {
+        "Grookey": [
+          {
+            "id": 832,
+            "level": 69,
+            "ability": "Steadfast",
+            "item": "None",
+            "moves": "Cotton Guard · Double Kick · Double-Edge · Headbutt"
+          },
+          {
+            "id": 143,
+            "level": 68,
+            "ability": "Thick Fat",
+            "item": "None",
+            "moves": "Hammer Arm · Earthquake · Heavy Slam · Crunch"
+          },
+          {
+            "id": 818,
+            "level": 70,
+            "ability": "Torrent",
+            "item": "None",
+            "moves": "Snipe Shot · Sucker Punch · Ice Beam · Dark Pulse"
+          },
+          {
+            "id": 823,
+            "level": 70,
+            "ability": "Unnerve",
+            "item": "None",
+            "moves": "Steel Wing · Drill Peck · Light Screen · Swagger"
+          },
+          {
+            "id": 888,
+            "level": 70,
+            "ability": "Intrepid Sword",
+            "item": "Rusted Sword",
+            "moves": "Crunch · Behemoth Blade · Swords Dance · Close Combat",
+            "displayName": "Zacian (Gigantamax)"
+          }
+        ],
+        "Scorbunny": [
+          {
+            "id": 832,
+            "level": 69,
+            "ability": "Steadfast",
+            "item": "None",
+            "moves": "Cotton Guard · Double Kick · Double-Edge · Headbutt"
+          },
+          {
+            "id": 143,
+            "level": 68,
+            "ability": "Thick Fat",
+            "item": "None",
+            "moves": "Hammer Arm · Earthquake · Heavy Slam · Crunch"
+          },
+          {
+            "id": 812,
+            "level": 70,
+            "ability": "Overgrow",
+            "item": "None",
+            "moves": "Drum Beating · Slam · Knock Off · High Horsepower"
+          },
+          {
+            "id": 823,
+            "level": 70,
+            "ability": "Unnerve",
+            "item": "None",
+            "moves": "Steel Wing · Drill Peck · Swagger · Light Screen"
+          },
+          {
+            "id": 888,
+            "level": 70,
+            "ability": "Intrepid Sword",
+            "item": "Rusted Sword",
+            "moves": "Crunch · Behemoth Blade · Swords Dance · Close Combat",
+            "displayName": "Zacian (Gigantamax)"
+          }
+        ],
+        "Sobble": [
+          {
+            "id": 832,
+            "level": 69,
+            "ability": "Steadfast",
+            "item": "None",
+            "moves": "Cotton Guard · Double Kick · Double-Edge · Headbutt"
+          },
+          {
+            "id": 143,
+            "level": 68,
+            "ability": "Thick Fat",
+            "item": "None",
+            "moves": "Hammer Arm · Earthquake · Heavy Slam · Crunch"
+          },
+          {
+            "id": 815,
+            "level": 70,
+            "ability": "Blaze",
+            "item": "None",
+            "moves": "Gunk Shot · Iron Head · Pyro Ball · Low Sweep"
+          },
+          {
+            "id": 823,
+            "level": 70,
+            "ability": "Unnerve",
+            "item": "None",
+            "moves": "Steel Wing · Drill Peck · Swagger · Light Screen"
+          },
+          {
+            "id": 888,
+            "level": 70,
+            "ability": "Intrepid Sword",
+            "item": "Rusted Sword",
+            "moves": "Crunch · Behemoth Blade · Swords Dance · Close Combat",
+            "displayName": "Zacian (Gigantamax)"
+          }
+        ]
+      },
+      "versions": [
+        "shield"
+      ]
+    },
+    {
+      "id": "swsh-leon-rematch",
+      "name": "Leon",
+      "location": "Wyndon Stadium",
+      "category": "Postgame",
+      "phase": "Postgame — Champion Cup rematches",
+      "sprite": "leon",
+      "source": "https://www.serebii.net/swordshield/championcuprematch.shtml",
+      "note": "",
+      "variants": {
+        "Grookey": [
+          {
+            "id": 681,
+            "level": 70,
+            "ability": "Stance Change",
+            "item": "None",
+            "moves": "King's Shield · Shadow Ball · Sacred Sword · Steel Beam"
+          },
+          {
+            "id": 887,
+            "level": 68,
+            "ability": "Clear Body",
+            "item": "None",
+            "moves": "Shadow Ball · Flamethrower · Thunderbolt · Draco Meteor"
+          },
+          {
+            "id": 537,
+            "level": 69,
+            "ability": "Water Absorb",
+            "item": "None",
+            "moves": "Toxic · Drain Punch · Liquidation · Earthquake"
+          },
+          {
+            "id": 815,
+            "level": 70,
+            "ability": "Blaze",
+            "item": "None",
+            "moves": "Pyro Ball · Feint · Acrobatics · Quick Attack"
+          },
+          {
+            "id": 6,
+            "level": 70,
+            "ability": "Blaze",
+            "item": "None",
+            "moves": "Fire Blast · Air Slash · Solar Beam · Ancient Power",
+            "displayName": "Charizard (Gigantamax)"
+          }
+        ],
+        "Scorbunny": [
+          {
+            "id": 681,
+            "level": 70,
+            "ability": "Stance Change",
+            "item": "None",
+            "moves": "King's Shield · Shadow Ball · Sacred Sword · Steel Beam"
+          },
+          {
+            "id": 887,
+            "level": 68,
+            "ability": "Clear Body",
+            "item": "None",
+            "moves": "Shadow Ball · Flamethrower · Thunderbolt · Draco Meteor"
+          },
+          {
+            "id": 866,
+            "level": 69,
+            "ability": "Tangled Feet",
+            "item": "None",
+            "moves": "Teeter Dance · Psychic · Freeze-Dry · Thunderbolt"
+          },
+          {
+            "id": 818,
+            "level": 70,
+            "ability": "Torrent",
+            "item": "None",
+            "moves": "Snipe Shot · Dark Pulse · Mud Shot · Tearful Look"
+          },
+          {
+            "id": 6,
+            "level": 70,
+            "ability": "Blaze",
+            "item": "None",
+            "moves": "Fire Blast · Air Slash · Solar Beam · Ancient Power",
+            "displayName": "Charizard (Gigantamax)"
+          }
+        ],
+        "Sobble": [
+          {
+            "id": 681,
+            "level": 70,
+            "ability": "Stance Change",
+            "item": "None",
+            "moves": "King's Shield · Shadow Ball · Sacred Sword · Steel Beam"
+          },
+          {
+            "id": 887,
+            "level": 68,
+            "ability": "Clear Body",
+            "item": "None",
+            "moves": "Shadow Ball · Flamethrower · Thunderbolt · Draco Meteor"
+          },
+          {
+            "id": 464,
+            "level": 69,
+            "ability": "Solid Rock",
+            "item": "None",
+            "moves": "Earthquake · Stone Edge · Megahorn · Heat Crash"
+          },
+          {
+            "id": 812,
+            "level": 70,
+            "ability": "Overgrow",
+            "item": "None",
+            "moves": "Drum Beating · Knock Off · High Horsepower · Endeavor"
+          },
+          {
+            "id": 6,
+            "level": 70,
+            "ability": "Blaze",
+            "item": "None",
+            "moves": "Fire Blast · Air Slash · Solar Beam · Ancient Power",
+            "displayName": "Charizard (Gigantamax)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "swsh-klara-arrival",
+      "name": "Klara",
+      "location": "Fields of Honor",
+      "category": "Special",
+      "phase": "Isle of Armor — Dojo trials",
+      "sprite": "klara",
+      "source": "https://www.serebii.net/swordshield/klaraavery.shtml",
+      "note": "",
+      "versions": [
+        "sword"
+      ],
+      "dlcTeams": {
+        "Pre-Champion": [
+          {
+            "id": 543,
+            "level": 10,
+            "ability": "Poison Point",
+            "item": "None",
+            "moves": "Poison Tail"
+          },
+          {
+            "id": 10164,
+            "level": 12,
+            "ability": "Gluttony",
+            "item": "None",
+            "moves": "Confusion · Acid",
+            "displayName": "Galarian Slowpoke"
+          }
+        ],
+        "Post-Champion": [
+          {
+            "id": 543,
+            "level": 58,
+            "ability": "Poison Point",
+            "item": "None",
+            "moves": "Poison Tail"
+          },
+          {
+            "id": 10164,
+            "level": 60,
+            "ability": "Gluttony",
+            "item": "None",
+            "moves": "Confusion · Acid",
+            "displayName": "Galarian Slowpoke"
+          }
+        ]
+      },
+      "team": [
+        {
+          "id": 543,
+          "level": 58,
+          "ability": "Poison Point",
+          "item": "None",
+          "moves": "Poison Tail"
+        },
+        {
+          "id": 10164,
+          "level": 60,
+          "ability": "Gluttony",
+          "item": "None",
+          "moves": "Confusion · Acid",
+          "displayName": "Galarian Slowpoke"
+        }
+      ]
+    },
+    {
+      "id": "swsh-klara-trial2",
+      "name": "Klara",
+      "location": "Warm-Up Tunnel — second trial",
+      "category": "Special",
+      "phase": "Isle of Armor — Dojo trials",
+      "sprite": "klara",
+      "source": "https://www.serebii.net/swordshield/klaraavery.shtml",
+      "note": "",
+      "versions": [
+        "sword"
+      ],
+      "dlcTeams": {
+        "Pre-Champion": [
+          {
+            "id": 10164,
+            "level": 18,
+            "ability": "Gluttony",
+            "item": "None",
+            "moves": "Acid · Confusion",
+            "displayName": "Galarian Slowpoke"
+          },
+          {
+            "id": 109,
+            "level": 18,
+            "ability": "Levitate",
+            "item": "None",
+            "moves": "Clear Smog · Assurance"
+          },
+          {
+            "id": 544,
+            "level": 19,
+            "ability": "Poison Point",
+            "item": "None",
+            "moves": "Poison Tail · Bug Bite"
+          }
+        ],
+        "Post-Champion": [
+          {
+            "id": 10164,
+            "level": 62,
+            "ability": "Gluttony",
+            "item": "None",
+            "moves": "Acid · Confusion",
+            "displayName": "Galarian Slowpoke"
+          },
+          {
+            "id": 109,
+            "level": 62,
+            "ability": "Levitate",
+            "item": "None",
+            "moves": "Clear Smog · Assurance"
+          },
+          {
+            "id": 544,
+            "level": 63,
+            "ability": "Poison Point",
+            "item": "None",
+            "moves": "Poison Tail · Bug Bite"
+          }
+        ]
+      },
+      "team": [
+        {
+          "id": 10164,
+          "level": 62,
+          "ability": "Gluttony",
+          "item": "None",
+          "moves": "Acid · Confusion",
+          "displayName": "Galarian Slowpoke"
+        },
+        {
+          "id": 109,
+          "level": 62,
+          "ability": "Levitate",
+          "item": "None",
+          "moves": "Clear Smog · Assurance"
+        },
+        {
+          "id": 544,
+          "level": 63,
+          "ability": "Poison Point",
+          "item": "None",
+          "moves": "Poison Tail · Bug Bite"
+        }
+      ]
+    },
+    {
+      "id": "swsh-klara-trial3",
+      "name": "Klara",
+      "location": "Master Dojo — third trial",
+      "category": "Special",
+      "phase": "Isle of Armor — Dojo trials",
+      "sprite": "klara",
+      "source": "https://www.serebii.net/swordshield/klaraavery.shtml",
+      "note": "Poisoned field at start (Sword).",
+      "versions": [
+        "sword"
+      ],
+      "dlcTeams": {
+        "Pre-Champion": [
+          {
+            "id": 451,
+            "level": 23,
+            "ability": "Battle Armor",
+            "item": "None",
+            "moves": "Bite · Poison Fang"
+          },
+          {
+            "id": 10167,
+            "level": 24,
+            "ability": "Levitate",
+            "item": "None",
+            "moves": "Clear Smog · Assurance",
+            "displayName": "Galarian Weezing"
+          },
+          {
+            "id": 544,
+            "level": 24,
+            "ability": "Poison Point",
+            "item": "None",
+            "moves": "Poison Tail · Bug Bite"
+          },
+          {
+            "id": 10165,
+            "level": 25,
+            "ability": "Quick Draw",
+            "item": "None",
+            "moves": "Water Pulse · Shell Side Arm · Confusion",
+            "displayName": "Galarian Slowbro"
+          }
+        ],
+        "Post-Champion": [
+          {
+            "id": 451,
+            "level": 65,
+            "ability": "Battle Armor",
+            "item": "None",
+            "moves": "Bite · Poison Fang"
+          },
+          {
+            "id": 10167,
+            "level": 66,
+            "ability": "Levitate",
+            "item": "None",
+            "moves": "Clear Smog · Assurance",
+            "displayName": "Galarian Weezing"
+          },
+          {
+            "id": 544,
+            "level": 66,
+            "ability": "Poison Point",
+            "item": "None",
+            "moves": "Poison Tail · Bug Bite"
+          },
+          {
+            "id": 10165,
+            "level": 67,
+            "ability": "Quick Draw",
+            "item": "None",
+            "moves": "Water Pulse · Shell Side Arm · Confusion",
+            "displayName": "Galarian Slowbro (Dynamax)"
+          }
+        ]
+      },
+      "team": [
+        {
+          "id": 451,
+          "level": 65,
+          "ability": "Battle Armor",
+          "item": "None",
+          "moves": "Bite · Poison Fang"
+        },
+        {
+          "id": 10167,
+          "level": 66,
+          "ability": "Levitate",
+          "item": "None",
+          "moves": "Clear Smog · Assurance",
+          "displayName": "Galarian Weezing"
+        },
+        {
+          "id": 544,
+          "level": 66,
+          "ability": "Poison Point",
+          "item": "None",
+          "moves": "Poison Tail · Bug Bite"
+        },
+        {
+          "id": 10165,
+          "level": 67,
+          "ability": "Quick Draw",
+          "item": "None",
+          "moves": "Water Pulse · Shell Side Arm · Confusion",
+          "displayName": "Galarian Slowbro (Dynamax)"
+        }
+      ]
+    },
+    {
+      "id": "swsh-avery-arrival",
+      "name": "Avery",
+      "location": "Fields of Honor",
+      "category": "Special",
+      "phase": "Isle of Armor — Dojo trials",
+      "sprite": "avery",
+      "source": "https://www.serebii.net/swordshield/klaraavery.shtml",
+      "note": "",
+      "versions": [
+        "shield"
+      ],
+      "dlcTeams": {
+        "Pre-Champion": [
+          {
+            "id": 63,
+            "level": 10,
+            "ability": "Synchronize",
+            "item": "None",
+            "moves": "Confusion"
+          },
+          {
+            "id": 10164,
+            "level": 12,
+            "ability": "Gluttony",
+            "item": "None",
+            "moves": "Confusion · Acid",
+            "displayName": "Galarian Slowpoke"
+          }
+        ],
+        "Post-Champion": [
+          {
+            "id": 63,
+            "level": 58,
+            "ability": "Synchronize",
+            "item": "None",
+            "moves": "Confusion"
+          },
+          {
+            "id": 10164,
+            "level": 60,
+            "ability": "Gluttony",
+            "item": "None",
+            "moves": "Confusion · Acid",
+            "displayName": "Galarian Slowpoke"
+          }
+        ]
+      },
+      "team": [
+        {
+          "id": 63,
+          "level": 58,
+          "ability": "Synchronize",
+          "item": "None",
+          "moves": "Confusion"
+        },
+        {
+          "id": 10164,
+          "level": 60,
+          "ability": "Gluttony",
+          "item": "None",
+          "moves": "Confusion · Acid",
+          "displayName": "Galarian Slowpoke"
+        }
+      ]
+    },
+    {
+      "id": "swsh-avery-trial2",
+      "name": "Avery",
+      "location": "Warm-Up Tunnel — second trial",
+      "category": "Special",
+      "phase": "Isle of Armor — Dojo trials",
+      "sprite": "avery",
+      "source": "https://www.serebii.net/swordshield/klaraavery.shtml",
+      "note": "",
+      "versions": [
+        "shield"
+      ],
+      "dlcTeams": {
+        "Pre-Champion": [
+          {
+            "id": 10164,
+            "level": 18,
+            "ability": "Gluttony",
+            "item": "None",
+            "moves": "Acid · Confusion",
+            "displayName": "Galarian Slowpoke"
+          },
+          {
+            "id": 527,
+            "level": 18,
+            "ability": "Unaware",
+            "item": "None",
+            "moves": "Confusion · Air Cutter"
+          },
+          {
+            "id": 64,
+            "level": 19,
+            "ability": "Synchronize",
+            "item": "None",
+            "moves": "Psybeam · Swift"
+          }
+        ],
+        "Post-Champion": [
+          {
+            "id": 10164,
+            "level": 62,
+            "ability": "Gluttony",
+            "item": "None",
+            "moves": "Acid · Confusion",
+            "displayName": "Galarian Slowpoke"
+          },
+          {
+            "id": 527,
+            "level": 62,
+            "ability": "Unaware",
+            "item": "None",
+            "moves": "Confusion · Air Cutter"
+          },
+          {
+            "id": 64,
+            "level": 63,
+            "ability": "Synchronize",
+            "item": "None",
+            "moves": "Psybeam · Swift"
+          }
+        ]
+      },
+      "team": [
+        {
+          "id": 10164,
+          "level": 62,
+          "ability": "Gluttony",
+          "item": "None",
+          "moves": "Acid · Confusion",
+          "displayName": "Galarian Slowpoke"
+        },
+        {
+          "id": 527,
+          "level": 62,
+          "ability": "Unaware",
+          "item": "None",
+          "moves": "Confusion · Air Cutter"
+        },
+        {
+          "id": 64,
+          "level": 63,
+          "ability": "Synchronize",
+          "item": "None",
+          "moves": "Psybeam · Swift"
+        }
+      ]
+    },
+    {
+      "id": "swsh-avery-trial3",
+      "name": "Avery",
+      "location": "Master Dojo — third trial",
+      "category": "Special",
+      "phase": "Isle of Armor — Dojo trials",
+      "sprite": "avery",
+      "source": "https://www.serebii.net/swordshield/klaraavery.shtml",
+      "note": "Psychic Terrain at start (Shield).",
+      "versions": [
+        "shield"
+      ],
+      "dlcTeams": {
+        "Pre-Champion": [
+          {
+            "id": 10162,
+            "level": 23,
+            "ability": "Run Away",
+            "item": "None",
+            "moves": "Psybeam · Fairy Wind",
+            "displayName": "Galarian Ponyta"
+          },
+          {
+            "id": 528,
+            "level": 24,
+            "ability": "Unaware",
+            "item": "None",
+            "moves": "Confusion · Air Cutter"
+          },
+          {
+            "id": 64,
+            "level": 24,
+            "ability": "Synchronize",
+            "item": "None",
+            "moves": "Psybeam · Swift"
+          },
+          {
+            "id": 10165,
+            "level": 25,
+            "ability": "Quick Draw",
+            "item": "None",
+            "moves": "Water Pulse · Shell Side Arm · Confusion",
+            "displayName": "Galarian Slowbro"
+          }
+        ],
+        "Post-Champion": [
+          {
+            "id": 10162,
+            "level": 65,
+            "ability": "Run Away",
+            "item": "None",
+            "moves": "Psybeam · Fairy Wind",
+            "displayName": "Galarian Ponyta"
+          },
+          {
+            "id": 528,
+            "level": 66,
+            "ability": "Unaware",
+            "item": "None",
+            "moves": "Confusion · Air Cutter"
+          },
+          {
+            "id": 64,
+            "level": 66,
+            "ability": "Synchronize",
+            "item": "None",
+            "moves": "Psybeam · Swift"
+          },
+          {
+            "id": 10165,
+            "level": 67,
+            "ability": "Quick Draw",
+            "item": "None",
+            "moves": "Water Pulse · Shell Side Arm · Confusion",
+            "displayName": "Galarian Slowbro (Dynamax)"
+          }
+        ]
+      },
+      "team": [
+        {
+          "id": 10162,
+          "level": 65,
+          "ability": "Run Away",
+          "item": "None",
+          "moves": "Psybeam · Fairy Wind",
+          "displayName": "Galarian Ponyta"
+        },
+        {
+          "id": 528,
+          "level": 66,
+          "ability": "Unaware",
+          "item": "None",
+          "moves": "Confusion · Air Cutter"
+        },
+        {
+          "id": 64,
+          "level": 66,
+          "ability": "Synchronize",
+          "item": "None",
+          "moves": "Psybeam · Swift"
+        },
+        {
+          "id": 10165,
+          "level": 67,
+          "ability": "Quick Draw",
+          "item": "None",
+          "moves": "Water Pulse · Shell Side Arm · Confusion",
+          "displayName": "Galarian Slowbro (Dynamax)"
+        }
+      ]
+    },
+    {
+      "id": "swsh-mustard-enter",
+      "name": "Mustard",
+      "location": "Master Dojo",
+      "category": "Special",
+      "phase": "Isle of Armor — Dojo trials",
+      "sprite": "mustard",
+      "source": "https://www.serebii.net/swordshield/mustard.shtml",
+      "note": "",
+      "dlcTeams": {
+        "Pre-Champion": [
+          {
+            "id": 619,
+            "level": 13,
+            "ability": "Inner Focus",
+            "item": "None",
+            "moves": "Fake Out · U-turn · Force Palm"
+          },
+          {
+            "id": 403,
+            "level": 13,
+            "ability": "Intimidate",
+            "item": "None",
+            "moves": "Bite · Spark"
+          }
+        ],
+        "Post-Champion": [
+          {
+            "id": 619,
+            "level": 61,
+            "ability": "Inner Focus",
+            "item": "None",
+            "moves": "Fake Out · U-turn · Force Palm"
+          },
+          {
+            "id": 403,
+            "level": 61,
+            "ability": "Intimidate",
+            "item": "None",
+            "moves": "Bite · Spark"
+          }
+        ]
+      },
+      "team": [
+        {
+          "id": 619,
+          "level": 61,
+          "ability": "Inner Focus",
+          "item": "None",
+          "moves": "Fake Out · U-turn · Force Palm"
+        },
+        {
+          "id": 403,
+          "level": 61,
+          "ability": "Intimidate",
+          "item": "None",
+          "moves": "Bite · Spark"
+        }
+      ]
+    },
+    {
+      "id": "swsh-mustard-tower",
+      "name": "Mustard",
+      "location": "Tower of Waters or Darkness",
+      "category": "Special",
+      "phase": "Isle of Armor — Tower challenge",
+      "sprite": "mustard",
+      "source": "https://www.serebii.net/swordshield/mustard.shtml",
+      "note": "Only Kubfu is permitted.",
+      "dlcTeams": {
+        "Pre-Champion": [
+          {
+            "id": 891,
+            "level": 30,
+            "ability": "Inner Focus",
+            "item": "None",
+            "moves": "Aerial Ace · Focus Energy · Brick Break"
+          }
+        ],
+        "Post-Champion": [
+          {
+            "id": 891,
+            "level": 70,
+            "ability": "Inner Focus",
+            "item": "None",
+            "moves": "Aerial Ace · Focus Energy · Brick Break"
+          }
+        ]
+      },
+      "team": [
+        {
+          "id": 891,
+          "level": 70,
+          "ability": "Inner Focus",
+          "item": "None",
+          "moves": "Aerial Ace · Focus Energy · Brick Break"
+        }
+      ]
+    },
+    {
+      "id": "swsh-mustard-final-water",
+      "name": "Mustard",
+      "location": "Master Dojo",
+      "category": "Special",
+      "phase": "Isle of Armor — Mastery",
+      "sprite": "mustard",
+      "source": "https://www.serebii.net/swordshield/mustard.shtml",
+      "note": "If you chose Tower of Darkness, Mustard uses Rapid Strike Urshifu. Choose only the appropriate final battle.",
+      "choice": "Darkness",
+      "team": [
+        {
+          "id": 620,
+          "level": 73,
+          "ability": "Inner Focus",
+          "item": "None",
+          "moves": "Fake Out · U-turn · Blaze Kick · Close Combat"
+        },
+        {
+          "id": 405,
+          "level": 73,
+          "ability": "Intimidate",
+          "item": "None",
+          "moves": "Psychic Fangs · Wild Charge · Crunch · Play Rough"
+        },
+        {
+          "id": 745,
+          "level": 75,
+          "ability": "Keen Eye",
+          "item": "None",
+          "moves": "Accelerock · Stealth Rock · Stone Edge · Play Rough",
+          "displayName": "Lycanroc (Midday)"
+        },
+        {
+          "id": 823,
+          "level": 74,
+          "ability": "Unnerve",
+          "item": "None",
+          "moves": "Iron Head · Brave Bird · Body Press · Light Screen"
+        },
+        {
+          "id": 784,
+          "level": 75,
+          "ability": "Soundproof",
+          "item": "None",
+          "moves": "Clanging Scales · Aura Sphere · Flash Cannon · Clangorous Soul"
+        },
+        {
+          "id": 892,
+          "level": 75,
+          "ability": "Unseen Fist",
+          "item": "None",
+          "moves": "Surging Strikes · Close Combat · Poison Jab · Iron Head",
+          "displayName": "Urshifu (Rapid Strike, Gigantamax)",
+          "spriteId": 10191
+        }
+      ]
+    },
+    {
+      "id": "swsh-mustard-final-dark",
+      "name": "Mustard",
+      "location": "Master Dojo",
+      "category": "Special",
+      "phase": "Isle of Armor — Mastery",
+      "sprite": "mustard",
+      "source": "https://www.serebii.net/swordshield/mustard.shtml",
+      "note": "If you chose Tower of Waters, Mustard uses Single Strike Urshifu. Choose only the appropriate final battle.",
+      "choice": "Waters",
+      "team": [
+        {
+          "id": 620,
+          "level": 73,
+          "ability": "Inner Focus",
+          "item": "None",
+          "moves": "Fake Out · U-turn · Blaze Kick · Close Combat"
+        },
+        {
+          "id": 405,
+          "level": 73,
+          "ability": "Intimidate",
+          "item": "None",
+          "moves": "Psychic Fangs · Wild Charge · Crunch · Play Rough"
+        },
+        {
+          "id": 745,
+          "level": 75,
+          "ability": "Keen Eye",
+          "item": "None",
+          "moves": "Accelerock · Stealth Rock · Stone Edge · Play Rough",
+          "displayName": "Lycanroc (Midday)"
+        },
+        {
+          "id": 823,
+          "level": 74,
+          "ability": "Unnerve",
+          "item": "None",
+          "moves": "Iron Head · Brave Bird · Body Press · Light Screen"
+        },
+        {
+          "id": 784,
+          "level": 75,
+          "ability": "Soundproof",
+          "item": "None",
+          "moves": "Clanging Scales · Aura Sphere · Flash Cannon · Clangorous Soul"
+        },
+        {
+          "id": 892,
+          "level": 75,
+          "ability": "Unseen Fist",
+          "item": "None",
+          "moves": "Wicked Blow · Close Combat · Poison Jab · Iron Head",
+          "displayName": "Urshifu (Single Strike, Gigantamax)"
+        }
+      ]
+    },
+    {
+      "id": "swsh-klara-daily",
+      "name": "Klara",
+      "location": "Master Dojo",
+      "category": "Postgame",
+      "phase": "Isle of Armor — Mastery",
+      "sprite": "klara",
+      "source": "https://www.serebii.net/swordshield/klaraavery.shtml",
+      "note": "Daily rematch.",
+      "team": [
+        {
+          "id": 452,
+          "level": 65,
+          "ability": "Battle Armor",
+          "item": "None",
+          "moves": "X-Scissor · Poison Fang · Crunch · Ice Fang"
+        },
+        {
+          "id": 10167,
+          "level": 66,
+          "ability": "Levitate",
+          "item": "None",
+          "moves": "Toxic · Heat Wave · Protect · Strange Steam",
+          "displayName": "Galarian Weezing"
+        },
+        {
+          "id": 545,
+          "level": 66,
+          "ability": "Poison Point",
+          "item": "None",
+          "moves": "Smart Strike · Poison Jab · Megahorn · Protect"
+        },
+        {
+          "id": 10165,
+          "level": 67,
+          "ability": "Quick Draw",
+          "item": "None",
+          "moves": "Scald · Shell Side Arm · Focus Blast · Psychic",
+          "displayName": "Galarian Slowbro (Dynamax)"
+        }
+      ],
+      "versions": [
+        "sword"
+      ]
+    },
+    {
+      "id": "swsh-klara-daily-upgraded",
+      "name": "Klara",
+      "location": "Master Dojo",
+      "category": "Postgame",
+      "phase": "Isle of Armor — Mastery",
+      "sprite": "klara",
+      "source": "https://www.serebii.net/swordshield/klaraavery.shtml",
+      "note": "Upgraded after Galarian Star Tournament.",
+      "team": [
+        {
+          "id": 10172,
+          "level": 68,
+          "ability": "Curious Medicine",
+          "item": "None",
+          "moves": "Scald · Eerie Spell · Power Gem · Blizzard",
+          "displayName": "Galarian Slowking"
+        },
+        {
+          "id": 10167,
+          "level": 68,
+          "ability": "Levitate",
+          "item": "None",
+          "moves": "Toxic · Heat Wave · Protect · Strange Steam",
+          "displayName": "Galarian Weezing"
+        },
+        {
+          "id": 452,
+          "level": 68,
+          "ability": "Battle Armor",
+          "item": "None",
+          "moves": "X-Scissor · Poison Fang · Crunch · Ice Fang"
+        },
+        {
+          "id": 545,
+          "level": 69,
+          "ability": "Poison Point",
+          "item": "None",
+          "moves": "Smart Strike · Poison Jab · Megahorn · Protect"
+        },
+        {
+          "id": 10165,
+          "level": 70,
+          "ability": "Quick Draw",
+          "item": "None",
+          "moves": "Scald · Shell Side Arm · Focus Blast · Psychic",
+          "displayName": "Galarian Slowbro (Dynamax)"
+        }
+      ],
+      "versions": [
+        "sword"
+      ]
+    },
+    {
+      "id": "swsh-avery-daily",
+      "name": "Avery",
+      "location": "Master Dojo",
+      "category": "Postgame",
+      "phase": "Isle of Armor — Mastery",
+      "sprite": "avery",
+      "source": "https://www.serebii.net/swordshield/klaraavery.shtml",
+      "note": "Daily rematch.",
+      "team": [
+        {
+          "id": 10163,
+          "level": 65,
+          "ability": "Run Away",
+          "item": "None",
+          "moves": "Psychic · Mystical Fire · Quick Attack · Dazzling Gleam",
+          "displayName": "Galarian Rapidash"
+        },
+        {
+          "id": 528,
+          "level": 66,
+          "ability": "Unaware",
+          "item": "None",
+          "moves": "Psychic · Air Slash · Energy Ball · Future Sight"
+        },
+        {
+          "id": 65,
+          "level": 66,
+          "ability": "Synchronize",
+          "item": "None",
+          "moves": "Psychic · Shadow Ball · Tri Attack · Reflect"
+        },
+        {
+          "id": 10165,
+          "level": 67,
+          "ability": "Quick Draw",
+          "item": "None",
+          "moves": "Scald · Shell Side Arm · Focus Blast · Psychic",
+          "displayName": "Galarian Slowbro (Dynamax)"
+        }
+      ],
+      "versions": [
+        "shield"
+      ]
+    },
+    {
+      "id": "swsh-avery-daily-upgraded",
+      "name": "Avery",
+      "location": "Master Dojo",
+      "category": "Postgame",
+      "phase": "Isle of Armor — Mastery",
+      "sprite": "avery",
+      "source": "https://www.serebii.net/swordshield/klaraavery.shtml",
+      "note": "Upgraded after Galarian Star Tournament.",
+      "team": [
+        {
+          "id": 10165,
+          "level": 68,
+          "ability": "Quick Draw",
+          "item": "None",
+          "moves": "Scald · Shell Side Arm · Focus Blast · Psychic",
+          "displayName": "Galarian Slowbro"
+        },
+        {
+          "id": 528,
+          "level": 68,
+          "ability": "Unaware",
+          "item": "None",
+          "moves": "Psychic · Air Slash · Energy Ball · Future Sight"
+        },
+        {
+          "id": 10163,
+          "level": 68,
+          "ability": "Run Away",
+          "item": "None",
+          "moves": "Psychic · Mystical Fire · Quick Attack · Dazzling Gleam",
+          "displayName": "Galarian Rapidash"
+        },
+        {
+          "id": 65,
+          "level": 69,
+          "ability": "Synchronize",
+          "item": "None",
+          "moves": "Psychic · Shadow Ball · Tri Attack · Reflect"
+        },
+        {
+          "id": 10172,
+          "level": 70,
+          "ability": "Curious Medicine",
+          "item": "None",
+          "moves": "Scald · Eerie Spell · Power Gem · Blizzard",
+          "displayName": "Galarian Slowking (Dynamax)"
+        }
+      ],
+      "versions": [
+        "shield"
+      ]
+    },
+    {
+      "id": "swsh-honey-bulbasaur",
+      "name": "Honey",
+      "location": "Master Dojo",
+      "category": "Special",
+      "phase": "Isle of Armor — Mastery",
+      "sprite": "honey",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Honey_(Galar)",
+      "note": "Daily optional battle after donating 1,000,000 Watts; opponent uses the Kanto starter you did not choose.",
+      "kantoChoice": "Bulbasaur",
+      "dlcTeams": {
+        "Pre-Champion": [
+          {
+            "id": 242,
+            "level": 60,
+            "ability": "Natural Cure",
+            "item": "None",
+            "moves": "Blizzard · Light Screen · Thunder · Fire Blast"
+          },
+          {
+            "id": 10177,
+            "level": 58,
+            "ability": "Gorilla Tactics",
+            "item": "None",
+            "moves": "Icicle Crash · Stone Edge · Earthquake · Zen Headbutt",
+            "displayName": "Galarian Darmanitan"
+          },
+          {
+            "id": 475,
+            "level": 59,
+            "ability": "Steadfast",
+            "item": "None",
+            "moves": "Swords Dance · Leaf Blade · Psycho Cut · Throat Chop"
+          },
+          {
+            "id": 758,
+            "level": 58,
+            "ability": "Corrosion",
+            "item": "None",
+            "moves": "Toxic · Protect · Flamethrower · Dragon Pulse"
+          },
+          {
+            "id": 468,
+            "level": 60,
+            "ability": "Hustle",
+            "item": "None",
+            "moves": "Dazzling Gleam · Air Slash · Aura Sphere · Heat Wave"
+          },
+          {
+            "id": 9,
+            "level": 60,
+            "ability": "Torrent",
+            "item": "None",
+            "moves": "Flash Cannon · Surf · Ice Beam · Iron Defense",
+            "displayName": "Blastoise (Gigantamax)"
+          }
+        ],
+        "Post-Champion": [
+          {
+            "id": 242,
+            "level": 75,
+            "ability": "Natural Cure",
+            "item": "None",
+            "moves": "Blizzard · Light Screen · Thunder · Fire Blast"
+          },
+          {
+            "id": 10177,
+            "level": 73,
+            "ability": "Gorilla Tactics",
+            "item": "None",
+            "moves": "Icicle Crash · Stone Edge · Earthquake · Zen Headbutt",
+            "displayName": "Galarian Darmanitan"
+          },
+          {
+            "id": 475,
+            "level": 74,
+            "ability": "Steadfast",
+            "item": "None",
+            "moves": "Swords Dance · Leaf Blade · Psycho Cut · Throat Chop"
+          },
+          {
+            "id": 758,
+            "level": 73,
+            "ability": "Corrosion",
+            "item": "None",
+            "moves": "Toxic · Protect · Flamethrower · Dragon Pulse"
+          },
+          {
+            "id": 468,
+            "level": 75,
+            "ability": "Hustle",
+            "item": "None",
+            "moves": "Dazzling Gleam · Air Slash · Aura Sphere · Heat Wave"
+          },
+          {
+            "id": 9,
+            "level": 75,
+            "ability": "Torrent",
+            "item": "None",
+            "moves": "Flash Cannon · Surf · Ice Beam · Iron Defense",
+            "displayName": "Blastoise (Gigantamax)"
+          }
+        ]
+      },
+      "team": [
+        {
+          "id": 242,
+          "level": 75,
+          "ability": "Natural Cure",
+          "item": "None",
+          "moves": "Blizzard · Light Screen · Thunder · Fire Blast"
+        },
+        {
+          "id": 10177,
+          "level": 73,
+          "ability": "Gorilla Tactics",
+          "item": "None",
+          "moves": "Icicle Crash · Stone Edge · Earthquake · Zen Headbutt",
+          "displayName": "Galarian Darmanitan"
+        },
+        {
+          "id": 475,
+          "level": 74,
+          "ability": "Steadfast",
+          "item": "None",
+          "moves": "Swords Dance · Leaf Blade · Psycho Cut · Throat Chop"
+        },
+        {
+          "id": 758,
+          "level": 73,
+          "ability": "Corrosion",
+          "item": "None",
+          "moves": "Toxic · Protect · Flamethrower · Dragon Pulse"
+        },
+        {
+          "id": 468,
+          "level": 75,
+          "ability": "Hustle",
+          "item": "None",
+          "moves": "Dazzling Gleam · Air Slash · Aura Sphere · Heat Wave"
+        },
+        {
+          "id": 9,
+          "level": 75,
+          "ability": "Torrent",
+          "item": "None",
+          "moves": "Flash Cannon · Surf · Ice Beam · Iron Defense",
+          "displayName": "Blastoise (Gigantamax)"
+        }
+      ],
+      "fallbackPortraitSprite": "breederf",
+      "noPortrait": true
+    },
+    {
+      "id": "swsh-honey-squirtle",
+      "name": "Honey",
+      "location": "Master Dojo",
+      "category": "Special",
+      "phase": "Isle of Armor — Mastery",
+      "sprite": "honey",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Honey_(Galar)",
+      "note": "Daily optional battle after donating 1,000,000 Watts; opponent uses the Kanto starter you did not choose.",
+      "kantoChoice": "Squirtle",
+      "dlcTeams": {
+        "Pre-Champion": [
+          {
+            "id": 242,
+            "level": 60,
+            "ability": "Natural Cure",
+            "item": "None",
+            "moves": "Blizzard · Light Screen · Thunder · Fire Blast"
+          },
+          {
+            "id": 10177,
+            "level": 58,
+            "ability": "Gorilla Tactics",
+            "item": "None",
+            "moves": "Icicle Crash · Stone Edge · Earthquake · Zen Headbutt",
+            "displayName": "Galarian Darmanitan"
+          },
+          {
+            "id": 475,
+            "level": 59,
+            "ability": "Steadfast",
+            "item": "None",
+            "moves": "Swords Dance · Leaf Blade · Psycho Cut · Throat Chop"
+          },
+          {
+            "id": 758,
+            "level": 58,
+            "ability": "Corrosion",
+            "item": "None",
+            "moves": "Toxic · Protect · Flamethrower · Dragon Pulse"
+          },
+          {
+            "id": 468,
+            "level": 60,
+            "ability": "Hustle",
+            "item": "None",
+            "moves": "Dazzling Gleam · Air Slash · Aura Sphere · Heat Wave"
+          },
+          {
+            "id": 3,
+            "level": 60,
+            "ability": "Overgrow",
+            "item": "None",
+            "moves": "Energy Ball · Earth Power · Sludge Bomb · Amnesia",
+            "displayName": "Venusaur (Gigantamax)"
+          }
+        ],
+        "Post-Champion": [
+          {
+            "id": 242,
+            "level": 75,
+            "ability": "Natural Cure",
+            "item": "None",
+            "moves": "Blizzard · Light Screen · Thunder · Fire Blast"
+          },
+          {
+            "id": 10177,
+            "level": 73,
+            "ability": "Gorilla Tactics",
+            "item": "None",
+            "moves": "Icicle Crash · Stone Edge · Earthquake · Zen Headbutt",
+            "displayName": "Galarian Darmanitan"
+          },
+          {
+            "id": 475,
+            "level": 74,
+            "ability": "Steadfast",
+            "item": "None",
+            "moves": "Swords Dance · Leaf Blade · Psycho Cut · Throat Chop"
+          },
+          {
+            "id": 758,
+            "level": 73,
+            "ability": "Corrosion",
+            "item": "None",
+            "moves": "Toxic · Protect · Flamethrower · Dragon Pulse"
+          },
+          {
+            "id": 468,
+            "level": 75,
+            "ability": "Hustle",
+            "item": "None",
+            "moves": "Dazzling Gleam · Air Slash · Aura Sphere · Heat Wave"
+          },
+          {
+            "id": 3,
+            "level": 75,
+            "ability": "Overgrow",
+            "item": "None",
+            "moves": "Energy Ball · Earth Power · Sludge Bomb · Amnesia",
+            "displayName": "Venusaur (Gigantamax)"
+          }
+        ]
+      },
+      "team": [
+        {
+          "id": 242,
+          "level": 75,
+          "ability": "Natural Cure",
+          "item": "None",
+          "moves": "Blizzard · Light Screen · Thunder · Fire Blast"
+        },
+        {
+          "id": 10177,
+          "level": 73,
+          "ability": "Gorilla Tactics",
+          "item": "None",
+          "moves": "Icicle Crash · Stone Edge · Earthquake · Zen Headbutt",
+          "displayName": "Galarian Darmanitan"
+        },
+        {
+          "id": 475,
+          "level": 74,
+          "ability": "Steadfast",
+          "item": "None",
+          "moves": "Swords Dance · Leaf Blade · Psycho Cut · Throat Chop"
+        },
+        {
+          "id": 758,
+          "level": 73,
+          "ability": "Corrosion",
+          "item": "None",
+          "moves": "Toxic · Protect · Flamethrower · Dragon Pulse"
+        },
+        {
+          "id": 468,
+          "level": 75,
+          "ability": "Hustle",
+          "item": "None",
+          "moves": "Dazzling Gleam · Air Slash · Aura Sphere · Heat Wave"
+        },
+        {
+          "id": 3,
+          "level": 75,
+          "ability": "Overgrow",
+          "item": "None",
+          "moves": "Energy Ball · Earth Power · Sludge Bomb · Amnesia",
+          "displayName": "Venusaur (Gigantamax)"
+        }
+      ],
+      "fallbackPortraitSprite": "breederf",
+      "noPortrait": true
+    },
+    {
+      "id": "swsh-peony-arrival",
+      "name": "Peony",
+      "location": "Crown Tundra — train station",
+      "category": "Special",
+      "phase": "Crown Tundra — Legendary expeditions",
+      "sprite": "peony",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Peony",
+      "note": "Opening battle; victory is not required to progress.",
+      "team": [
+        {
+          "id": 879,
+          "level": 70,
+          "ability": "Sheer Force",
+          "item": "None",
+          "moves": "High Horsepower · Heavy Slam · Play Rough · Superpower"
+        },
+        {
+          "id": 306,
+          "level": 70,
+          "ability": "Sturdy",
+          "item": "Sitrus Berry",
+          "moves": "Body Press · Stone Edge · Crunch · Iron Head"
+        }
+      ]
+    },
+    {
+      "id": "swsh-peony-rematch",
+      "name": "Peony",
+      "location": "Freezington — base camp",
+      "category": "Postgame",
+      "phase": "Crown Tundra — Legendary expeditions",
+      "sprite": "peony",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Peony",
+      "note": "Optional rematch after completing all three legendary quests.",
+      "team": [
+        {
+          "id": 863,
+          "level": 74,
+          "ability": "Tough Claws",
+          "item": "None",
+          "moves": "U-turn · Iron Head · Seed Bomb · Throat Chop"
+        },
+        {
+          "id": 437,
+          "level": 73,
+          "ability": "Heatproof",
+          "item": "None",
+          "moves": "Extrasensory · Flash Cannon · Calm Mind · Shadow Ball"
+        },
+        {
+          "id": 212,
+          "level": 73,
+          "ability": "Technician",
+          "item": "None",
+          "moves": "X-Scissor · Bullet Punch · Wing Attack · Double Hit"
+        },
+        {
+          "id": 306,
+          "level": 74,
+          "ability": "Sturdy",
+          "item": "None",
+          "moves": "Body Press · Stone Edge · Crunch · Iron Head"
+        },
+        {
+          "id": 879,
+          "level": 74,
+          "ability": "Sheer Force",
+          "item": "None",
+          "moves": "High Horsepower · Heavy Slam · Play Rough · Superpower"
+        }
+      ]
+    },
+    {
+      "id": "swsh-calyrex-first",
+      "name": "Calyrex",
+      "location": "Freezington",
+      "category": "Special",
+      "phase": "Crown Tundra — Legendary expeditions",
+      "sprite": "calyrex",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Freezington",
+      "note": "Scripted first encounter; name and level displayed as ???. Cannot catch.",
+      "pokemonPortrait": 898,
+      "storyBoss": true
+    },
+    {
+      "id": "swsh-glastrier-story",
+      "name": "Glastrier",
+      "location": "Freezington",
+      "category": "Special",
+      "phase": "Crown Tundra — Legendary expeditions",
+      "sprite": "glastrier",
+      "source": "https://www.serebii.net/swordshield/legendary.shtml",
+      "note": "Story battle; cannot capture here. Later caught with Calyrex.",
+      "pokemonPortrait": 896,
+      "carrotChoice": "Iceroot",
+      "team": [
+        {
+          "id": 896,
+          "level": 75,
+          "ability": "Chilling Neigh",
+          "item": "None",
+          "moves": "Taunt · Double-Edge · Swords Dance · Icicle Crash"
+        }
+      ],
+      "storyBoss": true
+    },
+    {
+      "id": "swsh-spectrier-story",
+      "name": "Spectrier",
+      "location": "Freezington",
+      "category": "Special",
+      "phase": "Crown Tundra — Legendary expeditions",
+      "sprite": "spectrier",
+      "source": "https://www.serebii.net/swordshield/legendary.shtml",
+      "note": "Story battle; cannot capture here. Later caught with Calyrex.",
+      "pokemonPortrait": 897,
+      "carrotChoice": "Shaderoot",
+      "team": [
+        {
+          "id": 897,
+          "level": 75,
+          "ability": "Grim Neigh",
+          "item": "None",
+          "moves": "Thrash · Double-Edge · Disable · Shadow Ball"
+        }
+      ],
+      "storyBoss": true
+    },
+    {
+      "id": "swsh-calyrex-iceroot",
+      "name": "Calyrex (Ice Rider)",
+      "location": "Crown Shrine",
+      "category": "Special",
+      "phase": "Crown Tundra — Legendary expeditions",
+      "sprite": "calyrex(icerider)",
+      "source": "https://www.serebii.net/swordshield/legendary.shtml",
+      "note": "Capture after becoming Champion; includes the chosen steed.",
+      "pokemonPortrait": 898,
+      "carrotChoice": "Iceroot",
+      "team": [
+        {
+          "id": 898,
+          "level": 80,
+          "ability": "As One",
+          "item": "None",
+          "moves": "Glacial Lance · Psychic · Iron Defense · Giga Drain",
+          "displayName": "Calyrex (Ice Rider)"
+        }
+      ],
+      "storyBoss": true
+    },
+    {
+      "id": "swsh-calyrex-shaderoot",
+      "name": "Calyrex (Shadow Rider)",
+      "location": "Crown Shrine",
+      "category": "Special",
+      "phase": "Crown Tundra — Legendary expeditions",
+      "sprite": "calyrex(shadowrider)",
+      "source": "https://www.serebii.net/swordshield/legendary.shtml",
+      "note": "Capture after becoming Champion; includes the chosen steed.",
+      "pokemonPortrait": 898,
+      "carrotChoice": "Shaderoot",
+      "team": [
+        {
+          "id": 898,
+          "level": 80,
+          "ability": "As One",
+          "item": "None",
+          "moves": "Astral Barrage · Psychic · Agility · Giga Drain",
+          "displayName": "Calyrex (Shadow Rider)"
+        }
+      ],
+      "storyBoss": true
+    },
+    {
+      "id": "swsh-milo-cup-upgraded-sword",
+      "name": "Milo",
+      "location": "Wyndon Stadium",
+      "category": "Postgame",
+      "phase": "Postgame — Expanded Champion Cup",
+      "sprite": "milo",
+      "source": "https://www.serebii.net/swordshield/championcuprematch.shtml",
+      "note": "Expanded roster after Galarian Star Tournament.",
+      "team": [
+        {
+          "id": 275,
+          "level": 72,
+          "ability": "Early Bird",
+          "item": "None",
+          "moves": "Leaf Blade · Throat Chop · Body Slam · Fake Out"
+        },
+        {
+          "id": 830,
+          "level": 72,
+          "ability": "Regenerator",
+          "item": "None",
+          "moves": "Giga Drain · Cotton Guard · Protect · Hyper Voice"
+        },
+        {
+          "id": 763,
+          "level": 73,
+          "ability": "Queenly Majesty",
+          "item": "None",
+          "moves": "Sunny Day · Trop Kick · High Jump Kick · Zen Headbutt"
+        },
+        {
+          "id": 421,
+          "level": 73,
+          "ability": "Flower Gift",
+          "item": "None",
+          "moves": "Sunny Day · Solar Beam · Dazzling Gleam · Weather Ball"
+        },
+        {
+          "id": 841,
+          "level": 74,
+          "ability": "Ripen",
+          "item": "None",
+          "moves": "Grav Apple · Dragon Rush · Dragon Dance · Acrobatics",
+          "displayName": "Flapple (Gigantamax)"
+        }
+      ],
+      "versions": [
+        "sword"
+      ]
+    },
+    {
+      "id": "swsh-milo-cup-upgraded-shield",
+      "name": "Milo",
+      "location": "Wyndon Stadium",
+      "category": "Postgame",
+      "phase": "Postgame — Expanded Champion Cup",
+      "sprite": "milo",
+      "source": "https://www.serebii.net/swordshield/championcuprematch.shtml",
+      "note": "Expanded roster after Galarian Star Tournament.",
+      "team": [
+        {
+          "id": 272,
+          "level": 72,
+          "ability": "Rain Dish",
+          "item": "None",
+          "moves": "Seed Bomb · Waterfall · Body Slam · Fake Out"
+        },
+        {
+          "id": 830,
+          "level": 72,
+          "ability": "Regenerator",
+          "item": "None",
+          "moves": "Giga Drain · Cotton Guard · Protect · Hyper Voice"
+        },
+        {
+          "id": 763,
+          "level": 73,
+          "ability": "Queenly Majesty",
+          "item": "None",
+          "moves": "Sunny Day · Trop Kick · High Jump Kick · Zen Headbutt"
+        },
+        {
+          "id": 421,
+          "level": 73,
+          "ability": "Flower Gift",
+          "item": "None",
+          "moves": "Sunny Day · Solar Beam · Dazzling Gleam · Weather Ball"
+        },
+        {
+          "id": 842,
+          "level": 74,
+          "ability": "Thick Fat",
+          "item": "None",
+          "moves": "Apple Acid · Dragon Pulse · Iron Defense · Recover",
+          "displayName": "Appletun (Gigantamax)"
+        }
+      ],
+      "versions": [
+        "shield"
+      ]
+    },
+    {
+      "id": "swsh-nessa-cup-upgraded",
+      "name": "Nessa",
+      "location": "Wyndon Stadium",
+      "category": "Postgame",
+      "phase": "Postgame — Expanded Champion Cup",
+      "sprite": "nessa",
+      "source": "https://www.serebii.net/swordshield/championcuprematch.shtml",
+      "note": "Expanded roster after Galarian Star Tournament.",
+      "team": [
+        {
+          "id": 768,
+          "level": 72,
+          "ability": "Emergency Exit",
+          "item": "None",
+          "moves": "First Impression · Liquidation · Swords Dance · Shadow Claw"
+        },
+        {
+          "id": 279,
+          "level": 72,
+          "ability": "Drizzle",
+          "item": "None",
+          "moves": "Roost · Hurricane · Water Pulse · Tailwind"
+        },
+        {
+          "id": 195,
+          "level": 73,
+          "ability": "Damp",
+          "item": "None",
+          "moves": "Earthquake · Scald · Ice Punch · Toxic"
+        },
+        {
+          "id": 748,
+          "level": 73,
+          "ability": "Merciless",
+          "item": "None",
+          "moves": "Baneful Bunker · Recover · Venoshock · Liquidation"
+        },
+        {
+          "id": 834,
+          "level": 74,
+          "ability": "Shell Armor",
+          "item": "None",
+          "moves": "Liquidation · Jaw Lock · Rock Tomb · Crunch",
+          "displayName": "Drednaw (Gigantamax)"
+        }
+      ]
+    },
+    {
+      "id": "swsh-kabu-cup-upgraded",
+      "name": "Kabu",
+      "location": "Wyndon Stadium",
+      "category": "Postgame",
+      "phase": "Postgame — Expanded Champion Cup",
+      "sprite": "kabu",
+      "source": "https://www.serebii.net/swordshield/championcuprematch.shtml",
+      "note": "Expanded roster after Galarian Star Tournament.",
+      "team": [
+        {
+          "id": 324,
+          "level": 72,
+          "ability": "Drought",
+          "item": "None",
+          "moves": "Heat Crash · Stealth Rock · Body Press · Earthquake"
+        },
+        {
+          "id": 38,
+          "level": 72,
+          "ability": "Flash Fire",
+          "item": "None",
+          "moves": "Extrasensory · Fire Blast · Solar Beam · Quick Attack"
+        },
+        {
+          "id": 59,
+          "level": 73,
+          "ability": "Intimidate",
+          "item": "None",
+          "moves": "Extreme Speed · Flare Blitz · Play Rough · Iron Head"
+        },
+        {
+          "id": 758,
+          "level": 73,
+          "ability": "Corrosion",
+          "item": "None",
+          "moves": "Flamethrower · Dragon Pulse · Sludge Wave · Foul Play"
+        },
+        {
+          "id": 851,
+          "level": 74,
+          "ability": "Flash Fire",
+          "item": "None",
+          "moves": "Fire Lash · Lunge · Crunch · Power Whip",
+          "displayName": "Centiskorch (Gigantamax)"
+        }
+      ]
+    },
+    {
+      "id": "swsh-bea-cup-upgraded-sword",
+      "name": "Bea",
+      "location": "Wyndon Stadium",
+      "category": "Postgame",
+      "phase": "Postgame — Expanded Champion Cup",
+      "sprite": "bea",
+      "source": "https://www.serebii.net/swordshield/championcuprematch.shtml",
+      "note": "Expanded roster after Galarian Star Tournament.",
+      "team": [
+        {
+          "id": 701,
+          "level": 72,
+          "ability": "Limber",
+          "item": "None",
+          "moves": "Flying Press · Swords Dance · High Jump Kick · Poison Jab"
+        },
+        {
+          "id": 853,
+          "level": 72,
+          "ability": "Limber",
+          "item": "None",
+          "moves": "Octolock · Detect · Liquidation · Close Combat"
+        },
+        {
+          "id": 865,
+          "level": 73,
+          "ability": "Steadfast",
+          "item": "None",
+          "moves": "Leaf Blade · Meteor Assault · Knock Off · First Impression"
+        },
+        {
+          "id": 870,
+          "level": 73,
+          "ability": "Battle Armor",
+          "item": "None",
+          "moves": "No Retreat · Megahorn · Close Combat · Throat Chop"
+        },
+        {
+          "id": 68,
+          "level": 74,
+          "ability": "Guts",
+          "item": "None",
+          "moves": "Fire Punch · Knock Off · Cross Chop · Ice Punch",
+          "displayName": "Machamp (Gigantamax)"
+        }
+      ],
+      "versions": [
+        "sword"
+      ]
+    },
+    {
+      "id": "swsh-allister-cup-upgraded-shield",
+      "name": "Allister",
+      "location": "Wyndon Stadium",
+      "category": "Postgame",
+      "phase": "Postgame — Expanded Champion Cup",
+      "sprite": "allister",
+      "source": "https://www.serebii.net/swordshield/championcuprematch.shtml",
+      "note": "Expanded roster after Galarian Star Tournament.",
+      "team": [
+        {
+          "id": 477,
+          "level": 72,
+          "ability": "Pressure",
+          "item": "None",
+          "moves": "Shadow Punch · Fire Punch · Ice Punch · Disable"
+        },
+        {
+          "id": 609,
+          "level": 72,
+          "ability": "Flash Fire",
+          "item": "None",
+          "moves": "Shadow Ball · Heat Wave · Energy Ball · Will-O-Wisp"
+        },
+        {
+          "id": 864,
+          "level": 73,
+          "ability": "Weak Armor",
+          "item": "None",
+          "moves": "Hex · Strength Sap · Ancient Power · Amnesia"
+        },
+        {
+          "id": 867,
+          "level": 73,
+          "ability": "Wandering Spirit",
+          "item": "None",
+          "moves": "Earthquake · Shadow Claw · Disable · Rock Tomb"
+        },
+        {
+          "id": 94,
+          "level": 74,
+          "ability": "Cursed Body",
+          "item": "None",
+          "moves": "Shadow Ball · Sludge Bomb · Dark Pulse · Hypnosis",
+          "displayName": "Gengar (Gigantamax)"
+        }
+      ],
+      "versions": [
+        "shield"
+      ]
+    },
+    {
+      "id": "swsh-bede-cup-upgraded",
+      "name": "Bede",
+      "location": "Wyndon Stadium",
+      "category": "Postgame",
+      "phase": "Postgame — Expanded Champion Cup",
+      "sprite": "bede",
+      "source": "https://www.serebii.net/swordshield/championcuprematch.shtml",
+      "note": "Expanded roster after Galarian Star Tournament.",
+      "team": [
+        {
+          "id": 303,
+          "level": 72,
+          "ability": "Intimidate",
+          "item": "None",
+          "moves": "Iron Head · Fake Tears · Crunch · Play Rough"
+        },
+        {
+          "id": 282,
+          "level": 72,
+          "ability": "Synchronize",
+          "item": "None",
+          "moves": "Shadow Ball · Energy Ball · Psychic · Dazzling Gleam"
+        },
+        {
+          "id": 10163,
+          "level": 73,
+          "ability": "Pastel Veil",
+          "item": "None",
+          "moves": "Zen Headbutt · Smart Strike · Dazzling Gleam · Drill Run",
+          "displayName": "Galarian Rapidash"
+        },
+        {
+          "id": 700,
+          "level": 73,
+          "ability": "Cute Charm",
+          "item": "None",
+          "moves": "Moonblast · Light Screen · Shadow Ball · Psyshock"
+        },
+        {
+          "id": 858,
+          "level": 74,
+          "ability": "Anticipation",
+          "item": "None",
+          "moves": "Psychic · Dazzling Gleam · Dark Pulse · Mystical Fire",
+          "displayName": "Hatterene (Gigantamax)"
+        }
+      ]
+    },
+    {
+      "id": "swsh-gordie-cup-upgraded-sword",
+      "name": "Gordie",
+      "location": "Wyndon Stadium",
+      "category": "Postgame",
+      "phase": "Postgame — Expanded Champion Cup",
+      "sprite": "gordie",
+      "source": "https://www.serebii.net/swordshield/championcuprematch.shtml",
+      "note": "Expanded roster after Galarian Star Tournament.",
+      "team": [
+        {
+          "id": 689,
+          "level": 72,
+          "ability": "Tough Claws",
+          "item": "None",
+          "moves": "Shell Smash · Stone Edge · Earthquake · Liquidation"
+        },
+        {
+          "id": 213,
+          "level": 72,
+          "ability": "Contrary",
+          "item": "None",
+          "moves": "Sticky Web · Stealth Rock · Gastro Acid · Rock Tomb"
+        },
+        {
+          "id": 874,
+          "level": 73,
+          "ability": "Power Spot",
+          "item": "None",
+          "moves": "Stealth Rock · Rock Tomb · Body Press · Wonder Room"
+        },
+        {
+          "id": 248,
+          "level": 73,
+          "ability": "Sand Stream",
+          "item": "None",
+          "moves": "Crunch · Stone Edge · Body Press · Ice Punch"
+        },
+        {
+          "id": 839,
+          "level": 74,
+          "ability": "Steam Engine",
+          "item": "None",
+          "moves": "Tar Shot · Earthquake · Flare Blitz · Stone Edge",
+          "displayName": "Coalossal (Gigantamax)"
+        }
+      ],
+      "versions": [
+        "sword"
+      ]
+    },
+    {
+      "id": "swsh-melony-cup-upgraded-shield",
+      "name": "Melony",
+      "location": "Wyndon Stadium",
+      "category": "Postgame",
+      "phase": "Postgame — Expanded Champion Cup",
+      "sprite": "melony",
+      "source": "https://www.serebii.net/swordshield/championcuprematch.shtml",
+      "note": "Expanded roster after Galarian Star Tournament.",
+      "team": [
+        {
+          "id": 873,
+          "level": 72,
+          "ability": "Shield Dust",
+          "item": "None",
+          "moves": "Hurricane · Blizzard · Tailwind · Hail"
+        },
+        {
+          "id": 866,
+          "level": 72,
+          "ability": "Screen Cleaner",
+          "item": "None",
+          "moves": "Freeze-Dry · Psychic · Energy Ball · Nasty Plot"
+        },
+        {
+          "id": 875,
+          "level": 73,
+          "ability": "Ice Face",
+          "item": "None",
+          "moves": "Hail · Freeze-Dry · Surf · Rest"
+        },
+        {
+          "id": 10177,
+          "level": 73,
+          "ability": "Zen Mode",
+          "item": "None",
+          "moves": "Flare Blitz · Icicle Crash · Stone Edge · Earthquake",
+          "displayName": "Galarian Darmanitan"
+        },
+        {
+          "id": 131,
+          "level": 74,
+          "ability": "Shell Armor",
+          "item": "None",
+          "moves": "Blizzard · Hydro Pump · Thunder · Life Dew",
+          "displayName": "Lapras (Gigantamax)"
+        }
+      ],
+      "versions": [
+        "shield"
+      ]
+    },
+    {
+      "id": "swsh-marnie-cup-upgraded",
+      "name": "Marnie",
+      "location": "Wyndon Stadium",
+      "category": "Postgame",
+      "phase": "Postgame — Expanded Champion Cup",
+      "sprite": "marnie",
+      "source": "https://www.serebii.net/swordshield/championcuprematch.shtml",
+      "note": "Expanded roster after Galarian Star Tournament.",
+      "team": [
+        {
+          "id": 510,
+          "level": 73,
+          "ability": "Prankster",
+          "item": "None",
+          "moves": "Fake Out · Torment · Nasty Plot · Snarl"
+        },
+        {
+          "id": 454,
+          "level": 72,
+          "ability": "Dry Skin",
+          "item": "None",
+          "moves": "Drain Punch · Gunk Shot · Earthquake · Poison Jab"
+        },
+        {
+          "id": 560,
+          "level": 72,
+          "ability": "Shed Skin",
+          "item": "None",
+          "moves": "Ice Punch · Thunder Punch · Drain Punch · Crunch"
+        },
+        {
+          "id": 877,
+          "level": 73,
+          "ability": "Hunger Switch",
+          "item": "None",
+          "moves": "Aura Wheel · Seed Bomb · Torment · Quick Attack"
+        },
+        {
+          "id": 861,
+          "level": 74,
+          "ability": "Prankster",
+          "item": "None",
+          "moves": "Spirit Break · Darkest Lariat · Bulk Up · Play Rough",
+          "displayName": "Grimmsnarl (Gigantamax)"
+        }
+      ]
+    },
+    {
+      "id": "swsh-piers-cup-upgraded",
+      "name": "Piers",
+      "location": "Wyndon Stadium",
+      "category": "Postgame",
+      "phase": "Postgame — Expanded Champion Cup",
+      "sprite": "piers",
+      "source": "https://www.serebii.net/swordshield/championcuprematch.shtml",
+      "note": "Expanded roster after Galarian Star Tournament.",
+      "team": [
+        {
+          "id": 560,
+          "level": 72,
+          "ability": "Moxie",
+          "item": "None",
+          "moves": "Fake Out · Sand Attack · Brick Break · Payback"
+        },
+        {
+          "id": 687,
+          "level": 72,
+          "ability": "Contrary",
+          "item": "None",
+          "moves": "Night Slash · Foul Play · Psycho Cut · Payback"
+        },
+        {
+          "id": 435,
+          "level": 73,
+          "ability": "Aftermath",
+          "item": "None",
+          "moves": "Sucker Punch · Screech · Toxic · Snarl"
+        },
+        {
+          "id": 849,
+          "level": 73,
+          "ability": "Punk Rock",
+          "item": "None",
+          "moves": "Overdrive · Sludge Bomb · Taunt · Venom Drench"
+        },
+        {
+          "id": 862,
+          "level": 74,
+          "ability": "Reckless",
+          "item": "None",
+          "moves": "Obstruct · Throat Chop · Counter · Shadow Claw"
+        }
+      ]
+    },
+    {
+      "id": "swsh-raihan-cup-upgraded",
+      "name": "Raihan",
+      "location": "Wyndon Stadium",
+      "category": "Postgame",
+      "phase": "Postgame — Expanded Champion Cup",
+      "sprite": "raihan",
+      "source": "https://www.serebii.net/swordshield/championcuprematch.shtml",
+      "note": "Expanded roster after Galarian Star Tournament.",
+      "team": [
+        {
+          "id": 324,
+          "level": 74,
+          "ability": "Drought",
+          "item": "None",
+          "moves": "Lava Plume · Body Press · Solar Beam · Gyro Ball"
+        },
+        {
+          "id": 706,
+          "level": 74,
+          "ability": "Sap Sipper",
+          "item": "None",
+          "moves": "Life Dew · Thunder · Hydro Pump · Sludge Bomb"
+        },
+        {
+          "id": 776,
+          "level": 75,
+          "ability": "Shell Armor",
+          "item": "None",
+          "moves": "Sunny Day · Dragon Pulse · Shell Trap · Fire Blast"
+        },
+        {
+          "id": 330,
+          "level": 75,
+          "ability": "Levitate",
+          "item": "None",
+          "moves": "Sandstorm · Dragon Claw · Earthquake · Crunch"
+        },
+        {
+          "id": 884,
+          "level": 76,
+          "ability": "Light Metal",
+          "item": "None",
+          "moves": "Dragon Claw · Iron Head · Stone Edge · Body Press",
+          "displayName": "Duraludon (Gigantamax)"
+        }
+      ]
+    },
+    {
+      "id": "swsh-leon-rematch-upgraded",
+      "name": "Leon",
+      "location": "Wyndon Stadium",
+      "category": "Postgame",
+      "phase": "Postgame — Expanded Champion Cup",
+      "sprite": "leon",
+      "source": "https://www.serebii.net/swordshield/championcuprematch.shtml",
+      "note": "Expanded roster after Galarian Star Tournament.",
+      "variants": {
+        "Grookey": [
+          {
+            "id": 681,
+            "level": 80,
+            "ability": "Stance Change",
+            "item": "None",
+            "moves": "King's Shield · Shadow Ball · Sacred Sword · Steel Beam"
+          },
+          {
+            "id": 887,
+            "level": 78,
+            "ability": "Clear Body",
+            "item": "None",
+            "moves": "Shadow Ball · Flamethrower · Thunderbolt · Draco Meteor"
+          },
+          {
+            "id": 537,
+            "level": 79,
+            "ability": "Water Absorb",
+            "item": "None",
+            "moves": "Toxic · Drain Punch · Liquidation · Earthquake"
+          },
+          {
+            "id": 815,
+            "level": 80,
+            "ability": "Blaze",
+            "item": "None",
+            "moves": "Pyro Ball · Feint · Acrobatics · Quick Attack"
+          },
+          {
+            "id": 6,
+            "level": 80,
+            "ability": "Blaze",
+            "item": "None",
+            "moves": "Fire Blast · Air Slash · Solar Beam · Ancient Power",
+            "displayName": "Charizard (Gigantamax)"
+          }
+        ],
+        "Scorbunny": [
+          {
+            "id": 681,
+            "level": 80,
+            "ability": "Stance Change",
+            "item": "None",
+            "moves": "King's Shield · Shadow Ball · Sacred Sword · Steel Beam"
+          },
+          {
+            "id": 887,
+            "level": 78,
+            "ability": "Clear Body",
+            "item": "None",
+            "moves": "Shadow Ball · Flamethrower · Thunderbolt · Draco Meteor"
+          },
+          {
+            "id": 866,
+            "level": 79,
+            "ability": "Tangled Feet",
+            "item": "None",
+            "moves": "Teeter Dance · Psychic · Freeze-Dry · Thunderbolt"
+          },
+          {
+            "id": 818,
+            "level": 80,
+            "ability": "Torrent",
+            "item": "None",
+            "moves": "Snipe Shot · Dark Pulse · Mud Shot · Tearful Look"
+          },
+          {
+            "id": 6,
+            "level": 80,
+            "ability": "Blaze",
+            "item": "None",
+            "moves": "Fire Blast · Air Slash · Solar Beam · Ancient Power",
+            "displayName": "Charizard (Gigantamax)"
+          }
+        ],
+        "Sobble": [
+          {
+            "id": 681,
+            "level": 80,
+            "ability": "Stance Change",
+            "item": "None",
+            "moves": "King's Shield · Shadow Ball · Sacred Sword · Steel Beam"
+          },
+          {
+            "id": 887,
+            "level": 78,
+            "ability": "Clear Body",
+            "item": "None",
+            "moves": "Shadow Ball · Flamethrower · Thunderbolt · Draco Meteor"
+          },
+          {
+            "id": 464,
+            "level": 79,
+            "ability": "Solid Rock",
+            "item": "None",
+            "moves": "Earthquake · Stone Edge · Megahorn · Heat Crash"
+          },
+          {
+            "id": 812,
+            "level": 80,
+            "ability": "Overgrow",
+            "item": "None",
+            "moves": "Drum Beating · Knock Off · High Horsepower · Endeavor"
+          },
+          {
+            "id": 6,
+            "level": 80,
+            "ability": "Blaze",
+            "item": "None",
+            "moves": "Fire Blast · Air Slash · Solar Beam · Ancient Power",
+            "displayName": "Charizard (Gigantamax)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "swsh-battle-tower",
+      "name": "Battle Tower",
+      "location": "Wyndon — Battle Tower",
+      "category": "Facility",
+      "phase": "Postgame — Battle facilities",
+      "sprite": "leon",
+      "source": "https://www.serebii.net/swordshield/battletower.shtml",
+      "note": "Variable teams including Leon at rank milestones; see source for rank rules.",
+      "referenceOnly": true,
+      "randomTeam": true,
+      "noPortrait": true
+    },
+    {
+      "id": "swsh-galar-star",
+      "name": "Galarian Star Tournament",
+      "location": "Wyndon Stadium",
+      "category": "Facility",
+      "phase": "Postgame — Battle facilities",
+      "sprite": "leon",
+      "source": "https://www.serebii.net/swordshield/galarianstartournament.shtml",
+      "note": "Multi Battles with changing partners and fixed trainer pools; unlock after both DLC stories.",
+      "referenceOnly": true,
+      "randomTeam": true,
+      "noPortrait": true
+    },
+    {
+      "id": "swsh-dynamax-adventures",
+      "name": "Dynamax Adventures",
+      "location": "Crown Tundra — Max Lair",
+      "category": "Facility",
+      "phase": "Postgame — Battle facilities",
+      "sprite": "leon",
+      "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml",
+      "note": "Random rental Pokémon and paths; final boss varies.",
+      "referenceOnly": true,
+      "randomTeam": true,
+      "noPortrait": true
+    },
+    {
+      "id": "swsh-restricted-sparring",
+      "name": "Restricted Sparring",
+      "location": "Master Dojo",
+      "category": "Facility",
+      "phase": "Postgame — Battle facilities",
+      "sprite": "leon",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Restricted_Sparring",
+      "note": "Single-type team challenges with rotating opponents.",
+      "referenceOnly": true,
+      "randomTeam": true,
+      "noPortrait": true
+    },
+    {
+      "id": "swsh-mustard-final-water-upgraded",
+      "name": "Mustard",
+      "location": "Master Dojo",
+      "category": "Special",
+      "phase": "Postgame — Expanded Champion Cup",
+      "sprite": "mustard",
+      "source": "https://www.serebii.net/swordshield/mustard.shtml",
+      "note": "Daily rematch after Galarian Star Tournament; If you chose Tower of Darkness, Mustard uses Rapid Strike Urshifu. Choose only the appropriate final battle.",
+      "choice": "Darkness",
+      "team": [
+        {
+          "id": 620,
+          "level": 78,
+          "ability": "Inner Focus",
+          "item": "None",
+          "moves": "Fake Out · U-turn · Blaze Kick · Close Combat"
+        },
+        {
+          "id": 405,
+          "level": 78,
+          "ability": "Intimidate",
+          "item": "None",
+          "moves": "Psychic Fangs · Wild Charge · Crunch · Play Rough"
+        },
+        {
+          "id": 745,
+          "level": 80,
+          "ability": "Keen Eye",
+          "item": "None",
+          "moves": "Accelerock · Stealth Rock · Stone Edge · Play Rough",
+          "displayName": "Lycanroc (Midday)"
+        },
+        {
+          "id": 823,
+          "level": 79,
+          "ability": "Unnerve",
+          "item": "None",
+          "moves": "Iron Head · Brave Bird · Body Press · Light Screen"
+        },
+        {
+          "id": 784,
+          "level": 80,
+          "ability": "Soundproof",
+          "item": "None",
+          "moves": "Clanging Scales · Aura Sphere · Flash Cannon · Clangorous Soul"
+        },
+        {
+          "id": 892,
+          "level": 80,
+          "ability": "Unseen Fist",
+          "item": "None",
+          "moves": "Surging Strikes · Close Combat · Poison Jab · Iron Head",
+          "displayName": "Urshifu (Rapid Strike, Gigantamax)",
+          "spriteId": 10191
+        }
+      ]
+    },
+    {
+      "id": "swsh-mustard-final-dark-upgraded",
+      "name": "Mustard",
+      "location": "Master Dojo",
+      "category": "Special",
+      "phase": "Postgame — Expanded Champion Cup",
+      "sprite": "mustard",
+      "source": "https://www.serebii.net/swordshield/mustard.shtml",
+      "note": "Daily rematch after Galarian Star Tournament; If you chose Tower of Waters, Mustard uses Single Strike Urshifu. Choose only the appropriate final battle.",
+      "choice": "Waters",
+      "team": [
+        {
+          "id": 620,
+          "level": 78,
+          "ability": "Inner Focus",
+          "item": "None",
+          "moves": "Fake Out · U-turn · Blaze Kick · Close Combat"
+        },
+        {
+          "id": 405,
+          "level": 78,
+          "ability": "Intimidate",
+          "item": "None",
+          "moves": "Psychic Fangs · Wild Charge · Crunch · Play Rough"
+        },
+        {
+          "id": 745,
+          "level": 80,
+          "ability": "Keen Eye",
+          "item": "None",
+          "moves": "Accelerock · Stealth Rock · Stone Edge · Play Rough",
+          "displayName": "Lycanroc (Midday)"
+        },
+        {
+          "id": 823,
+          "level": 79,
+          "ability": "Unnerve",
+          "item": "None",
+          "moves": "Iron Head · Brave Bird · Body Press · Light Screen"
+        },
+        {
+          "id": 784,
+          "level": 80,
+          "ability": "Soundproof",
+          "item": "None",
+          "moves": "Clanging Scales · Aura Sphere · Flash Cannon · Clangorous Soul"
+        },
+        {
+          "id": 892,
+          "level": 80,
+          "ability": "Unseen Fist",
+          "item": "None",
+          "moves": "Wicked Blow · Close Combat · Poison Jab · Iron Head",
+          "displayName": "Urshifu (Single Strike, Gigantamax)"
+        }
+      ]
+    }
+  ]
+}

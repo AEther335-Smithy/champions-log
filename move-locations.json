@@ -14367,5 +14367,1995 @@
       "location": "Fuchsia City — Warden’s house",
       "note": "Move boulders; return Gold Teeth."
     }
+  ],
+  "20": [
+    {
+      "id": "TM00",
+      "kind": "TM",
+      "name": "Mega Punch",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Hammerlocke",
+      "cost": "₽10,000"
+    },
+    {
+      "id": "TM01",
+      "kind": "TM",
+      "name": "Mega Kick",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Hammerlocke",
+      "cost": "₽40,000"
+    },
+    {
+      "id": "TM02",
+      "kind": "TM",
+      "name": "Pay Day",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Motostoke"
+    },
+    {
+      "id": "TM03",
+      "kind": "TM",
+      "name": "Fire Punch",
+      "type": "Fire",
+      "category": "Physical",
+      "location": "Wyndon",
+      "cost": "₽50,000"
+    },
+    {
+      "id": "TM04",
+      "kind": "TM",
+      "name": "Ice Punch",
+      "type": "Ice",
+      "category": "Physical",
+      "location": "Wyndon",
+      "cost": "₽50,000"
+    },
+    {
+      "id": "TM05",
+      "kind": "TM",
+      "name": "Thunder Punch",
+      "type": "Electric",
+      "category": "Physical",
+      "location": "Wyndon",
+      "cost": "₽50,000"
+    },
+    {
+      "id": "TM06",
+      "kind": "TM",
+      "name": "Fly",
+      "type": "Flying",
+      "category": "Physical",
+      "location": "Stow-on-Side"
+    },
+    {
+      "id": "TM07",
+      "kind": "TM",
+      "name": "Pin Missile",
+      "type": "Bug",
+      "category": "Physical",
+      "location": "Route 4"
+    },
+    {
+      "id": "TM08",
+      "kind": "TM",
+      "name": "Hyper Beam",
+      "type": "Normal",
+      "category": "Special",
+      "location": "Wyndon",
+      "cost": "₽50,000"
+    },
+    {
+      "id": "TM09",
+      "kind": "TM",
+      "name": "Giga Impact",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Wyndon",
+      "cost": "₽50,000"
+    },
+    {
+      "id": "TM10",
+      "kind": "TM",
+      "name": "Magical Leaf",
+      "type": "Grass",
+      "category": "Special",
+      "location": "Prize for defeating Milo"
+    },
+    {
+      "id": "TM11",
+      "kind": "TM",
+      "name": "Solar Beam",
+      "type": "Grass",
+      "category": "Special",
+      "location": "Turffield"
+    },
+    {
+      "id": "TM12",
+      "kind": "TM",
+      "name": "Solar Blade",
+      "type": "Grass",
+      "category": "Physical",
+      "location": "Wyndon",
+      "cost": "₽50,000"
+    },
+    {
+      "id": "TM13",
+      "kind": "TM",
+      "name": "Fire Spin",
+      "type": "Fire",
+      "category": "Special",
+      "location": "Hammerlocke",
+      "cost": "₽10,000"
+    },
+    {
+      "id": "TM14",
+      "kind": "TM",
+      "name": "Thunder Wave",
+      "type": "Electric",
+      "category": "Status",
+      "location": "Wild Area — Rotom Rally, first completion"
+    },
+    {
+      "id": "TM15",
+      "kind": "TM",
+      "name": "Dig",
+      "type": "Ground",
+      "category": "Physical",
+      "location": "Route 6"
+    },
+    {
+      "id": "TM16",
+      "kind": "TM",
+      "name": "Screech",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Circhester"
+    },
+    {
+      "id": "TM17",
+      "kind": "TM",
+      "name": "Light Screen",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Motostoke",
+      "cost": "₽10,000"
+    },
+    {
+      "id": "TM18",
+      "kind": "TM",
+      "name": "Reflect",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Motostoke",
+      "cost": "₽10,000"
+    },
+    {
+      "id": "TM19",
+      "kind": "TM",
+      "name": "Safeguard",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Motostoke",
+      "cost": "₽10,000"
+    },
+    {
+      "id": "TM20",
+      "kind": "TM",
+      "name": "Self-Destruct",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Battle Tower",
+      "cost": "₽100,000"
+    },
+    {
+      "id": "TM21",
+      "kind": "TM",
+      "name": "Rest",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Ballonlea"
+    },
+    {
+      "id": "TM22",
+      "kind": "TM",
+      "name": "Rock Slide",
+      "type": "Rock",
+      "category": "Physical",
+      "location": "Route 9"
+    },
+    {
+      "id": "TM23",
+      "kind": "TM",
+      "name": "Thief",
+      "type": "Dark",
+      "category": "Physical",
+      "location": "Hammerlocke",
+      "cost": "₽10,000"
+    },
+    {
+      "id": "TM24",
+      "kind": "TM",
+      "name": "Snore",
+      "type": "Normal",
+      "category": "Special",
+      "location": "Glimwood Tangle"
+    },
+    {
+      "id": "TM25",
+      "kind": "TM",
+      "name": "Protect",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Motostoke",
+      "cost": "₽10,000"
+    },
+    {
+      "id": "TM26",
+      "kind": "TM",
+      "name": "Scary Face",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Galar Mine"
+    },
+    {
+      "id": "TM27",
+      "kind": "TM",
+      "name": "Icy Wind",
+      "type": "Ice",
+      "category": "Special",
+      "location": "Sword: Circhester NPC; Shield: defeat Melony"
+    },
+    {
+      "id": "TM28",
+      "kind": "TM",
+      "name": "Giga Drain",
+      "type": "Grass",
+      "category": "Special",
+      "location": "Battle Tower",
+      "cost": "₽100,000"
+    },
+    {
+      "id": "TM29",
+      "kind": "TM",
+      "name": "Charm",
+      "type": "Fairy",
+      "category": "Status",
+      "location": "Hammerlocke"
+    },
+    {
+      "id": "TM30",
+      "kind": "TM",
+      "name": "Steel Wing",
+      "type": "Steel",
+      "category": "Physical",
+      "location": "Route 6"
+    },
+    {
+      "id": "TM31",
+      "kind": "TM",
+      "name": "Attract",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Route 5"
+    },
+    {
+      "id": "TM32",
+      "kind": "TM",
+      "name": "Sandstorm",
+      "type": "Rock",
+      "category": "Status",
+      "location": "Hammerlocke",
+      "cost": "₽10,000"
+    },
+    {
+      "id": "TM33",
+      "kind": "TM",
+      "name": "Rain Dance",
+      "type": "Water",
+      "category": "Status",
+      "location": "Hammerlocke",
+      "cost": "₽10,000"
+    },
+    {
+      "id": "TM34",
+      "kind": "TM",
+      "name": "Sunny Day",
+      "type": "Fire",
+      "category": "Status",
+      "location": "Hammerlocke",
+      "cost": "₽10,000"
+    },
+    {
+      "id": "TM35",
+      "kind": "TM",
+      "name": "Hail",
+      "type": "Ice",
+      "category": "Status",
+      "location": "Hammerlocke",
+      "cost": "₽10,000"
+    },
+    {
+      "id": "TM36",
+      "kind": "TM",
+      "name": "Whirlpool",
+      "type": "Water",
+      "category": "Special",
+      "location": "Prize for defeating Nessa"
+    },
+    {
+      "id": "TM37",
+      "kind": "TM",
+      "name": "Beat Up",
+      "type": "Dark",
+      "category": "Physical",
+      "location": "Route 3"
+    },
+    {
+      "id": "TM38",
+      "kind": "TM",
+      "name": "Will-O-Wisp",
+      "type": "Fire",
+      "category": "Status",
+      "location": "Prize for defeating Kabu"
+    },
+    {
+      "id": "TM39",
+      "kind": "TM",
+      "name": "Facade",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Motostoke Riverbank"
+    },
+    {
+      "id": "TM40",
+      "kind": "TM",
+      "name": "Swift",
+      "type": "Normal",
+      "category": "Special",
+      "location": "Wedgehurst"
+    },
+    {
+      "id": "TM41",
+      "kind": "TM",
+      "name": "Helping Hand",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Motostoke",
+      "cost": "₽10,000"
+    },
+    {
+      "id": "TM42",
+      "kind": "TM",
+      "name": "Revenge",
+      "type": "Fighting",
+      "category": "Physical",
+      "location": "Sword: defeat Bea; Shield: Ballonlea NPC"
+    },
+    {
+      "id": "TM43",
+      "kind": "TM",
+      "name": "Brick Break",
+      "type": "Fighting",
+      "category": "Physical",
+      "location": "Route 8"
+    },
+    {
+      "id": "TM44",
+      "kind": "TM",
+      "name": "Imprison",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Battle Tower",
+      "cost": "₽100,000"
+    },
+    {
+      "id": "TM45",
+      "kind": "TM",
+      "name": "Dive",
+      "type": "Water",
+      "category": "Physical",
+      "location": "Route 9"
+    },
+    {
+      "id": "TM46",
+      "kind": "TM",
+      "name": "Weather Ball",
+      "type": "Normal",
+      "category": "Special",
+      "location": "Hammerlocke",
+      "cost": "₽30,000"
+    },
+    {
+      "id": "TM47",
+      "kind": "TM",
+      "name": "Fake Tears",
+      "type": "Dark",
+      "category": "Status",
+      "location": "Circhester"
+    },
+    {
+      "id": "TM48",
+      "kind": "TM",
+      "name": "Rock Tomb",
+      "type": "Rock",
+      "category": "Physical",
+      "location": "Sword: defeat Gordie; Shield: Circhester NPC"
+    },
+    {
+      "id": "TM49",
+      "kind": "TM",
+      "name": "Sand Tomb",
+      "type": "Ground",
+      "category": "Physical",
+      "location": "Galar Mine No. 2"
+    },
+    {
+      "id": "TM50",
+      "kind": "TM",
+      "name": "Bullet Seed",
+      "type": "Grass",
+      "category": "Physical",
+      "location": "Hammerlocke",
+      "cost": "₽10,000"
+    },
+    {
+      "id": "TM51",
+      "kind": "TM",
+      "name": "Icicle Spear",
+      "type": "Ice",
+      "category": "Physical",
+      "location": "Circhester"
+    },
+    {
+      "id": "TM52",
+      "kind": "TM",
+      "name": "Bounce",
+      "type": "Flying",
+      "category": "Physical",
+      "location": "Battle Tower",
+      "cost": "₽100,000"
+    },
+    {
+      "id": "TM53",
+      "kind": "TM",
+      "name": "Mud Shot",
+      "type": "Ground",
+      "category": "Special",
+      "location": "Galar Mine No. 2"
+    },
+    {
+      "id": "TM54",
+      "kind": "TM",
+      "name": "Rock Blast",
+      "type": "Rock",
+      "category": "Physical",
+      "location": "Route 3"
+    },
+    {
+      "id": "TM55",
+      "kind": "TM",
+      "name": "Brine",
+      "type": "Water",
+      "category": "Special",
+      "location": "Hammerlocke",
+      "cost": "₽10,000"
+    },
+    {
+      "id": "TM56",
+      "kind": "TM",
+      "name": "U-turn",
+      "type": "Bug",
+      "category": "Physical",
+      "location": "Glimwood Tangle"
+    },
+    {
+      "id": "TM57",
+      "kind": "TM",
+      "name": "Payback",
+      "type": "Dark",
+      "category": "Physical",
+      "location": "Route 2"
+    },
+    {
+      "id": "TM58",
+      "kind": "TM",
+      "name": "Assurance",
+      "type": "Dark",
+      "category": "Physical",
+      "location": "Route 7"
+    },
+    {
+      "id": "TM59",
+      "kind": "TM",
+      "name": "Fling",
+      "type": "Dark",
+      "category": "Physical",
+      "location": "Battle Tower",
+      "cost": "₽100,000"
+    },
+    {
+      "id": "TM60",
+      "kind": "TM",
+      "name": "Power Swap",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Wyndon",
+      "cost": "₽30,000"
+    },
+    {
+      "id": "TM61",
+      "kind": "TM",
+      "name": "Guard Swap",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Wyndon",
+      "cost": "₽30,000"
+    },
+    {
+      "id": "TM62",
+      "kind": "TM",
+      "name": "Speed Swap",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Wyndon",
+      "cost": "₽30,000"
+    },
+    {
+      "id": "TM63",
+      "kind": "TM",
+      "name": "Drain Punch",
+      "type": "Fighting",
+      "category": "Physical",
+      "location": "Wyndon",
+      "cost": "₽50,000"
+    },
+    {
+      "id": "TM64",
+      "kind": "TM",
+      "name": "Avalanche",
+      "type": "Ice",
+      "category": "Physical",
+      "location": "Route 9"
+    },
+    {
+      "id": "TM65",
+      "kind": "TM",
+      "name": "Shadow Claw",
+      "type": "Ghost",
+      "category": "Physical",
+      "location": "Lake of Outrage"
+    },
+    {
+      "id": "TM66",
+      "kind": "TM",
+      "name": "Thunder Fang",
+      "type": "Electric",
+      "category": "Physical",
+      "location": "Hammerlocke",
+      "cost": "₽30,000"
+    },
+    {
+      "id": "TM67",
+      "kind": "TM",
+      "name": "Ice Fang",
+      "type": "Ice",
+      "category": "Physical",
+      "location": "Hammerlocke",
+      "cost": "₽30,000"
+    },
+    {
+      "id": "TM68",
+      "kind": "TM",
+      "name": "Fire Fang",
+      "type": "Fire",
+      "category": "Physical",
+      "location": "Hammerlocke",
+      "cost": "₽30,000"
+    },
+    {
+      "id": "TM69",
+      "kind": "TM",
+      "name": "Psycho Cut",
+      "type": "Psychic",
+      "category": "Physical",
+      "location": "Route 2"
+    },
+    {
+      "id": "TM70",
+      "kind": "TM",
+      "name": "Trick Room",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Battle Tower",
+      "cost": "₽50,000"
+    },
+    {
+      "id": "TM71",
+      "kind": "TM",
+      "name": "Wonder Room",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Battle Tower",
+      "cost": "₽50,000"
+    },
+    {
+      "id": "TM72",
+      "kind": "TM",
+      "name": "Magic Room",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Battle Tower",
+      "cost": "₽50,000"
+    },
+    {
+      "id": "TM73",
+      "kind": "TM",
+      "name": "Cross Poison",
+      "type": "Poison",
+      "category": "Physical",
+      "location": "Dusty Bowl"
+    },
+    {
+      "id": "TM74",
+      "kind": "TM",
+      "name": "Venoshock",
+      "type": "Poison",
+      "category": "Special",
+      "location": "Stow-on-Side"
+    },
+    {
+      "id": "TM75",
+      "kind": "TM",
+      "name": "Low Sweep",
+      "type": "Fighting",
+      "category": "Physical",
+      "location": "Bridge Field"
+    },
+    {
+      "id": "TM76",
+      "kind": "TM",
+      "name": "Round",
+      "type": "Normal",
+      "category": "Special",
+      "location": "Motostoke",
+      "cost": "₽10,000"
+    },
+    {
+      "id": "TM77",
+      "kind": "TM",
+      "name": "Hex",
+      "type": "Ghost",
+      "category": "Special",
+      "location": "Sword: Ballonlea NPC; Shield: defeat Allister"
+    },
+    {
+      "id": "TM78",
+      "kind": "TM",
+      "name": "Acrobatics",
+      "type": "Flying",
+      "category": "Physical",
+      "location": "Ballonlea"
+    },
+    {
+      "id": "TM79",
+      "kind": "TM",
+      "name": "Retaliate",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Hulbury"
+    },
+    {
+      "id": "TM80",
+      "kind": "TM",
+      "name": "Volt Switch",
+      "type": "Electric",
+      "category": "Special",
+      "location": "Wild Area — Rotom Rally, score 20,000 or more"
+    },
+    {
+      "id": "TM81",
+      "kind": "TM",
+      "name": "Bulldoze",
+      "type": "Ground",
+      "category": "Physical",
+      "location": "Giant's Seat"
+    },
+    {
+      "id": "TM82",
+      "kind": "TM",
+      "name": "Electroweb",
+      "type": "Electric",
+      "category": "Special",
+      "location": "Hulbury"
+    },
+    {
+      "id": "TM83",
+      "kind": "TM",
+      "name": "Razor Shell",
+      "type": "Water",
+      "category": "Physical",
+      "location": "Battle Tower",
+      "cost": "₽100,000"
+    },
+    {
+      "id": "TM84",
+      "kind": "TM",
+      "name": "Tail Slap",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Rolling Fields"
+    },
+    {
+      "id": "TM85",
+      "kind": "TM",
+      "name": "Snarl",
+      "type": "Dark",
+      "category": "Special",
+      "location": "Prize for defeating Piers"
+    },
+    {
+      "id": "TM86",
+      "kind": "TM",
+      "name": "Phantom Force",
+      "type": "Ghost",
+      "category": "Physical",
+      "location": "Slumbering Weald"
+    },
+    {
+      "id": "TM87",
+      "kind": "TM",
+      "name": "Draining Kiss",
+      "type": "Fairy",
+      "category": "Special",
+      "location": "Prize for defeating Opal"
+    },
+    {
+      "id": "TM88",
+      "kind": "TM",
+      "name": "Grassy Terrain",
+      "type": "Grass",
+      "category": "Status",
+      "location": "Hammerlocke",
+      "cost": "₽20,000"
+    },
+    {
+      "id": "TM89",
+      "kind": "TM",
+      "name": "Misty Terrain",
+      "type": "Fairy",
+      "category": "Status",
+      "location": "Hammerlocke",
+      "cost": "₽20,000"
+    },
+    {
+      "id": "TM90",
+      "kind": "TM",
+      "name": "Electric Terrain",
+      "type": "Electric",
+      "category": "Status",
+      "location": "Hammerlocke",
+      "cost": "₽20,000"
+    },
+    {
+      "id": "TM91",
+      "kind": "TM",
+      "name": "Psychic Terrain",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Hammerlocke",
+      "cost": "₽20,000"
+    },
+    {
+      "id": "TM92",
+      "kind": "TM",
+      "name": "Mystical Fire",
+      "type": "Fire",
+      "category": "Special",
+      "location": "Battle Tower",
+      "cost": "₽100,000"
+    },
+    {
+      "id": "TM93",
+      "kind": "TM",
+      "name": "Eerie Impulse",
+      "type": "Electric",
+      "category": "Status",
+      "location": "Wyndon"
+    },
+    {
+      "id": "TM94",
+      "kind": "TM",
+      "name": "False Swipe",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Motostoke",
+      "cost": "₽10,000"
+    },
+    {
+      "id": "TM95",
+      "kind": "TM",
+      "name": "Air Slash",
+      "type": "Flying",
+      "category": "Special",
+      "location": "Axew's Eye"
+    },
+    {
+      "id": "TM96",
+      "kind": "TM",
+      "name": "Smart Strike",
+      "type": "Steel",
+      "category": "Physical",
+      "location": "Route 8"
+    },
+    {
+      "id": "TM97",
+      "kind": "TM",
+      "name": "Brutal Swing",
+      "type": "Dark",
+      "category": "Physical",
+      "location": "Turffield"
+    },
+    {
+      "id": "TM98",
+      "kind": "TM",
+      "name": "Stomping Tantrum",
+      "type": "Ground",
+      "category": "Physical",
+      "location": "Route 10"
+    },
+    {
+      "id": "TM99",
+      "kind": "TM",
+      "name": "Breaking Swipe",
+      "type": "Dragon",
+      "category": "Physical",
+      "location": "Prize for defeating Raihan"
+    },
+    {
+      "id": "TR00",
+      "kind": "TR",
+      "name": "Swords Dance",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Wild Area Watt Traders (rotating stock); Normal-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "2,000 W"
+    },
+    {
+      "id": "TR01",
+      "kind": "TR",
+      "name": "Body Slam",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Normal-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "3,000 W"
+    },
+    {
+      "id": "TR02",
+      "kind": "TR",
+      "name": "Flamethrower",
+      "type": "Fire",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Fire-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "5,000 W"
+    },
+    {
+      "id": "TR03",
+      "kind": "TR",
+      "name": "Hydro Pump",
+      "type": "Water",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Water-type Max Raid rewards; Frigid Sea; Isle of Armor Cram-o-matic",
+      "cost": "8,000 W"
+    },
+    {
+      "id": "TR04",
+      "kind": "TR",
+      "name": "Surf",
+      "type": "Water",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Water-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "5,000 W"
+    },
+    {
+      "id": "TR05",
+      "kind": "TR",
+      "name": "Ice Beam",
+      "type": "Ice",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Ice-type Max Raid rewards; Snowslide Slope; Isle of Armor Cram-o-matic",
+      "cost": "5,000 W"
+    },
+    {
+      "id": "TR06",
+      "kind": "TR",
+      "name": "Blizzard",
+      "type": "Ice",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Ice-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "8,000 W"
+    },
+    {
+      "id": "TR07",
+      "kind": "TR",
+      "name": "Low Kick",
+      "type": "Fighting",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Fighting-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "3,000 W"
+    },
+    {
+      "id": "TR08",
+      "kind": "TR",
+      "name": "Thunderbolt",
+      "type": "Electric",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Electric-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "5,000 W"
+    },
+    {
+      "id": "TR09",
+      "kind": "TR",
+      "name": "Thunder",
+      "type": "Electric",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Electric-type Max Raid rewards; Three-Point Pass; Isle of Armor Cram-o-matic",
+      "cost": "8,000 W"
+    },
+    {
+      "id": "TR10",
+      "kind": "TR",
+      "name": "Earthquake",
+      "type": "Ground",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Ground-type Max Raid rewards; Roaring-Sea Caves; Isle of Armor Cram-o-matic",
+      "cost": "8,000 W"
+    },
+    {
+      "id": "TR11",
+      "kind": "TR",
+      "name": "Psychic",
+      "type": "Psychic",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Psychic-type Max Raid rewards; Crown Shrine; Isle of Armor Cram-o-matic",
+      "cost": "5,000 W"
+    },
+    {
+      "id": "TR12",
+      "kind": "TR",
+      "name": "Agility",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Wild Area Watt Traders (rotating stock); Psychic-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "2,000 W"
+    },
+    {
+      "id": "TR13",
+      "kind": "TR",
+      "name": "Focus Energy",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Wild Area Watt Traders (rotating stock); Normal-type Max Raid rewards; Motostoke; Isle of Armor Cram-o-matic",
+      "cost": "1,000 W"
+    },
+    {
+      "id": "TR14",
+      "kind": "TR",
+      "name": "Metronome",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Wild Area Watt Traders (rotating stock); Normal-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "1,000 W"
+    },
+    {
+      "id": "TR15",
+      "kind": "TR",
+      "name": "Fire Blast",
+      "type": "Fire",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Fire-type Max Raid rewards; Tunnel to the Top; Isle of Armor Cram-o-matic",
+      "cost": "8,000 W"
+    },
+    {
+      "id": "TR16",
+      "kind": "TR",
+      "name": "Waterfall",
+      "type": "Water",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Water-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "3,000 W"
+    },
+    {
+      "id": "TR17",
+      "kind": "TR",
+      "name": "Amnesia",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Wild Area Watt Traders (rotating stock); Psychic-type Max Raid rewards; Freezington; Isle of Armor Cram-o-matic",
+      "cost": "2,000 W"
+    },
+    {
+      "id": "TR18",
+      "kind": "TR",
+      "name": "Leech Life",
+      "type": "Bug",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Bug-type Max Raid rewards; Roaring-Sea Caves; Isle of Armor Cram-o-matic",
+      "cost": "3,000 W"
+    },
+    {
+      "id": "TR19",
+      "kind": "TR",
+      "name": "Tri Attack",
+      "type": "Normal",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Normal-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "2,000 W"
+    },
+    {
+      "id": "TR20",
+      "kind": "TR",
+      "name": "Substitute",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Wild Area Watt Traders (rotating stock); Normal-type Max Raid rewards; Ballimere Lake; Isle of Armor Cram-o-matic",
+      "cost": "3,000 W"
+    },
+    {
+      "id": "TR21",
+      "kind": "TR",
+      "name": "Reversal",
+      "type": "Fighting",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Fighting-type Max Raid rewards; Potbottom Desert; Isle of Armor Cram-o-matic",
+      "cost": "2,000 W"
+    },
+    {
+      "id": "TR22",
+      "kind": "TR",
+      "name": "Sludge Bomb",
+      "type": "Poison",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Poison-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "5,000 W"
+    },
+    {
+      "id": "TR23",
+      "kind": "TR",
+      "name": "Spikes",
+      "type": "Ground",
+      "category": "Status",
+      "location": "Wild Area Watt Traders (rotating stock); Ground-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "2,000 W"
+    },
+    {
+      "id": "TR24",
+      "kind": "TR",
+      "name": "Outrage",
+      "type": "Dragon",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Dragon-type Max Raid rewards; Three-Point Pass; Isle of Armor Cram-o-matic",
+      "cost": "8,000 W"
+    },
+    {
+      "id": "TR25",
+      "kind": "TR",
+      "name": "Psyshock",
+      "type": "Psychic",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Psychic-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "3,000 W"
+    },
+    {
+      "id": "TR26",
+      "kind": "TR",
+      "name": "Endure",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Wild Area Watt Traders (rotating stock); Normal-type Max Raid rewards; Soothing Wetlands; Isle of Armor Cram-o-matic",
+      "cost": "1,000 W"
+    },
+    {
+      "id": "TR27",
+      "kind": "TR",
+      "name": "Sleep Talk",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Wild Area Watt Traders (rotating stock); Normal-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "2,000 W"
+    },
+    {
+      "id": "TR28",
+      "kind": "TR",
+      "name": "Megahorn",
+      "type": "Bug",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Bug-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "8,000 W"
+    },
+    {
+      "id": "TR29",
+      "kind": "TR",
+      "name": "Baton Pass",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Wild Area Watt Traders (rotating stock); Normal-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "2,000 W"
+    },
+    {
+      "id": "TR30",
+      "kind": "TR",
+      "name": "Encore",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Wild Area Watt Traders (rotating stock); Normal-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "2,000 W"
+    },
+    {
+      "id": "TR31",
+      "kind": "TR",
+      "name": "Iron Tail",
+      "type": "Steel",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Steel-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "5,000 W"
+    },
+    {
+      "id": "TR32",
+      "kind": "TR",
+      "name": "Crunch",
+      "type": "Dark",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Dark-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "3,000 W"
+    },
+    {
+      "id": "TR33",
+      "kind": "TR",
+      "name": "Shadow Ball",
+      "type": "Ghost",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Ghost-type Max Raid rewards; Old Cemetery; Isle of Armor Cram-o-matic",
+      "cost": "3,000 W"
+    },
+    {
+      "id": "TR34",
+      "kind": "TR",
+      "name": "Future Sight",
+      "type": "Psychic",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Psychic-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "3,000 W"
+    },
+    {
+      "id": "TR35",
+      "kind": "TR",
+      "name": "Uproar",
+      "type": "Normal",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Normal-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "3,000 W"
+    },
+    {
+      "id": "TR36",
+      "kind": "TR",
+      "name": "Heat Wave",
+      "type": "Fire",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Fire-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "5,000 W"
+    },
+    {
+      "id": "TR37",
+      "kind": "TR",
+      "name": "Taunt",
+      "type": "Dark",
+      "category": "Status",
+      "location": "Wild Area Watt Traders (rotating stock); Dark-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "2,000 W"
+    },
+    {
+      "id": "TR38",
+      "kind": "TR",
+      "name": "Trick",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Wild Area Watt Traders (rotating stock); Psychic-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "2,000 W"
+    },
+    {
+      "id": "TR39",
+      "kind": "TR",
+      "name": "Superpower",
+      "type": "Fighting",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Fighting-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "8,000 W"
+    },
+    {
+      "id": "TR40",
+      "kind": "TR",
+      "name": "Skill Swap",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Wild Area Watt Traders (rotating stock); Psychic-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "1,000 W"
+    },
+    {
+      "id": "TR41",
+      "kind": "TR",
+      "name": "Blaze Kick",
+      "type": "Fire",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Fire-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "3,000 W"
+    },
+    {
+      "id": "TR42",
+      "kind": "TR",
+      "name": "Hyper Voice",
+      "type": "Normal",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Normal-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "5,000 W"
+    },
+    {
+      "id": "TR43",
+      "kind": "TR",
+      "name": "Overheat",
+      "type": "Fire",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Fire-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "8,000 W"
+    },
+    {
+      "id": "TR44",
+      "kind": "TR",
+      "name": "Cosmic Power",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Wild Area Watt Traders (rotating stock); Psychic-type Max Raid rewards; Slippery Slope; Isle of Armor Cram-o-matic",
+      "cost": "2,000 W"
+    },
+    {
+      "id": "TR45",
+      "kind": "TR",
+      "name": "Muddy Water",
+      "type": "Water",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Water-type Max Raid rewards; Soothing Wetlands; Isle of Armor Cram-o-matic",
+      "cost": "5,000 W"
+    },
+    {
+      "id": "TR46",
+      "kind": "TR",
+      "name": "Iron Defense",
+      "type": "Steel",
+      "category": "Status",
+      "location": "Wild Area Watt Traders (rotating stock); Steel-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "2,000 W"
+    },
+    {
+      "id": "TR47",
+      "kind": "TR",
+      "name": "Dragon Claw",
+      "type": "Dragon",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Dragon-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "3,000 W"
+    },
+    {
+      "id": "TR48",
+      "kind": "TR",
+      "name": "Bulk Up",
+      "type": "Fighting",
+      "category": "Status",
+      "location": "Wild Area Watt Traders (rotating stock); Fighting-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "2,000 W"
+    },
+    {
+      "id": "TR49",
+      "kind": "TR",
+      "name": "Calm Mind",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Wild Area Watt Traders (rotating stock); Psychic-type Max Raid rewards; Training Lowlands; Isle of Armor Cram-o-matic",
+      "cost": "2,000 W"
+    },
+    {
+      "id": "TR50",
+      "kind": "TR",
+      "name": "Leaf Blade",
+      "type": "Grass",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Grass-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "5,000 W"
+    },
+    {
+      "id": "TR51",
+      "kind": "TR",
+      "name": "Dragon Dance",
+      "type": "Dragon",
+      "category": "Status",
+      "location": "Wild Area Watt Traders (rotating stock); Dragon-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "2,000 W"
+    },
+    {
+      "id": "TR52",
+      "kind": "TR",
+      "name": "Gyro Ball",
+      "type": "Steel",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Steel-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "3,000 W"
+    },
+    {
+      "id": "TR53",
+      "kind": "TR",
+      "name": "Close Combat",
+      "type": "Fighting",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Fighting-type Max Raid rewards; Snowslide Slope; Isle of Armor Cram-o-matic",
+      "cost": "8,000 W"
+    },
+    {
+      "id": "TR54",
+      "kind": "TR",
+      "name": "Toxic Spikes",
+      "type": "Poison",
+      "category": "Status",
+      "location": "Wild Area Watt Traders (rotating stock); Poison-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "2,000 W"
+    },
+    {
+      "id": "TR55",
+      "kind": "TR",
+      "name": "Flare Blitz",
+      "type": "Fire",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Fire-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "8,000 W"
+    },
+    {
+      "id": "TR56",
+      "kind": "TR",
+      "name": "Aura Sphere",
+      "type": "Fighting",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Fighting-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "3,000 W"
+    },
+    {
+      "id": "TR57",
+      "kind": "TR",
+      "name": "Poison Jab",
+      "type": "Poison",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Poison-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "3,000 W"
+    },
+    {
+      "id": "TR58",
+      "kind": "TR",
+      "name": "Dark Pulse",
+      "type": "Dark",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Dark-type Max Raid rewards; Giant's Bed; Isle of Armor Cram-o-matic",
+      "cost": "3,000 W"
+    },
+    {
+      "id": "TR59",
+      "kind": "TR",
+      "name": "Seed Bomb",
+      "type": "Grass",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Grass-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "3,000 W"
+    },
+    {
+      "id": "TR60",
+      "kind": "TR",
+      "name": "X-Scissor",
+      "type": "Bug",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Bug-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "3,000 W"
+    },
+    {
+      "id": "TR61",
+      "kind": "TR",
+      "name": "Bug Buzz",
+      "type": "Bug",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Bug-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "5,000 W"
+    },
+    {
+      "id": "TR62",
+      "kind": "TR",
+      "name": "Dragon Pulse",
+      "type": "Dragon",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Dragon-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "3,000 W"
+    },
+    {
+      "id": "TR63",
+      "kind": "TR",
+      "name": "Power Gem",
+      "type": "Rock",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Rock-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "3,000 W"
+    },
+    {
+      "id": "TR64",
+      "kind": "TR",
+      "name": "Focus Blast",
+      "type": "Fighting",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Fighting-type Max Raid rewards; Fields of Honor; Isle of Armor Cram-o-matic",
+      "cost": "8,000 W"
+    },
+    {
+      "id": "TR65",
+      "kind": "TR",
+      "name": "Energy Ball",
+      "type": "Grass",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Grass-type Max Raid rewards; Ballimere Lake; Isle of Armor Cram-o-matic",
+      "cost": "5,000 W"
+    },
+    {
+      "id": "TR66",
+      "kind": "TR",
+      "name": "Brave Bird",
+      "type": "Flying",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Flying-type Max Raid rewards; Dyna Tree Hill; Isle of Armor Cram-o-matic",
+      "cost": "8,000 W"
+    },
+    {
+      "id": "TR67",
+      "kind": "TR",
+      "name": "Earth Power",
+      "type": "Ground",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Ground-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "5,000 W"
+    },
+    {
+      "id": "TR68",
+      "kind": "TR",
+      "name": "Nasty Plot",
+      "type": "Dark",
+      "category": "Status",
+      "location": "Wild Area Watt Traders (rotating stock); Dark-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "2,000 W"
+    },
+    {
+      "id": "TR69",
+      "kind": "TR",
+      "name": "Zen Headbutt",
+      "type": "Psychic",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Psychic-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "3,000 W"
+    },
+    {
+      "id": "TR70",
+      "kind": "TR",
+      "name": "Flash Cannon",
+      "type": "Steel",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Steel-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "5,000 W"
+    },
+    {
+      "id": "TR71",
+      "kind": "TR",
+      "name": "Leaf Storm",
+      "type": "Grass",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Grass-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "8,000 W"
+    },
+    {
+      "id": "TR72",
+      "kind": "TR",
+      "name": "Power Whip",
+      "type": "Grass",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Grass-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "8,000 W"
+    },
+    {
+      "id": "TR73",
+      "kind": "TR",
+      "name": "Gunk Shot",
+      "type": "Poison",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Poison-type Max Raid rewards; Freezington; Isle of Armor Cram-o-matic",
+      "cost": "8,000 W"
+    },
+    {
+      "id": "TR74",
+      "kind": "TR",
+      "name": "Iron Head",
+      "type": "Steel",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Steel-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "5,000 W"
+    },
+    {
+      "id": "TR75",
+      "kind": "TR",
+      "name": "Stone Edge",
+      "type": "Rock",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Rock-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "8,000 W"
+    },
+    {
+      "id": "TR76",
+      "kind": "TR",
+      "name": "Stealth Rock",
+      "type": "Rock",
+      "category": "Status",
+      "location": "Wild Area Watt Traders (rotating stock); Rock-type Max Raid rewards; Warm-Up Tunnel; Isle of Armor Cram-o-matic",
+      "cost": "3,000 W"
+    },
+    {
+      "id": "TR77",
+      "kind": "TR",
+      "name": "Grass Knot",
+      "type": "Grass",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Grass-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "3,000 W"
+    },
+    {
+      "id": "TR78",
+      "kind": "TR",
+      "name": "Sludge Wave",
+      "type": "Poison",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Poison-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "5,000 W"
+    },
+    {
+      "id": "TR79",
+      "kind": "TR",
+      "name": "Heavy Slam",
+      "type": "Steel",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Steel-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "3,000 W"
+    },
+    {
+      "id": "TR80",
+      "kind": "TR",
+      "name": "Electro Ball",
+      "type": "Electric",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Electric-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "3,000 W"
+    },
+    {
+      "id": "TR81",
+      "kind": "TR",
+      "name": "Foul Play",
+      "type": "Dark",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Dark-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "3,000 W"
+    },
+    {
+      "id": "TR82",
+      "kind": "TR",
+      "name": "Stored Power",
+      "type": "Psychic",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Psychic-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "2,000 W"
+    },
+    {
+      "id": "TR83",
+      "kind": "TR",
+      "name": "Ally Switch",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Wild Area Watt Traders (rotating stock); Psychic-type Max Raid rewards; Snowslide Slope; Isle of Armor Cram-o-matic",
+      "cost": "2,000 W"
+    },
+    {
+      "id": "TR84",
+      "kind": "TR",
+      "name": "Scald",
+      "type": "Water",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Water-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "3,000 W"
+    },
+    {
+      "id": "TR85",
+      "kind": "TR",
+      "name": "Work Up",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Wild Area Watt Traders (rotating stock); Normal-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "1,000 W"
+    },
+    {
+      "id": "TR86",
+      "kind": "TR",
+      "name": "Wild Charge",
+      "type": "Electric",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Electric-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "5,000 W"
+    },
+    {
+      "id": "TR87",
+      "kind": "TR",
+      "name": "Drill Run",
+      "type": "Ground",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Ground-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "3,000 W"
+    },
+    {
+      "id": "TR88",
+      "kind": "TR",
+      "name": "Heat Crash",
+      "type": "Fire",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Fire-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "3,000 W"
+    },
+    {
+      "id": "TR89",
+      "kind": "TR",
+      "name": "Hurricane",
+      "type": "Flying",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Flying-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "8,000 W"
+    },
+    {
+      "id": "TR90",
+      "kind": "TR",
+      "name": "Play Rough",
+      "type": "Fairy",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Fairy-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "5,000 W"
+    },
+    {
+      "id": "TR91",
+      "kind": "TR",
+      "name": "Venom Drench",
+      "type": "Poison",
+      "category": "Status",
+      "location": "Wild Area Watt Traders (rotating stock); Poison-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "2,000 W"
+    },
+    {
+      "id": "TR92",
+      "kind": "TR",
+      "name": "Dazzling Gleam",
+      "type": "Fairy",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Fairy-type Max Raid rewards; Roaring-Sea Caves; Isle of Armor Cram-o-matic",
+      "cost": "3,000 W"
+    },
+    {
+      "id": "TR93",
+      "kind": "TR",
+      "name": "Darkest Lariat",
+      "type": "Dark",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Dark-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "5,000 W"
+    },
+    {
+      "id": "TR94",
+      "kind": "TR",
+      "name": "High Horsepower",
+      "type": "Ground",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Ground-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "5,000 W"
+    },
+    {
+      "id": "TR95",
+      "kind": "TR",
+      "name": "Throat Chop",
+      "type": "Dark",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Dark-type Max Raid rewards; Challenge Road; Isle of Armor Cram-o-matic",
+      "cost": "3,000 W"
+    },
+    {
+      "id": "TR96",
+      "kind": "TR",
+      "name": "Pollen Puff",
+      "type": "Bug",
+      "category": "Special",
+      "location": "Wild Area Watt Traders (rotating stock); Bug-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "5,000 W"
+    },
+    {
+      "id": "TR97",
+      "kind": "TR",
+      "name": "Psychic Fangs",
+      "type": "Psychic",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Psychic-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "5,000 W"
+    },
+    {
+      "id": "TR98",
+      "kind": "TR",
+      "name": "Liquidation",
+      "type": "Water",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Water-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "3,000 W"
+    },
+    {
+      "id": "TR99",
+      "kind": "TR",
+      "name": "Body Press",
+      "type": "Fighting",
+      "category": "Physical",
+      "location": "Wild Area Watt Traders (rotating stock); Fighting-type Max Raid rewards; Isle of Armor Cram-o-matic",
+      "cost": "3,000 W"
+    },
+    {
+      "id": "tutor-movereminder",
+      "kind": "Tutor",
+      "name": "Move Reminder",
+      "type": "Service",
+      "category": "Service",
+      "location": "Pokémon Centers",
+      "cost": "Free"
+    },
+    {
+      "id": "tutor-firepledge",
+      "kind": "Tutor",
+      "name": "Fire Pledge",
+      "type": "Fire",
+      "category": "Special",
+      "location": "Hammerlocke — starter tutor",
+      "cost": "Free"
+    },
+    {
+      "id": "tutor-grasspledge",
+      "kind": "Tutor",
+      "name": "Grass Pledge",
+      "type": "Grass",
+      "category": "Special",
+      "location": "Hammerlocke — starter tutor",
+      "cost": "Free"
+    },
+    {
+      "id": "tutor-waterpledge",
+      "kind": "Tutor",
+      "name": "Water Pledge",
+      "type": "Water",
+      "category": "Special",
+      "location": "Hammerlocke — starter tutor",
+      "cost": "Free"
+    },
+    {
+      "id": "tutor-blastburn",
+      "kind": "Tutor",
+      "name": "Blast Burn",
+      "type": "Fire",
+      "category": "Special",
+      "location": "Wyndon — fully evolved starter tutor",
+      "cost": "Free"
+    },
+    {
+      "id": "tutor-frenzyplant",
+      "kind": "Tutor",
+      "name": "Frenzy Plant",
+      "type": "Grass",
+      "category": "Special",
+      "location": "Wyndon — fully evolved starter tutor",
+      "cost": "Free"
+    },
+    {
+      "id": "tutor-hydrocannon",
+      "kind": "Tutor",
+      "name": "Hydro Cannon",
+      "type": "Water",
+      "category": "Special",
+      "location": "Wyndon — fully evolved starter tutor",
+      "cost": "Free"
+    },
+    {
+      "id": "tutor-dracometeor",
+      "kind": "Tutor",
+      "name": "Draco Meteor",
+      "type": "Dragon",
+      "category": "Special",
+      "location": "Circhester — Dragon-type tutor",
+      "cost": "Free"
+    },
+    {
+      "id": "tutor-steelbeam",
+      "kind": "Tutor",
+      "name": "Steel Beam",
+      "type": "Steel",
+      "category": "Special",
+      "location": "Motostoke — Steel-type tutor",
+      "cost": "Free"
+    },
+    {
+      "id": "tutor-expandingforce",
+      "kind": "Tutor",
+      "name": "Expanding Force",
+      "type": "Psychic",
+      "category": "Special",
+      "location": "Isle of Armor — Master Dojo, after first trial",
+      "cost": "5 Armorite Ore"
+    },
+    {
+      "id": "tutor-steelroller",
+      "kind": "Tutor",
+      "name": "Steel Roller",
+      "type": "Steel",
+      "category": "Physical",
+      "location": "Isle of Armor — Master Dojo, after first trial",
+      "cost": "5 Armorite Ore"
+    },
+    {
+      "id": "tutor-scaleshot",
+      "kind": "Tutor",
+      "name": "Scale Shot",
+      "type": "Dragon",
+      "category": "Physical",
+      "location": "Isle of Armor — Master Dojo, after first trial",
+      "cost": "5 Armorite Ore"
+    },
+    {
+      "id": "tutor-meteorbeam",
+      "kind": "Tutor",
+      "name": "Meteor Beam",
+      "type": "Rock",
+      "category": "Special",
+      "location": "Isle of Armor — Master Dojo, after first trial",
+      "cost": "5 Armorite Ore"
+    },
+    {
+      "id": "tutor-mistyexplosion",
+      "kind": "Tutor",
+      "name": "Misty Explosion",
+      "type": "Fairy",
+      "category": "Special",
+      "location": "Isle of Armor — Master Dojo, after first trial",
+      "cost": "5 Armorite Ore"
+    },
+    {
+      "id": "tutor-grassyglide",
+      "kind": "Tutor",
+      "name": "Grassy Glide",
+      "type": "Grass",
+      "category": "Physical",
+      "location": "Isle of Armor — Master Dojo, after first trial",
+      "cost": "5 Armorite Ore"
+    },
+    {
+      "id": "tutor-risingvoltage",
+      "kind": "Tutor",
+      "name": "Rising Voltage",
+      "type": "Electric",
+      "category": "Special",
+      "location": "Isle of Armor — Master Dojo, after first trial",
+      "cost": "5 Armorite Ore"
+    },
+    {
+      "id": "tutor-terrainpulse",
+      "kind": "Tutor",
+      "name": "Terrain Pulse",
+      "type": "Normal",
+      "category": "Special",
+      "location": "Isle of Armor — Master Dojo, after first trial",
+      "cost": "5 Armorite Ore"
+    },
+    {
+      "id": "tutor-skittersmack",
+      "kind": "Tutor",
+      "name": "Skitter Smack",
+      "type": "Bug",
+      "category": "Physical",
+      "location": "Isle of Armor — Master Dojo, after first trial",
+      "cost": "5 Armorite Ore"
+    },
+    {
+      "id": "tutor-burningjealousy",
+      "kind": "Tutor",
+      "name": "Burning Jealousy",
+      "type": "Fire",
+      "category": "Special",
+      "location": "Isle of Armor — Master Dojo, after first trial",
+      "cost": "5 Armorite Ore"
+    },
+    {
+      "id": "tutor-lashout",
+      "kind": "Tutor",
+      "name": "Lash Out",
+      "type": "Dark",
+      "category": "Physical",
+      "location": "Isle of Armor — Master Dojo, after first trial",
+      "cost": "5 Armorite Ore"
+    },
+    {
+      "id": "tutor-poltergeist",
+      "kind": "Tutor",
+      "name": "Poltergeist",
+      "type": "Ghost",
+      "category": "Physical",
+      "location": "Isle of Armor — Master Dojo, after first trial",
+      "cost": "5 Armorite Ore"
+    },
+    {
+      "id": "tutor-corrosivegas",
+      "kind": "Tutor",
+      "name": "Corrosive Gas",
+      "type": "Poison",
+      "category": "Status",
+      "location": "Isle of Armor — Master Dojo, after first trial",
+      "cost": "5 Armorite Ore"
+    },
+    {
+      "id": "tutor-coaching",
+      "kind": "Tutor",
+      "name": "Coaching",
+      "type": "Fighting",
+      "category": "Status",
+      "location": "Isle of Armor — Master Dojo, after first trial",
+      "cost": "5 Armorite Ore"
+    },
+    {
+      "id": "tutor-flipturn",
+      "kind": "Tutor",
+      "name": "Flip Turn",
+      "type": "Water",
+      "category": "Physical",
+      "location": "Isle of Armor — Master Dojo, after first trial",
+      "cost": "5 Armorite Ore"
+    },
+    {
+      "id": "tutor-tripleaxel",
+      "kind": "Tutor",
+      "name": "Triple Axel",
+      "type": "Ice",
+      "category": "Physical",
+      "location": "Isle of Armor — Master Dojo, after first trial",
+      "cost": "5 Armorite Ore"
+    },
+    {
+      "id": "tutor-dualwingbeat",
+      "kind": "Tutor",
+      "name": "Dual Wingbeat",
+      "type": "Flying",
+      "category": "Physical",
+      "location": "Isle of Armor — Master Dojo, after first trial",
+      "cost": "5 Armorite Ore"
+    },
+    {
+      "id": "tutor-scorchingsands",
+      "kind": "Tutor",
+      "name": "Scorching Sands",
+      "type": "Ground",
+      "category": "Special",
+      "location": "Isle of Armor — Master Dojo, after first trial",
+      "cost": "5 Armorite Ore"
+    }
   ]
 }
