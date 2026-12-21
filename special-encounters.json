@@ -9886,6 +9886,1319 @@
         "note": "National Pokédex; exchange Mysterious Shards for Genome Slate. Use one slate per encounter. Catch version-exclusive legendary trio first.",
         "source": "https://www.serebii.net/brilliantdiamondshiningpearl/ramanaspark.shtml"
       }
+    ],
+    "24": [
+      {
+        "key": "sp-24-45bbc8102d13",
+        "cat": "Gifted",
+        "ids": [
+          722,
+          155,
+          501
+        ],
+        "location": "Galaxy Hall",
+        "level": "5",
+        "note": "Choose one partner from Professor Laventon.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pokémon_in_Pokémon_Legends:_Arceus"
+      },
+      {
+        "key": "sp-24-ada43b8ccf79",
+        "cat": "Gifted",
+        "ids": [
+          722
+        ],
+        "location": "Galaxy Hall — postgame",
+        "level": "5",
+        "note": "Laventon gives both unchosen starters after the main story; skip the starter already obtained.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pokémon_in_Pokémon_Legends:_Arceus"
+      },
+      {
+        "key": "sp-24-1637fb6fc675",
+        "cat": "Gifted",
+        "ids": [
+          155
+        ],
+        "location": "Galaxy Hall — postgame",
+        "level": "5",
+        "note": "Laventon gives both unchosen starters after the main story; skip the starter already obtained.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pokémon_in_Pokémon_Legends:_Arceus"
+      },
+      {
+        "key": "sp-24-d44355673806",
+        "cat": "Gifted",
+        "ids": [
+          501
+        ],
+        "location": "Galaxy Hall — postgame",
+        "level": "5",
+        "note": "Laventon gives both unchosen starters after the main story; skip the starter already obtained.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pokémon_in_Pokémon_Legends:_Arceus"
+      },
+      {
+        "key": "sp-24-75d0c3656985",
+        "cat": "Gifted",
+        "ids": [
+          10103
+        ],
+        "location": "Snowfields Camp — Alabaster Icelands",
+        "level": "40",
+        "note": "Request 83; find all five Alolan Vulpix.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pokémon_in_Pokémon_Legends:_Arceus"
+      },
+      {
+        "key": "sp-24-5ea5b4442419",
+        "cat": "Static",
+        "ids": [
+          77
+        ],
+        "location": "Horseshoe Plains",
+        "level": "15",
+        "note": "Request 19 — guaranteed shiny Ponyta.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pokémon_in_Pokémon_Legends:_Arceus"
+      },
+      {
+        "key": "sp-24-9d025ecc23c2",
+        "cat": "Static",
+        "ids": [
+          390
+        ],
+        "location": "Deertrack Heights",
+        "level": "12",
+        "note": "Request 20 — The Mysterious Will-o’-the-Wisp; at night.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pokémon_in_Pokémon_Legends:_Arceus"
+      },
+      {
+        "key": "sp-24-a135cebb66e9",
+        "cat": "Static",
+        "ids": [
+          442
+        ],
+        "location": "Shrouded Ruins",
+        "level": "60",
+        "note": "Request 22 — collect 107 wisps and return at night.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pokémon_in_Pokémon_Legends:_Arceus"
+      },
+      {
+        "key": "sp-24-1531287b3015",
+        "cat": "Static",
+        "ids": [
+          201
+        ],
+        "location": "Across Hisui",
+        "level": "25",
+        "note": "28 hidden forms in Unown Research Notes; cannot battle them. See source for forms.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pokémon_in_Pokémon_Legends:_Arceus"
+      },
+      {
+        "key": "sp-24-47646b3dfe01",
+        "cat": "Static",
+        "ids": [
+          402
+        ],
+        "location": "Deertrack Heights",
+        "level": "12",
+        "note": "One-time story/request Alpha; catch during battle if desired.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pokémon_in_Pokémon_Legends:_Arceus"
+      },
+      {
+        "key": "sp-24-1b7cd14ee540",
+        "cat": "Static",
+        "ids": [
+          10241
+        ],
+        "location": "Verity Cavern",
+        "level": "58",
+        "note": "One-time story/request Alpha; catch during battle if desired.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pokémon_in_Pokémon_Legends:_Arceus"
+      },
+      {
+        "key": "sp-24-27f3240327ea",
+        "cat": "Static",
+        "ids": [
+          904
+        ],
+        "location": "Valor Cavern",
+        "level": "58",
+        "note": "One-time story/request Alpha; catch during battle if desired.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pokémon_in_Pokémon_Legends:_Arceus"
+      },
+      {
+        "key": "sp-24-08dbd419ccd4",
+        "cat": "Static",
+        "ids": [
+          10238
+        ],
+        "location": "Acuity Cavern",
+        "level": "58",
+        "note": "One-time story/request Alpha; catch during battle if desired.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pokémon_in_Pokémon_Legends:_Arceus"
+      },
+      {
+        "key": "sp-24-b08ac236e5a4",
+        "cat": "Static",
+        "ids": [
+          416
+        ],
+        "location": "Grueling Grove",
+        "level": "60",
+        "note": "One-time story/request Alpha; catch during battle if desired.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pokémon_in_Pokémon_Legends:_Arceus"
+      },
+      {
+        "key": "sp-24-d78acd58a36a",
+        "cat": "Static",
+        "ids": [
+          362
+        ],
+        "location": "Arena’s Approach",
+        "level": "64",
+        "note": "One-time story/request Alpha; catch during battle if desired.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pokémon_in_Pokémon_Legends:_Arceus"
+      },
+      {
+        "key": "sp-24-dd82664d0229",
+        "cat": "Legendary",
+        "ids": [
+          483
+        ],
+        "location": "Temple of Sinnoh",
+        "level": "65",
+        "note": "Choose Adaman to catch first; otherwise Origin Ball after the frenzy.",
+        "source": "https://www.serebii.net/legendsarceus/legendary.shtml"
+      },
+      {
+        "key": "sp-24-75e24d7008f3",
+        "cat": "Legendary",
+        "ids": [
+          484
+        ],
+        "location": "Temple of Sinnoh",
+        "level": "65",
+        "note": "Choose Irida to catch first; otherwise Origin Ball after the frenzy.",
+        "source": "https://www.serebii.net/legendsarceus/legendary.shtml"
+      },
+      {
+        "key": "sp-24-29ab2fa0e020",
+        "cat": "Mythical",
+        "ids": [
+          490
+        ],
+        "location": "Seaside Hollow",
+        "level": "50",
+        "note": "Request 66; bring Buizel, Mantyke and Overqwil through the sea gate at evening.",
+        "source": "https://www.serebii.net/legendsarceus/legendary.shtml"
+      },
+      {
+        "key": "sp-24-59fc95aa9f69",
+        "cat": "Mythical",
+        "ids": [
+          489
+        ],
+        "location": "Seaside Hollow",
+        "level": "50",
+        "note": "Request 66; three appear alongside Manaphy; may reappear later.",
+        "source": "https://www.serebii.net/legendsarceus/legendary.shtml"
+      },
+      {
+        "key": "sp-24-2d9060ab2ed1",
+        "cat": "Legendary",
+        "ids": [
+          480
+        ],
+        "location": "Acuity Cavern",
+        "level": "70",
+        "note": "Mission 21, Plate of the Lakes.",
+        "source": "https://www.serebii.net/legendsarceus/legendary.shtml"
+      },
+      {
+        "key": "sp-24-0f56ee9523c1",
+        "cat": "Legendary",
+        "ids": [
+          481
+        ],
+        "location": "Verity Cavern",
+        "level": "70",
+        "note": "Mission 21, Plate of the Lakes.",
+        "source": "https://www.serebii.net/legendsarceus/legendary.shtml"
+      },
+      {
+        "key": "sp-24-2b2ea8ac9225",
+        "cat": "Legendary",
+        "ids": [
+          482
+        ],
+        "location": "Valor Cavern",
+        "level": "70",
+        "note": "Mission 21, Plate of the Lakes.",
+        "source": "https://www.serebii.net/legendsarceus/legendary.shtml"
+      },
+      {
+        "key": "sp-24-36e7e0941101",
+        "cat": "Legendary",
+        "ids": [
+          485
+        ],
+        "location": "Lava Dome Sanctum",
+        "level": "70",
+        "note": "Mission 22; use mud balls to remove fire shield.",
+        "source": "https://www.serebii.net/legendsarceus/legendary.shtml"
+      },
+      {
+        "key": "sp-24-0546bf5c36bc",
+        "cat": "Legendary",
+        "ids": [
+          488
+        ],
+        "location": "Moonview Arena",
+        "level": "70",
+        "note": "Mission 23; approach despite reversed controls.",
+        "source": "https://www.serebii.net/legendsarceus/legendary.shtml"
+      },
+      {
+        "key": "sp-24-378920cb13b0",
+        "cat": "Legendary",
+        "ids": [
+          486
+        ],
+        "location": "Snowpoint Temple",
+        "level": "70",
+        "note": "Mission 24; bring Stone, Icicle and Iron Plates.",
+        "source": "https://www.serebii.net/legendsarceus/legendary.shtml"
+      },
+      {
+        "key": "sp-24-a9f6a26dc6bf",
+        "cat": "Legendary",
+        "ids": [
+          487
+        ],
+        "location": "Turnback Cave",
+        "level": "70",
+        "note": "Request 91 after Volo; capture Origin Forme.",
+        "source": "https://www.serebii.net/legendsarceus/legendary.shtml"
+      },
+      {
+        "key": "sp-24-0050cd1585ac",
+        "cat": "Legendary",
+        "ids": [
+          641
+        ],
+        "location": "Bonechill Wastes",
+        "level": "70",
+        "note": "Request 94; blizzard.",
+        "source": "https://www.serebii.net/legendsarceus/legendary.shtml"
+      },
+      {
+        "key": "sp-24-9ccc4caf6a35",
+        "cat": "Legendary",
+        "ids": [
+          642
+        ],
+        "location": "Cobalt Coastlands — Sand’s Reach",
+        "level": "70",
+        "note": "Request 94; thunderstorm, offshore.",
+        "source": "https://www.serebii.net/legendsarceus/legendary.shtml"
+      },
+      {
+        "key": "sp-24-82867a59fd3f",
+        "cat": "Legendary",
+        "ids": [
+          645
+        ],
+        "location": "Ramanas Island",
+        "level": "70",
+        "note": "Request 94; clear weather.",
+        "source": "https://www.serebii.net/legendsarceus/legendary.shtml"
+      },
+      {
+        "key": "sp-24-0976921dacd9",
+        "cat": "Legendary",
+        "ids": [
+          905
+        ],
+        "location": "Scarlet Bog",
+        "level": "70",
+        "note": "Request 94; research level 10 on the first three genies, then speak to Cogita.",
+        "source": "https://www.serebii.net/legendsarceus/legendary.shtml"
+      },
+      {
+        "key": "sp-24-3af37ce38a7c",
+        "cat": "Mythical",
+        "ids": [
+          493
+        ],
+        "location": "Hall of Origin",
+        "level": "75",
+        "note": "Mission 27; catch all required species and use Azure Flute; rewarded on victory.",
+        "source": "https://www.serebii.net/legendsarceus/legendary.shtml"
+      },
+      {
+        "key": "sp-24-4891ee7033fb",
+        "cat": "Mythical",
+        "ids": [
+          492
+        ],
+        "location": "Floaro Gardens",
+        "level": "70",
+        "note": "Request 92; Sword or Shield save data on same Switch.",
+        "source": "https://www.serebii.net/legendsarceus/legendary.shtml"
+      },
+      {
+        "key": "sp-24-3aad2b3e04ba",
+        "cat": "Mythical",
+        "ids": [
+          491
+        ],
+        "location": "Clamberclaw Cliffs",
+        "level": "70",
+        "note": "Request 93; Brilliant Diamond or Shining Pearl save data, at night.",
+        "source": "https://www.serebii.net/legendsarceus/legendary.shtml"
+      },
+      {
+        "key": "sp-24-98b3b1fc34cc",
+        "cat": "Static",
+        "ids": [
+          42
+        ],
+        "location": "Obsidian Fieldlands — Near Oreburrow Tunnel",
+        "level": "35",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble. Nighttime.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-a137367cbba3",
+        "cat": "Static",
+        "ids": [
+          47
+        ],
+        "location": "Obsidian Fieldlands — Nature's Pantry",
+        "level": "30",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-cca5941b653b",
+        "cat": "Static",
+        "ids": [
+          65
+        ],
+        "location": "Obsidian Fieldlands — Sandgem Flats",
+        "level": "60",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-dc7c3885dcdd",
+        "cat": "Static",
+        "ids": [
+          75
+        ],
+        "location": "Obsidian Fieldlands — Near Obsidian Falls",
+        "level": "30",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-53b37b27b1c9",
+        "cat": "Static",
+        "ids": [
+          78
+        ],
+        "location": "Obsidian Fieldlands — Horseshoe Plains",
+        "level": "40",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble. Sunny weather.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-ee334e8224cc",
+        "cat": "Static",
+        "ids": [
+          123
+        ],
+        "location": "Obsidian Fieldlands — Near Grandtree Arena",
+        "level": "42",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-0eee75d47f32",
+        "cat": "Static",
+        "ids": [
+          129
+        ],
+        "location": "Obsidian Fieldlands — Near Oreburrow Tunnel",
+        "level": "55",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-cc4afafd593e",
+        "cat": "Static",
+        "ids": [
+          130
+        ],
+        "location": "Obsidian Fieldlands — Lake Verity",
+        "level": "60",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-1e23fc3b4856",
+        "cat": "Static",
+        "ids": [
+          143
+        ],
+        "location": "Obsidian Fieldlands — Near Sandgem Flats",
+        "level": "45",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-128308980e62",
+        "cat": "Static",
+        "ids": [
+          214
+        ],
+        "location": "Obsidian Fieldlands — Grueling Grove",
+        "level": "45",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-318cbba19bb1",
+        "cat": "Static",
+        "ids": [
+          234
+        ],
+        "location": "Obsidian Fieldlands — Deertrack Heights",
+        "level": "42",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-74b373fcc083",
+        "cat": "Static",
+        "ids": [
+          242
+        ],
+        "location": "Obsidian Fieldlands — Near Obsidian Falls",
+        "level": "62",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-32a1de1ebc44",
+        "cat": "Static",
+        "ids": [
+          392
+        ],
+        "location": "Obsidian Fieldlands — Ramanas Island",
+        "level": "65",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-d54b15d16d42",
+        "cat": "Static",
+        "ids": [
+          397
+        ],
+        "location": "Obsidian Fieldlands — Windswept Run",
+        "level": "32",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-b5e7b159b41f",
+        "cat": "Static",
+        "ids": [
+          400
+        ],
+        "location": "Obsidian Fieldlands — Tidewater Dam",
+        "level": "16",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-501f682d523e",
+        "cat": "Static",
+        "ids": [
+          402
+        ],
+        "location": "Obsidian Fieldlands — Near Tidewater Dam",
+        "level": "30",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-1a3127303e2b",
+        "cat": "Static",
+        "ids": [
+          404
+        ],
+        "location": "Obsidian Fieldlands — Floaro Gardens",
+        "level": "40",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-05450b170f59",
+        "cat": "Static",
+        "ids": [
+          419
+        ],
+        "location": "Obsidian Fieldlands — Near Worn Bridge",
+        "level": "31",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-d387ca8ac7c9",
+        "cat": "Static",
+        "ids": [
+          428
+        ],
+        "location": "Obsidian Fieldlands — Near The Heartwood",
+        "level": "40",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-a271842d51d0",
+        "cat": "Static",
+        "ids": [
+          26
+        ],
+        "location": "Crimson Mirelands — Near Golden Lowlands",
+        "level": "52",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-1120b6722ad2",
+        "cat": "Static",
+        "ids": [
+          95
+        ],
+        "location": "Crimson Mirelands — Near Diamond Settlement",
+        "level": "50",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-230c3900f071",
+        "cat": "Static",
+        "ids": [
+          111
+        ],
+        "location": "Crimson Mirelands — Diamond Heath",
+        "level": "45",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-9fc507081803",
+        "cat": "Static",
+        "ids": [
+          217
+        ],
+        "location": "Crimson Mirelands — Near Gapejaw Bog",
+        "level": "55",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-d25333c0cc49",
+        "cat": "Static",
+        "ids": [
+          217
+        ],
+        "location": "Crimson Mirelands — Ursa's Ring",
+        "level": "41",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-5fd728ca6d80",
+        "cat": "Static",
+        "ids": [
+          340
+        ],
+        "location": "Crimson Mirelands — Lake Valor",
+        "level": "64",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-b0baa2cf6d36",
+        "cat": "Static",
+        "ids": [
+          389
+        ],
+        "location": "Crimson Mirelands — Holm of Trials",
+        "level": "65",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-88914162ad0e",
+        "cat": "Static",
+        "ids": [
+          407
+        ],
+        "location": "Crimson Mirelands — Cloudpool Ridge",
+        "level": "50",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble. Daytime.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-ca2e499e6bc1",
+        "cat": "Static",
+        "ids": [
+          416
+        ],
+        "location": "Crimson Mirelands — Near Cottonsedge Prairie",
+        "level": "61",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-11d2ed4f30e4",
+        "cat": "Static",
+        "ids": [
+          417
+        ],
+        "location": "Crimson Mirelands — Near Gapejaw Bog",
+        "level": "40",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-93ae2c86a25b",
+        "cat": "Static",
+        "ids": [
+          430
+        ],
+        "location": "Crimson Mirelands — Cloudpool Ridge",
+        "level": "55",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble. Nighttime.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-81b7d81231b9",
+        "cat": "Static",
+        "ids": [
+          435
+        ],
+        "location": "Crimson Mirelands — Scarlet Bog",
+        "level": "45",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-83aa051cb3fa",
+        "cat": "Static",
+        "ids": [
+          450
+        ],
+        "location": "Crimson Mirelands — Gapejaw Bog",
+        "level": "46",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-877dfa73da18",
+        "cat": "Static",
+        "ids": [
+          454
+        ],
+        "location": "Crimson Mirelands — Holm of Trials",
+        "level": "47",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-ff8b1a0dd267",
+        "cat": "Static",
+        "ids": [
+          455
+        ],
+        "location": "Crimson Mirelands — Near Cottonsedge Prairie",
+        "level": "43",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-df1f17fe2928",
+        "cat": "Static",
+        "ids": [
+          463
+        ],
+        "location": "Crimson Mirelands — Shrouded Ruins",
+        "level": "52",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-26a2ca81e689",
+        "cat": "Static",
+        "ids": [
+          465
+        ],
+        "location": "Crimson Mirelands — Gapejaw Bog",
+        "level": "45",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-a1fbfea5b24b",
+        "cat": "Static",
+        "ids": [
+          469
+        ],
+        "location": "Crimson Mirelands — Droning Meadow",
+        "level": "58",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-2e334f4c4c99",
+        "cat": "Static",
+        "ids": [
+          10240
+        ],
+        "location": "Crimson Mirelands — Holm of Trials",
+        "level": "50",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-74b2bfec0def",
+        "cat": "Static",
+        "ids": [
+          38
+        ],
+        "location": "Cobalt Coastlands — Firespit Island",
+        "level": "61",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-8dfbb030e666",
+        "cat": "Static",
+        "ids": [
+          55
+        ],
+        "location": "Cobalt Coastlands — Bathers' Lagoon",
+        "level": "50",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-cdda601d8da0",
+        "cat": "Static",
+        "ids": [
+          67
+        ],
+        "location": "Cobalt Coastlands — Ginkgo Landing",
+        "level": "40",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-32213fcfc271",
+        "cat": "Static",
+        "ids": [
+          73
+        ],
+        "location": "Cobalt Coastlands — Near Lunker's Lair",
+        "level": "50",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-3105fc3c8798",
+        "cat": "Static",
+        "ids": [
+          113
+        ],
+        "location": "Cobalt Coastlands — Tombolo Walk",
+        "level": "51",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-fa531089997f",
+        "cat": "Static",
+        "ids": [
+          130
+        ],
+        "location": "Cobalt Coastlands — Near Sand's Reach",
+        "level": "58",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-ba922eff4ca2",
+        "cat": "Static",
+        "ids": [
+          10233
+        ],
+        "location": "Cobalt Coastlands — Near Islespy Shore",
+        "level": "55",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-f7fd147479fb",
+        "cat": "Static",
+        "ids": [
+          224
+        ],
+        "location": "Cobalt Coastlands — Castaway Shore",
+        "level": "46",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-1fa10e1146e2",
+        "cat": "Static",
+        "ids": [
+          226
+        ],
+        "location": "Cobalt Coastlands — Tranquility Cove",
+        "level": "50",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-cdecddca83d8",
+        "cat": "Static",
+        "ids": [
+          365
+        ],
+        "location": "Cobalt Coastlands — Ginkgo Landing",
+        "level": "50",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-553502bd9871",
+        "cat": "Static",
+        "ids": [
+          395
+        ],
+        "location": "Cobalt Coastlands — Islespy Shore",
+        "level": "69",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-2d2caed30fa6",
+        "cat": "Static",
+        "ids": [
+          414
+        ],
+        "location": "Cobalt Coastlands — Spring Path",
+        "level": "56",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-1cc960df0d9b",
+        "cat": "Static",
+        "ids": [
+          423
+        ],
+        "location": "Cobalt Coastlands — Seagrass Haven",
+        "level": "61",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-a72cad9f8c75",
+        "cat": "Static",
+        "ids": [
+          424
+        ],
+        "location": "Cobalt Coastlands — Near Hideaway Bay",
+        "level": "50",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-34e0f6861bea",
+        "cat": "Static",
+        "ids": [
+          432
+        ],
+        "location": "Cobalt Coastlands — Veilstone Cape",
+        "level": "45",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-5a4f7415b391",
+        "cat": "Static",
+        "ids": [
+          452
+        ],
+        "location": "Cobalt Coastlands — Near Ginkgo Landing",
+        "level": "45",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-b5ff451e4095",
+        "cat": "Static",
+        "ids": [
+          457
+        ],
+        "location": "Cobalt Coastlands — Seagrass Haven",
+        "level": "60",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-3abb518952e8",
+        "cat": "Static",
+        "ids": [
+          477
+        ],
+        "location": "Cobalt Coastlands — Deadwood Haunt",
+        "level": "65",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble. Nighttime.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-b63c9ec4a2df",
+        "cat": "Static",
+        "ids": [
+          36
+        ],
+        "location": "Coronet Highlands — Fabled Spring",
+        "level": "62",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble. Nighttime.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-2b569e24ae9f",
+        "cat": "Static",
+        "ids": [
+          76
+        ],
+        "location": "Coronet Highlands — Bolderoll Ravine",
+        "level": "60",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-e03638e6506f",
+        "cat": "Static",
+        "ids": [
+          169
+        ],
+        "location": "Coronet Highlands — Wayward Cave",
+        "level": "60",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-82da9a328f21",
+        "cat": "Static",
+        "ids": [
+          207
+        ],
+        "location": "Coronet Highlands — Near Celestica Ruins",
+        "level": "52",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-94afec7c82d2",
+        "cat": "Static",
+        "ids": [
+          208
+        ],
+        "location": "Coronet Highlands — Celestica Trail",
+        "level": "60",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-a1ad78ea33df",
+        "cat": "Static",
+        "ids": [
+          405
+        ],
+        "location": "Coronet Highlands — Sacred Plaza",
+        "level": "55",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-7a66840ae111",
+        "cat": "Static",
+        "ids": [
+          414
+        ],
+        "location": "Coronet Highlands — Wayward Wood",
+        "level": "55",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-42ad25e62d04",
+        "cat": "Static",
+        "ids": [
+          429
+        ],
+        "location": "Coronet Highlands — Stonetooth Rows",
+        "level": "61",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble. Nighttime.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-d569a6ffc405",
+        "cat": "Static",
+        "ids": [
+          437
+        ],
+        "location": "Coronet Highlands — Near Clamberclaw Cliffs",
+        "level": "55",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-7e2aa7730f57",
+        "cat": "Static",
+        "ids": [
+          444
+        ],
+        "location": "Coronet Highlands — Near Clamberclaw Cliffs",
+        "level": "56",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-2ac78bdbc1dd",
+        "cat": "Static",
+        "ids": [
+          455
+        ],
+        "location": "Coronet Highlands — Lonely Spring",
+        "level": "52",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-272bf35c0e31",
+        "cat": "Static",
+        "ids": [
+          464
+        ],
+        "location": "Coronet Highlands — Near Sacred Plaza",
+        "level": "74",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-2c48b7610bb2",
+        "cat": "Static",
+        "ids": [
+          466
+        ],
+        "location": "Coronet Highlands — Cloudcap Pass",
+        "level": "69",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-9089b980c21e",
+        "cat": "Static",
+        "ids": [
+          472
+        ],
+        "location": "Coronet Highlands — Near Primeval Grotto",
+        "level": "77",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-ae3016924958",
+        "cat": "Static",
+        "ids": [
+          476
+        ],
+        "location": "Coronet Highlands — Near Primeval Grotto",
+        "level": "73",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-774433bd839f",
+        "cat": "Static",
+        "ids": [
+          10241
+        ],
+        "location": "Coronet Highlands — Near Ancient Quarry",
+        "level": "70",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-8ed1144ad98c",
+        "cat": "Static",
+        "ids": [
+          68
+        ],
+        "location": "Alabaster Icelands — Arena's Approach",
+        "level": "70",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-a939f8f5e4e7",
+        "cat": "Static",
+        "ids": [
+          125
+        ],
+        "location": "Alabaster Icelands — Icebound Falls",
+        "level": "65",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-6579fcbd9695",
+        "cat": "Static",
+        "ids": [
+          215
+        ],
+        "location": "Alabaster Icelands — Near Avalugg's Legacy",
+        "level": "61",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-30c8f0a42f21",
+        "cat": "Static",
+        "ids": [
+          220
+        ],
+        "location": "Alabaster Icelands — Near Bonechill Wastes",
+        "level": "62",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-cb8b0f17425d",
+        "cat": "Static",
+        "ids": [
+          221
+        ],
+        "location": "Alabaster Icelands — Arena's Approach",
+        "level": "65",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-89980ad65baf",
+        "cat": "Static",
+        "ids": [
+          282
+        ],
+        "location": "Alabaster Icelands — Heart's Crag",
+        "level": "70",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble. Daytime.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-82312dbf4341",
+        "cat": "Static",
+        "ids": [
+          358
+        ],
+        "location": "Alabaster Icelands — Near Lake Acuity",
+        "level": "65",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-af7e5ed42298",
+        "cat": "Static",
+        "ids": [
+          362
+        ],
+        "location": "Alabaster Icelands — Bonechill Wastes",
+        "level": "62",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-a4530fdad316",
+        "cat": "Static",
+        "ids": [
+          445
+        ],
+        "location": "Alabaster Icelands — Avalanche Slopes",
+        "level": "85",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-52bc2398d597",
+        "cat": "Static",
+        "ids": [
+          448
+        ],
+        "location": "Alabaster Icelands — Icebound Falls",
+        "level": "70",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-6740b5d61272",
+        "cat": "Static",
+        "ids": [
+          460
+        ],
+        "location": "Alabaster Icelands — Bonechill Wastes",
+        "level": "68",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-cf53744ea839",
+        "cat": "Static",
+        "ids": [
+          473
+        ],
+        "location": "Alabaster Icelands — Avalugg's Legacy",
+        "level": "68",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-865f7e56044a",
+        "cat": "Static",
+        "ids": [
+          475
+        ],
+        "location": "Alabaster Icelands — Snowpoint Temple",
+        "level": "70",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      },
+      {
+        "key": "sp-24-9e3d7d32213e",
+        "cat": "Static",
+        "ids": [
+          478
+        ],
+        "location": "Alabaster Icelands — Ice Column Chamber",
+        "level": "72",
+        "note": "Fixed, respawning Alpha; may require quelling the local Noble.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Alpha_Pokemon"
+      }
     ]
   }
 }

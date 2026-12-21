@@ -1,0 +1,4083 @@
+{
+  "version": 1,
+  "game": "Legends: Arceus",
+  "battles": [
+    {
+      "id": "pla-volo-opening",
+      "name": "Volo",
+      "location": "Jubilife Village — front gate",
+      "category": "Rival",
+      "phase": "Obsidian Fieldlands",
+      "sprite": "volo-ginkgo",
+      "source": "https://www.serebii.net/legendsarceus/volo.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 175,
+          "level": 5,
+          "moves": "Tackle",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-akari-1",
+      "name": "Akari",
+      "location": "Jubilife Village — Training Grounds",
+      "category": "Rival",
+      "phase": "Obsidian Fieldlands",
+      "sprite": "akari",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Akari_(game)",
+      "note": "",
+      "plaAssistant": "Akari",
+      "team": [
+        {
+          "id": 25,
+          "level": 9,
+          "moves": "Quick Attack · Thunder Wave · Thunder Shock",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-rei-1",
+      "name": "Rei",
+      "location": "Jubilife Village — Training Grounds",
+      "category": "Rival",
+      "phase": "Obsidian Fieldlands",
+      "sprite": "rei",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Rei_(game)",
+      "note": "",
+      "plaAssistant": "Rei",
+      "team": [
+        {
+          "id": 25,
+          "level": 9,
+          "moves": "Quick Attack · Thunder Wave · Thunder Shock",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-mai",
+      "name": "Mai",
+      "location": "Deertrack Heights",
+      "category": "Warden",
+      "phase": "Obsidian Fieldlands",
+      "sprite": "mai",
+      "source": "https://www.serebii.net/legendsarceus/warden.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 446,
+          "level": 10,
+          "moves": "Tackle · Rollout",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-kricketune",
+      "name": "Alpha Kricketune",
+      "location": "Deertrack Heights",
+      "category": "Special",
+      "phase": "Obsidian Fieldlands",
+      "sprite": "alpha kricketune",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pokémon_in_Pokémon_Legends:_Arceus",
+      "note": "Mission 5 — defeat or catch.",
+      "pokemonPortrait": 402,
+      "storyBoss": true,
+      "team": [
+        {
+          "id": 402,
+          "level": 12,
+          "moves": "False Swipe · Absorb · Tackle · Aerial Ace",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-lian",
+      "name": "Lian",
+      "location": "Grandtree Arena",
+      "category": "Warden",
+      "phase": "Obsidian Fieldlands",
+      "sprite": "lian",
+      "source": "https://www.serebii.net/legendsarceus/warden.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 704,
+          "level": 15,
+          "moves": "Bubble · Acid Armor · Acid Spray",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-irida-1",
+      "name": "Irida",
+      "location": "Grandtree Arena",
+      "category": "Clan",
+      "phase": "Obsidian Fieldlands",
+      "sprite": "irida",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Irida",
+      "note": "",
+      "team": [
+        {
+          "id": 471,
+          "level": 17,
+          "moves": "Quick Attack · Powder Snow · Swift",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-kleavor",
+      "name": "Noble Kleavor",
+      "location": "Grandtree Arena",
+      "category": "Noble",
+      "phase": "Obsidian Fieldlands",
+      "sprite": "noble kleavor",
+      "source": "https://www.serebii.net/legendsarceus/noblepokemon.shtml",
+      "note": "Quell with balms; the moves shown are for the optional Pokémon battle phase.",
+      "pokemonPortrait": 900,
+      "storyBoss": true,
+      "team": [
+        {
+          "id": 900,
+          "level": 18,
+          "moves": "Aerial Ace · Double Hit · Stealth Rock · Air Slash",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-akari-2",
+      "name": "Akari",
+      "location": "Jubilife Village — Training Grounds",
+      "category": "Rival",
+      "phase": "Crimson Mirelands",
+      "sprite": "akari",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Akari_(game)",
+      "note": "",
+      "plaAssistant": "Akari",
+      "team": [
+        {
+          "id": 439,
+          "level": 19,
+          "moves": "Zen Headbutt · Iron Defense · Hypnosis",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 25,
+          "level": 20,
+          "moves": "Quick Attack · Thunder Wave · Thunder Shock",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-rei-2",
+      "name": "Rei",
+      "location": "Jubilife Village — Training Grounds",
+      "category": "Rival",
+      "phase": "Crimson Mirelands",
+      "sprite": "rei",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Rei_(game)",
+      "note": "",
+      "plaAssistant": "Rei",
+      "team": [
+        {
+          "id": 439,
+          "level": 19,
+          "moves": "Zen Headbutt · Iron Defense · Hypnosis",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 25,
+          "level": 20,
+          "moves": "Quick Attack · Thunder Wave · Thunder Shock",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-volo-2",
+      "name": "Volo",
+      "location": "Solaceon Ruins",
+      "category": "Rival",
+      "phase": "Crimson Mirelands",
+      "sprite": "volo-ginkgo",
+      "source": "https://www.serebii.net/legendsarceus/volo.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 175,
+          "level": 22,
+          "moves": "Calm Mind · Draining Kiss · Tackle",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 443,
+          "level": 22,
+          "moves": "Twister · Bulldoze",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-coin-1",
+      "name": "Coin",
+      "location": "Golden Lowlands",
+      "category": "Villain",
+      "phase": "Crimson Mirelands",
+      "sprite": "coin",
+      "source": "https://www.serebii.net/legendsarceus/missfortune.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 454,
+          "level": 23,
+          "moves": "Venoshock · Rock Smash",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-ursaluna",
+      "name": "Ursaluna",
+      "location": "Sludge Mound",
+      "category": "Special",
+      "phase": "Crimson Mirelands",
+      "sprite": "ursaluna",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pokémon_Legends:_Arceus/Part_5",
+      "note": "Uncatchable ride Pokémon trial.",
+      "pokemonPortrait": 901,
+      "storyBoss": true,
+      "team": [
+        {
+          "id": 901,
+          "level": 26,
+          "moves": "Slash · Bulldoze · Baby-Doll Eyes · Play Rough",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-lilligant",
+      "name": "Noble Hisuian Lilligant",
+      "location": "Brava Arena",
+      "category": "Noble",
+      "phase": "Crimson Mirelands",
+      "sprite": "noble hisuian lilligant",
+      "source": "https://www.serebii.net/legendsarceus/noblepokemon.shtml",
+      "note": "Quell with balms; the moves shown are for the optional Pokémon battle phase.",
+      "pokemonPortrait": 10236,
+      "storyBoss": true,
+      "team": [
+        {
+          "id": 549,
+          "level": 30,
+          "moves": "Stun Spore · Poison Powder · Energy Ball · Rock Smash",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Hisuian Lilligant",
+          "spriteId": 10236
+        }
+      ]
+    },
+    {
+      "id": "pla-irida-2",
+      "name": "Irida",
+      "location": "Beachside Camp",
+      "category": "Clan",
+      "phase": "Cobalt Coastlands",
+      "sprite": "irida",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Irida",
+      "note": "",
+      "team": [
+        {
+          "id": 471,
+          "level": 30,
+          "moves": "Quick Attack · Baby-Doll Eyes · Ice Beam",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 133,
+          "level": 15,
+          "moves": "Quick Attack · Baby-Doll Eyes",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-clover-island",
+      "name": "Clover",
+      "location": "Firespit Island",
+      "category": "Villain",
+      "phase": "Cobalt Coastlands",
+      "sprite": "clover",
+      "source": "https://www.serebii.net/legendsarceus/missfortune.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 460,
+          "level": 35,
+          "moves": "Icicle Crash · Energy Ball · Ice Shard",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-coin-island",
+      "name": "Coin",
+      "location": "Firespit Island",
+      "category": "Villain",
+      "phase": "Cobalt Coastlands",
+      "sprite": "coin",
+      "source": "https://www.serebii.net/legendsarceus/missfortune.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 454,
+          "level": 34,
+          "moves": "Poison Jab · Mud Bomb · Rock Smash",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-charm-island",
+      "name": "Charm",
+      "location": "Firespit Island",
+      "category": "Villain",
+      "phase": "Cobalt Coastlands",
+      "sprite": "charm",
+      "source": "https://www.serebii.net/legendsarceus/missfortune.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 112,
+          "level": 34,
+          "moves": "Stealth Rock · Bulldoze · Rock Slide",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 94,
+          "level": 35,
+          "moves": "Dark Pulse · Hypnosis · Hex · Venoshock",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-arcanine",
+      "name": "Noble Hisuian Arcanine",
+      "location": "Molten Arena",
+      "category": "Noble",
+      "phase": "Cobalt Coastlands",
+      "sprite": "noble hisuian arcanine",
+      "source": "https://www.serebii.net/legendsarceus/noblepokemon.shtml",
+      "note": "Quell with balms; the moves shown are for the optional Pokémon battle phase.",
+      "pokemonPortrait": 10229,
+      "storyBoss": true,
+      "team": [
+        {
+          "id": 59,
+          "level": 36,
+          "moves": "Fire Fang · Rock Slide · Raging Fury · Crunch",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Hisuian Arcanine",
+          "spriteId": 10229
+        }
+      ]
+    },
+    {
+      "id": "pla-adaman-1",
+      "name": "Adaman",
+      "location": "Jubilife Village",
+      "category": "Clan",
+      "phase": "Coronet Highlands",
+      "sprite": "adaman",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Adaman",
+      "note": "",
+      "team": [
+        {
+          "id": 470,
+          "level": 36,
+          "moves": "Leaf Blade · Quick Attack · Calm Mind",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 133,
+          "level": 18,
+          "moves": "Quick Attack · Baby-Doll Eyes",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-ingo-1",
+      "name": "Ingo",
+      "location": "Coronet Highlands — Clamberclaw Cliffs",
+      "category": "Warden",
+      "phase": "Coronet Highlands",
+      "sprite": "ingo-hisui",
+      "source": "https://www.serebii.net/legendsarceus/warden.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 67,
+          "level": 41,
+          "moves": "Bullet Punch · Bulk Up · Double-Edge · Rock Smash",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 114,
+          "level": 41,
+          "moves": "Stun Spore · Energy Ball · Ancient Power",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 472,
+          "level": 42,
+          "moves": "Quick Attack · Aerial Ace · Mud Bomb · Poison Jab",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-melli",
+      "name": "Melli",
+      "location": "Moonview Arena",
+      "category": "Warden",
+      "phase": "Coronet Highlands",
+      "sprite": "melli",
+      "source": "https://www.serebii.net/legendsarceus/warden.shtml",
+      "note": "All three opponents are sent out together.",
+      "team": [
+        {
+          "id": 435,
+          "level": 44,
+          "moves": "Poison Jab · Night Slash · Flamethrower",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 41,
+          "level": 22,
+          "moves": "Hypnosis · Gust",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 451,
+          "level": 22,
+          "moves": "Venoshock · Bite",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-electrode",
+      "name": "Noble Hisuian Electrode",
+      "location": "Moonview Arena",
+      "category": "Noble",
+      "phase": "Coronet Highlands",
+      "sprite": "noble hisuian electrode",
+      "source": "https://www.serebii.net/legendsarceus/noblepokemon.shtml",
+      "note": "Quell with balms; the moves shown are for the optional Pokémon battle phase.",
+      "pokemonPortrait": 10231,
+      "storyBoss": true,
+      "team": [
+        {
+          "id": 101,
+          "level": 46,
+          "moves": "Thunder Wave · Energy Ball · Thunderbolt · Thunder",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Hisuian Electrode",
+          "spriteId": 10231
+        }
+      ]
+    },
+    {
+      "id": "pla-akari-3",
+      "name": "Akari",
+      "location": "Jubilife Village — Training Grounds",
+      "category": "Rival",
+      "phase": "Alabaster Icelands",
+      "sprite": "akari",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Akari_(game)",
+      "note": "",
+      "plaAssistant": "Akari",
+      "team": [
+        {
+          "id": 122,
+          "level": 46,
+          "moves": "Psychic · Calm Mind · Iron Defense · Hypnosis",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 397,
+          "level": 46,
+          "moves": "Quick Attack · Brave Bird · Roost",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 25,
+          "level": 47,
+          "moves": "Quick Attack · Iron Tail · Thunderbolt",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-rei-3",
+      "name": "Rei",
+      "location": "Jubilife Village — Training Grounds",
+      "category": "Rival",
+      "phase": "Alabaster Icelands",
+      "sprite": "rei",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Rei_(game)",
+      "note": "",
+      "plaAssistant": "Rei",
+      "team": [
+        {
+          "id": 122,
+          "level": 46,
+          "moves": "Psychic · Calm Mind · Iron Defense · Hypnosis",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 397,
+          "level": 46,
+          "moves": "Quick Attack · Brave Bird · Roost",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 25,
+          "level": 47,
+          "moves": "Quick Attack · Iron Tail · Thunderbolt",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-gaeric",
+      "name": "Gaeric",
+      "location": "Avalugg’s Legacy",
+      "category": "Warden",
+      "phase": "Alabaster Icelands",
+      "sprite": "gaeric",
+      "source": "https://www.serebii.net/legendsarceus/warden.shtml",
+      "note": "Both Pokémon are sent out together.",
+      "team": [
+        {
+          "id": 362,
+          "level": 48,
+          "moves": "Ice Shard · Crunch · Icicle Crash",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 478,
+          "level": 24,
+          "moves": "Powder Snow · Hex",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-sabi",
+      "name": "Sabi",
+      "location": "Snowpoint Temple",
+      "category": "Warden",
+      "phase": "Alabaster Icelands",
+      "sprite": "sabi",
+      "source": "https://www.serebii.net/legendsarceus/warden.shtml",
+      "note": "All three Pokémon are sent out together.",
+      "team": [
+        {
+          "id": 464,
+          "level": 50,
+          "moves": "Rock Slide · High Horsepower · Rock Smash",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 467,
+          "level": 30,
+          "moves": "Poison Gas · Flamethrower",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 466,
+          "level": 30,
+          "moves": "Thunder Wave · Thunder Punch",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-braviary",
+      "name": "Hisuian Braviary",
+      "location": "Snowpoint Temple roof",
+      "category": "Special",
+      "phase": "Alabaster Icelands",
+      "sprite": "hisuian braviary",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Snowpoint_Temple",
+      "note": "Uncatchable ride Pokémon trial.",
+      "pokemonPortrait": 10239,
+      "storyBoss": true,
+      "team": [
+        {
+          "id": 628,
+          "level": 54,
+          "moves": "Brave Bird · Double-Edge · Roost · Hurricane",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Hisuian Braviary",
+          "spriteId": 10239
+        }
+      ]
+    },
+    {
+      "id": "pla-avalugg",
+      "name": "Noble Hisuian Avalugg",
+      "location": "Icepeak Arena",
+      "category": "Noble",
+      "phase": "Alabaster Icelands",
+      "sprite": "noble hisuian avalugg",
+      "source": "https://www.serebii.net/legendsarceus/noblepokemon.shtml",
+      "note": "Quell with balms; the moves shown are for the optional Pokémon battle phase.",
+      "pokemonPortrait": 10242,
+      "storyBoss": true,
+      "team": [
+        {
+          "id": 713,
+          "level": 56,
+          "moves": "Earth Power · Mountain Gale · Blizzard · Double-Edge",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Hisuian Avalugg",
+          "spriteId": 10242
+        }
+      ]
+    },
+    {
+      "id": "pla-alpha-goodra",
+      "name": "Alpha Hisuian Goodra",
+      "location": "Verity Cavern",
+      "category": "Special",
+      "phase": "The Red Chain & Temple of Sinnoh",
+      "sprite": "alpha hisuian goodra",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pokémon_in_Pokémon_Legends:_Arceus",
+      "note": "Lake trial; defeat or catch. One-time encounter.",
+      "pokemonPortrait": 10241,
+      "storyBoss": true,
+      "team": [
+        {
+          "id": 706,
+          "level": 58,
+          "moves": "Iron Tail · Dragon Pulse · Shelter · Hydro Pump",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Hisuian Goodra",
+          "spriteId": 10241
+        }
+      ]
+    },
+    {
+      "id": "pla-alpha-overqwil",
+      "name": "Alpha Overqwil",
+      "location": "Valor Cavern",
+      "category": "Special",
+      "phase": "The Red Chain & Temple of Sinnoh",
+      "sprite": "alpha overqwil",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pokémon_in_Pokémon_Legends:_Arceus",
+      "note": "Lake trial; defeat or catch. One-time encounter.",
+      "pokemonPortrait": 904,
+      "storyBoss": true,
+      "team": [
+        {
+          "id": 904,
+          "level": 58,
+          "moves": "Ice Ball · Poison Jab · Aqua Tail · Double-Edge",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-alpha-zoroark",
+      "name": "Alpha Hisuian Zoroark",
+      "location": "Acuity Cavern",
+      "category": "Special",
+      "phase": "The Red Chain & Temple of Sinnoh",
+      "sprite": "alpha hisuian zoroark",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pokémon_in_Pokémon_Legends:_Arceus",
+      "note": "Lake trial; defeat or catch. One-time encounter.",
+      "pokemonPortrait": 10238,
+      "storyBoss": true,
+      "team": [
+        {
+          "id": 571,
+          "level": 58,
+          "moves": "Shadow Claw · Snarl · Nasty Plot · Bitter Malice",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Hisuian Zoroark",
+          "spriteId": 10238
+        }
+      ]
+    },
+    {
+      "id": "pla-beni",
+      "name": "Beni",
+      "location": "Stone Portal",
+      "category": "Special",
+      "phase": "The Red Chain & Temple of Sinnoh",
+      "sprite": "beni",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Beni",
+      "note": "",
+      "team": [
+        {
+          "id": 429,
+          "level": 59,
+          "moves": "Shadow Ball · Power Gem · Extrasensory · Hypnosis",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 903,
+          "level": 59,
+          "moves": "Dire Claw · Close Combat · Quick Attack",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 282,
+          "level": 60,
+          "moves": "Calm Mind · Dazzling Gleam · Psychic",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 475,
+          "level": 60,
+          "moves": "Swords Dance · Drain Punch · Psycho Cut",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-kamado",
+      "name": "Kamado",
+      "location": "Temple of Sinnoh",
+      "category": "Special",
+      "phase": "The Red Chain & Temple of Sinnoh",
+      "sprite": "kamado-armor",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Kamado",
+      "note": "",
+      "team": [
+        {
+          "id": 628,
+          "level": 61,
+          "moves": "Esper Wing · Air Slash · Quick Attack",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Hisuian Braviary",
+          "spriteId": 10239
+        },
+        {
+          "id": 76,
+          "level": 61,
+          "moves": "Stealth Rock · Rock Slide · Double-Edge",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 36,
+          "level": 61,
+          "moves": "Draining Kiss · Psychic · Calm Mind · Baby-Doll Eyes",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 143,
+          "level": 62,
+          "moves": "Zen Headbutt · High Horsepower · Giga Impact",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-charm-grotto",
+      "name": "Charm",
+      "location": "Primeval Grotto",
+      "category": "Villain",
+      "phase": "The Red Chain & Temple of Sinnoh",
+      "sprite": "charm",
+      "source": "https://www.serebii.net/legendsarceus/missfortune.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 112,
+          "level": 61,
+          "moves": "Stealth Rock · Bulldoze · High Horsepower",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 94,
+          "level": 62,
+          "moves": "Dark Pulse · Hypnosis · Shadow Ball",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-origin-dialga",
+      "name": "Dialga (Origin Forme)",
+      "location": "Temple of Sinnoh",
+      "category": "Noble",
+      "phase": "The Red Chain & Temple of Sinnoh",
+      "sprite": "dialga (origin forme)",
+      "source": "https://www.serebii.net/legendsarceus/legendary.shtml",
+      "note": "Balm boss; auto-caught in Origin Ball. First obtain the other legendary.",
+      "pokemonPortrait": 10245,
+      "storyBoss": true,
+      "plaClan": "Irida",
+      "team": [
+        {
+          "id": 483,
+          "level": 65,
+          "moves": "Earth Power · Iron Tail · Flash Cannon · Roar of Time",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Dialga (Origin Forme)",
+          "spriteId": 10245
+        }
+      ]
+    },
+    {
+      "id": "pla-origin-palkia",
+      "name": "Palkia (Origin Forme)",
+      "location": "Temple of Sinnoh",
+      "category": "Noble",
+      "phase": "The Red Chain & Temple of Sinnoh",
+      "sprite": "palkia (origin forme)",
+      "source": "https://www.serebii.net/legendsarceus/legendary.shtml",
+      "note": "Balm boss; auto-caught in Origin Ball. First obtain the other legendary.",
+      "pokemonPortrait": 10246,
+      "storyBoss": true,
+      "plaClan": "Adaman",
+      "team": [
+        {
+          "id": 484,
+          "level": 65,
+          "moves": "Earth Power · Aqua Tail · Hydro Pump · Spacial Rend",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Palkia (Origin Forme)",
+          "spriteId": 10246
+        }
+      ]
+    },
+    {
+      "id": "pla-vespiquen",
+      "name": "Alpha Vespiquen",
+      "location": "Grueling Grove",
+      "category": "Special",
+      "phase": "Postgame — Remaining Plates",
+      "sprite": "alpha vespiquen",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pokémon_in_Pokémon_Legends:_Arceus",
+      "note": "Mission 20; defeat or catch.",
+      "pokemonPortrait": 416,
+      "storyBoss": true,
+      "team": [
+        {
+          "id": 416,
+          "level": 60,
+          "moves": "Sludge Bomb · Air Slash · Power Gem · Bug Buzz",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-kamado-rematch",
+      "name": "Kamado",
+      "location": "Prelude Beach",
+      "category": "Postgame",
+      "phase": "Postgame — Remaining Plates",
+      "sprite": "kamado",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Kamado",
+      "note": "",
+      "team": [
+        {
+          "id": 76,
+          "level": 65,
+          "moves": "Iron Head · Stone Edge · Thunder Punch · Bulldoze",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 36,
+          "level": 65,
+          "moves": "Draining Kiss · Psychic · Calm Mind · Water Pulse",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 628,
+          "level": 65,
+          "moves": "Esper Wing · Air Slash · Quick Attack",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Hisuian Braviary",
+          "spriteId": 10239
+        },
+        {
+          "id": 214,
+          "level": 65,
+          "moves": "Close Combat · Swords Dance · Pin Missile · Aerial Ace",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 143,
+          "level": 66,
+          "moves": "Zen Headbutt · High Horsepower · Giga Impact · Fire Punch",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-volo-final",
+      "name": "Volo",
+      "location": "Temple of Sinnoh",
+      "category": "Villain",
+      "phase": "Postgame — Remaining Plates",
+      "sprite": "volo",
+      "source": "https://www.serebii.net/legendsarceus/volo.shtml",
+      "note": "Mission 26; followed immediately by two Giratina phases without healing.",
+      "team": [
+        {
+          "id": 442,
+          "level": 68,
+          "moves": "Hypnosis · Dark Pulse · Extrasensory · Shadow Ball",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 407,
+          "level": 68,
+          "moves": "Poison Jab · Petal Dance · Spikes",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 468,
+          "level": 68,
+          "moves": "Calm Mind · Moonblast · Extrasensory · Air Slash",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 59,
+          "level": 68,
+          "moves": "Raging Fury · Crunch · Rock Slide",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Hisuian Arcanine",
+          "spriteId": 10229
+        },
+        {
+          "id": 448,
+          "level": 68,
+          "moves": "Close Combat · Crunch · Bulk Up · Bullet Punch",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 445,
+          "level": 68,
+          "moves": "Dragon Claw · Earth Power · Slash · Iron Head",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-giratina-altered",
+      "name": "Giratina (Altered Forme)",
+      "location": "Temple of Sinnoh",
+      "category": "Special",
+      "phase": "Postgame — Remaining Plates",
+      "sprite": "giratina (altered forme)",
+      "source": "https://www.serebii.net/legendsarceus/volo.shtml",
+      "note": "Uncatchable Volo battle phase; no break for healing.",
+      "pokemonPortrait": 487,
+      "storyBoss": true,
+      "team": [
+        {
+          "id": 487,
+          "level": 70,
+          "moves": "Aura Sphere · Dragon Claw · Earth Power · Shadow Force",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-giratina-origin",
+      "name": "Giratina (Origin Forme)",
+      "location": "Temple of Sinnoh",
+      "category": "Special",
+      "phase": "Postgame — Remaining Plates",
+      "sprite": "giratina (origin forme)",
+      "source": "https://www.serebii.net/legendsarceus/volo.shtml",
+      "note": "Uncatchable Volo battle phase; no break for healing.",
+      "pokemonPortrait": 10007,
+      "storyBoss": true,
+      "team": [
+        {
+          "id": 487,
+          "level": 70,
+          "moves": "Aura Sphere · Dragon Claw · Earth Power · Shadow Force",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Giratina (Origin Forme)",
+          "spriteId": 10007
+        }
+      ]
+    },
+    {
+      "id": "pla-arceus",
+      "name": "Arceus",
+      "location": "Hall of Origin",
+      "category": "Noble",
+      "phase": "Postgame — Remaining Plates",
+      "sprite": "arceus",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Hall_of_Origin",
+      "note": "Mission 27; catch all required Hisui species (excluding Manaphy, Phione, Shaymin and Darkrai).",
+      "pokemonPortrait": 493,
+      "storyBoss": true,
+      "team": [
+        {
+          "id": 493,
+          "level": 75,
+          "moves": "Calm Mind · Recover · Judgment · Hyper Beam",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-adaman-2",
+      "name": "Adaman",
+      "location": "Lake Valor",
+      "category": "Clan",
+      "phase": "Postgame — Remaining Plates",
+      "sprite": "adaman",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Adaman",
+      "note": "Request 89; all three are sent out together.",
+      "team": [
+        {
+          "id": 470,
+          "level": 64,
+          "moves": "Quick Attack · Baby-Doll Eyes · Leaf Blade",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 197,
+          "level": 32,
+          "moves": "Quick Attack · Baby-Doll Eyes · Dark Pulse",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 134,
+          "level": 32,
+          "moves": "Quick Attack · Baby-Doll Eyes · Aqua Tail",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-irida-3",
+      "name": "Irida",
+      "location": "Pearl Settlement",
+      "category": "Clan",
+      "phase": "Postgame — Remaining Plates",
+      "sprite": "irida",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Irida",
+      "note": "Request 90; all three are sent out together.",
+      "team": [
+        {
+          "id": 471,
+          "level": 64,
+          "moves": "Quick Attack · Baby-Doll Eyes · Ice Beam",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 196,
+          "level": 32,
+          "moves": "Quick Attack · Baby-Doll Eyes · Psychic",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 136,
+          "level": 32,
+          "moves": "Quick Attack · Baby-Doll Eyes · Flamethrower",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-dialga-origin-rematch",
+      "name": "Dialga (Origin Forme)",
+      "location": "Temple of Sinnoh",
+      "category": "Noble",
+      "phase": "Postgame — Noble rematches",
+      "sprite": "dialga (origin forme)",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Temple_of_Sinnoh",
+      "note": "Level 85 timed rematch after catching Arceus.",
+      "pokemonPortrait": 10245,
+      "storyBoss": true,
+      "team": [
+        {
+          "id": 483,
+          "level": 85,
+          "moves": "Earth Power · Iron Tail · Flash Cannon · Roar of Time",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Dialga (Origin Forme)",
+          "spriteId": 10245
+        }
+      ]
+    },
+    {
+      "id": "pla-palkia-origin-rematch",
+      "name": "Palkia (Origin Forme)",
+      "location": "Temple of Sinnoh",
+      "category": "Noble",
+      "phase": "Postgame — Noble rematches",
+      "sprite": "palkia (origin forme)",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Temple_of_Sinnoh",
+      "note": "Level 85 timed rematch after catching Arceus.",
+      "pokemonPortrait": 10246,
+      "storyBoss": true,
+      "team": [
+        {
+          "id": 484,
+          "level": 85,
+          "moves": "Earth Power · Aqua Tail · Hydro Pump · Spacial Rend",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Palkia (Origin Forme)",
+          "spriteId": 10246
+        }
+      ]
+    },
+    {
+      "id": "pla-kleavor-rematch",
+      "name": "Noble Kleavor",
+      "location": "Grandtree Arena",
+      "category": "Noble",
+      "phase": "Postgame — Noble rematches",
+      "sprite": "noble kleavor",
+      "source": "https://www.serebii.net/legendsarceus/noblepokemon.shtml",
+      "note": "Timed rematch; optional Pokémon battle during the balm challenge.",
+      "pokemonPortrait": 900,
+      "storyBoss": true,
+      "team": [
+        {
+          "id": 900,
+          "level": 70,
+          "moves": "Stone Axe · Air Slash · X-Scissor · Close Combat",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-lilligant-rematch",
+      "name": "Noble Hisuian Lilligant",
+      "location": "Brava Arena",
+      "category": "Noble",
+      "phase": "Postgame — Noble rematches",
+      "sprite": "noble hisuian lilligant",
+      "source": "https://www.serebii.net/legendsarceus/noblepokemon.shtml",
+      "note": "Timed rematch; optional Pokémon battle during the balm challenge.",
+      "pokemonPortrait": 10236,
+      "storyBoss": true,
+      "team": [
+        {
+          "id": 549,
+          "level": 70,
+          "moves": "Victory Dance · Petal Dance · Drain Punch · Giga Impact",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Hisuian Lilligant",
+          "spriteId": 10236
+        }
+      ]
+    },
+    {
+      "id": "pla-arcanine-rematch",
+      "name": "Noble Hisuian Arcanine",
+      "location": "Molten Arena",
+      "category": "Noble",
+      "phase": "Postgame — Noble rematches",
+      "sprite": "noble hisuian arcanine",
+      "source": "https://www.serebii.net/legendsarceus/noblepokemon.shtml",
+      "note": "Timed rematch; optional Pokémon battle during the balm challenge.",
+      "pokemonPortrait": 10229,
+      "storyBoss": true,
+      "team": [
+        {
+          "id": 59,
+          "level": 70,
+          "moves": "Raging Fury · Stone Edge · Crunch · Wild Charge",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Hisuian Arcanine",
+          "spriteId": 10229
+        }
+      ]
+    },
+    {
+      "id": "pla-electrode-rematch",
+      "name": "Noble Hisuian Electrode",
+      "location": "Moonview Arena",
+      "category": "Noble",
+      "phase": "Postgame — Noble rematches",
+      "sprite": "noble hisuian electrode",
+      "source": "https://www.serebii.net/legendsarceus/noblepokemon.shtml",
+      "note": "Timed rematch; optional Pokémon battle during the balm challenge.",
+      "pokemonPortrait": 10231,
+      "storyBoss": true,
+      "team": [
+        {
+          "id": 101,
+          "level": 70,
+          "moves": "Chloroblast · Thunder · Hyper Beam · Thunder Wave",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Hisuian Electrode",
+          "spriteId": 10231
+        }
+      ]
+    },
+    {
+      "id": "pla-avalugg-rematch",
+      "name": "Noble Hisuian Avalugg",
+      "location": "Icepeak Arena",
+      "category": "Noble",
+      "phase": "Postgame — Noble rematches",
+      "sprite": "noble hisuian avalugg",
+      "source": "https://www.serebii.net/legendsarceus/noblepokemon.shtml",
+      "note": "Timed rematch; optional Pokémon battle during the balm challenge.",
+      "pokemonPortrait": 10242,
+      "storyBoss": true,
+      "team": [
+        {
+          "id": 713,
+          "level": 70,
+          "moves": "Mountain Gale · High Horsepower · Stone Edge · Iron Head",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Hisuian Avalugg",
+          "spriteId": 10242
+        }
+      ]
+    },
+    {
+      "id": "pla-arceus-rematch",
+      "name": "Arceus",
+      "location": "Hall of Origin",
+      "category": "Noble",
+      "phase": "Postgame — Noble rematches",
+      "sprite": "arceus",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Hall_of_Origin",
+      "note": "Timed rematch; Legend Plate affects Judgment’s type.",
+      "pokemonPortrait": 493,
+      "storyBoss": true,
+      "team": [
+        {
+          "id": 493,
+          "level": 100,
+          "moves": "Calm Mind · Extrasensory · Judgment · Hyper Beam",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-bren-training-408",
+      "name": "Bren",
+      "location": "Jubilife Village — Training Grounds",
+      "category": "Postgame",
+      "phase": "Training Grounds",
+      "sprite": "securitycorpsf",
+      "source": "https://www.serebii.net/legendsarceus/ingobattles.shtml",
+      "note": "Speak to Ingo to select battle. Security Corps class portrait.",
+      "team": [
+        {
+          "id": 413,
+          "level": 55,
+          "moves": "Energy Ball · Bug Buzz",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Wormadam (Plant Cloak)"
+        },
+        {
+          "id": 700,
+          "level": 55,
+          "moves": "Double-Edge · Play Rough",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 423,
+          "level": 56,
+          "moves": "Hydro Pump · Earth Power · Ice Beam",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-wenton-training-430",
+      "name": "Wenton",
+      "location": "Jubilife Village — Training Grounds",
+      "category": "Postgame",
+      "phase": "Training Grounds",
+      "sprite": "securitycorps",
+      "source": "https://www.serebii.net/legendsarceus/ingobattles.shtml",
+      "note": "Speak to Ingo to select battle. Security Corps class portrait.",
+      "team": [
+        {
+          "id": 414,
+          "level": 55,
+          "moves": "Air Slash · Bug Buzz",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 135,
+          "level": 55,
+          "moves": "Double-Edge · Thunderbolt",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 423,
+          "level": 56,
+          "moves": "Hydro Pump · Earth Power · Sludge Bomb",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-zisu-training-451",
+      "name": "Zisu",
+      "location": "Jubilife Village — Training Grounds",
+      "category": "Postgame",
+      "phase": "Training Grounds",
+      "sprite": "zisu",
+      "source": "https://www.serebii.net/legendsarceus/ingobattles.shtml",
+      "note": "Speak to Ingo to select battle.",
+      "team": [
+        {
+          "id": 424,
+          "level": 57,
+          "moves": "Quick Attack · Fire Punch · Thunder Punch · Iron Tail",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 430,
+          "level": 57,
+          "moves": "Night Slash · Aerial Ace · Icy Wind",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 405,
+          "level": 57,
+          "moves": "Wild Charge · Crunch · Quick Attack · Play Rough",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 571,
+          "level": 58,
+          "moves": "Bitter Malice · Shadow Sneak · Dark Pulse · Swift",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Hisuian Zoroark",
+          "spriteId": 10238
+        }
+      ]
+    },
+    {
+      "id": "pla-kamado-training-739",
+      "name": "Kamado",
+      "location": "Jubilife Village — Training Grounds",
+      "category": "Postgame",
+      "phase": "Training Grounds",
+      "sprite": "kamado",
+      "source": "https://www.serebii.net/legendsarceus/ingobattles.shtml",
+      "note": "Speak to Ingo to select battle.",
+      "team": [
+        {
+          "id": 76,
+          "level": 65,
+          "moves": "Iron Head · Stone Edge · Thunder Punch · Bulldoze",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 36,
+          "level": 65,
+          "moves": "Draining Kiss · Psychic · Calm Mind · Water Pulse",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 628,
+          "level": 65,
+          "moves": "Esper Wing · Air Slash · Quick Attack",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Hisuian Braviary",
+          "spriteId": 10239
+        },
+        {
+          "id": 214,
+          "level": 65,
+          "moves": "Close Combat · Swords Dance · Pin Missile · Aerial Ace",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 143,
+          "level": 66,
+          "moves": "Zen Headbutt · High Horsepower · Giga Impact · Fire Punch",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-beni-training-773",
+      "name": "Beni",
+      "location": "Jubilife Village — Training Grounds",
+      "category": "Postgame",
+      "phase": "Training Grounds",
+      "sprite": "beni",
+      "source": "https://www.serebii.net/legendsarceus/ingobattles.shtml",
+      "note": "Speak to Ingo to select battle.",
+      "team": [
+        {
+          "id": 429,
+          "level": 63,
+          "moves": "Shadow Ball · Power Gem · Extrasensory · Hypnosis",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 903,
+          "level": 63,
+          "moves": "Dire Claw · Close Combat · Quick Attack · Shadow Claw",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 282,
+          "level": 64,
+          "moves": "Calm Mind · Dazzling Gleam · Psychic · Mystical Fire",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 475,
+          "level": 64,
+          "moves": "Swords Dance · Drain Punch · Psycho Cut · Thunder Punch",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-ingo-training-802",
+      "name": "Ingo",
+      "location": "Jubilife Village — Training Grounds",
+      "category": "Postgame",
+      "phase": "Training Grounds",
+      "sprite": "ingo-hisui",
+      "source": "https://www.serebii.net/legendsarceus/ingobattles.shtml",
+      "note": "Speak to Ingo to select battle.",
+      "team": [
+        {
+          "id": 65,
+          "level": 67,
+          "moves": "Psychic · Shadow Ball · Dazzling Gleam · Tri Attack",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 465,
+          "level": 67,
+          "moves": "Sleep Powder · Energy Ball · Ancient Power",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 476,
+          "level": 67,
+          "moves": "Power Gem · Earth Power · Flash Cannon",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 68,
+          "level": 67,
+          "moves": "Bullet Punch · Ice Punch · Fire Punch · Close Combat",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 462,
+          "level": 67,
+          "moves": "Thunder · Tri Attack · Flash Cannon · Thunder Wave",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 472,
+          "level": 68,
+          "moves": "Quick Attack · Aerial Ace · Stone Edge · X-Scissor",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-ingo-training-841",
+      "name": "Ingo",
+      "location": "Jubilife Village — Training Grounds",
+      "category": "Postgame",
+      "phase": "Training Grounds",
+      "sprite": "ingo-hisui",
+      "source": "https://www.serebii.net/legendsarceus/ingobattles.shtml",
+      "note": "Alpha team, unlocked after defeating Ingo’s stronger battle.",
+      "team": [
+        {
+          "id": 65,
+          "level": 75,
+          "moves": "Psychic · Shadow Ball · Dazzling Gleam · Calm Mind",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Alpha Alakazam"
+        },
+        {
+          "id": 465,
+          "level": 75,
+          "moves": "Sleep Powder · Energy Ball · Ancient Power · Sludge Bomb",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Alpha Tangrowth"
+        },
+        {
+          "id": 476,
+          "level": 75,
+          "moves": "Power Gem · Earth Power · Flash Cannon · Thunderbolt",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Alpha Probopass"
+        },
+        {
+          "id": 68,
+          "level": 76,
+          "moves": "Bullet Punch · Ice Punch · Fire Punch · Close Combat",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Alpha Machamp"
+        },
+        {
+          "id": 462,
+          "level": 76,
+          "moves": "Thunder · Tri Attack · Flash Cannon · Thunder Wave",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Alpha Magnezone"
+        },
+        {
+          "id": 472,
+          "level": 77,
+          "moves": "Earth Power · Aerial Ace · Stone Edge · X-Scissor",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Alpha Gliscor"
+        }
+      ]
+    },
+    {
+      "id": "pla-mai-training-881",
+      "name": "Mai",
+      "location": "Jubilife Village — Training Grounds",
+      "category": "Postgame",
+      "phase": "Training Grounds",
+      "sprite": "mai",
+      "source": "https://www.serebii.net/legendsarceus/ingobattles.shtml",
+      "note": "Speak to Ingo to select battle.",
+      "team": [
+        {
+          "id": 446,
+          "level": 60,
+          "moves": "Giga Impact · Zen Headbutt · High Horsepower",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 461,
+          "level": 36,
+          "moves": "Poison Jab · Ice Shard · Slash",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 169,
+          "level": 36,
+          "moves": "Air Slash · Cross Poison",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-sabi-training-903",
+      "name": "Sabi",
+      "location": "Jubilife Village — Training Grounds",
+      "category": "Postgame",
+      "phase": "Training Grounds",
+      "sprite": "sabi",
+      "source": "https://www.serebii.net/legendsarceus/ingobattles.shtml",
+      "note": "Speak to Ingo to select battle.",
+      "team": [
+        {
+          "id": 464,
+          "level": 65,
+          "moves": "Stone Edge · High Horsepower · Rock Smash · Megahorn",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 467,
+          "level": 50,
+          "moves": "Poison Gas · Flamethrower · Rock Slide · Psychic",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 466,
+          "level": 50,
+          "moves": "Thunder Wave · Thunder Punch · Ice Punch · Iron Tail",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-ress-training-927",
+      "name": "Ress",
+      "location": "Jubilife Village — Training Grounds",
+      "category": "Postgame",
+      "phase": "Training Grounds",
+      "sprite": "securitycorps",
+      "source": "https://www.serebii.net/legendsarceus/ingobattles.shtml",
+      "note": "Speak to Ingo to select battle. Security Corps class portrait. Request 104; all three Pokémon are sent out together.",
+      "team": [
+        {
+          "id": 399,
+          "level": 63,
+          "moves": "Thunderbolt · Ice Beam · Shadow Ball · Swift",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 396,
+          "level": 63,
+          "moves": "Quick Attack · Air Slash · Roost · Ominous Wind",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 403,
+          "level": 63,
+          "moves": "Fire Fang · Play Rough · Crunch · Iron Tail",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-akari-training",
+      "name": "Akari",
+      "location": "Jubilife Village — Training Grounds",
+      "category": "Rival",
+      "phase": "Training Grounds",
+      "sprite": "akari",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Akari_(game)",
+      "note": "Before Request 98.",
+      "plaAssistant": "Akari",
+      "team": [
+        {
+          "id": 122,
+          "level": 61,
+          "moves": "Drain Punch · Zen Headbutt · Iron Defense · Hypnosis",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 398,
+          "level": 61,
+          "moves": "Quick Attack · Brave Bird · Close Combat",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 25,
+          "level": 62,
+          "moves": "Quick Attack · Iron Tail · Volt Tackle · Play Rough",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-rei-training",
+      "name": "Rei",
+      "location": "Jubilife Village — Training Grounds",
+      "category": "Rival",
+      "phase": "Training Grounds",
+      "sprite": "rei",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Rei_(game)",
+      "note": "Before Request 98.",
+      "plaAssistant": "Rei",
+      "team": [
+        {
+          "id": 122,
+          "level": 61,
+          "moves": "Drain Punch · Zen Headbutt · Iron Defense · Hypnosis",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 398,
+          "level": 61,
+          "moves": "Quick Attack · Brave Bird · Close Combat",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 25,
+          "level": 62,
+          "moves": "Quick Attack · Iron Tail · Volt Tackle · Play Rough",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-akari-daybreak",
+      "name": "Akari",
+      "location": "Ginkgo Landing",
+      "category": "Rival",
+      "phase": "Daybreak — Requests & rematches",
+      "sprite": "akari",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Akari_(game)",
+      "note": "Request 98 — Massive Mass Outbreak in the Coastlands.",
+      "variants": {
+        "Rowlet": [
+          {
+            "id": 35,
+            "level": 60,
+            "moves": "Psychic · Moonblast · Shadow Ball",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 122,
+            "level": 61,
+            "moves": "Drain Punch · Zen Headbutt · Hypnosis",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 398,
+            "level": 61,
+            "moves": "Quick Attack · Brave Bird · Close Combat",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 394,
+            "level": 62,
+            "moves": "Baby-Doll Eyes · Liquidation · Ice Beam",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 25,
+            "level": 62,
+            "moves": "Quick Attack · Iron Tail · Volt Tackle · Play Rough",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          }
+        ],
+        "Cyndaquil": [
+          {
+            "id": 35,
+            "level": 60,
+            "moves": "Psychic · Moonblast · Shadow Ball",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 122,
+            "level": 61,
+            "moves": "Drain Punch · Zen Headbutt · Hypnosis",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 398,
+            "level": 61,
+            "moves": "Quick Attack · Brave Bird · Close Combat",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 388,
+            "level": 62,
+            "moves": "Bulldoze · Leaf Blade · Stealth Rock",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 25,
+            "level": 62,
+            "moves": "Quick Attack · Iron Tail · Volt Tackle · Play Rough",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          }
+        ],
+        "Oshawott": [
+          {
+            "id": 35,
+            "level": 60,
+            "moves": "Psychic · Moonblast · Shadow Ball",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 122,
+            "level": 61,
+            "moves": "Drain Punch · Zen Headbutt · Hypnosis",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 398,
+            "level": 61,
+            "moves": "Quick Attack · Brave Bird · Close Combat",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 391,
+            "level": 62,
+            "moves": "Flame Wheel · Nasty Plot · Thunder Punch",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 25,
+            "level": 62,
+            "moves": "Quick Attack · Iron Tail · Volt Tackle · Play Rough",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          }
+        ]
+      },
+      "plaAssistant": "Akari"
+    },
+    {
+      "id": "pla-akari-upgraded",
+      "name": "Akari",
+      "location": "Jubilife Village — Training Grounds",
+      "category": "Rival",
+      "phase": "Daybreak — Requests & rematches",
+      "sprite": "akari",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Akari_(game)",
+      "note": "After Request 98 — rematch.",
+      "variants": {
+        "Rowlet": [
+          {
+            "id": 35,
+            "level": 61,
+            "moves": "Flamethrower · Moonblast · Shadow Ball · Calm Mind",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 122,
+            "level": 62,
+            "moves": "Energy Ball · Psychic · Hypnosis · Thunderbolt",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 398,
+            "level": 62,
+            "moves": "Quick Attack · Brave Bird · Close Combat · Roost",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 395,
+            "level": 63,
+            "moves": "Flash Cannon · Hydro Pump · Ice Beam · Baby-Doll Eyes",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 25,
+            "level": 63,
+            "moves": "Quick Attack · Iron Tail · Volt Tackle · Play Rough",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          }
+        ],
+        "Cyndaquil": [
+          {
+            "id": 35,
+            "level": 61,
+            "moves": "Flamethrower · Moonblast · Shadow Ball · Calm Mind",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 122,
+            "level": 62,
+            "moves": "Energy Ball · Psychic · Hypnosis · Thunderbolt",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 398,
+            "level": 62,
+            "moves": "Quick Attack · Brave Bird · Close Combat · Roost",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 389,
+            "level": 63,
+            "moves": "Headlong Rush · Leaf Blade · Iron Head · Stone Edge",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 25,
+            "level": 63,
+            "moves": "Quick Attack · Iron Tail · Volt Tackle · Play Rough",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          }
+        ],
+        "Oshawott": [
+          {
+            "id": 35,
+            "level": 61,
+            "moves": "Flamethrower · Moonblast · Shadow Ball · Calm Mind",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 122,
+            "level": 62,
+            "moves": "Energy Ball · Psychic · Hypnosis · Thunderbolt",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 398,
+            "level": 62,
+            "moves": "Quick Attack · Brave Bird · Close Combat · Roost",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 392,
+            "level": 63,
+            "moves": "Raging Fury · Bulk Up · Close Combat · Thunder Punch",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 25,
+            "level": 63,
+            "moves": "Quick Attack · Iron Tail · Volt Tackle · Play Rough",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          }
+        ]
+      },
+      "plaAssistant": "Akari"
+    },
+    {
+      "id": "pla-rei-daybreak",
+      "name": "Rei",
+      "location": "Ginkgo Landing",
+      "category": "Rival",
+      "phase": "Daybreak — Requests & rematches",
+      "sprite": "rei",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Rei_(game)",
+      "note": "Request 98 — Massive Mass Outbreak in the Coastlands.",
+      "variants": {
+        "Rowlet": [
+          {
+            "id": 35,
+            "level": 60,
+            "moves": "Psychic · Moonblast · Shadow Ball",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 122,
+            "level": 61,
+            "moves": "Drain Punch · Zen Headbutt · Hypnosis",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 398,
+            "level": 61,
+            "moves": "Quick Attack · Brave Bird · Close Combat",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 394,
+            "level": 62,
+            "moves": "Baby-Doll Eyes · Liquidation · Ice Beam",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 25,
+            "level": 62,
+            "moves": "Quick Attack · Iron Tail · Volt Tackle · Play Rough",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          }
+        ],
+        "Cyndaquil": [
+          {
+            "id": 35,
+            "level": 60,
+            "moves": "Psychic · Moonblast · Shadow Ball",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 122,
+            "level": 61,
+            "moves": "Drain Punch · Zen Headbutt · Hypnosis",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 398,
+            "level": 61,
+            "moves": "Quick Attack · Brave Bird · Close Combat",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 388,
+            "level": 62,
+            "moves": "Bulldoze · Leaf Blade · Stealth Rock",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 25,
+            "level": 62,
+            "moves": "Quick Attack · Iron Tail · Volt Tackle · Play Rough",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          }
+        ],
+        "Oshawott": [
+          {
+            "id": 35,
+            "level": 60,
+            "moves": "Psychic · Moonblast · Shadow Ball",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 122,
+            "level": 61,
+            "moves": "Drain Punch · Zen Headbutt · Hypnosis",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 398,
+            "level": 61,
+            "moves": "Quick Attack · Brave Bird · Close Combat",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 391,
+            "level": 62,
+            "moves": "Flame Wheel · Nasty Plot · Thunder Punch",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 25,
+            "level": 62,
+            "moves": "Quick Attack · Iron Tail · Volt Tackle · Play Rough",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          }
+        ]
+      },
+      "plaAssistant": "Rei"
+    },
+    {
+      "id": "pla-rei-upgraded",
+      "name": "Rei",
+      "location": "Jubilife Village — Training Grounds",
+      "category": "Rival",
+      "phase": "Daybreak — Requests & rematches",
+      "sprite": "rei",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Rei_(game)",
+      "note": "After Request 98 — rematch.",
+      "variants": {
+        "Rowlet": [
+          {
+            "id": 35,
+            "level": 61,
+            "moves": "Flamethrower · Moonblast · Shadow Ball · Calm Mind",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 122,
+            "level": 62,
+            "moves": "Energy Ball · Psychic · Hypnosis · Thunderbolt",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 398,
+            "level": 62,
+            "moves": "Quick Attack · Brave Bird · Close Combat · Roost",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 395,
+            "level": 63,
+            "moves": "Flash Cannon · Hydro Pump · Ice Beam · Baby-Doll Eyes",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 25,
+            "level": 63,
+            "moves": "Quick Attack · Iron Tail · Volt Tackle · Play Rough",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          }
+        ],
+        "Cyndaquil": [
+          {
+            "id": 35,
+            "level": 61,
+            "moves": "Flamethrower · Moonblast · Shadow Ball · Calm Mind",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 122,
+            "level": 62,
+            "moves": "Energy Ball · Psychic · Hypnosis · Thunderbolt",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 398,
+            "level": 62,
+            "moves": "Quick Attack · Brave Bird · Close Combat · Roost",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 389,
+            "level": 63,
+            "moves": "Headlong Rush · Leaf Blade · Iron Head · Stone Edge",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 25,
+            "level": 63,
+            "moves": "Quick Attack · Iron Tail · Volt Tackle · Play Rough",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          }
+        ],
+        "Oshawott": [
+          {
+            "id": 35,
+            "level": 61,
+            "moves": "Flamethrower · Moonblast · Shadow Ball · Calm Mind",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 122,
+            "level": 62,
+            "moves": "Energy Ball · Psychic · Hypnosis · Thunderbolt",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 398,
+            "level": 62,
+            "moves": "Quick Attack · Brave Bird · Close Combat · Roost",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 392,
+            "level": 63,
+            "moves": "Raging Fury · Bulk Up · Close Combat · Thunder Punch",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          },
+          {
+            "id": 25,
+            "level": 63,
+            "moves": "Quick Attack · Iron Tail · Volt Tackle · Play Rough",
+            "ability": "Not used in PLA",
+            "item": "Not used in PLA"
+          }
+        ]
+      },
+      "plaAssistant": "Rei"
+    },
+    {
+      "id": "pla-adaman-daybreak",
+      "name": "Adaman",
+      "location": "Ginkgo Landing",
+      "category": "Clan",
+      "phase": "Daybreak — Requests & rematches",
+      "sprite": "adaman",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Adaman",
+      "note": "Request 106; use Origin Forme Dialga only.",
+      "team": [
+        {
+          "id": 470,
+          "level": 65,
+          "moves": "Quick Attack · Baby-Doll Eyes · Leaf Blade",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 197,
+          "level": 34,
+          "moves": "Quick Attack · Baby-Doll Eyes · Dark Pulse",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 134,
+          "level": 34,
+          "moves": "Quick Attack · Baby-Doll Eyes · Aqua Tail",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-irida-daybreak",
+      "name": "Irida",
+      "location": "Diamond Settlement",
+      "category": "Clan",
+      "phase": "Daybreak — Requests & rematches",
+      "sprite": "irida",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Irida",
+      "note": "Request 107; use Origin Forme Palkia only.",
+      "team": [
+        {
+          "id": 471,
+          "level": 65,
+          "moves": "Quick Attack · Baby-Doll Eyes · Ice Beam",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 196,
+          "level": 34,
+          "moves": "Quick Attack · Baby-Doll Eyes · Psychic",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 136,
+          "level": 34,
+          "moves": "Quick Attack · Baby-Doll Eyes · Flamethrower",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-ress-request",
+      "name": "Ress",
+      "location": "Jubilife Village — Front Gate",
+      "category": "Postgame",
+      "phase": "Daybreak — Requests & rematches",
+      "sprite": "securitycorps",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Ress",
+      "note": "Request 104 — all three Pokémon are sent out together.",
+      "team": [
+        {
+          "id": 399,
+          "level": 63,
+          "moves": "Thunderbolt · Ice Beam · Shadow Ball · Swift",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 396,
+          "level": 63,
+          "moves": "Quick Attack · Air Slash · Roost · Ominous Wind",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 403,
+          "level": 63,
+          "moves": "Fire Fang · Play Rough · Crunch · Iron Tail",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-glalie-request",
+      "name": "Alpha Glalie",
+      "location": "Arena’s Approach",
+      "category": "Special",
+      "phase": "Daybreak — Requests & rematches",
+      "sprite": "alpha glalie",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pokémon_in_Pokémon_Legends:_Arceus",
+      "note": "Request 86; defend Zeke. May catch.",
+      "pokemonPortrait": 362,
+      "storyBoss": true,
+      "team": [
+        {
+          "id": 362,
+          "level": 64,
+          "moves": "Iron Head · Blizzard · Icicle Crash · Crunch",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-galaxy-team-1-zisu",
+      "name": "Zisu",
+      "location": "Training Grounds — Galaxy Team",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Galaxy Team — Tier 1",
+      "sprite": "zisu",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 78,
+          "level": 62,
+          "moves": "Flare Blitz · Double-Edge",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 428,
+          "level": 62,
+          "moves": "Play Rough · Close Combat",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 392,
+          "level": 63,
+          "moves": "Nasty Plot · Raging Fury · Double-Edge",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-galaxy-team-1-beni",
+      "name": "Beni",
+      "location": "Training Grounds — Galaxy Team",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Galaxy Team — Tier 1",
+      "sprite": "beni",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 429,
+          "level": 63,
+          "moves": "Shadow Ball · Power Gem · Extrasensory",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 282,
+          "level": 64,
+          "moves": "Dazzling Gleam · Psychic · Mystical Fire",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 475,
+          "level": 64,
+          "moves": "Drain Punch · Psycho Cut · Thunder Punch",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-galaxy-team-1-kamado",
+      "name": "Kamado",
+      "location": "Training Grounds — Galaxy Team",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Galaxy Team — Tier 1",
+      "sprite": "kamado",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 76,
+          "level": 64,
+          "moves": "Iron Head · Stone Edge · Bulldoze",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 214,
+          "level": 64,
+          "moves": "Close Combat · Pin Missile · Aerial Ace",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 143,
+          "level": 65,
+          "moves": "Zen Headbutt · High Horsepower · Giga Impact · Fire Punch",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-galaxy-team-2-zisu",
+      "name": "Zisu",
+      "location": "Training Grounds — Galaxy Team",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Galaxy Team — Tier 2",
+      "sprite": "zisu",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 78,
+          "level": 64,
+          "moves": "Flare Blitz · Hypnosis · Double-Edge",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 428,
+          "level": 65,
+          "moves": "Double Hit · Play Rough · Close Combat",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 392,
+          "level": 65,
+          "moves": "Nasty Plot · Raging Fury · Double-Edge · Mach Punch",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-galaxy-team-2-beni",
+      "name": "Beni",
+      "location": "Training Grounds — Galaxy Team",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Galaxy Team — Tier 2",
+      "sprite": "beni",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 407,
+          "level": 65,
+          "moves": "Venoshock · Petal Dance · Dazzling Gleam",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 462,
+          "level": 65,
+          "moves": "Flash Cannon · Thunderbolt · Thunder Wave",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 475,
+          "level": 66,
+          "moves": "Swords Dance · Drain Punch · Psycho Cut · Thunder Punch",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-galaxy-team-2-kamado",
+      "name": "Kamado",
+      "location": "Training Grounds — Galaxy Team",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Galaxy Team — Tier 2",
+      "sprite": "kamado",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 76,
+          "level": 67,
+          "moves": "Iron Head · Stone Edge · Bulldoze",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 214,
+          "level": 67,
+          "moves": "Close Combat · Pin Missile · Aerial Ace · Swords Dance",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 143,
+          "level": 68,
+          "moves": "Zen Headbutt · High Horsepower · Giga Impact · Fire Punch",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-galaxy-team-3-zisu",
+      "name": "Zisu",
+      "location": "Training Grounds — Galaxy Team",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Galaxy Team — Tier 3",
+      "sprite": "zisu",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 78,
+          "level": 67,
+          "moves": "Flare Blitz · Hypnosis · Wild Charge",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 208,
+          "level": 67,
+          "moves": "Stealth Rock · Iron Head · High Horsepower",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 428,
+          "level": 68,
+          "moves": "Double Hit · Play Rough · Close Combat",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 392,
+          "level": 68,
+          "moves": "Bulk Up · Raging Fury · Double-Edge · Mach Punch",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-galaxy-team-3-beni",
+      "name": "Beni",
+      "location": "Training Grounds — Galaxy Team",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Galaxy Team — Tier 3",
+      "sprite": "beni",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 407,
+          "level": 68,
+          "moves": "Venoshock · Petal Dance · Dazzling Gleam · Poison Powder",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 462,
+          "level": 68,
+          "moves": "Flash Cannon · Thunderbolt · Thunder Wave · Hyper Beam",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 282,
+          "level": 69,
+          "moves": "Calm Mind · Aura Sphere · Moonblast · Mystical Fire",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 475,
+          "level": 69,
+          "moves": "Bulk Up · Drain Punch · Psycho Cut · Ice Punch",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-galaxy-team-3-kamado",
+      "name": "Kamado",
+      "location": "Training Grounds — Galaxy Team",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Galaxy Team — Tier 3",
+      "sprite": "kamado",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 76,
+          "level": 69,
+          "moves": "Iron Head · Stone Edge · Thunder Punch · Bulldoze",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 214,
+          "level": 69,
+          "moves": "Close Combat · Pin Missile · Aerial Ace · Swords Dance",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 901,
+          "level": 69,
+          "moves": "Play Rough · Baby-Doll Eyes · High Horsepower · Ice Punch",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 143,
+          "level": 70,
+          "moves": "Zen Headbutt · High Horsepower · Giga Impact · Fire Punch",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-galaxy-team-4-zisu",
+      "name": "Zisu",
+      "location": "Training Grounds — Galaxy Team",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Galaxy Team — Tier 4",
+      "sprite": "zisu",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 78,
+          "level": 70,
+          "moves": "Flare Blitz · Hypnosis · Wild Charge · Iron Tail",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 208,
+          "level": 71,
+          "moves": "Stealth Rock · Iron Head · High Horsepower · Ice Fang",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 428,
+          "level": 71,
+          "moves": "Double Hit · Play Rough · Close Combat · Giga Impact",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 392,
+          "level": 72,
+          "moves": "Bulk Up · Raging Fury · Stone Edge · Mach Punch",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-galaxy-team-4-beni",
+      "name": "Beni",
+      "location": "Training Grounds — Galaxy Team",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Galaxy Team — Tier 4",
+      "sprite": "beni",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 407,
+          "level": 72,
+          "moves": "Venoshock · Petal Dance · Dazzling Gleam · Stun Spore",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 462,
+          "level": 72,
+          "moves": "Flash Cannon · Thunder · Thunder Wave · Hyper Beam",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 282,
+          "level": 73,
+          "moves": "Calm Mind · Psychic · Moonblast · Recover",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 475,
+          "level": 73,
+          "moves": "Bulk Up · Drain Punch · Psycho Cut · Ice Punch",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-galaxy-team-4-kamado",
+      "name": "Kamado",
+      "location": "Training Grounds — Galaxy Team",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Galaxy Team — Tier 4",
+      "sprite": "kamado",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 76,
+          "level": 73,
+          "moves": "Iron Head · Stone Edge · Thunder Punch · Earth Power",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 214,
+          "level": 74,
+          "moves": "Close Combat · Megahorn · Aerial Ace · Swords Dance",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 901,
+          "level": 74,
+          "moves": "Play Rough · Baby-Doll Eyes · Headlong Rush · Ice Punch",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 143,
+          "level": 75,
+          "moves": "Zen Headbutt · High Horsepower · Giga Impact · Fire Punch",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-galaxy-team-5-zisu",
+      "name": "Zisu",
+      "location": "Training Grounds — Galaxy Team",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Galaxy Team — Tier 5+",
+      "sprite": "zisu",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 78,
+          "level": 75,
+          "moves": "Flare Blitz · Hypnosis · Wild Charge · Iron Tail",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 208,
+          "level": 75,
+          "moves": "Stealth Rock · Iron Head · High Horsepower · Ice Fang",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 428,
+          "level": 75,
+          "moves": "Double Hit · Play Rough · Close Combat · Giga Impact",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 426,
+          "level": 76,
+          "moves": "Calm Mind · Hypnosis · Hex · Thunderbolt",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 392,
+          "level": 76,
+          "moves": "Bulk Up · Raging Fury · Stone Edge · Mach Punch",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-galaxy-team-5-beni",
+      "name": "Beni",
+      "location": "Training Grounds — Galaxy Team",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Galaxy Team — Tier 5+",
+      "sprite": "beni",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 407,
+          "level": 76,
+          "moves": "Venoshock · Petal Dance · Dazzling Gleam · Stun Spore",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 462,
+          "level": 76,
+          "moves": "Flash Cannon · Thunder · Thunder Wave · Hyper Beam",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 903,
+          "level": 76,
+          "moves": "Dire Claw · Bulk Up · Shadow Claw · X-Scissor",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 282,
+          "level": 77,
+          "moves": "Calm Mind · Psychic · Moonblast · Recover",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 475,
+          "level": 77,
+          "moves": "Bulk Up · Drain Punch · Psycho Cut · Leaf Blade",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-galaxy-team-5-kamado",
+      "name": "Kamado",
+      "location": "Training Grounds — Galaxy Team",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Galaxy Team — Tier 5+",
+      "sprite": "kamado",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 76,
+          "level": 77,
+          "moves": "Iron Head · Stone Edge · Thunder Punch · Earth Power",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 214,
+          "level": 77,
+          "moves": "Close Combat · Megahorn · Aerial Ace · Swords Dance",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 476,
+          "level": 78,
+          "moves": "Stone Edge · Iron Head · Stealth Rock · Thunderbolt",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 901,
+          "level": 78,
+          "moves": "Play Rough · Baby-Doll Eyes · Headlong Rush · Ice Punch",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 143,
+          "level": 79,
+          "moves": "Zen Headbutt · High Horsepower · Giga Impact · Fire Punch",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-diamond-clan-1-arezu",
+      "name": "Arezu",
+      "location": "Training Grounds — Diamond Clan",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Diamond Clan — Tier 1",
+      "sprite": "arezu",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 549,
+          "level": 63,
+          "moves": "Drain Punch · Petal Dance · Poison Jab",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Hisuian Lilligant",
+          "spriteId": 10236
+        },
+        {
+          "id": 436,
+          "level": 32,
+          "moves": "Hex · Confusion",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-diamond-clan-1-melli",
+      "name": "Melli",
+      "location": "Training Grounds — Diamond Clan",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Diamond Clan — Tier 1",
+      "sprite": "melli",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 435,
+          "level": 64,
+          "moves": "Poison Jab · Night Slash · Flamethrower",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 42,
+          "level": 33,
+          "moves": "Hypnosis · Gust",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-diamond-clan-1-adaman",
+      "name": "Adaman",
+      "location": "Training Grounds — Diamond Clan",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Diamond Clan — Tier 1",
+      "sprite": "adaman",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 470,
+          "level": 65,
+          "moves": "Quick Attack · Baby-Doll Eyes · Leaf Blade",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 197,
+          "level": 34,
+          "moves": "Quick Attack · Baby-Doll Eyes · Dark Pulse",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 134,
+          "level": 34,
+          "moves": "Quick Attack · Baby-Doll Eyes · Aqua Tail",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-diamond-clan-2-arezu",
+      "name": "Arezu",
+      "location": "Training Grounds — Diamond Clan",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Diamond Clan — Tier 2",
+      "sprite": "arezu",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 549,
+          "level": 65,
+          "moves": "Drain Punch · Petal Dance · Poison Jab",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Hisuian Lilligant",
+          "spriteId": 10236
+        },
+        {
+          "id": 437,
+          "level": 34,
+          "moves": "Hex · Confusion · Hypnosis",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-diamond-clan-2-melli",
+      "name": "Melli",
+      "location": "Training Grounds — Diamond Clan",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Diamond Clan — Tier 2",
+      "sprite": "melli",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 435,
+          "level": 66,
+          "moves": "Sludge Bomb · Night Slash · Flamethrower",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 42,
+          "level": 36,
+          "moves": "Hypnosis · Air Cutter · Leech Life",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-diamond-clan-2-adaman",
+      "name": "Adaman",
+      "location": "Training Grounds — Diamond Clan",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Diamond Clan — Tier 2",
+      "sprite": "adaman",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 470,
+          "level": 67,
+          "moves": "Quick Attack · Calm Mind · Leaf Blade · Iron Tail",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 197,
+          "level": 37,
+          "moves": "Quick Attack · Baby-Doll Eyes · Dark Pulse",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 134,
+          "level": 37,
+          "moves": "Quick Attack · Baby-Doll Eyes · Aqua Tail",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-diamond-clan-3-arezu",
+      "name": "Arezu",
+      "location": "Training Grounds — Diamond Clan",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Diamond Clan — Tier 3",
+      "sprite": "arezu",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 549,
+          "level": 68,
+          "moves": "Drain Punch · Leaf Blade · Poison Jab · Victory Dance",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Hisuian Lilligant",
+          "spriteId": 10236
+        },
+        {
+          "id": 437,
+          "level": 40,
+          "moves": "Hex · Extrasensory · Hypnosis",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 432,
+          "level": 40,
+          "moves": "Slash · Night Slash",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-diamond-clan-3-melli",
+      "name": "Melli",
+      "location": "Training Grounds — Diamond Clan",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Diamond Clan — Tier 3",
+      "sprite": "melli",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 435,
+          "level": 69,
+          "moves": "Sludge Bomb · Night Slash · Flamethrower · Iron Tail",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 452,
+          "level": 41,
+          "moves": "Venoshock · Bite · Rock Smash",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 42,
+          "level": 42,
+          "moves": "Hypnosis · Air Slash · Leech Life",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-diamond-clan-3-adaman",
+      "name": "Adaman",
+      "location": "Training Grounds — Diamond Clan",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Diamond Clan — Tier 3",
+      "sprite": "adaman",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 470,
+          "level": 70,
+          "moves": "X-Scissor · Calm Mind · Leaf Blade · Iron Tail",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 197,
+          "level": 44,
+          "moves": "Quick Attack · Baby-Doll Eyes · Dark Pulse · Shadow Ball",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 134,
+          "level": 44,
+          "moves": "Quick Attack · Baby-Doll Eyes · Aqua Tail · Icy Wind",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-diamond-clan-4-arezu",
+      "name": "Arezu",
+      "location": "Training Grounds — Diamond Clan",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Diamond Clan — Tier 4",
+      "sprite": "arezu",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 549,
+          "level": 71,
+          "moves": "Drain Punch · Leaf Blade · Poison Jab · Victory Dance",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Hisuian Lilligant",
+          "spriteId": 10236
+        },
+        {
+          "id": 437,
+          "level": 45,
+          "moves": "Hex · Psychic · Hypnosis · Flash Cannon",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 432,
+          "level": 45,
+          "moves": "Slash · Night Slash · Play Rough",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-diamond-clan-4-melli",
+      "name": "Melli",
+      "location": "Training Grounds — Diamond Clan",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Diamond Clan — Tier 4",
+      "sprite": "melli",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 435,
+          "level": 72,
+          "moves": "Sludge Bomb · Night Slash · Flamethrower · Iron Tail",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 452,
+          "level": 46,
+          "moves": "Venoshock · Bite · Rock Smash · X-Scissor",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 42,
+          "level": 47,
+          "moves": "Hypnosis · Air Slash · Leech Life · Shadow Ball",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-diamond-clan-4-adaman",
+      "name": "Adaman",
+      "location": "Training Grounds — Diamond Clan",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Diamond Clan — Tier 4",
+      "sprite": "adaman",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 470,
+          "level": 73,
+          "moves": "X-Scissor · Calm Mind · Leaf Blade · Iron Tail",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 197,
+          "level": 48,
+          "moves": "Quick Attack · Baby-Doll Eyes · Dark Pulse · Shadow Ball",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 134,
+          "level": 48,
+          "moves": "Quick Attack · Baby-Doll Eyes · Aqua Tail · Ice Beam",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-diamond-clan-5-arezu",
+      "name": "Arezu",
+      "location": "Training Grounds — Diamond Clan",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Diamond Clan — Tier 5+",
+      "sprite": "arezu",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 549,
+          "level": 73,
+          "moves": "Drain Punch · Leaf Blade · Poison Jab · Victory Dance",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Hisuian Lilligant",
+          "spriteId": 10236
+        },
+        {
+          "id": 437,
+          "level": 47,
+          "moves": "Hex · Psychic · Hypnosis · Flash Cannon",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 432,
+          "level": 47,
+          "moves": "Slash · Night Slash · Play Rough · Aerial Ace",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-diamond-clan-5-melli",
+      "name": "Melli",
+      "location": "Training Grounds — Diamond Clan",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Diamond Clan — Tier 5+",
+      "sprite": "melli",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 435,
+          "level": 74,
+          "moves": "Sludge Bomb · Night Slash · Flamethrower · Iron Tail",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 452,
+          "level": 47,
+          "moves": "Venoshock · Thunder Fang · Rock Smash · Ice Fang",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 42,
+          "level": 48,
+          "moves": "Hypnosis · Air Slash · Leech Life · Shadow Ball",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-diamond-clan-5-adaman",
+      "name": "Adaman",
+      "location": "Training Grounds — Diamond Clan",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Diamond Clan — Tier 5+",
+      "sprite": "adaman",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 470,
+          "level": 75,
+          "moves": "X-Scissor · Calm Mind · Leaf Blade · Iron Tail",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 197,
+          "level": 50,
+          "moves": "Quick Attack · Psychic · Dark Pulse · Shadow Ball",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 134,
+          "level": 50,
+          "moves": "Quick Attack · Baby-Doll Eyes · Aqua Tail · Ice Beam",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-pearl-clan-1-lian",
+      "name": "Lian",
+      "location": "Training Grounds — Pearl Clan",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Pearl Clan — Tier 1",
+      "sprite": "lian",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 705,
+          "level": 63,
+          "moves": "Iron Head · Dragon Pulse · Water Pulse",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Hisuian Sliggoo",
+          "spriteId": 10240
+        },
+        {
+          "id": 220,
+          "level": 32,
+          "moves": "Bulldoze · Icicle Crash",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-pearl-clan-1-gaeric",
+      "name": "Gaeric",
+      "location": "Training Grounds — Pearl Clan",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Pearl Clan — Tier 1",
+      "sprite": "gaeric",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 362,
+          "level": 64,
+          "moves": "Ice Beam · Crunch · Icicle Crash",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 478,
+          "level": 33,
+          "moves": "Ice Shard · Hex",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-pearl-clan-1-irida",
+      "name": "Irida",
+      "location": "Training Grounds — Pearl Clan",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Pearl Clan — Tier 1",
+      "sprite": "irida",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 471,
+          "level": 65,
+          "moves": "Quick Attack · Baby-Doll Eyes · Ice Beam",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 196,
+          "level": 34,
+          "moves": "Quick Attack · Baby-Doll Eyes · Psychic",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 136,
+          "level": 34,
+          "moves": "Quick Attack · Baby-Doll Eyes · Flamethrower",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-pearl-clan-2-lian",
+      "name": "Lian",
+      "location": "Training Grounds — Pearl Clan",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Pearl Clan — Tier 2",
+      "sprite": "lian",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 706,
+          "level": 65,
+          "moves": "Iron Head · Dragon Pulse · Water Pulse",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Hisuian Goodra",
+          "spriteId": 10241
+        },
+        {
+          "id": 221,
+          "level": 34,
+          "moves": "Bulldoze · Icicle Crash · Stealth Rock",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-pearl-clan-2-gaeric",
+      "name": "Gaeric",
+      "location": "Training Grounds — Pearl Clan",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Pearl Clan — Tier 2",
+      "sprite": "gaeric",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 362,
+          "level": 66,
+          "moves": "Ice Beam · Crunch · Bulldoze",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 478,
+          "level": 36,
+          "moves": "Ice Shard · Hex · Thunderbolt",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-pearl-clan-2-irida",
+      "name": "Irida",
+      "location": "Training Grounds — Pearl Clan",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Pearl Clan — Tier 2",
+      "sprite": "irida",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 471,
+          "level": 67,
+          "moves": "Quick Attack · Calm Mind · Ice Beam · Shadow Ball",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 196,
+          "level": 37,
+          "moves": "Quick Attack · Baby-Doll Eyes · Psychic",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 136,
+          "level": 37,
+          "moves": "Quick Attack · Baby-Doll Eyes · Flamethrower",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-pearl-clan-3-lian",
+      "name": "Lian",
+      "location": "Training Grounds — Pearl Clan",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Pearl Clan — Tier 3",
+      "sprite": "lian",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 706,
+          "level": 68,
+          "moves": "Iron Head · Dragon Pulse · Water Pulse",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Hisuian Goodra",
+          "spriteId": 10241
+        },
+        {
+          "id": 221,
+          "level": 40,
+          "moves": "High Horsepower · Icicle Crash · Stealth Rock",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 340,
+          "level": 40,
+          "moves": "Mud Bomb · Zen Headbutt",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-pearl-clan-3-gaeric",
+      "name": "Gaeric",
+      "location": "Training Grounds — Pearl Clan",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Pearl Clan — Tier 3",
+      "sprite": "gaeric",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 362,
+          "level": 69,
+          "moves": "Ice Beam · Crunch · Bulldoze · Spikes",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 713,
+          "level": 41,
+          "moves": "Bite · Iron Defense · Mountain Gale",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Hisuian Avalugg",
+          "spriteId": 10242
+        },
+        {
+          "id": 478,
+          "level": 42,
+          "moves": "Ice Fang · Hex · Thunderbolt",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-pearl-clan-3-irida",
+      "name": "Irida",
+      "location": "Training Grounds — Pearl Clan",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Pearl Clan — Tier 3",
+      "sprite": "irida",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 471,
+          "level": 70,
+          "moves": "Water Pulse · Calm Mind · Ice Beam · Shadow Ball",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 196,
+          "level": 44,
+          "moves": "Quick Attack · Baby-Doll Eyes · Psychic · Dazzling Gleam",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 136,
+          "level": 44,
+          "moves": "Quick Attack · Baby-Doll Eyes · Flamethrower · Rock Smash",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-pearl-clan-4-lian",
+      "name": "Lian",
+      "location": "Training Grounds — Pearl Clan",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Pearl Clan — Tier 4",
+      "sprite": "lian",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 706,
+          "level": 71,
+          "moves": "Iron Head · Dragon Pulse · Hydro Pump · Shelter",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Hisuian Goodra",
+          "spriteId": 10241
+        },
+        {
+          "id": 473,
+          "level": 45,
+          "moves": "High Horsepower · Icicle Crash · Stealth Rock",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 340,
+          "level": 45,
+          "moves": "Mud Bomb · Zen Headbutt · Aqua Tail · Aerial Ace",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-pearl-clan-4-gaeric",
+      "name": "Gaeric",
+      "location": "Training Grounds — Pearl Clan",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Pearl Clan — Tier 4",
+      "sprite": "gaeric",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 362,
+          "level": 72,
+          "moves": "Blizzard · Crunch · Bulldoze · Spikes",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 713,
+          "level": 46,
+          "moves": "Crunch · Iron Defense · Mountain Gale · Rock Slide",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Hisuian Avalugg",
+          "spriteId": 10242
+        },
+        {
+          "id": 478,
+          "level": 47,
+          "moves": "Ice Fang · Hex · Thunderbolt · Water Pulse",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-pearl-clan-4-irida",
+      "name": "Irida",
+      "location": "Training Grounds — Pearl Clan",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Pearl Clan — Tier 4",
+      "sprite": "irida",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 471,
+          "level": 73,
+          "moves": "Water Pulse · Calm Mind · Ice Beam · Shadow Ball",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 196,
+          "level": 48,
+          "moves": "Quick Attack · Baby-Doll Eyes · Psychic · Dazzling Gleam",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 136,
+          "level": 48,
+          "moves": "Quick Attack · Baby-Doll Eyes · Flamethrower · Rock Smash",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-pearl-clan-5-lian",
+      "name": "Lian",
+      "location": "Training Grounds — Pearl Clan",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Pearl Clan — Tier 5+",
+      "sprite": "lian",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 706,
+          "level": 73,
+          "moves": "Iron Head · Dragon Pulse · Hydro Pump · Shelter",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Hisuian Goodra",
+          "spriteId": 10241
+        },
+        {
+          "id": 473,
+          "level": 47,
+          "moves": "High Horsepower · Icicle Crash · Stealth Rock · Stone Edge",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 340,
+          "level": 47,
+          "moves": "Mud Bomb · Zen Headbutt · Aqua Tail · Aerial Ace",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-pearl-clan-5-gaeric",
+      "name": "Gaeric",
+      "location": "Training Grounds — Pearl Clan",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Pearl Clan — Tier 5+",
+      "sprite": "gaeric",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 362,
+          "level": 74,
+          "moves": "Blizzard · Crunch · Bulldoze · Iron Head",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 713,
+          "level": 47,
+          "moves": "Crunch · Iron Defense · Mountain Gale · Rock Slide",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA",
+          "displayName": "Hisuian Avalugg",
+          "spriteId": 10242
+        },
+        {
+          "id": 478,
+          "level": 48,
+          "moves": "Ice Fang · Shadow Ball · Thunderbolt · Water Pulse",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-tenacity-pearl-clan-5-irida",
+      "name": "Irida",
+      "location": "Training Grounds — Pearl Clan",
+      "category": "Facility",
+      "phase": "Daybreak — Path of Tenacity: Pearl Clan — Tier 5+",
+      "sprite": "irida",
+      "source": "https://www.serebii.net/legendsarceus/pathoftenacity.shtml",
+      "note": "Three consecutive battles without healing. Each trainer sends out all Pokémon at once.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 471,
+          "level": 75,
+          "moves": "Water Pulse · Calm Mind · Ice Beam · Shadow Ball",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 196,
+          "level": 50,
+          "moves": "Quick Attack · Baby-Doll Eyes · Psychic · Dazzling Gleam",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        },
+        {
+          "id": 136,
+          "level": 50,
+          "moves": "Quick Attack · Iron Tail · Flamethrower · Rock Smash",
+          "ability": "Not used in PLA",
+          "item": "Not used in PLA"
+        }
+      ]
+    },
+    {
+      "id": "pla-solitude",
+      "name": "Path of Solitude",
+      "location": "Jubilife Village — Training Grounds",
+      "category": "Facility",
+      "phase": "Facility references",
+      "sprite": "path of solitude",
+      "source": "https://www.serebii.net/legendsarceus/pathofsolitude.shtml",
+      "note": "Species-specific one-Pokémon challenge; reference lists each opponent and moveset.",
+      "referenceOnly": true,
+      "noPortrait": true
+    },
+    {
+      "id": "pla-reverie",
+      "name": "Eternal Battle Reverie",
+      "location": "Hall of Origin",
+      "category": "Facility",
+      "phase": "Facility references",
+      "sprite": "eternal battle reverie",
+      "source": "https://www.serebii.net/legendsarceus/eternalbattle.shtml",
+      "note": "Variable dream-battle opponents; use reference for opponent pools.",
+      "referenceOnly": true,
+      "noPortrait": true
+    },
+    {
+      "id": "pla-bandits",
+      "name": "Miss Fortune Sisters — roaming",
+      "location": "Hisui",
+      "category": "Facility",
+      "phase": "Facility references",
+      "sprite": "miss fortune sisters — roaming",
+      "source": "https://www.serebii.net/legendsarceus/missfortune.shtml",
+      "note": "Repeatable roaming teams scale with progression; open reference for every level tier.",
+      "referenceOnly": true,
+      "noPortrait": true
+    }
+  ]
+}

@@ -17375,5 +17375,617 @@
       "location": "Route 210 — Dragon-type Pokémon",
       "cost": "Free"
     }
+  ],
+  "24": [
+    {
+      "id": "tutor-falseswipe",
+      "kind": "Tutor",
+      "name": "False Swipe",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽200",
+      "note": "Survey Corps Rank 1; Seed of Mastery for immediate mastery.",
+      "type": "Normal",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-firefang",
+      "kind": "Tutor",
+      "name": "Fire Fang",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽500",
+      "note": "Survey Corps Rank 1; Seed of Mastery for immediate mastery.",
+      "type": "Fire",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-thunderfang",
+      "kind": "Tutor",
+      "name": "Thunder Fang",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽500",
+      "note": "Survey Corps Rank 1; Seed of Mastery for immediate mastery.",
+      "type": "Electric",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-icefang",
+      "kind": "Tutor",
+      "name": "Ice Fang",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽500",
+      "note": "Survey Corps Rank 1; Seed of Mastery for immediate mastery.",
+      "type": "Ice",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-iceball",
+      "kind": "Tutor",
+      "name": "Ice Ball",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽500",
+      "note": "Survey Corps Rank 1; Seed of Mastery for immediate mastery.",
+      "type": "Ice",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-rocksmash",
+      "kind": "Tutor",
+      "name": "Rock Smash",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽500",
+      "note": "Survey Corps Rank 1; Seed of Mastery for immediate mastery.",
+      "type": "Fighting",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-spikes",
+      "kind": "Tutor",
+      "name": "Spikes",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽500",
+      "note": "Survey Corps Rank 1; Seed of Mastery for immediate mastery.",
+      "type": "Ground",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-bulldoze",
+      "kind": "Tutor",
+      "name": "Bulldoze",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽500",
+      "note": "Survey Corps Rank 1; Seed of Mastery for immediate mastery.",
+      "type": "Ground",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-aerialace",
+      "kind": "Tutor",
+      "name": "Aerial Ace",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽500",
+      "note": "Survey Corps Rank 1; Seed of Mastery for immediate mastery.",
+      "type": "Flying",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-stealthrock",
+      "kind": "Tutor",
+      "name": "Stealth Rock",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽1,000",
+      "note": "Survey Corps Rank 1; Seed of Mastery for immediate mastery.",
+      "type": "Rock",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-swift",
+      "kind": "Tutor",
+      "name": "Swift",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽1,000",
+      "note": "Survey Corps Rank 1; Seed of Mastery for immediate mastery.",
+      "type": "Normal",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-triattack",
+      "kind": "Tutor",
+      "name": "Tri Attack",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽1,000",
+      "note": "Survey Corps Rank 1; Seed of Mastery for immediate mastery.",
+      "type": "Normal",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-magicalleaf",
+      "kind": "Tutor",
+      "name": "Magical Leaf",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽1,000",
+      "note": "Survey Corps Rank 1; Seed of Mastery for immediate mastery.",
+      "type": "Grass",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-ominouswind",
+      "kind": "Tutor",
+      "name": "Ominous Wind",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽1,000",
+      "note": "Survey Corps Rank 1; Seed of Mastery for immediate mastery.",
+      "type": "Ghost",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-powershift",
+      "kind": "Tutor",
+      "name": "Power Shift",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽1,000",
+      "note": "Survey Corps Rank 1; Seed of Mastery for immediate mastery.",
+      "type": "Normal",
+      "category": "Status"
+    },
+    {
+      "id": "tutor-focusenergy",
+      "kind": "Tutor",
+      "name": "Focus Energy",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽1,000",
+      "note": "Survey Corps Rank 1; Seed of Mastery for immediate mastery.",
+      "type": "Normal",
+      "category": "Status"
+    },
+    {
+      "id": "tutor-bulkup",
+      "kind": "Tutor",
+      "name": "Bulk Up",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽1,500",
+      "note": "Survey Corps Rank 1; Seed of Mastery for immediate mastery.",
+      "type": "Fighting",
+      "category": "Status"
+    },
+    {
+      "id": "tutor-calmmind",
+      "kind": "Tutor",
+      "name": "Calm Mind",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽1,500",
+      "note": "Survey Corps Rank 1; Seed of Mastery for immediate mastery.",
+      "type": "Psychic",
+      "category": "Status"
+    },
+    {
+      "id": "tutor-rest",
+      "kind": "Tutor",
+      "name": "Rest",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽1,500",
+      "note": "Survey Corps Rank 1; Seed of Mastery for immediate mastery.",
+      "type": "Psychic",
+      "category": "Status"
+    },
+    {
+      "id": "tutor-babydolleyes",
+      "kind": "Tutor",
+      "name": "Baby-Doll Eyes",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽1,500",
+      "note": "Survey Corps Rank 1; Seed of Mastery for immediate mastery.",
+      "type": "Fairy",
+      "category": "Status"
+    },
+    {
+      "id": "tutor-firepunch",
+      "kind": "Tutor",
+      "name": "Fire Punch",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽2,000",
+      "note": "Survey Corps Rank 3; Seed of Mastery for immediate mastery.",
+      "type": "Fire",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-thunderpunch",
+      "kind": "Tutor",
+      "name": "Thunder Punch",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽2,000",
+      "note": "Survey Corps Rank 3; Seed of Mastery for immediate mastery.",
+      "type": "Electric",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-icepunch",
+      "kind": "Tutor",
+      "name": "Ice Punch",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽2,000",
+      "note": "Survey Corps Rank 3; Seed of Mastery for immediate mastery.",
+      "type": "Ice",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-drainpunch",
+      "kind": "Tutor",
+      "name": "Drain Punch",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽2,000",
+      "note": "Survey Corps Rank 3; Seed of Mastery for immediate mastery.",
+      "type": "Fighting",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-poisonjab",
+      "kind": "Tutor",
+      "name": "Poison Jab",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽2,000",
+      "note": "Survey Corps Rank 3; Seed of Mastery for immediate mastery.",
+      "type": "Poison",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-psychocut",
+      "kind": "Tutor",
+      "name": "Psycho Cut",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽2,000",
+      "note": "Survey Corps Rank 3; Seed of Mastery for immediate mastery.",
+      "type": "Psychic",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-zenheadbutt",
+      "kind": "Tutor",
+      "name": "Zen Headbutt",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽2,000",
+      "note": "Survey Corps Rank 3; Seed of Mastery for immediate mastery.",
+      "type": "Psychic",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-leechlife",
+      "kind": "Tutor",
+      "name": "Leech Life",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽2,000",
+      "note": "Survey Corps Rank 3; Seed of Mastery for immediate mastery.",
+      "type": "Bug",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-xscissor",
+      "kind": "Tutor",
+      "name": "X-Scissor",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽2,000",
+      "note": "Survey Corps Rank 3; Seed of Mastery for immediate mastery.",
+      "type": "Bug",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-rockslide",
+      "kind": "Tutor",
+      "name": "Rock Slide",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽2,000",
+      "note": "Survey Corps Rank 3; Seed of Mastery for immediate mastery.",
+      "type": "Rock",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-shadowclaw",
+      "kind": "Tutor",
+      "name": "Shadow Claw",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽2,000",
+      "note": "Survey Corps Rank 3; Seed of Mastery for immediate mastery.",
+      "type": "Ghost",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-ironhead",
+      "kind": "Tutor",
+      "name": "Iron Head",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽2,000",
+      "note": "Survey Corps Rank 3; Seed of Mastery for immediate mastery.",
+      "type": "Steel",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-irontail",
+      "kind": "Tutor",
+      "name": "Iron Tail",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽2,000",
+      "note": "Survey Corps Rank 3; Seed of Mastery for immediate mastery.",
+      "type": "Steel",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-mysticalfire",
+      "kind": "Tutor",
+      "name": "Mystical Fire",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽2,000",
+      "note": "Survey Corps Rank 3; Seed of Mastery for immediate mastery.",
+      "type": "Fire",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-waterpulse",
+      "kind": "Tutor",
+      "name": "Water Pulse",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽2,000",
+      "note": "Survey Corps Rank 3; Seed of Mastery for immediate mastery.",
+      "type": "Water",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-chargebeam",
+      "kind": "Tutor",
+      "name": "Charge Beam",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽2,000",
+      "note": "Survey Corps Rank 3; Seed of Mastery for immediate mastery.",
+      "type": "Electric",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-energyball",
+      "kind": "Tutor",
+      "name": "Energy Ball",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽2,000",
+      "note": "Survey Corps Rank 3; Seed of Mastery for immediate mastery.",
+      "type": "Grass",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-icywind",
+      "kind": "Tutor",
+      "name": "Icy Wind",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽2,000",
+      "note": "Survey Corps Rank 3; Seed of Mastery for immediate mastery.",
+      "type": "Ice",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-sludgebomb",
+      "kind": "Tutor",
+      "name": "Sludge Bomb",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽2,000",
+      "note": "Survey Corps Rank 3; Seed of Mastery for immediate mastery.",
+      "type": "Poison",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-earthpower",
+      "kind": "Tutor",
+      "name": "Earth Power",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽2,000",
+      "note": "Survey Corps Rank 3; Seed of Mastery for immediate mastery.",
+      "type": "Ground",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-shadowball",
+      "kind": "Tutor",
+      "name": "Shadow Ball",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽2,000",
+      "note": "Survey Corps Rank 3; Seed of Mastery for immediate mastery.",
+      "type": "Ghost",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-snarl",
+      "kind": "Tutor",
+      "name": "Snarl",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽2,000",
+      "note": "Survey Corps Rank 3; Seed of Mastery for immediate mastery.",
+      "type": "Dark",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-flashcannon",
+      "kind": "Tutor",
+      "name": "Flash Cannon",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽2,000",
+      "note": "Survey Corps Rank 3; Seed of Mastery for immediate mastery.",
+      "type": "Steel",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-dazzlinggleam",
+      "kind": "Tutor",
+      "name": "Dazzling Gleam",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽2,000",
+      "note": "Survey Corps Rank 3; Seed of Mastery for immediate mastery.",
+      "type": "Fairy",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-gigaimpact",
+      "kind": "Tutor",
+      "name": "Giga Impact",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽4,000",
+      "note": "Survey Corps Rank 6; Seed of Mastery for immediate mastery.",
+      "type": "Normal",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-aquatail",
+      "kind": "Tutor",
+      "name": "Aqua Tail",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽3,000",
+      "note": "Survey Corps Rank 6; Seed of Mastery for immediate mastery.",
+      "type": "Water",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-wildcharge",
+      "kind": "Tutor",
+      "name": "Wild Charge",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽3,000",
+      "note": "Survey Corps Rank 6; Seed of Mastery for immediate mastery.",
+      "type": "Electric",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-highhorsepower",
+      "kind": "Tutor",
+      "name": "High Horsepower",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽3,000",
+      "note": "Survey Corps Rank 6; Seed of Mastery for immediate mastery.",
+      "type": "Ground",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-megahorn",
+      "kind": "Tutor",
+      "name": "Megahorn",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽3,000",
+      "note": "Survey Corps Rank 6; Seed of Mastery for immediate mastery.",
+      "type": "Bug",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-stoneedge",
+      "kind": "Tutor",
+      "name": "Stone Edge",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽3,000",
+      "note": "Survey Corps Rank 6; Seed of Mastery for immediate mastery.",
+      "type": "Rock",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-outrage",
+      "kind": "Tutor",
+      "name": "Outrage",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽3,000",
+      "note": "Survey Corps Rank 6; Seed of Mastery for immediate mastery.",
+      "type": "Dragon",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-playrough",
+      "kind": "Tutor",
+      "name": "Play Rough",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽3,000",
+      "note": "Survey Corps Rank 6; Seed of Mastery for immediate mastery.",
+      "type": "Fairy",
+      "category": "Physical"
+    },
+    {
+      "id": "tutor-hyperbeam",
+      "kind": "Tutor",
+      "name": "Hyper Beam",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽4,000",
+      "note": "Survey Corps Rank 6; Seed of Mastery for immediate mastery.",
+      "type": "Normal",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-flamethrower",
+      "kind": "Tutor",
+      "name": "Flamethrower",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽3,000",
+      "note": "Survey Corps Rank 6; Seed of Mastery for immediate mastery.",
+      "type": "Fire",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-thunderbolt",
+      "kind": "Tutor",
+      "name": "Thunderbolt",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽3,000",
+      "note": "Survey Corps Rank 6; Seed of Mastery for immediate mastery.",
+      "type": "Electric",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-icebeam",
+      "kind": "Tutor",
+      "name": "Ice Beam",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽3,000",
+      "note": "Survey Corps Rank 6; Seed of Mastery for immediate mastery.",
+      "type": "Ice",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-psychic",
+      "kind": "Tutor",
+      "name": "Psychic",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽3,000",
+      "note": "Survey Corps Rank 6; Seed of Mastery for immediate mastery.",
+      "type": "Psychic",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-darkpulse",
+      "kind": "Tutor",
+      "name": "Dark Pulse",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽3,000",
+      "note": "Survey Corps Rank 6; Seed of Mastery for immediate mastery.",
+      "type": "Dark",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-dracometeor",
+      "kind": "Tutor",
+      "name": "Draco Meteor",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽3,000",
+      "note": "Survey Corps Rank 6; Seed of Mastery for immediate mastery.",
+      "type": "Dragon",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-steelbeam",
+      "kind": "Tutor",
+      "name": "Steel Beam",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽4,000",
+      "note": "Survey Corps Rank 6; Seed of Mastery for immediate mastery.",
+      "type": "Steel",
+      "category": "Special"
+    },
+    {
+      "id": "tutor-volttackle",
+      "kind": "Tutor",
+      "name": "Volt Tackle",
+      "location": "Jubilife Village — Zisu, Training Grounds",
+      "cost": "₽3,000",
+      "note": "Survey Corps Rank 6; Seed of Mastery for immediate mastery.",
+      "type": "Electric",
+      "category": "Physical"
+    }
   ]
 }
