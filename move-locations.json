@@ -20279,5 +20279,1607 @@
       "cost": "1,500 LP; Makuhita Sweat ×3, Tyrogue Sweat ×3",
       "note": "DLC recipe; craft at a TM Machine."
     }
+  ],
+  "26": [
+    {
+      "id": "TM001",
+      "kind": "TM",
+      "name": "Headbutt",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Vert Sector 5",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM002",
+      "kind": "TM",
+      "name": "Dragon Claw",
+      "type": "Dragon",
+      "category": "Physical",
+      "location": "Académie Étoile",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM003",
+      "kind": "TM",
+      "name": "Psyshock",
+      "type": "Psychic",
+      "category": "Special",
+      "location": "Mable's research (reward for attaining level 14)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM004",
+      "kind": "TM",
+      "name": "Rock Smash",
+      "type": "Fighting",
+      "category": "Physical",
+      "location": "Mable's research (reward for attaining level 2)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM005",
+      "kind": "TM",
+      "name": "Roar",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Rouge Sector 1",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM006",
+      "kind": "TM",
+      "name": "Calm Mind",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Mable's research (reward for attaining level 26)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM007",
+      "kind": "TM",
+      "name": "Toxic",
+      "type": "Poison",
+      "category": "Status",
+      "location": "Rouge Sector 2",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM008",
+      "kind": "TM",
+      "name": "Thunder Wave",
+      "type": "Electric",
+      "category": "Status",
+      "location": "Vert District (Vert Sector 8)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM009",
+      "kind": "TM",
+      "name": "Flip Turn",
+      "type": "Water",
+      "category": "Physical",
+      "location": "Magenta District (Magenta Sector 3)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM010",
+      "kind": "TM",
+      "name": "Brick Break",
+      "type": "Fighting",
+      "category": "Physical",
+      "location": "Quasartico Inc.",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM011",
+      "kind": "TM",
+      "name": "Bulk Up",
+      "type": "Fighting",
+      "category": "Status",
+      "location": "Justice Dojo (reward for defeating Ivor)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM012",
+      "kind": "TM",
+      "name": "Rock Slide",
+      "type": "Rock",
+      "category": "Physical",
+      "location": "Mable's research (reward for attaining level 23)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM013",
+      "kind": "TM",
+      "name": "Ice Beam",
+      "type": "Ice",
+      "category": "Special",
+      "location": "Wild Zone 12",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM014",
+      "kind": "TM",
+      "name": "Fire Fang",
+      "type": "Fire",
+      "category": "Physical",
+      "location": "Mable's research (reward for attaining level 6)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM015",
+      "kind": "TM",
+      "name": "Ice Fang",
+      "type": "Ice",
+      "category": "Physical",
+      "location": "Mable's research (reward for attaining level 7)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM016",
+      "kind": "TM",
+      "name": "Light Screen",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Mable's research (reward for attaining level 11)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM017",
+      "kind": "TM",
+      "name": "Protect",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Mable's research (reward for attaining level 4)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM018",
+      "kind": "TM",
+      "name": "Power-Up Punch",
+      "type": "Fighting",
+      "category": "Physical",
+      "location": "Wild Zone 9",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM019",
+      "kind": "TM",
+      "name": "Power Gem",
+      "type": "Rock",
+      "category": "Special",
+      "location": "Vert District (Vert Sector 5)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM020",
+      "kind": "TM",
+      "name": "Play Rough",
+      "type": "Fairy",
+      "category": "Physical",
+      "location": "Hotel Richissime (reward for defeating Jacinthe)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM021",
+      "kind": "TM",
+      "name": "Thunder Fang",
+      "type": "Electric",
+      "category": "Physical",
+      "location": "Mable's research (reward for attaining level 5)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM022",
+      "kind": "TM",
+      "name": "Aerial Ace",
+      "type": "Flying",
+      "category": "Physical",
+      "location": "Wild Zone 3",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM023",
+      "kind": "TM",
+      "name": "Thunder Punch",
+      "type": "Electric",
+      "category": "Physical",
+      "location": "Mable's research (reward for attaining level 15)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM024",
+      "kind": "TM",
+      "name": "Ice Punch",
+      "type": "Ice",
+      "category": "Physical",
+      "location": "Mable's research (reward for attaining level 13)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM025",
+      "kind": "TM",
+      "name": "Crunch",
+      "type": "Dark",
+      "category": "Physical",
+      "location": "The Sewers - Main Access",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM026",
+      "kind": "TM",
+      "name": "Energy Ball",
+      "type": "Grass",
+      "category": "Special",
+      "location": "Bleu Sector 7",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM027",
+      "kind": "TM",
+      "name": "Swift",
+      "type": "Normal",
+      "category": "Special",
+      "location": "Wild Zone 2",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM028",
+      "kind": "TM",
+      "name": "Dig",
+      "type": "Ground",
+      "category": "Physical",
+      "location": "Hibernal Avenue",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM029",
+      "kind": "TM",
+      "name": "Fire Punch",
+      "type": "Fire",
+      "category": "Physical",
+      "location": "Mable's research (reward for attaining level 17)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM030",
+      "kind": "TM",
+      "name": "Swords Dance",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Mable's research (reward for attaining level 21)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM031",
+      "kind": "TM",
+      "name": "Reflect",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Jaune Sector 8 (reward for completing Side Mission 034)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM032",
+      "kind": "TM",
+      "name": "Double Team",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Mable's research (reward for attaining level 16)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM033",
+      "kind": "TM",
+      "name": "Body Slam",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Vert Sector 4",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM034",
+      "kind": "TM",
+      "name": "Night Slash",
+      "type": "Dark",
+      "category": "Physical",
+      "location": "Bleu Sector 10",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM035",
+      "kind": "TM",
+      "name": "Endure",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Jaune Sector 5",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM036",
+      "kind": "TM",
+      "name": "Rock Tomb",
+      "type": "Rock",
+      "category": "Physical",
+      "location": "Wild Zone 8",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM037",
+      "kind": "TM",
+      "name": "Stealth Rock",
+      "type": "Rock",
+      "category": "Status",
+      "location": "Magenta District (Magenta Sector 6)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM038",
+      "kind": "TM",
+      "name": "Fire Blast",
+      "type": "Fire",
+      "category": "Special",
+      "location": "Mable's research (reward for attaining level 41)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM039",
+      "kind": "TM",
+      "name": "Discharge",
+      "type": "Electric",
+      "category": "Special",
+      "location": "Wild Zone 14",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM040",
+      "kind": "TM",
+      "name": "Bullet Seed",
+      "type": "Grass",
+      "category": "Physical",
+      "location": "Wild Zone 5",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM041",
+      "kind": "TM",
+      "name": "Water Pulse",
+      "type": "Water",
+      "category": "Special",
+      "location": "Wild Zone 6",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM042",
+      "kind": "TM",
+      "name": "Giga Drain",
+      "type": "Grass",
+      "category": "Special",
+      "location": "Mable's research (reward for attaining level 12)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM043",
+      "kind": "TM",
+      "name": "Fly",
+      "type": "Flying",
+      "category": "Physical",
+      "location": "Saison Canalside (reward for completing Side Mission 046)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM044",
+      "kind": "TM",
+      "name": "Hyper Beam",
+      "type": "Normal",
+      "category": "Special",
+      "location": "Jaune District (Jaune Sector 7)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM045",
+      "kind": "TM",
+      "name": "Knock Off",
+      "type": "Dark",
+      "category": "Physical",
+      "location": "Restaurant Le Wow (reward for completing Side Mission 094)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM046",
+      "kind": "TM",
+      "name": "Mud Shot",
+      "type": "Ground",
+      "category": "Special",
+      "location": "Mable's research (reward for attaining level 3)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM047",
+      "kind": "TM",
+      "name": "Agility",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Rouge Plaza (reward for completing Side Mission 088)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM048",
+      "kind": "TM",
+      "name": "Self-Destruct",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Rouge Sector 1 (reward for completing Side Mission 096)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM049",
+      "kind": "TM",
+      "name": "Icy Wind",
+      "type": "Ice",
+      "category": "Special",
+      "location": "Vert Sector 2",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM050",
+      "kind": "TM",
+      "name": "Overheat",
+      "type": "Fire",
+      "category": "Special",
+      "location": "Mable's research (reward for attaining level 45)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM051",
+      "kind": "TM",
+      "name": "Safeguard",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Quasartico Inc. (reward for defeating Vinnie)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM052",
+      "kind": "TM",
+      "name": "Earth Power",
+      "type": "Ground",
+      "category": "Special",
+      "location": "Wild Zone 15",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM053",
+      "kind": "TM",
+      "name": "Sludge Bomb",
+      "type": "Poison",
+      "category": "Special",
+      "location": "Mable's research (reward for attaining level 32)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM054",
+      "kind": "TM",
+      "name": "Draco Meteor",
+      "type": "Dragon",
+      "category": "Special",
+      "location": "Wild Zone 20",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM055",
+      "kind": "TM",
+      "name": "Giga Impact",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Mable's research (reward for attaining level 35)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM056",
+      "kind": "TM",
+      "name": "Double-Edge",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Bleu Sector 3",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM057",
+      "kind": "TM",
+      "name": "Will-O-Wisp",
+      "type": "Fire",
+      "category": "Status",
+      "location": "Autumnal Avenue (reward for completing Side Mission 026)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM058",
+      "kind": "TM",
+      "name": "Iron Head",
+      "type": "Steel",
+      "category": "Physical",
+      "location": "Bleu Sector 7",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM059",
+      "kind": "TM",
+      "name": "Zen Headbutt",
+      "type": "Psychic",
+      "category": "Physical",
+      "location": "Mable's research (reward for attaining level 20)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM060",
+      "kind": "TM",
+      "name": "Future Sight",
+      "type": "Psychic",
+      "category": "Special",
+      "location": "Jaune Sector 6",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM061",
+      "kind": "TM",
+      "name": "Shadow Claw",
+      "type": "Ghost",
+      "category": "Physical",
+      "location": "Mable's research (reward for attaining level 9)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM062",
+      "kind": "TM",
+      "name": "Flamethrower",
+      "type": "Fire",
+      "category": "Special",
+      "location": "Vert Sector 7",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM063",
+      "kind": "TM",
+      "name": "Psychic",
+      "type": "Psychic",
+      "category": "Special",
+      "location": "Jaune Sector 10",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM064",
+      "kind": "TM",
+      "name": "Solar Beam",
+      "type": "Grass",
+      "category": "Special",
+      "location": "Mable's research (reward for attaining level 39)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM065",
+      "kind": "TM",
+      "name": "Stone Edge",
+      "type": "Rock",
+      "category": "Physical",
+      "location": "Wild Zone 18",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM066",
+      "kind": "TM",
+      "name": "Volt Switch",
+      "type": "Electric",
+      "category": "Special",
+      "location": "Racine Construction (reward for defeating Canari)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM067",
+      "kind": "TM",
+      "name": "Thunderbolt",
+      "type": "Electric",
+      "category": "Special",
+      "location": "Mable's research (reward for attaining level 24)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM068",
+      "kind": "TM",
+      "name": "Heat Wave",
+      "type": "Fire",
+      "category": "Special",
+      "location": "Mable's research (reward for attaining level 28)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM069",
+      "kind": "TM",
+      "name": "Earthquake",
+      "type": "Ground",
+      "category": "Physical",
+      "location": "Mable's research (reward for attaining level 34)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM070",
+      "kind": "TM",
+      "name": "Whirlpool",
+      "type": "Water",
+      "category": "Special",
+      "location": "Mable's research (reward for attaining level 8)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM071",
+      "kind": "TM",
+      "name": "Hyper Voice",
+      "type": "Normal",
+      "category": "Special",
+      "location": "Rouge Sector 7",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM072",
+      "kind": "TM",
+      "name": "Fire Spin",
+      "type": "Fire",
+      "category": "Special",
+      "location": "Wild Zone 4",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM073",
+      "kind": "TM",
+      "name": "Surf",
+      "type": "Water",
+      "category": "Special",
+      "location": "Mable's research (reward for attaining level 29)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM074",
+      "kind": "TM",
+      "name": "Shadow Ball",
+      "type": "Ghost",
+      "category": "Special",
+      "location": "Vert Sector 6",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM075",
+      "kind": "TM",
+      "name": "Dragon Pulse",
+      "type": "Dragon",
+      "category": "Special",
+      "location": "Bleu Sector 4",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM076",
+      "kind": "TM",
+      "name": "Liquidation",
+      "type": "Water",
+      "category": "Physical",
+      "location": "Wild Zone 16",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM077",
+      "kind": "TM",
+      "name": "Poison Jab",
+      "type": "Poison",
+      "category": "Physical",
+      "location": "Mable's research (reward for attaining level 27)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM078",
+      "kind": "TM",
+      "name": "Bulldoze",
+      "type": "Ground",
+      "category": "Physical",
+      "location": "Mable's research (reward for attaining level 18)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM079",
+      "kind": "TM",
+      "name": "Hurricane",
+      "type": "Flying",
+      "category": "Special",
+      "location": "Wild Zone 19",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM080",
+      "kind": "TM",
+      "name": "Iron Defense",
+      "type": "Steel",
+      "category": "Status",
+      "location": "Vert Sector 7",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM081",
+      "kind": "TM",
+      "name": "X-Scissor",
+      "type": "Bug",
+      "category": "Physical",
+      "location": "Wild Zone 13",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM082",
+      "kind": "TM",
+      "name": "U-turn",
+      "type": "Bug",
+      "category": "Physical",
+      "location": "Mable's research (reward for attaining level 19)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM083",
+      "kind": "TM",
+      "name": "Nasty Plot",
+      "type": "Dark",
+      "category": "Status",
+      "location": "Mable's research (reward for attaining level 38)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM084",
+      "kind": "TM",
+      "name": "Flash Cannon",
+      "type": "Steel",
+      "category": "Special",
+      "location": "Mable's research (reward for attaining level 22)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM085",
+      "kind": "TM",
+      "name": "Substitute",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Restaurant Le Nah (reward for completing Side Mission 029)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM086",
+      "kind": "TM",
+      "name": "Wild Charge",
+      "type": "Electric",
+      "category": "Physical",
+      "location": "Saison Canalside",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM087",
+      "kind": "TM",
+      "name": "Iron Tail",
+      "type": "Steel",
+      "category": "Physical",
+      "location": "Mable's research (reward for attaining level 30)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM088",
+      "kind": "TM",
+      "name": "Spikes",
+      "type": "Ground",
+      "category": "Status",
+      "location": "Vert Sector 8 (reward for completing Side Mission 041)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM089",
+      "kind": "TM",
+      "name": "Toxic Spikes",
+      "type": "Poison",
+      "category": "Status",
+      "location": "Rouge Sector 6",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM090",
+      "kind": "TM",
+      "name": "Dark Pulse",
+      "type": "Dark",
+      "category": "Special",
+      "location": "Lysandre Labs (B1F)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM091",
+      "kind": "TM",
+      "name": "Curse",
+      "type": "Ghost",
+      "category": "Status",
+      "location": "Magenta District (Magenta Sector 3)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM092",
+      "kind": "TM",
+      "name": "Dazzling Gleam",
+      "type": "Fairy",
+      "category": "Special",
+      "location": "Wild Zone 7",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM093",
+      "kind": "TM",
+      "name": "Outrage",
+      "type": "Dragon",
+      "category": "Physical",
+      "location": "Mable's research (reward for attaining level 46)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM094",
+      "kind": "TM",
+      "name": "Whirlwind",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Restaurant Le Yeah (reward for completing Side Mission 060)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM095",
+      "kind": "TM",
+      "name": "Taunt",
+      "type": "Dark",
+      "category": "Status",
+      "location": "The Sewers - Canal Access",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM096",
+      "kind": "TM",
+      "name": "Hydro Pump",
+      "type": "Water",
+      "category": "Special",
+      "location": "Mable's research (reward for attaining level 40)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM097",
+      "kind": "TM",
+      "name": "Heal Block",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Mable's research (reward for attaining level 31)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM098",
+      "kind": "TM",
+      "name": "Waterfall",
+      "type": "Water",
+      "category": "Physical",
+      "location": "The Sewers - Main Access",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM099",
+      "kind": "TM",
+      "name": "Metronome",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Jaune Sector 7 (reward for completing Side Mission 079)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM100",
+      "kind": "TM",
+      "name": "Gunk Shot",
+      "type": "Poison",
+      "category": "Physical",
+      "location": "Rust Syndicate Office (reward for defeating Corbeau)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM101",
+      "kind": "TM",
+      "name": "Electroweb",
+      "type": "Electric",
+      "category": "Special",
+      "location": "Bleu District (Bleu Sector 7)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM102",
+      "kind": "TM",
+      "name": "Focus Blast",
+      "type": "Fighting",
+      "category": "Special",
+      "location": "Mable's research (reward for attaining level 44)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM103",
+      "kind": "TM",
+      "name": "Work Up",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Wild Zone 1",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM104",
+      "kind": "TM",
+      "name": "Flare Blitz",
+      "type": "Fire",
+      "category": "Physical",
+      "location": "Centrico Plaza (reward for defeating Grisham)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM105",
+      "kind": "TM",
+      "name": "Blizzard",
+      "type": "Ice",
+      "category": "Special",
+      "location": "Mable's research (reward for attaining level 42)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM106",
+      "kind": "TM",
+      "name": "Thunder",
+      "type": "Electric",
+      "category": "Special",
+      "location": "Mable's research (reward for attaining level 33)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM107",
+      "kind": "TM",
+      "name": "Close Combat",
+      "type": "Fighting",
+      "category": "Physical",
+      "location": "Mable's research (reward for attaining level 37)",
+      "cost": "",
+      "note": "Reusable TM."
+    },
+    {
+      "id": "TM108",
+      "kind": "TM",
+      "name": "Comet Punch",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Vert Sector 7 (Mega Shard Exchange)",
+      "cost": "360 Mega Shards",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM109",
+      "kind": "TM",
+      "name": "Facade",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Bleu Sector 4 (reward for completing Side Mission 138)",
+      "cost": "",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM110",
+      "kind": "TM",
+      "name": "Chilling Water",
+      "type": "Water",
+      "category": "Special",
+      "location": "Vert Sector 7 (Mega Shard Exchange)",
+      "cost": "360 Mega Shards",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM111",
+      "kind": "TM",
+      "name": "Sing",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Vert Sector 7 (Mega Shard Exchange)",
+      "cost": "360 Mega Shards",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM112",
+      "kind": "TM",
+      "name": "Acid Spray",
+      "type": "Poison",
+      "category": "Special",
+      "location": "Vert Sector 7 (Mega Shard Exchange)",
+      "cost": "360 Mega Shards",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM113",
+      "kind": "TM",
+      "name": "Low Sweep",
+      "type": "Fighting",
+      "category": "Physical",
+      "location": "Side Mission 172: Sawk vs. Throh (reward for completing Side Mission 172)",
+      "cost": "",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM114",
+      "kind": "TM",
+      "name": "Flame Charge",
+      "type": "Fire",
+      "category": "Physical",
+      "location": "South Boulevard (reward for completing Side Mission 126)",
+      "cost": "",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM115",
+      "kind": "TM",
+      "name": "Trailblaze",
+      "type": "Grass",
+      "category": "Physical",
+      "location": "Vert Sector 7 (Mega Shard Exchange)",
+      "cost": "360 Mega Shards",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM116",
+      "kind": "TM",
+      "name": "Pay Day",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Side Mission 143: Which Meowth Do You Purrfer (reward for completing Side Mission 143)",
+      "cost": "",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM117",
+      "kind": "TM",
+      "name": "Silver Wind",
+      "type": "Bug",
+      "category": "Special",
+      "location": "Vert Sector 7 (Mega Shard Exchange)",
+      "cost": "360 Mega Shards",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM118",
+      "kind": "TM",
+      "name": "Shadow Punch",
+      "type": "Ghost",
+      "category": "Physical",
+      "location": "Side Mission 171: Awaken, Cofagrigus (reward for completing Side Mission 171)",
+      "cost": "",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM119",
+      "kind": "TM",
+      "name": "Ominous Wind",
+      "type": "Ghost",
+      "category": "Special",
+      "location": "Rouge Sector 8 (reward for completing Side Mission 148)",
+      "cost": "",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM120",
+      "kind": "TM",
+      "name": "Ancient Power",
+      "type": "Rock",
+      "category": "Special",
+      "location": "Vert District (Vert Sector 7) (Mega Shard Shop)",
+      "cost": "",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM121",
+      "kind": "TM",
+      "name": "Torment",
+      "type": "Dark",
+      "category": "Status",
+      "location": "Side Mission 145: My Neighbor Tinkatuff (reward for completing Side Mission 145)",
+      "cost": "",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM122",
+      "kind": "TM",
+      "name": "False Swipe",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Rouge Sector 7 (reward for completing Side Mission 133)",
+      "cost": "",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM123",
+      "kind": "TM",
+      "name": "Poison Fang",
+      "type": "Poison",
+      "category": "Physical",
+      "location": "Side Mission 156: A Special Seviper (reward for completing Side Mission 156)",
+      "cost": "",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM124",
+      "kind": "TM",
+      "name": "Psychic Fangs",
+      "type": "Psychic",
+      "category": "Physical",
+      "location": "Vert Sector 7 (Mega Shard Exchange)",
+      "cost": "420 Mega Shards",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM125",
+      "kind": "TM",
+      "name": "Mimic",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Side Mission 166: The Joy of Mimicry (reward for completing Side Mission 166)",
+      "cost": "",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM126",
+      "kind": "TM",
+      "name": "Magnet Bomb",
+      "type": "Steel",
+      "category": "Physical",
+      "location": "Vert Sector 7 (Mega Shard Exchange)",
+      "cost": "420 Mega Shards",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM127",
+      "kind": "TM",
+      "name": "Dream Eater",
+      "type": "Psychic",
+      "category": "Special",
+      "location": "Side Mission 168: Reve de Musharna (reward for completing Side Mission 168)",
+      "cost": "",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM128",
+      "kind": "TM",
+      "name": "Seed Bomb",
+      "type": "Grass",
+      "category": "Physical",
+      "location": "Vert Sector 7 (Mega Shard Exchange)",
+      "cost": "420 Mega Shards",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM129",
+      "kind": "TM",
+      "name": "Circle Throw",
+      "type": "Fighting",
+      "category": "Physical",
+      "location": "Side Mission 172: Sawk vs. Throh (reward for completing Side Mission 172)",
+      "cost": "",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM130",
+      "kind": "TM",
+      "name": "Charge Beam",
+      "type": "Electric",
+      "category": "Special",
+      "location": "Side Mission 173: Be a Defenseless Dodger (reward for completing Side Mission 173)",
+      "cost": "",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM131",
+      "kind": "TM",
+      "name": "Drain Punch",
+      "type": "Fighting",
+      "category": "Physical",
+      "location": "Vert Sector 7 (Mega Shard Exchange)",
+      "cost": "420 Mega Shards",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM132",
+      "kind": "TM",
+      "name": "Double Hit",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Vert Sector 7 (Mega Shard Exchange)",
+      "cost": "360 Mega Shards",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM133",
+      "kind": "TM",
+      "name": "Blaze Kick",
+      "type": "Fire",
+      "category": "Physical",
+      "location": "Vert Sector 7 (Mega Shard Exchange)",
+      "cost": "420 Mega Shards",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM134",
+      "kind": "TM",
+      "name": "Dual Wingbeat",
+      "type": "Flying",
+      "category": "Physical",
+      "location": "Vert Sector 7 (Mega Shard Exchange)",
+      "cost": "360 Mega Shards",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM135",
+      "kind": "TM",
+      "name": "Dual Chop",
+      "type": "Dragon",
+      "category": "Physical",
+      "location": "Vert Sector 7 (Mega Shard Exchange)",
+      "cost": "360 Mega Shards",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM136",
+      "kind": "TM",
+      "name": "Scorching Sands",
+      "type": "Ground",
+      "category": "Special",
+      "location": "Side Mission 146: Terror in the Sands (reward for completing Side Mission 146)",
+      "cost": "",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM137",
+      "kind": "TM",
+      "name": "Storm Throw",
+      "type": "Fighting",
+      "category": "Physical",
+      "location": "Vert Sector 7 (Mega Shard Exchange)",
+      "cost": "420 Mega Shards",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM138",
+      "kind": "TM",
+      "name": "Frost Breath",
+      "type": "Ice",
+      "category": "Special",
+      "location": "Vert Sector 7 (Mega Shard Exchange)",
+      "cost": "420 Mega Shards",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM139",
+      "kind": "TM",
+      "name": "Swagger",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Vert Sector 3 (reward for completing Side Mission 134)",
+      "cost": "",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM140",
+      "kind": "TM",
+      "name": "Muddy Water",
+      "type": "Water",
+      "category": "Special",
+      "location": "Vert Sector 7 (Mega Shard Exchange)",
+      "cost": "420 Mega Shards",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM141",
+      "kind": "TM",
+      "name": "Fake Out",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Side Mission 175: Romance avec Purrloin (reward for completing Side Mission 175)",
+      "cost": "",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM142",
+      "kind": "TM",
+      "name": "First Impression",
+      "type": "Bug",
+      "category": "Physical",
+      "location": "Vert Sector 7 (Mega Shard Exchange)",
+      "cost": "540 Mega Shards",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM143",
+      "kind": "TM",
+      "name": "Scale Shot",
+      "type": "Dragon",
+      "category": "Physical",
+      "location": "Vert Sector 7 (Mega Shard Exchange)",
+      "cost": "360 Mega Shards",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM144",
+      "kind": "TM",
+      "name": "Triple Axel",
+      "type": "Ice",
+      "category": "Physical",
+      "location": "Wild Zone 12 (reward for completing Side Mission 144)",
+      "cost": "",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM145",
+      "kind": "TM",
+      "name": "Razor Wind",
+      "type": "Normal",
+      "category": "Special",
+      "location": "Vert Sector 7 (Mega Shard Exchange)",
+      "cost": "540 Mega Shards",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM146",
+      "kind": "TM",
+      "name": "Skull Bash",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Vert Sector 4 (reward for completing Side Mission 123)",
+      "cost": "",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM147",
+      "kind": "TM",
+      "name": "Tri Attack",
+      "type": "Normal",
+      "category": "Special",
+      "location": "Side Mission 167: Porygon's Polygon Count (reward for completing Side Mission 167)",
+      "cost": "",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM148",
+      "kind": "TM",
+      "name": "Scald",
+      "type": "Water",
+      "category": "Special",
+      "location": "Vert Sector 7 (Mega Shard Exchange)",
+      "cost": "420 Mega Shards",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM149",
+      "kind": "TM",
+      "name": "Icicle Spear",
+      "type": "Ice",
+      "category": "Physical",
+      "location": "Vert Sector 7 (Mega Shard Exchange)",
+      "cost": "420 Mega Shards",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM150",
+      "kind": "TM",
+      "name": "Vacuum Wave",
+      "type": "Fighting",
+      "category": "Special",
+      "location": "Vert Sector 7 (Mega Shard Exchange)",
+      "cost": "360 Mega Shards",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM151",
+      "kind": "TM",
+      "name": "Petal Dance",
+      "type": "Grass",
+      "category": "Special",
+      "location": "Vert Sector 7 (Mega Shard Exchange)",
+      "cost": "540 Mega Shards",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM152",
+      "kind": "TM",
+      "name": "Solar Blade",
+      "type": "Grass",
+      "category": "Physical",
+      "location": "Vert Sector 7 (Mega Shard Exchange)",
+      "cost": "540 Mega Shards",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM153",
+      "kind": "TM",
+      "name": "Sky Attack",
+      "type": "Flying",
+      "category": "Physical",
+      "location": "Vert Sector 7 (Mega Shard Exchange)",
+      "cost": "540 Mega Shards",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM154",
+      "kind": "TM",
+      "name": "Fissure",
+      "type": "Ground",
+      "category": "Physical",
+      "location": "Vert Sector 7 (Mega Shard Exchange)",
+      "cost": "540 Mega Shards",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM155",
+      "kind": "TM",
+      "name": "Sheer Cold",
+      "type": "Ice",
+      "category": "Special",
+      "location": "Vert Sector 7 (Mega Shard Exchange)",
+      "cost": "540 Mega Shards",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM156",
+      "kind": "TM",
+      "name": "Meteor Beam",
+      "type": "Rock",
+      "category": "Special",
+      "location": "Vert Sector 7 (Mega Shard Exchange)",
+      "cost": "540 Mega Shards",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM157",
+      "kind": "TM",
+      "name": "Steel Beam",
+      "type": "Steel",
+      "category": "Special",
+      "location": "Vert Sector 7 (Mega Shard Exchange)",
+      "cost": "540 Mega Shards",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM158",
+      "kind": "TM",
+      "name": "Blast Burn",
+      "type": "Fire",
+      "category": "Special",
+      "location": "Wild Zone 6",
+      "cost": "",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM159",
+      "kind": "TM",
+      "name": "Hydro Cannon",
+      "type": "Water",
+      "category": "Special",
+      "location": "Wild Zone 6",
+      "cost": "",
+      "note": "Mega Dimension DLC; reusable TM."
+    },
+    {
+      "id": "TM160",
+      "kind": "TM",
+      "name": "Frenzy Plant",
+      "type": "Grass",
+      "category": "Special",
+      "location": "Wild Zone 6",
+      "cost": "",
+      "note": "Mega Dimension DLC; reusable TM."
+    }
   ]
 }

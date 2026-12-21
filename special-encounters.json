@@ -11279,6 +11279,540 @@
         "note": "Partner Ribbon trade after friendship interactions.",
         "source": "https://bulbapedia.bulbagarden.net/wiki/Lacey"
       }
+    ],
+    "26": [
+      {
+        "key": "sp-26-ee47e1733ccb",
+        "cat": "Gifted",
+        "ids": [
+          152,
+          498,
+          158
+        ],
+        "location": "Vert District",
+        "level": "5",
+        "note": "Choose one starter.",
+        "source": "https://www.serebii.net/legendsz-a/giftpokemon.shtml"
+      },
+      {
+        "key": "sp-26-6273a390d1c1",
+        "cat": "Gifted",
+        "ids": [
+          359
+        ],
+        "location": "Jaune Sector 6",
+        "level": "30",
+        "note": "Joins after calming Rogue Mega Absol.",
+        "source": "https://www.serebii.net/legendsz-a/giftpokemon.shtml"
+      },
+      {
+        "key": "sp-26-68b9a98720a9",
+        "cat": "Gifted",
+        "ids": [
+          650
+        ],
+        "location": "Académie Étoile",
+        "level": "14",
+        "note": "Side Mission 7; defeat Chespin.",
+        "source": "https://www.serebii.net/legendsz-a/giftpokemon.shtml"
+      },
+      {
+        "key": "sp-26-9f53c5d34a95",
+        "cat": "Gifted",
+        "ids": [
+          653
+        ],
+        "location": "Magenta Sector 2",
+        "level": "14",
+        "note": "Side Mission 8; heal Fennekin.",
+        "source": "https://www.serebii.net/legendsz-a/giftpokemon.shtml"
+      },
+      {
+        "key": "sp-26-98422ac859ad",
+        "cat": "Gifted",
+        "ids": [
+          656
+        ],
+        "location": "Jaune Sector 8",
+        "level": "14",
+        "note": "Side Mission 9; scaffolding challenge.",
+        "source": "https://www.serebii.net/legendsz-a/giftpokemon.shtml"
+      },
+      {
+        "key": "sp-26-95270ea9f196",
+        "cat": "Gifted",
+        "ids": [
+          665
+        ],
+        "location": "Lumiose Museum",
+        "level": "9",
+        "note": "Side Mission 21; find the missing Spewpa.",
+        "source": "https://www.serebii.net/legendsz-a/giftpokemon.shtml"
+      },
+      {
+        "key": "sp-26-5726076cc197",
+        "cat": "Gifted",
+        "ids": [
+          448
+        ],
+        "location": "Hotel Z",
+        "level": "50",
+        "note": "AZ’s Lucario after the main story.",
+        "source": "https://www.serebii.net/legendsz-a/giftpokemon.shtml"
+      },
+      {
+        "key": "sp-26-81b75d9bb833",
+        "cat": "Gifted",
+        "ids": [
+          670
+        ],
+        "location": "Quasartico Inc.",
+        "level": "72",
+        "note": "Eternal Flower Floette; after Reward Match 15.",
+        "source": "https://www.serebii.net/legendsz-a/giftpokemon.shtml"
+      },
+      {
+        "key": "sp-26-d88b7ca47670",
+        "cat": "Gifted",
+        "ids": [
+          999
+        ],
+        "location": "Rouge Sector 1",
+        "level": "5",
+        "note": "DLC; gift from Thelo.",
+        "source": "https://www.serebii.net/legendsz-a/giftpokemon.shtml"
+      },
+      {
+        "key": "sp-26-99da46362a81",
+        "cat": "Mythical",
+        "ids": [
+          809
+        ],
+        "location": "Hyperspace Lumiose",
+        "level": "80",
+        "note": "DLC; after Meltan quest.",
+        "source": "https://www.serebii.net/legendsz-a/giftpokemon.shtml"
+      },
+      {
+        "key": "sp-26-4f1703120414",
+        "cat": "Mythical",
+        "ids": [
+          801
+        ],
+        "location": "Quasartico Inc.",
+        "level": "80",
+        "note": "DLC; after Rayquaza, obtain 999 Mega Shards.",
+        "source": "https://www.serebii.net/legendsz-a/giftpokemon.shtml"
+      },
+      {
+        "key": "sp-26-1dfcee4643de",
+        "cat": "Gifted",
+        "ids": [
+          1,
+          4,
+          7
+        ],
+        "location": "Pokémon Research Lab",
+        "level": "5",
+        "note": "Side Mission 22; pick one.",
+        "source": "https://www.serebii.net/legendsz-a/giftpokemon.shtml"
+      },
+      {
+        "key": "sp-26-348025d4ebd9",
+        "cat": "Gifted",
+        "ids": [
+          142
+        ],
+        "location": "Pokémon Research Lab",
+        "level": "20",
+        "note": "Fossil restoration; repeatable fossil purchases not separate entries.",
+        "source": "https://www.serebii.net/legendsz-a/giftpokemon.shtml"
+      },
+      {
+        "key": "sp-26-c36f5fac78f2",
+        "cat": "Gifted",
+        "ids": [
+          696
+        ],
+        "location": "Pokémon Research Lab",
+        "level": "20",
+        "note": "Fossil restoration; repeatable fossil purchases not separate entries.",
+        "source": "https://www.serebii.net/legendsz-a/giftpokemon.shtml"
+      },
+      {
+        "key": "sp-26-ad4ea5ba8c84",
+        "cat": "Gifted",
+        "ids": [
+          698
+        ],
+        "location": "Pokémon Research Lab",
+        "level": "20",
+        "note": "Fossil restoration; repeatable fossil purchases not separate entries.",
+        "source": "https://www.serebii.net/legendsz-a/giftpokemon.shtml"
+      },
+      {
+        "key": "sp-26-750aef06bd39",
+        "cat": "Gifted",
+        "ids": [
+          10180
+        ],
+        "location": "Wild Zone 11",
+        "level": "38",
+        "note": "Side Mission 72; return found Stunfisk, then receive it.",
+        "source": "https://www.serebii.net/legendsz-a/giftpokemon.shtml"
+      },
+      {
+        "key": "sp-26-cbaf5e517cb6",
+        "cat": "Trade",
+        "ids": [
+          214
+        ],
+        "location": "Rouge Street",
+        "level": "12",
+        "note": "Trade Pikachu.",
+        "source": "https://www.serebii.net/legendsz-a/ingametrades.shtml"
+      },
+      {
+        "key": "sp-26-ddad5856b485",
+        "cat": "Trade",
+        "ids": [
+          447
+        ],
+        "location": "Académie Étoile",
+        "level": "25",
+        "note": "Trade Abra.",
+        "source": "https://www.serebii.net/legendsz-a/ingametrades.shtml"
+      },
+      {
+        "key": "sp-26-f4de26986249",
+        "cat": "Trade",
+        "ids": [
+          10164
+        ],
+        "location": "South Boulevard",
+        "level": "30",
+        "note": "Trade Slowpoke.",
+        "source": "https://www.serebii.net/legendsz-a/ingametrades.shtml"
+      },
+      {
+        "key": "sp-26-106644d0c1e9",
+        "cat": "Trade",
+        "ids": [
+          10100
+        ],
+        "location": "Quasartico Inc.",
+        "level": "64",
+        "note": "Trade Raichu.",
+        "source": "https://www.serebii.net/legendsz-a/ingametrades.shtml"
+      },
+      {
+        "key": "sp-26-5de040c88aad",
+        "cat": "Trade",
+        "ids": [
+          137
+        ],
+        "location": "Bleu Sector 6",
+        "level": "64",
+        "note": "Trade Porygon; evolves immediately (Upgrade).",
+        "source": "https://www.serebii.net/legendsz-a/ingametrades.shtml"
+      },
+      {
+        "key": "sp-26-2f346a67cdeb",
+        "cat": "Legendary",
+        "ids": [
+          716
+        ],
+        "location": "Wild Zone 11",
+        "level": "75",
+        "note": "Main Mission 40.",
+        "source": "https://www.serebii.net/legendsz-a/legendary.shtml"
+      },
+      {
+        "key": "sp-26-b35de6b4fee0",
+        "cat": "Legendary",
+        "ids": [
+          717
+        ],
+        "location": "Rouge Sector 2",
+        "level": "75",
+        "note": "Main Mission 41; simulator trials first.",
+        "source": "https://www.serebii.net/legendsz-a/legendary.shtml"
+      },
+      {
+        "key": "sp-26-cb19678f7ba4",
+        "cat": "Legendary",
+        "ids": [
+          718
+        ],
+        "location": "Wild Zone 20",
+        "level": "84",
+        "note": "Main Mission 42.",
+        "source": "https://www.serebii.net/legendsz-a/legendary.shtml"
+      },
+      {
+        "key": "sp-26-0fbdf3fef14e",
+        "cat": "Mythical",
+        "ids": [
+          719
+        ],
+        "location": "Magenta Sector 8",
+        "level": "70",
+        "note": "Side Mission EX1; event Diancite needed.",
+        "source": "https://www.serebii.net/legendsz-a/legendary.shtml"
+      },
+      {
+        "key": "sp-26-4be21bbd437d",
+        "cat": "Legendary",
+        "ids": [
+          150
+        ],
+        "location": "Lysandre Labs B3F",
+        "level": "70",
+        "note": "Side Mission EX2; event Mega Stones required.",
+        "source": "https://www.serebii.net/legendsz-a/legendary.shtml"
+      },
+      {
+        "key": "sp-26-eb7f02429551",
+        "cat": "Legendary",
+        "ids": [
+          485
+        ],
+        "location": "Hyperspace Infernal Arena",
+        "level": "80",
+        "note": "DLC; Hyperspace Mission 9.",
+        "source": "https://www.serebii.net/legendsz-a/legendary.shtml"
+      },
+      {
+        "key": "sp-26-bfb17715deaf",
+        "cat": "Mythical",
+        "ids": [
+          491
+        ],
+        "location": "Hyperspace Newmoon Nightmare",
+        "level": "85",
+        "note": "DLC; Hyperspace Mission 11.",
+        "source": "https://www.serebii.net/legendsz-a/legendary.shtml"
+      },
+      {
+        "key": "sp-26-40ba01e0b744",
+        "cat": "Legendary",
+        "ids": [
+          383
+        ],
+        "location": "Hyperspace Desolate Land",
+        "level": "80",
+        "note": "DLC; Omega Donut.",
+        "source": "https://www.serebii.net/legendsz-a/legendary.shtml"
+      },
+      {
+        "key": "sp-26-a11d59f70e2b",
+        "cat": "Legendary",
+        "ids": [
+          382
+        ],
+        "location": "Hyperspace Primordial Sea",
+        "level": "80",
+        "note": "DLC; Alpha Donut.",
+        "source": "https://www.serebii.net/legendsz-a/legendary.shtml"
+      },
+      {
+        "key": "sp-26-dac98b9e80d3",
+        "cat": "Legendary",
+        "ids": [
+          384
+        ],
+        "location": "Hyperspace Sky Pillar",
+        "level": "85",
+        "note": "DLC; after Groudon and Kyogre.",
+        "source": "https://www.serebii.net/legendsz-a/legendary.shtml"
+      },
+      {
+        "key": "sp-26-8f392f02092c",
+        "cat": "Mythical",
+        "ids": [
+          808
+        ],
+        "location": "Rouge Sector 1",
+        "level": "70",
+        "note": "DLC; post-Rayquaza side mission.",
+        "source": "https://www.serebii.net/legendsz-a/legendary.shtml"
+      },
+      {
+        "key": "sp-26-d399449c408c",
+        "cat": "Mythical",
+        "ids": [
+          720
+        ],
+        "location": "Hyperspace Lumiose",
+        "level": "80",
+        "note": "DLC; Prison Bottle quest.",
+        "source": "https://www.serebii.net/legendsz-a/legendary.shtml"
+      },
+      {
+        "key": "sp-26-2fc9471c7f41",
+        "cat": "Mythical",
+        "ids": [
+          721
+        ],
+        "location": "Pokémon Research Lab",
+        "level": "80",
+        "note": "DLC; Mable’s post-Rayquaza quest.",
+        "source": "https://www.serebii.net/legendsz-a/legendary.shtml"
+      },
+      {
+        "key": "sp-26-50b85b891993",
+        "cat": "Mythical",
+        "ids": [
+          649
+        ],
+        "location": "Hyperspace Lumiose",
+        "level": "60",
+        "note": "DLC; obtain drives, special distortion.",
+        "source": "https://www.serebii.net/legendsz-a/legendary.shtml"
+      },
+      {
+        "key": "sp-26-b54e2fba3eb8",
+        "cat": "Mythical",
+        "ids": [
+          802
+        ],
+        "location": "North Boulevard / Hyperspace",
+        "level": "80",
+        "note": "DLC; post-Rayquaza side mission.",
+        "source": "https://www.serebii.net/legendsz-a/legendary.shtml"
+      },
+      {
+        "key": "sp-26-73550fa8b151",
+        "cat": "Mythical",
+        "ids": [
+          807
+        ],
+        "location": "Hyperspace Lumiose",
+        "level": "85",
+        "note": "DLC; Side Mission EX3.",
+        "source": "https://www.serebii.net/legendsz-a/legendary.shtml"
+      },
+      {
+        "key": "sp-26-4e1e4b0a473f",
+        "cat": "Static",
+        "ids": [
+          359
+        ],
+        "location": "Hyperspace Disaster Arena",
+        "level": "75",
+        "note": "DLC; guaranteed one-time capture after Rogue Mega story battle.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Rogue_Mega_Evolution"
+      },
+      {
+        "key": "sp-26-6cfefe8b076a",
+        "cat": "Static",
+        "ids": [
+          398
+        ],
+        "location": "Hyperspace Hunting Grounds",
+        "level": "75",
+        "note": "DLC; guaranteed one-time capture after Rogue Mega story battle.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Rogue_Mega_Evolution"
+      },
+      {
+        "key": "sp-26-801dc87bec94",
+        "cat": "Static",
+        "ids": [
+          978
+        ],
+        "location": "Hyperspace Sushi Paradise",
+        "level": "75",
+        "note": "DLC; guaranteed one-time capture after Rogue Mega story battle.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Rogue_Mega_Evolution"
+      },
+      {
+        "key": "sp-26-1a23bc64ee20",
+        "cat": "Static",
+        "ids": [
+          678
+        ],
+        "location": "Hyperspace Second-Sight Arena",
+        "level": "75",
+        "note": "DLC; guaranteed one-time capture after Rogue Mega story battle.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Rogue_Mega_Evolution"
+      },
+      {
+        "key": "sp-26-a61b76a20972",
+        "cat": "Legendary",
+        "ids": [
+          380
+        ],
+        "location": "Hyperspace Lumiose — special scan",
+        "level": "60",
+        "note": "DLC; after Rayquaza, rare special scan (not ordinary respawnable spawns).",
+        "source": "https://www.serebii.net/legendsz-a/legendary.shtml"
+      },
+      {
+        "key": "sp-26-042d137d96b2",
+        "cat": "Legendary",
+        "ids": [
+          381
+        ],
+        "location": "Hyperspace Lumiose — special scan",
+        "level": "60",
+        "note": "DLC; after Rayquaza, rare special scan (not ordinary respawnable spawns).",
+        "source": "https://www.serebii.net/legendsz-a/legendary.shtml"
+      },
+      {
+        "key": "sp-26-2ec24daaa2a8",
+        "cat": "Legendary",
+        "ids": [
+          638
+        ],
+        "location": "Hyperspace Lumiose — special scan",
+        "level": "60",
+        "note": "DLC; after Rayquaza, rare special scan (not ordinary respawnable spawns).",
+        "source": "https://www.serebii.net/legendsz-a/legendary.shtml"
+      },
+      {
+        "key": "sp-26-cab4b4a23d0d",
+        "cat": "Legendary",
+        "ids": [
+          639
+        ],
+        "location": "Hyperspace Lumiose — special scan",
+        "level": "60",
+        "note": "DLC; after Rayquaza, rare special scan (not ordinary respawnable spawns).",
+        "source": "https://www.serebii.net/legendsz-a/legendary.shtml"
+      },
+      {
+        "key": "sp-26-46d4e9470633",
+        "cat": "Legendary",
+        "ids": [
+          640
+        ],
+        "location": "Hyperspace Lumiose — special scan",
+        "level": "60",
+        "note": "DLC; after Rayquaza, rare special scan (not ordinary respawnable spawns).",
+        "source": "https://www.serebii.net/legendsz-a/legendary.shtml"
+      },
+      {
+        "key": "sp-26-de5503c7f8e4",
+        "cat": "Mythical",
+        "ids": [
+          647
+        ],
+        "location": "Hyperspace Lumiose — special scan",
+        "level": "60",
+        "note": "DLC; after Rayquaza, rare special scan (not ordinary respawnable spawns).",
+        "source": "https://www.serebii.net/legendsz-a/legendary.shtml"
+      },
+      {
+        "key": "sp-26-6536177a1e5f",
+        "cat": "Mythical",
+        "ids": [
+          648
+        ],
+        "location": "Hyperspace Lumiose — special scan",
+        "level": "60",
+        "note": "DLC; after Rayquaza, rare special scan (not ordinary respawnable spawns).",
+        "source": "https://www.serebii.net/legendsz-a/legendary.shtml"
+      }
     ]
   }
 }
