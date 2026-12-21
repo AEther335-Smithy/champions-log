@@ -5048,8 +5048,8 @@
           "displayName": "Blastoise (Gigantamax)"
         }
       ],
-      "fallbackPortraitSprite": "breederf",
-      "noPortrait": true
+      "fallbackPortraitSprite": "beauty-gen8",
+      "portraitUrl": "https://archives.bulbagarden.net/media/upload/4/46/VSHoney_crop.png"
     },
     {
       "id": "swsh-honey-squirtle",
@@ -5201,8 +5201,8 @@
           "displayName": "Venusaur (Gigantamax)"
         }
       ],
-      "fallbackPortraitSprite": "breederf",
-      "noPortrait": true
+      "fallbackPortraitSprite": "beauty-gen8",
+      "portraitUrl": "https://archives.bulbagarden.net/media/upload/4/46/VSHoney_crop.png"
     },
     {
       "id": "swsh-peony-arrival",
