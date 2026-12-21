@@ -10253,6 +10253,1032 @@
         "note": "Request 93; Brilliant Diamond or Shining Pearl save data, at night.",
         "source": "https://www.serebii.net/legendsarceus/legendary.shtml"
       }
+    ],
+    "25": [
+      {
+        "key": "sp-25-290f47d8150b",
+        "cat": "Gifted",
+        "ids": [
+          906,
+          909,
+          912
+        ],
+        "location": "Cabo Poco",
+        "level": "5",
+        "note": "Choose one starter from Clavell.",
+        "source": "https://www.serebii.net/scarletviolet/giftpokemon.shtml"
+      },
+      {
+        "key": "sp-25-808f0cf4049d",
+        "cat": "Legendary",
+        "ids": [
+          1007
+        ],
+        "location": "Poco Path / ride partner",
+        "level": "68",
+        "note": "Ride partner; battle form available after the main story.",
+        "source": "https://www.serebii.net/scarletviolet/legendary.shtml",
+        "versions": [
+          "scarlet"
+        ]
+      },
+      {
+        "key": "sp-25-457caf1dacf7",
+        "cat": "Legendary",
+        "ids": [
+          1007
+        ],
+        "location": "Area Zero — bottom slope",
+        "level": "72",
+        "note": "Second specimen, after The Way Home.",
+        "source": "https://www.serebii.net/scarletviolet/legendary.shtml",
+        "versions": [
+          "scarlet"
+        ]
+      },
+      {
+        "key": "sp-25-8abe3abcd8d0",
+        "cat": "Legendary",
+        "ids": [
+          1008
+        ],
+        "location": "Poco Path / ride partner",
+        "level": "68",
+        "note": "Ride partner; battle form available after the main story.",
+        "source": "https://www.serebii.net/scarletviolet/legendary.shtml",
+        "versions": [
+          "violet"
+        ]
+      },
+      {
+        "key": "sp-25-7eac36ccbd5e",
+        "cat": "Legendary",
+        "ids": [
+          1008
+        ],
+        "location": "Area Zero — bottom slope",
+        "level": "72",
+        "note": "Second specimen, after The Way Home.",
+        "source": "https://www.serebii.net/scarletviolet/legendary.shtml",
+        "versions": [
+          "violet"
+        ]
+      },
+      {
+        "key": "sp-25-f61740ad3dc4",
+        "cat": "Gifted",
+        "ids": [
+          10161
+        ],
+        "location": "Academy — Salvatore",
+        "level": "5",
+        "note": "Complete Salvatore’s friendship events.",
+        "source": "https://www.serebii.net/scarletviolet/giftpokemon.shtml"
+      },
+      {
+        "key": "sp-25-709338a3c869",
+        "cat": "Gifted",
+        "ids": [
+          387,
+          390,
+          393
+        ],
+        "location": "Reveler’s Road — Jacq",
+        "level": "1",
+        "note": "Receive an egg containing one random Sinnoh starter.",
+        "source": "https://www.serebii.net/scarletviolet/giftpokemon.shtml"
+      },
+      {
+        "key": "sp-25-10ced4aaa755",
+        "cat": "Gifted",
+        "ids": [
+          10228
+        ],
+        "location": "Mossui Town",
+        "level": "15",
+        "note": "Perrin reward after Bloodmoon Ursaluna quest.",
+        "source": "https://www.serebii.net/scarletviolet/giftpokemon.shtml"
+      },
+      {
+        "key": "sp-25-db5755f1db23",
+        "cat": "Gifted",
+        "ids": [
+          446
+        ],
+        "location": "Kitakami Hall",
+        "level": "1",
+        "note": "Shiny reward for completing Ogre Oustin’ hard difficulty.",
+        "source": "https://www.serebii.net/scarletviolet/giftpokemon.shtml"
+      },
+      {
+        "key": "sp-25-640a232e5ecb",
+        "cat": "Static",
+        "ids": [
+          950
+        ],
+        "location": "South Province Area Three",
+        "level": "16",
+        "note": "Former Titan — one-time catch with Titan Mark after defeating Titan.",
+        "source": "https://www.serebii.net/scarletviolet/pathoflegends.shtml"
+      },
+      {
+        "key": "sp-25-109ca1b6411b",
+        "cat": "Static",
+        "ids": [
+          962
+        ],
+        "location": "West Province Area One",
+        "level": "20",
+        "note": "Former Titan — one-time catch with Titan Mark after defeating Titan.",
+        "source": "https://www.serebii.net/scarletviolet/pathoflegends.shtml"
+      },
+      {
+        "key": "sp-25-ca4e04455933",
+        "cat": "Static",
+        "ids": [
+          968
+        ],
+        "location": "East Province Area Three",
+        "level": "29",
+        "note": "Former Titan — one-time catch with Titan Mark after defeating Titan.",
+        "source": "https://www.serebii.net/scarletviolet/pathoflegends.shtml"
+      },
+      {
+        "key": "sp-25-0ec73fe204d7",
+        "cat": "Static",
+        "ids": [
+          984
+        ],
+        "location": "Asado Desert",
+        "level": "45",
+        "note": "Former Titan — one-time catch with Titan Mark after defeating Titan.",
+        "source": "https://www.serebii.net/scarletviolet/pathoflegends.shtml",
+        "versions": [
+          "scarlet"
+        ]
+      },
+      {
+        "key": "sp-25-b4ea76575ce3",
+        "cat": "Static",
+        "ids": [
+          990
+        ],
+        "location": "Asado Desert",
+        "level": "45",
+        "note": "Former Titan — one-time catch with Titan Mark after defeating Titan.",
+        "source": "https://www.serebii.net/scarletviolet/pathoflegends.shtml",
+        "versions": [
+          "violet"
+        ]
+      },
+      {
+        "key": "sp-25-0bdd55a705a7",
+        "cat": "Static",
+        "ids": [
+          978
+        ],
+        "location": "Casseroya Lake",
+        "level": "57",
+        "note": "Former Titan — one-time catch with Titan Mark after defeating Titan.",
+        "source": "https://www.serebii.net/scarletviolet/pathoflegends.shtml"
+      },
+      {
+        "key": "sp-25-febf032751d6",
+        "cat": "Legendary",
+        "ids": [
+          1003
+        ],
+        "location": "Groundblight Shrine",
+        "level": "60",
+        "note": "Pull eight green stakes.",
+        "source": "https://www.serebii.net/scarletviolet/legendary.shtml"
+      },
+      {
+        "key": "sp-25-83a654aab1e6",
+        "cat": "Legendary",
+        "ids": [
+          1002
+        ],
+        "location": "Icerend Shrine",
+        "level": "60",
+        "note": "Pull eight yellow stakes.",
+        "source": "https://www.serebii.net/scarletviolet/legendary.shtml"
+      },
+      {
+        "key": "sp-25-50336c06efac",
+        "cat": "Legendary",
+        "ids": [
+          1001
+        ],
+        "location": "Grasswither Shrine",
+        "level": "60",
+        "note": "Pull eight purple stakes.",
+        "source": "https://www.serebii.net/scarletviolet/legendary.shtml"
+      },
+      {
+        "key": "sp-25-6716a8398d19",
+        "cat": "Legendary",
+        "ids": [
+          1004
+        ],
+        "location": "Firescourge Shrine",
+        "level": "60",
+        "note": "Pull eight blue stakes.",
+        "source": "https://www.serebii.net/scarletviolet/legendary.shtml"
+      },
+      {
+        "key": "sp-25-8d23d7b944bc",
+        "cat": "Legendary",
+        "ids": [
+          1017
+        ],
+        "location": "Dreaded Den",
+        "level": "70",
+        "note": "Guaranteed capture after four mask phases; level 20 before The Way Home.",
+        "source": "https://www.serebii.net/scarletviolet/legendary.shtml"
+      },
+      {
+        "key": "sp-25-46a71473b675",
+        "cat": "Legendary",
+        "ids": [
+          1014
+        ],
+        "location": "Paradise Barrens",
+        "level": "70",
+        "note": "After Teal Mask story.",
+        "source": "https://www.serebii.net/scarletviolet/legendary.shtml"
+      },
+      {
+        "key": "sp-25-067de103fa83",
+        "cat": "Legendary",
+        "ids": [
+          1015
+        ],
+        "location": "Wistful Fields",
+        "level": "70",
+        "note": "After Teal Mask story.",
+        "source": "https://www.serebii.net/scarletviolet/legendary.shtml"
+      },
+      {
+        "key": "sp-25-6f8523cabaf2",
+        "cat": "Legendary",
+        "ids": [
+          1016
+        ],
+        "location": "Oni Mountain",
+        "level": "70",
+        "note": "After Teal Mask story.",
+        "source": "https://www.serebii.net/scarletviolet/legendary.shtml"
+      },
+      {
+        "key": "sp-25-3a2caa0e5357",
+        "cat": "Legendary",
+        "ids": [
+          1024
+        ],
+        "location": "Area Zero Underdepths",
+        "level": "85",
+        "note": "Guaranteed capture after Stellar boss.",
+        "source": "https://www.serebii.net/scarletviolet/legendary.shtml"
+      },
+      {
+        "key": "sp-25-21e7a43d194c",
+        "cat": "Mythical",
+        "ids": [
+          648
+        ],
+        "location": "Coastal Biome",
+        "level": "70",
+        "note": "Spin at the windy spot then use sepia camera filter.",
+        "source": "https://www.serebii.net/scarletviolet/legendary.shtml"
+      },
+      {
+        "key": "sp-25-f90ffe689600",
+        "cat": "Mythical",
+        "ids": [
+          1025
+        ],
+        "location": "Loyalty Plaza",
+        "level": "88",
+        "note": "Mochi Mayhem; Mythical Pecha Berry required.",
+        "source": "https://www.serebii.net/scarletviolet/legendary.shtml"
+      },
+      {
+        "key": "sp-25-2754982bcb37",
+        "cat": "Static",
+        "ids": [
+          1020
+        ],
+        "location": "Area Zero — upper cliffs",
+        "level": "75",
+        "note": "Perrin quest: register 200 Pokémon in Blueberry Pokédex.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Area_Zero",
+        "versions": [
+          "scarlet"
+        ]
+      },
+      {
+        "key": "sp-25-e0cfb9ce58d7",
+        "cat": "Static",
+        "ids": [
+          1021
+        ],
+        "location": "Area Zero — waterfall",
+        "level": "75",
+        "note": "Perrin quest: register 200 Pokémon in Blueberry Pokédex.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Area_Zero",
+        "versions": [
+          "scarlet"
+        ]
+      },
+      {
+        "key": "sp-25-b7e8cc9231c2",
+        "cat": "Static",
+        "ids": [
+          1022
+        ],
+        "location": "Area Zero — lower cavern",
+        "level": "75",
+        "note": "Perrin quest: register 200 Pokémon in Blueberry Pokédex.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Area_Zero",
+        "versions": [
+          "violet"
+        ]
+      },
+      {
+        "key": "sp-25-a64c7d531883",
+        "cat": "Static",
+        "ids": [
+          1023
+        ],
+        "location": "Area Zero — upper cliffs",
+        "level": "75",
+        "note": "Perrin quest: register 200 Pokémon in Blueberry Pokédex.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Area_Zero",
+        "versions": [
+          "violet"
+        ]
+      },
+      {
+        "key": "sp-25-75472f50456b",
+        "cat": "Static",
+        "ids": [
+          168
+        ],
+        "location": "Timeless Woods",
+        "level": "65",
+        "note": "One-time encounter in Perrin’s quest; does not reappear if defeated.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pokémon_in_Pokémon_Scarlet_and_Violet"
+      },
+      {
+        "key": "sp-25-0ca910813a08",
+        "cat": "Static",
+        "ids": [
+          901
+        ],
+        "location": "Timeless Woods",
+        "level": "70",
+        "note": "Bloodmoon form; Perrin quest, register 150 Kitakami species.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pokémon_in_Pokémon_Scarlet_and_Violet"
+      },
+      {
+        "key": "sp-25-b37563ba341b",
+        "cat": "Trade",
+        "ids": [
+          872
+        ],
+        "location": "Cortondo",
+        "level": "10",
+        "note": "Trade Flabébé.",
+        "source": "https://www.serebii.net/scarletviolet/ingametrades.shtml"
+      },
+      {
+        "key": "sp-25-cdc742ac85bb",
+        "cat": "Trade",
+        "ids": [
+          194
+        ],
+        "location": "Cascarrafa",
+        "level": "18",
+        "note": "Trade Paldean Wooper.",
+        "source": "https://www.serebii.net/scarletviolet/ingametrades.shtml"
+      },
+      {
+        "key": "sp-25-6cad84b2c604",
+        "cat": "Trade",
+        "ids": [
+          93
+        ],
+        "location": "Levincia",
+        "level": "25",
+        "note": "Trade Pincurchin; Haunter evolves immediately.",
+        "source": "https://www.serebii.net/scarletviolet/ingametrades.shtml"
+      },
+      {
+        "key": "sp-25-303aee55ff1e",
+        "cat": "Legendary",
+        "ids": [
+          144
+        ],
+        "location": "Glaseado Mountain",
+        "level": "70",
+        "note": "Snacksworth after Indigo Disk; shiny-locked. Solo BBQ in either version.",
+        "source": "https://www.serebii.net/scarletviolet/snacksworthlegendary.shtml"
+      },
+      {
+        "key": "sp-25-7e0bdabf1ba1",
+        "cat": "Legendary",
+        "ids": [
+          145
+        ],
+        "location": "Poco Path",
+        "level": "70",
+        "note": "Snacksworth after Indigo Disk; shiny-locked. Solo BBQ in either version.",
+        "source": "https://www.serebii.net/scarletviolet/snacksworthlegendary.shtml"
+      },
+      {
+        "key": "sp-25-bb48516b4a9e",
+        "cat": "Legendary",
+        "ids": [
+          146
+        ],
+        "location": "Asado Desert",
+        "level": "70",
+        "note": "Snacksworth after Indigo Disk; shiny-locked. Solo BBQ in either version.",
+        "source": "https://www.serebii.net/scarletviolet/snacksworthlegendary.shtml"
+      },
+      {
+        "key": "sp-25-108525234429",
+        "cat": "Legendary",
+        "ids": [
+          243
+        ],
+        "location": "West Province Area One",
+        "level": "70",
+        "note": "Snacksworth after Indigo Disk; shiny-locked. Scarlet solo BBQ / Violet group BBQ.",
+        "source": "https://www.serebii.net/scarletviolet/snacksworthlegendary.shtml"
+      },
+      {
+        "key": "sp-25-77b228feb419",
+        "cat": "Legendary",
+        "ids": [
+          244
+        ],
+        "location": "East Province Area 3",
+        "level": "70",
+        "note": "Snacksworth after Indigo Disk; shiny-locked. Scarlet solo BBQ / Violet group BBQ.",
+        "source": "https://www.serebii.net/scarletviolet/snacksworthlegendary.shtml"
+      },
+      {
+        "key": "sp-25-5c5791d52fc6",
+        "cat": "Legendary",
+        "ids": [
+          245
+        ],
+        "location": "Casseroya Lake",
+        "level": "70",
+        "note": "Snacksworth after Indigo Disk; shiny-locked. Scarlet solo BBQ / Violet group BBQ.",
+        "source": "https://www.serebii.net/scarletviolet/snacksworthlegendary.shtml"
+      },
+      {
+        "key": "sp-25-28135fa2e623",
+        "cat": "Legendary",
+        "ids": [
+          249
+        ],
+        "location": "North Province Area One",
+        "level": "70",
+        "note": "Snacksworth after Indigo Disk; shiny-locked. Violet solo BBQ / Scarlet group BBQ.",
+        "source": "https://www.serebii.net/scarletviolet/snacksworthlegendary.shtml"
+      },
+      {
+        "key": "sp-25-e85772d02ba3",
+        "cat": "Legendary",
+        "ids": [
+          250
+        ],
+        "location": "South Province Area Four",
+        "level": "70",
+        "note": "Snacksworth after Indigo Disk; shiny-locked. Scarlet solo BBQ / Violet group BBQ.",
+        "source": "https://www.serebii.net/scarletviolet/snacksworthlegendary.shtml"
+      },
+      {
+        "key": "sp-25-9723e1ef57a1",
+        "cat": "Legendary",
+        "ids": [
+          380
+        ],
+        "location": "South Province Area Four",
+        "level": "70",
+        "note": "Snacksworth after Indigo Disk; shiny-locked. Violet solo BBQ / Scarlet group BBQ.",
+        "source": "https://www.serebii.net/scarletviolet/snacksworthlegendary.shtml"
+      },
+      {
+        "key": "sp-25-055857d8da82",
+        "cat": "Legendary",
+        "ids": [
+          381
+        ],
+        "location": "North Province Area Two",
+        "level": "70",
+        "note": "Snacksworth after Indigo Disk; shiny-locked. Scarlet solo BBQ / Violet group BBQ.",
+        "source": "https://www.serebii.net/scarletviolet/snacksworthlegendary.shtml"
+      },
+      {
+        "key": "sp-25-ff912287b779",
+        "cat": "Legendary",
+        "ids": [
+          382
+        ],
+        "location": "North Paldean Sea",
+        "level": "70",
+        "note": "Snacksworth after Indigo Disk; shiny-locked. Violet solo BBQ / Scarlet group BBQ.",
+        "source": "https://www.serebii.net/scarletviolet/snacksworthlegendary.shtml"
+      },
+      {
+        "key": "sp-25-2bb422a54a44",
+        "cat": "Legendary",
+        "ids": [
+          383
+        ],
+        "location": "Alfornada Cavern",
+        "level": "70",
+        "note": "Snacksworth after Indigo Disk; shiny-locked. Scarlet solo BBQ / Violet group BBQ.",
+        "source": "https://www.serebii.net/scarletviolet/snacksworthlegendary.shtml"
+      },
+      {
+        "key": "sp-25-e065d0d70aeb",
+        "cat": "Legendary",
+        "ids": [
+          384
+        ],
+        "location": "Great Crater of Paldea",
+        "level": "70",
+        "note": "Snacksworth after Indigo Disk; shiny-locked. Group BBQ only.",
+        "source": "https://www.serebii.net/scarletviolet/snacksworthlegendary.shtml"
+      },
+      {
+        "key": "sp-25-f48912d7669f",
+        "cat": "Legendary",
+        "ids": [
+          638
+        ],
+        "location": "North Province Area Two",
+        "level": "70",
+        "note": "Snacksworth after Indigo Disk; shiny-locked. Violet solo BBQ / Scarlet group BBQ.",
+        "source": "https://www.serebii.net/scarletviolet/snacksworthlegendary.shtml"
+      },
+      {
+        "key": "sp-25-8246a3dfc89c",
+        "cat": "Legendary",
+        "ids": [
+          639
+        ],
+        "location": "West Province Area One",
+        "level": "70",
+        "note": "Snacksworth after Indigo Disk; shiny-locked. Violet solo BBQ / Scarlet group BBQ.",
+        "source": "https://www.serebii.net/scarletviolet/snacksworthlegendary.shtml"
+      },
+      {
+        "key": "sp-25-e3c91ebbe8b1",
+        "cat": "Legendary",
+        "ids": [
+          640
+        ],
+        "location": "Tagtree Thicket",
+        "level": "70",
+        "note": "Snacksworth after Indigo Disk; shiny-locked. Violet solo BBQ / Scarlet group BBQ.",
+        "source": "https://www.serebii.net/scarletviolet/snacksworthlegendary.shtml"
+      },
+      {
+        "key": "sp-25-09947f079ae1",
+        "cat": "Legendary",
+        "ids": [
+          643
+        ],
+        "location": "East Province Area One",
+        "level": "70",
+        "note": "Snacksworth after Indigo Disk; shiny-locked. Scarlet solo BBQ / Violet group BBQ.",
+        "source": "https://www.serebii.net/scarletviolet/snacksworthlegendary.shtml"
+      },
+      {
+        "key": "sp-25-4291619d1f34",
+        "cat": "Legendary",
+        "ids": [
+          644
+        ],
+        "location": "South Province Area Five",
+        "level": "70",
+        "note": "Snacksworth after Indigo Disk; shiny-locked. Violet solo BBQ / Scarlet group BBQ.",
+        "source": "https://www.serebii.net/scarletviolet/snacksworthlegendary.shtml"
+      },
+      {
+        "key": "sp-25-409566a914bd",
+        "cat": "Legendary",
+        "ids": [
+          646
+        ],
+        "location": "Dalizapa Passage",
+        "level": "70",
+        "note": "Snacksworth after Indigo Disk; shiny-locked. Group BBQ only.",
+        "source": "https://www.serebii.net/scarletviolet/snacksworthlegendary.shtml"
+      },
+      {
+        "key": "sp-25-6d518bdc4e0b",
+        "cat": "Legendary",
+        "ids": [
+          791
+        ],
+        "location": "Pokémon League",
+        "level": "70",
+        "note": "Snacksworth after Indigo Disk; shiny-locked. Scarlet solo BBQ / Violet group BBQ.",
+        "source": "https://www.serebii.net/scarletviolet/snacksworthlegendary.shtml"
+      },
+      {
+        "key": "sp-25-ad82152d2b77",
+        "cat": "Legendary",
+        "ids": [
+          792
+        ],
+        "location": "Casseroya Lake",
+        "level": "70",
+        "note": "Snacksworth after Indigo Disk; shiny-locked. Violet solo BBQ / Scarlet group BBQ.",
+        "source": "https://www.serebii.net/scarletviolet/snacksworthlegendary.shtml"
+      },
+      {
+        "key": "sp-25-5fd9b93135e9",
+        "cat": "Legendary",
+        "ids": [
+          800
+        ],
+        "location": "Socarrat Trail",
+        "level": "70",
+        "note": "Snacksworth after Indigo Disk; shiny-locked. Group BBQ only.",
+        "source": "https://www.serebii.net/scarletviolet/snacksworthlegendary.shtml"
+      },
+      {
+        "key": "sp-25-e118d349f1dc",
+        "cat": "Legendary",
+        "ids": [
+          891
+        ],
+        "location": "North Province Area Two",
+        "level": "70",
+        "note": "Snacksworth after Indigo Disk; shiny-locked. Solo BBQ in either version.",
+        "source": "https://www.serebii.net/scarletviolet/snacksworthlegendary.shtml"
+      },
+      {
+        "key": "sp-25-aa95eff1f385",
+        "cat": "Legendary",
+        "ids": [
+          896
+        ],
+        "location": "Glaseado Mountain",
+        "level": "70",
+        "note": "Snacksworth after Indigo Disk; shiny-locked. Scarlet solo BBQ / Violet group BBQ.",
+        "source": "https://www.serebii.net/scarletviolet/snacksworthlegendary.shtml"
+      },
+      {
+        "key": "sp-25-ad4c8f4cf56b",
+        "cat": "Legendary",
+        "ids": [
+          897
+        ],
+        "location": "Dalizapa Passage",
+        "level": "70",
+        "note": "Snacksworth after Indigo Disk; shiny-locked. Violet solo BBQ / Scarlet group BBQ.",
+        "source": "https://www.serebii.net/scarletviolet/snacksworthlegendary.shtml"
+      },
+      {
+        "key": "sp-25-fe905d6d777c",
+        "cat": "Trade",
+        "ids": [
+          10250
+        ],
+        "location": "League Club — Nemona",
+        "level": "50",
+        "note": "Partner Ribbon trade after friendship interactions.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Nemona"
+      },
+      {
+        "key": "sp-25-d64fb4821579",
+        "cat": "Trade",
+        "ids": [
+          415
+        ],
+        "location": "League Club — Katy",
+        "level": "15",
+        "note": "Partner Ribbon trade after friendship interactions.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Katy"
+      },
+      {
+        "key": "sp-25-b889338ea319",
+        "cat": "Trade",
+        "ids": [
+          192
+        ],
+        "location": "League Club — Brassius",
+        "level": "40",
+        "note": "Partner Ribbon trade after friendship interactions.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Brassius"
+      },
+      {
+        "key": "sp-25-5c17d88e9c4c",
+        "cat": "Trade",
+        "ids": [
+          81
+        ],
+        "location": "League Club — Iono",
+        "level": "22",
+        "note": "Partner Ribbon trade after friendship interactions.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Iono"
+      },
+      {
+        "key": "sp-25-912e5570411f",
+        "cat": "Trade",
+        "ids": [
+          976
+        ],
+        "location": "League Club — Kofu",
+        "level": "20",
+        "note": "Partner Ribbon trade after friendship interactions.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Kofu"
+      },
+      {
+        "key": "sp-25-e79b29941b67",
+        "cat": "Trade",
+        "ids": [
+          982
+        ],
+        "location": "League Club — Larry",
+        "level": "35",
+        "note": "Partner Ribbon trade after friendship interactions.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Larry"
+      },
+      {
+        "key": "sp-25-f5c8e49f9ec1",
+        "cat": "Trade",
+        "ids": [
+          971
+        ],
+        "location": "League Club — Ryme",
+        "level": "10",
+        "note": "Partner Ribbon trade after friendship interactions.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Ryme"
+      },
+      {
+        "key": "sp-25-67b758acdda1",
+        "cat": "Trade",
+        "ids": [
+          955
+        ],
+        "location": "League Club — Tulip",
+        "level": "32",
+        "note": "Partner Ribbon trade after friendship interactions.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Tulip"
+      },
+      {
+        "key": "sp-25-ade12222d0e0",
+        "cat": "Trade",
+        "ids": [
+          974
+        ],
+        "location": "League Club — Grusha",
+        "level": "37",
+        "note": "Partner Ribbon trade after friendship interactions.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Grusha"
+      },
+      {
+        "key": "sp-25-58d2f998d62c",
+        "cat": "Trade",
+        "ids": [
+          10253
+        ],
+        "location": "League Club — Rika",
+        "level": "8",
+        "note": "Partner Ribbon trade after friendship interactions.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Rika"
+      },
+      {
+        "key": "sp-25-a031ae08039f",
+        "cat": "Trade",
+        "ids": [
+          958
+        ],
+        "location": "League Club — Poppy",
+        "level": "25",
+        "note": "Partner Ribbon trade after friendship interactions.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Poppy"
+      },
+      {
+        "key": "sp-25-daadb861d9f6",
+        "cat": "Trade",
+        "ids": [
+          922
+        ],
+        "location": "League Club — Clavell",
+        "level": "24",
+        "note": "Partner Ribbon trade after friendship interactions.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Clavell"
+      },
+      {
+        "key": "sp-25-c0021e5bb971",
+        "cat": "Trade",
+        "ids": [
+          316
+        ],
+        "location": "League Club — Jacq",
+        "level": "17",
+        "note": "Partner Ribbon trade after friendship interactions.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Jacq"
+      },
+      {
+        "key": "sp-25-542f2a2914b7",
+        "cat": "Trade",
+        "ids": [
+          999
+        ],
+        "location": "League Club — Raifort",
+        "level": "30",
+        "note": "Partner Ribbon trade after friendship interactions.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Raifort"
+      },
+      {
+        "key": "sp-25-5c31e8427271",
+        "cat": "Trade",
+        "ids": [
+          744
+        ],
+        "location": "League Club — Tyme",
+        "level": "12",
+        "note": "Partner Ribbon trade after friendship interactions.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Tyme"
+      },
+      {
+        "key": "sp-25-1427ce230339",
+        "cat": "Trade",
+        "ids": [
+          10107
+        ],
+        "location": "League Club — Salvatore",
+        "level": "21",
+        "note": "Partner Ribbon trade after friendship interactions.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Salvatore"
+      },
+      {
+        "key": "sp-25-03ff3c3f5ccf",
+        "cat": "Trade",
+        "ids": [
+          307
+        ],
+        "location": "League Club — Dendra",
+        "level": "28",
+        "note": "Partner Ribbon trade after friendship interactions.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Dendra"
+      },
+      {
+        "key": "sp-25-c1e0a61d7a86",
+        "cat": "Trade",
+        "ids": [
+          997
+        ],
+        "location": "League Club — Hassel",
+        "level": "45",
+        "note": "Partner Ribbon trade after friendship interactions.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Hassel"
+      },
+      {
+        "key": "sp-25-f6ac5e99bcde",
+        "cat": "Trade",
+        "ids": [
+          857
+        ],
+        "location": "League Club — Saguaro",
+        "level": "33",
+        "note": "Partner Ribbon trade after friendship interactions.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Saguaro"
+      },
+      {
+        "key": "sp-25-93f70da32cf5",
+        "cat": "Trade",
+        "ids": [
+          747
+        ],
+        "location": "League Club — Miriam",
+        "level": "20",
+        "note": "Partner Ribbon trade after friendship interactions.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Miriam"
+      },
+      {
+        "key": "sp-25-0cb7ff85dd03",
+        "cat": "Trade",
+        "ids": [
+          969
+        ],
+        "location": "League Club — Geeta",
+        "level": "5",
+        "note": "Partner Ribbon trade after friendship interactions.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Geeta"
+      },
+      {
+        "key": "sp-25-e311f18a3e96",
+        "cat": "Trade",
+        "ids": [
+          819
+        ],
+        "location": "League Club — Arven",
+        "level": "7",
+        "note": "Partner Ribbon trade after friendship interactions.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Arven"
+      },
+      {
+        "key": "sp-25-45a14748369e",
+        "cat": "Trade",
+        "ids": [
+          133
+        ],
+        "location": "League Club — Penny",
+        "level": "1",
+        "note": "Partner Ribbon trade after friendship interactions.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Penny"
+      },
+      {
+        "key": "sp-25-5bcb79c0bf11",
+        "cat": "Trade",
+        "ids": [
+          1012
+        ],
+        "location": "League Club — Carmine",
+        "level": "30",
+        "note": "Partner Ribbon trade after friendship interactions.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Carmine"
+      },
+      {
+        "key": "sp-25-aeae938d63cf",
+        "cat": "Trade",
+        "ids": [
+          840
+        ],
+        "location": "League Club — Kieran",
+        "level": "15",
+        "note": "Partner Ribbon trade after friendship interactions.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Kieran"
+      },
+      {
+        "key": "sp-25-135e4351dccb",
+        "cat": "Trade",
+        "ids": [
+          522
+        ],
+        "location": "League Club — Cyrano",
+        "level": "20",
+        "note": "Shiny Blitzle; Partner Ribbon trade after friendship interactions.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Cyrano"
+      },
+      {
+        "key": "sp-25-9dd6ee69dd5c",
+        "cat": "Trade",
+        "ids": [
+          227
+        ],
+        "location": "League Club — Amarys",
+        "level": "40",
+        "note": "Partner Ribbon trade after friendship interactions.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Amarys"
+      },
+      {
+        "key": "sp-25-e4d6271ea7d8",
+        "cat": "Trade",
+        "ids": [
+          240
+        ],
+        "location": "League Club — Crispin",
+        "level": "12",
+        "note": "Partner Ribbon trade after friendship interactions.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Crispin"
+      },
+      {
+        "key": "sp-25-18b5c43df0f6",
+        "cat": "Trade",
+        "ids": [
+          884
+        ],
+        "location": "League Club — Drayton",
+        "level": "36",
+        "note": "Partner Ribbon trade after friendship interactions.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Drayton"
+      },
+      {
+        "key": "sp-25-f82933b235bb",
+        "cat": "Trade",
+        "ids": [
+          209
+        ],
+        "location": "League Club — Lacey",
+        "level": "18",
+        "note": "Partner Ribbon trade after friendship interactions.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Lacey"
+      }
     ]
   }
 }

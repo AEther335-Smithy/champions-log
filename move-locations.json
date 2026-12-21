@@ -17987,5 +17987,2297 @@
       "type": "Electric",
       "category": "Physical"
     }
+  ],
+  "25": [
+    {
+      "id": "TM001",
+      "kind": "TM",
+      "name": "Take Down",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "East Province (Area Three), South Province (Area Five), West Province (Area One), Oni Mountain (Teal Mask)",
+      "cost": "400 LP; Lechonk Hair ×3, Yungoos Fur ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM002",
+      "kind": "TM",
+      "name": "Charm",
+      "type": "Fairy",
+      "category": "Status",
+      "location": "Casseroya Lake, West Province (Area One), Blueberry Academy (Indigo Disk)",
+      "cost": "400 LP; Azurill Fur ×3, Teddiursa Claw ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM003",
+      "kind": "TM",
+      "name": "Fake Tears",
+      "type": "Dark",
+      "category": "Status",
+      "location": "Glaseado Mountain, East Province (Area One), South Province (Area Two), South Province (Area Five), Kitakami Hall (Teal Mask) Defeat Team Star Boss Giacomo (recipe)",
+      "cost": "400 LP; Bonsly Tears ×3, Teddiursa Claw ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM004",
+      "kind": "TM",
+      "name": "Agility",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "South Province (Area Two), South Province (Area Three), West Province (Area One), West Province (Area Three) Defeat Team Star Boss Giacomo (recipe)",
+      "cost": "800 LP; Fletchling Feather ×3, Oricorio Feather ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM005",
+      "kind": "TM",
+      "name": "Mud-Slap",
+      "type": "Ground",
+      "category": "Special",
+      "location": "South Province (Area Two), South Province (Area Three), West Province (Area One)",
+      "cost": "200 LP; Wooper Slime ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM006",
+      "kind": "TM",
+      "name": "Scary Face",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Dalizapa Passage, South Province (Area Three), South Province (Area Five), West Province (Area One) Defeat Team Star Boss Giacomo (recipe)",
+      "cost": "400 LP; Stantler Hair ×3, Sandile Claw ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM007",
+      "kind": "TM",
+      "name": "Protect",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Alfornada Cavern, South Province (Area One), South Province (Area Two), South Province (Area Four), Wistful Fields (Teal Mask), Blueberry Academy (Indigo Disk), Savanna Biome (Indigo Disk)",
+      "cost": "400 LP; Lechonk Hair ×3, Scatterbug Powder ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM008",
+      "kind": "TM",
+      "name": "Fire Fang",
+      "type": "Fire",
+      "category": "Physical",
+      "location": "Schedar Squad's Base, West Province (Area One), Oni Mountain (Teal Mask)",
+      "cost": "800 LP; Houndour Fang ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM009",
+      "kind": "TM",
+      "name": "Thunder Fang",
+      "type": "Electric",
+      "category": "Physical",
+      "location": "East Province (Area One), South Province (Area Five), West Province (Area Three), Oni Mountain (Teal Mask)",
+      "cost": "800 LP; Shinx Fang ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM010",
+      "kind": "TM",
+      "name": "Ice Fang",
+      "type": "Ice",
+      "category": "Physical",
+      "location": "Mesagoza, South Province (Area Four), West Province (Area One), Dreaded Den (Teal Mask)",
+      "cost": "800 LP; Cubchoo Fur ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM011",
+      "kind": "TM",
+      "name": "Water Pulse",
+      "type": "Water",
+      "category": "Special",
+      "location": "Cascarrafa, Socarrat Trail, South Province (Area Three), South Province (Area Five), West Province (Area Three) Defeat Team Star Boss Mela (recipe)",
+      "cost": "1,500 LP; Buizel Fur ×3, Magikarp Scales ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM012",
+      "kind": "TM",
+      "name": "Low Kick",
+      "type": "Fighting",
+      "category": "Physical",
+      "location": "South Province (Area Two), West Province (Area Three)",
+      "cost": "400 LP; Mankey Fur ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM013",
+      "kind": "TM",
+      "name": "Acid Spray",
+      "type": "Poison",
+      "category": "Special",
+      "location": "Asado Desert, North Province (Area One), South Province (Area One), South Province (Area Two), Paradise Barrens (Teal Mask), Polar Biome (Indigo Disk) Defeat Team Star Boss Giacomo (recipe)",
+      "cost": "800 LP; Toxel Sparks ×3, Wooper Slime ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM014",
+      "kind": "TM",
+      "name": "Acrobatics",
+      "type": "Flying",
+      "category": "Physical",
+      "location": "Casseroya Lake, East Province (Area Three), South Province (Area Three), West Province (Area One), Kitakami Road (Teal Mask) Defeat Team Star Boss Mela (recipe)",
+      "cost": "3,000 LP; Wattrel Feather ×3, Bombirdier Feather ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM015",
+      "kind": "TM",
+      "name": "Struggle Bug",
+      "type": "Bug",
+      "category": "Special",
+      "location": "South Province (Area One), Kitakami Road (Teal Mask)",
+      "cost": "400 LP; Tarountula Thread ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM016",
+      "kind": "TM",
+      "name": "Psybeam",
+      "type": "Psychic",
+      "category": "Special",
+      "location": "East Province (Area Three), South Province (Area One), West Province (Area One)",
+      "cost": "800 LP; Psyduck Down ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM017",
+      "kind": "TM",
+      "name": "Confuse Ray",
+      "type": "Ghost",
+      "category": "Status",
+      "location": "Asado Desert, Dalizapa Passage, South Province (Area One), South Province (Area Three) Defeat Team Star Boss Giacomo (recipe)",
+      "cost": "400 LP; Gastly Gas ×3, Mareep Wool ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM018",
+      "kind": "TM",
+      "name": "Thief",
+      "type": "Dark",
+      "category": "Physical",
+      "location": "Glaseado Mountain, South Province (Area Two), West Province (Area One), Mossfell Confluence (Teal Mask) Defeat Team Star Boss Mela (recipe)",
+      "cost": "3,000 LP; Houndour Fang ×3, Shroodle Ink ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM019",
+      "kind": "TM",
+      "name": "Disarming Voice",
+      "type": "Fairy",
+      "category": "Special",
+      "location": "Mesagoza, South Province (Area Two)",
+      "cost": "200 LP; Ralts Dust ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM020",
+      "kind": "TM",
+      "name": "Trailblaze",
+      "type": "Grass",
+      "category": "Physical",
+      "location": "Artazon (Gym reward)",
+      "cost": "800 LP; Petilil Leaf ×3, Hoppip Leaf ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM021",
+      "kind": "TM",
+      "name": "Pounce",
+      "type": "Bug",
+      "category": "Physical",
+      "location": "Cortondo (Gym reward)",
+      "cost": "800 LP; Nymble Claw ×3, Tarountula Thread ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM022",
+      "kind": "TM",
+      "name": "Chilling Water",
+      "type": "Water",
+      "category": "Special",
+      "location": "Cascarrafa (Gym reward), West Province (Area Three)",
+      "cost": "3,000 LP; Psyduck Down ×3, Surskit Syrup ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM023",
+      "kind": "TM",
+      "name": "Charge Beam",
+      "type": "Electric",
+      "category": "Special",
+      "location": "East Province (Area Two), West Province (Area One) Defeat Team Star Boss Giacomo (recipe)",
+      "cost": "800 LP; Mareep Wool ×3, Dedenne Fur ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM024",
+      "kind": "TM",
+      "name": "Fire Spin",
+      "type": "Fire",
+      "category": "Special",
+      "location": "Asado Desert, Glaseado Mountain, East Province (Area Three), South Province (Area Three), South Province (Area Four), Paradise Barrens (Teal Mask) Defeat Team Star Boss Giacomo (recipe)",
+      "cost": "800 LP; Growlithe Fur ×3, Torkoal Coal ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM025",
+      "kind": "TM",
+      "name": "Facade",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Medali (Gym reward)",
+      "cost": "5,000 LP; Komala Claw ×3, Tinkatink Hair ×3, Stantler Hair ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM026",
+      "kind": "TM",
+      "name": "Poison Tail",
+      "type": "Poison",
+      "category": "Physical",
+      "location": "Artazon, Glaseado Mountain, East Province (Area One), Wistful Fields (Teal Mask) Defeat Team Star Boss Giacomo (recipe)",
+      "cost": "800 LP; Seviper Fang ×3, Shroodle Ink ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM027",
+      "kind": "TM",
+      "name": "Aerial Ace",
+      "type": "Flying",
+      "category": "Physical",
+      "location": "Cortondo, Area Zero, Mossfell Confluence (Teal Mask)",
+      "cost": "800 LP; Starly Feather ×3, Fletchling Feather ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM028",
+      "kind": "TM",
+      "name": "Bulldoze",
+      "type": "Ground",
+      "category": "Physical",
+      "location": "Socarrat Trail, South Province (Area Three), North Province (Area Three), West Province (Area One), Kitakami Road (Teal Mask) Defeat Team Star Boss Giacomo (recipe)",
+      "cost": "1,500 LP; Mudbray Mud ×3, Sandygast Sand ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM029",
+      "kind": "TM",
+      "name": "Hex",
+      "type": "Ghost",
+      "category": "Special",
+      "location": "West Paldean Sea, East Province (Area Three), North Province (Area Two), West Province (Area One), Timeless Woods (Teal Mask), Blueberry Academy (Indigo Disk) Defeat Team Star Boss Mela (recipe)",
+      "cost": "3,000 LP; Mimikyu Scrap ×3, Greavard Wax ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM030",
+      "kind": "TM",
+      "name": "Snarl",
+      "type": "Dark",
+      "category": "Special",
+      "location": "Asado Desert, East Province (Area One), South Province (Area Three), West Province (Area One), Blueberry Academy (Indigo Disk), Polar Biome (Indigo Disk) Defeat Team Star Boss Giacomo (recipe)",
+      "cost": "800 LP; Maschiff Fang ×3, Squawkabilly Feather ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM031",
+      "kind": "TM",
+      "name": "Metal Claw",
+      "type": "Steel",
+      "category": "Physical",
+      "location": "Dalizapa Passage, South Province (Area One), South Province (Area Three), West Province (Area One)",
+      "cost": "400 LP; Teddiursa Claw ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM032",
+      "kind": "TM",
+      "name": "Swift",
+      "type": "Normal",
+      "category": "Special",
+      "location": "Poco Path, East Province (Area One), East Province (Area Three), South Province (Area One), South Province (Area Five)",
+      "cost": "200 LP; Fletchling Feather ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM033",
+      "kind": "TM",
+      "name": "Magical Leaf",
+      "type": "Grass",
+      "category": "Special",
+      "location": "South Province (Area Four), South Province (Area Six), West Province (Area Two), Mossfell Confluence (Teal Mask) Defeat Team Star Boss Giacomo (recipe)",
+      "cost": "1,500 LP; Smoliv Oil ×3, Petilil Leaf ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM034",
+      "kind": "TM",
+      "name": "Icy Wind",
+      "type": "Ice",
+      "category": "Special",
+      "location": "Casseroya Lake, East Province (Area Two), South Province (Area Six), Fellhorn Gorge (Teal Mask), Blueberry Academy (Indigo Disk), Polar Biome (Indigo Disk) Defeat Team Star Boss Giacomo (recipe)",
+      "cost": "800 LP; Snom Thread ×3, Snover Berries ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM035",
+      "kind": "TM",
+      "name": "Mud Shot",
+      "type": "Ground",
+      "category": "Special",
+      "location": "East Province (Area Two), East Province (Area Three), South Province (Area Five), West Province (Area One), Oni Mountain (Teal Mask) Defeat Team Star Boss Giacomo (recipe)",
+      "cost": "800 LP; Sandile Claw ×3, Wooper Slime ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM036",
+      "kind": "TM",
+      "name": "Rock Tomb",
+      "type": "Rock",
+      "category": "Physical",
+      "location": "Alfornada Cavern, South Province (Area Four), Apple Hills (Teal Mask) Defeat Team Star Boss Giacomo (recipe)",
+      "cost": "1,500 LP; Rockruff Rock ×3, Klawf Claw ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM037",
+      "kind": "TM",
+      "name": "Draining Kiss",
+      "type": "Fairy",
+      "category": "Special",
+      "location": "Cortondo, Glaseado Mountain, East Province (Area One) Defeat Team Star Boss Giacomo (recipe)",
+      "cost": "800 LP; Igglybuff Fluff ×3, Flabébé Pollen ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM038",
+      "kind": "TM",
+      "name": "Flame Charge",
+      "type": "Fire",
+      "category": "Physical",
+      "location": "Area Zero, Schedar Squad's Base (Boss reward) Defeat Team Star Boss Mela (recipe)",
+      "cost": "800 LP; Fletchling Feather ×3, Torkoal Coal ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM039",
+      "kind": "TM",
+      "name": "Low Sweep",
+      "type": "Fighting",
+      "category": "Physical",
+      "location": "Glaseado Mountain, West Province (Area One), Blueberry Academy (Indigo Disk) Defeat Team Star Boss Mela (recipe)",
+      "cost": "3,000 LP; Croagunk Poison ×3, Mankey Fur ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM040",
+      "kind": "TM",
+      "name": "Air Cutter",
+      "type": "Flying",
+      "category": "Special",
+      "location": "Navi Squad's Base, East Province (Area One), South Province (Area Two), South Province (Area Five), West Province (Area One), Chilling Waterhead (Teal Mask)",
+      "cost": "400 LP; Combee Honey ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM041",
+      "kind": "TM",
+      "name": "Stored Power",
+      "type": "Psychic",
+      "category": "Special",
+      "location": "Casseroya Lake, North Paldean Sea, East Province (Area One), South Province (Area One), South Province (Area Two), West Province (Area Two), Infernal Pass (Teal Mask), Blueberry Academy (Indigo Disk) Defeat Team Star Boss Giacomo (recipe)",
+      "cost": "800 LP; Gothita Eyelash ×3, Ralts Dust ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM042",
+      "kind": "TM",
+      "name": "Night Shade",
+      "type": "Ghost",
+      "category": "Special",
+      "location": "Asado Desert, Navi Squad's Base, South Province (Area Two), South Province (Area Four) Defeat Team Star Boss Giacomo (recipe)",
+      "cost": "400 LP; Gastly Gas ×3, Murkrow Bauble ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM043",
+      "kind": "TM",
+      "name": "Fling",
+      "type": "Dark",
+      "category": "Physical",
+      "location": "Artazon, Caph Squad's Base, North Province (Area One), South Province (Area Three), Oni Mountain (Teal Mask)",
+      "cost": "3,000 LP; Sneasel Claw ×3, Happiny Dust ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM044",
+      "kind": "TM",
+      "name": "Dragon Tail",
+      "type": "Dragon",
+      "category": "Physical",
+      "location": "East Province (Area Three), North Province (Area One), West Province (Area One), Paradise Barrens (Teal Mask), Blueberry Academy (Indigo Disk) Defeat Team Star Boss Mela (recipe)",
+      "cost": "1,500 LP; Dratini Scales ×3, Sandile Claw ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM045",
+      "kind": "TM",
+      "name": "Venoshock",
+      "type": "Poison",
+      "category": "Special",
+      "location": "East Province (Area Three), South Province (Area Two), Oni Mountain (Teal Mask) Defeat Team Star Boss Mela (recipe)",
+      "cost": "3,000 LP; Toxel Sparks ×3, Salandit Gas ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM046",
+      "kind": "TM",
+      "name": "Avalanche",
+      "type": "Ice",
+      "category": "Physical",
+      "location": "Tagtree Thicket Defeat Team Star Boss Mela (recipe)",
+      "cost": "1,500 LP; Bergmite Ice ×3, Snorunt Fur ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM047",
+      "kind": "TM",
+      "name": "Endure",
+      "type": "Normal",
+      "category": "Status",
+      "location": "North Province (Area One), South Province (Area One), West Province (Area One), Oni Mountain (Teal Mask)",
+      "cost": "200 LP; Scatterbug Powder ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM048",
+      "kind": "TM",
+      "name": "Volt Switch",
+      "type": "Electric",
+      "category": "Special",
+      "location": "Levincia (Gym reward)",
+      "cost": "3,000 LP; Dedenne Fur ×3, Shinx Fang ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM049",
+      "kind": "TM",
+      "name": "Sunny Day",
+      "type": "Fire",
+      "category": "Status",
+      "location": "Cabo Poco, East Province (Area One), West Province (Area One), Canyon Biome (Indigo Disk)",
+      "cost": "3,000 LP; Sunkern Leaf ×3, Torkoal Coal ×3, Litleo Tuft ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM050",
+      "kind": "TM",
+      "name": "Rain Dance",
+      "type": "Water",
+      "category": "Status",
+      "location": "Asado Desert, East Province (Area One), South Province (Area Five), Fellhorn Gorge (Teal Mask), Coastal Biome (Indigo Disk)",
+      "cost": "3,000 LP; Shellos Mucus ×3, Azurill Fur ×3, Wattrel Feather ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM051",
+      "kind": "TM",
+      "name": "Sandstorm",
+      "type": "Rock",
+      "category": "Status",
+      "location": "Asado Desert, East Province (Area Three), South Province (Area Five), Savanna Biome (Indigo Disk)",
+      "cost": "3,000 LP; Hippopotas Sand ×3, Silicobra Sand ×3, Sandygast Sand ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM052",
+      "kind": "TM",
+      "name": "Snowscape",
+      "type": "Ice",
+      "category": "Status",
+      "location": "Glaseado Mountain, East Province (Area One), West Province (Area One), West Province (Area Three), Polar Biome (Indigo Disk)",
+      "cost": "3,000 LP; Snover Berries ×3, Delibird Parcel ×3, Snom Thread ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM053",
+      "kind": "TM",
+      "name": "Smart Strike",
+      "type": "Steel",
+      "category": "Physical",
+      "location": "Cascarrafa, North Province (Area One), Central Plaza (Indigo Disk) Defeat Team Star Boss Mela (recipe)",
+      "cost": "3,000 LP; Chewtle Claw ×3, Heracross Claw ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM054",
+      "kind": "TM",
+      "name": "Psyshock",
+      "type": "Psychic",
+      "category": "Special",
+      "location": "Cascarrafa, Casseroya Lake, Mossfell Confluence (Teal Mask) Defeat Team Star Boss Mela (recipe)",
+      "cost": "5,000 LP; Meditite Sweat ×3, Spoink Pearl ×3, Drowzee Fur ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM055",
+      "kind": "TM",
+      "name": "Dig",
+      "type": "Ground",
+      "category": "Physical",
+      "location": "South Province (Area Three), West Province (Area One), Apple Hills (Teal Mask) Defeat Team Star Boss Atticus (recipe)",
+      "cost": "5,000 LP; Diglett Dirt ×3, Greavard Wax ×3, Orthworm Tarnish ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM056",
+      "kind": "TM",
+      "name": "Bullet Seed",
+      "type": "Grass",
+      "category": "Physical",
+      "location": "Asado Desert, Casseroya Lake, Dalizapa Passage, South Province (Area Three), West Province (Area One), West Province (Area Two), Mossfell Confluence (Teal Mask) Defeat Team Star Boss Mela (recipe)",
+      "cost": "3,000 LP; Sunkern Leaf ×3, Hoppip Leaf ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM057",
+      "kind": "TM",
+      "name": "False Swipe",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Naranja Academy^{S}/Uva Academy^{V}",
+      "cost": "400 LP; Kricketot Shell ×3, Chewtle Claw ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM058",
+      "kind": "TM",
+      "name": "Brick Break",
+      "type": "Fighting",
+      "category": "Physical",
+      "location": "Asado Desert, Casseroya Lake, North Paldean Sea, East Province (Area Three), Oni Mountain (Teal Mask) Defeat Team Star Boss Atticus (recipe)",
+      "cost": "5,000 LP; Makuhita Sweat ×3, Hawlucha Down ×3, Crabrawler Shell ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM059",
+      "kind": "TM",
+      "name": "Zen Headbutt",
+      "type": "Psychic",
+      "category": "Physical",
+      "location": "West Province (Area Two), Oni's Maw (Teal Mask), Polar Biome (Indigo Disk) Defeat Team Star Boss Atticus (recipe)",
+      "cost": "5,000 LP; Veluza Fillet ×3, Girafarig Fur ×3, Dunsparce Scales ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM060",
+      "kind": "TM",
+      "name": "U-turn",
+      "type": "Bug",
+      "category": "Physical",
+      "location": "Casseroya Lake, Glaseado Mountain, East Province (Area Two), West Province (Area One), Blueberry Academy (Indigo Disk), Savanna Biome (Indigo Disk) Defeat Team Star Boss Atticus (recipe)",
+      "cost": "3,000 LP; Nymble Claw ×3, Scyther Claw ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM061",
+      "kind": "TM",
+      "name": "Shadow Claw",
+      "type": "Ghost",
+      "category": "Physical",
+      "location": "North Province (Area One), West Province (Area One), Mossfell Confluence (Teal Mask) Defeat Team Star Boss Atticus (recipe)",
+      "cost": "3,000 LP; Mimikyu Scrap ×3, Komala Claw ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM062",
+      "kind": "TM",
+      "name": "Foul Play",
+      "type": "Dark",
+      "category": "Physical",
+      "location": "Area Zero, Segin Squad's Base (Boss reward) Defeat Team Star Boss Giacomo (recipe)",
+      "cost": "3,000 LP; Murkrow Bauble ×3, Sandile Claw ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM063",
+      "kind": "TM",
+      "name": "Psychic Fangs",
+      "type": "Psychic",
+      "category": "Physical",
+      "location": "Levincia, Glaseado Mountain, North Province (Area One), West Province (Area One), Kitakami Wilds (Teal Mask), Coastal Biome (Indigo Disk) Defeat Team Star Boss Eri (recipe)",
+      "cost": "10,000 LP; Bruxish Tooth ×5, Basculin Fang ×3, Veluza Fillet ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM064",
+      "kind": "TM",
+      "name": "Bulk Up",
+      "type": "Fighting",
+      "category": "Status",
+      "location": "Alfornada, Asado Desert, Caph Squad's Base, South Province (Area Two), Blueberry Academy (Indigo Disk), Canyon Biome (Indigo Disk) Defeat Team Star Boss Atticus (recipe)",
+      "cost": "3,000 LP; Makuhita Sweat ×3, Axew Scales ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM065",
+      "kind": "TM",
+      "name": "Air Slash",
+      "type": "Flying",
+      "category": "Special",
+      "location": "Mesagoza, North Paldean Sea, East Province (Area One), South Province (Area One), Oni's Maw (Teal Mask) Defeat Team Star Boss Atticus (recipe)",
+      "cost": "5,000 LP; Noibat Fur ×3, Wingull Feather ×3, Flamigo Down ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM066",
+      "kind": "TM",
+      "name": "Body Slam",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Asado Desert, West Province (Area Three), Mossfell Confluence (Teal Mask) Defeat Team Star Boss Atticus (recipe)",
+      "cost": "5,000 LP; Skwovet Fur ×3, Alomomola Mucus ×3, Chewtle Claw ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM067",
+      "kind": "TM",
+      "name": "Fire Punch",
+      "type": "Fire",
+      "category": "Physical",
+      "location": "Wistful Fields (Teal Mask), Canyon Biome (Indigo Disk) Defeat Team Star Boss Atticus (recipe)",
+      "cost": "5,000 LP; Meditite Sweat ×3, Charcadet Soot ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM068",
+      "kind": "TM",
+      "name": "Thunder Punch",
+      "type": "Electric",
+      "category": "Physical",
+      "location": "Wistful Fields (Teal Mask), Savanna Biome (Indigo Disk) Defeat Team Star Boss Atticus (recipe)",
+      "cost": "5,000 LP; Toxel Sparks ×3, Meditite Sweat ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM069",
+      "kind": "TM",
+      "name": "Ice Punch",
+      "type": "Ice",
+      "category": "Physical",
+      "location": "Wistful Fields (Teal Mask), Savanna Biome (Indigo Disk) Defeat Team Star Boss Atticus (recipe)",
+      "cost": "5,000 LP; Cubchoo Fur ×3, Meditite Sweat ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM070",
+      "kind": "TM",
+      "name": "Sleep Talk",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Cascarrafa, Casseroya Lake, Segin Squad's Base Defeat Team Star Boss Giacomo (recipe)",
+      "cost": "400 LP; Hippopotas Sand ×3, Slowpoke Claw ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM071",
+      "kind": "TM",
+      "name": "Seed Bomb",
+      "type": "Grass",
+      "category": "Physical",
+      "location": "Socarrat Trail, East Province (Area One), North Province (Area One), North Province (Area Two), Mossfell Confluence (Teal Mask) Defeat Team Star Boss Ortega (recipe)",
+      "cost": "8,000 LP; Shroomish Spores ×5, Bramblin Twig ×3, Smoliv Oil ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM072",
+      "kind": "TM",
+      "name": "Electro Ball",
+      "type": "Electric",
+      "category": "Special",
+      "location": "Mesagoza, Dalizapa Passage, South Province (Area Two), West Province (Area One), West Province (Area Three), Wistful Fields (Teal Mask) Defeat Team Star Boss Ortega (recipe)",
+      "cost": "5,000 LP; Pachirisu Fur ×3, Voltorb Sparks ×3, Tadbulb Mucus ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM073",
+      "kind": "TM",
+      "name": "Drain Punch",
+      "type": "Fighting",
+      "category": "Physical",
+      "location": "East Province (Area Two), South Province (Area Five), Oni's Maw (Teal Mask) Defeat Team Star Boss Ortega (recipe)",
+      "cost": "8,000 LP; Croagunk Poison ×5, Mankey Fur ×3, Crabrawler Shell ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM074",
+      "kind": "TM",
+      "name": "Reflect",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Levincia, East Province (Area Three), South Province (Area Three), Apple Hills (Teal Mask), Blueberry Academy (Indigo Disk), Central Plaza (Indigo Disk), Savanna Biome (Indigo Disk) Defeat Team Star Boss Mela (recipe)",
+      "cost": "800 LP; Drowzee Fur ×3, Flittle Down ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM075",
+      "kind": "TM",
+      "name": "Light Screen",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Levincia, Asado Desert, East Province (Area One), East Province (Area Two), Reveler's Road (Teal Mask), Blueberry Academy (Indigo Disk), Savanna Biome (Indigo Disk) Defeat Team Star Boss Mela (recipe)",
+      "cost": "800 LP; Magnemite Screw ×3, Voltorb Sparks ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM076",
+      "kind": "TM",
+      "name": "Rock Blast",
+      "type": "Rock",
+      "category": "Physical",
+      "location": "Casseroya Lake, Glaseado Mountain, South Province (Area One), Blueberry Academy (Indigo Disk) Defeat Team Star Boss Mela (recipe)",
+      "cost": "3,000 LP; Nacli Salt ×3, Chewtle Claw ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM077",
+      "kind": "TM",
+      "name": "Waterfall",
+      "type": "Water",
+      "category": "Physical",
+      "location": "Casseroya Lake, East Province (Area One), North Province (Area Two), Reveler's Road (Teal Mask), Coastal Biome (Indigo Disk) Defeat Team Star Boss Ortega (recipe)",
+      "cost": "8,000 LP; Magikarp Scales ×5, Basculin Fang ×3, Arrokuda Scales ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM078",
+      "kind": "TM",
+      "name": "Dragon Claw",
+      "type": "Dragon",
+      "category": "Physical",
+      "location": "Area Zero, Casseroya Lake, East Province (Area One), East Province (Area Three), South Province (Area Four), Polar Biome (Indigo Disk) Defeat Team Star Boss Ortega (recipe)",
+      "cost": "8,000 LP; Axew Scales ×5, Noibat Fur ×3, Gible Scales ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM079",
+      "kind": "TM",
+      "name": "Dazzling Gleam",
+      "type": "Fairy",
+      "category": "Special",
+      "location": "Area Zero, Ruchbah Squad's Base (Boss reward) Defeat Team Star Boss Ortega (recipe)",
+      "cost": "8,000 LP; Hatenna Dust ×3, Swablu Fluff ×3, Fidough Fur ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM080",
+      "kind": "TM",
+      "name": "Metronome",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Glaseado Mountain, South Province (Area Three), West Province (Area Two), Mossui Town (Teal Mask)",
+      "cost": "400 LP; Igglybuff Fluff ×3, Happiny Dust ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM081",
+      "kind": "TM",
+      "name": "Grass Knot",
+      "type": "Grass",
+      "category": "Special",
+      "location": "Mesagoza, Glaseado Mountain, Poco Path, Tagtree Thicket, West Province (Area One), Reveler's Road (Teal Mask), Blueberry Academy (Indigo Disk) Defeat Team Star Boss Mela (recipe)",
+      "cost": "3,000 LP; Cacnea Needle ×3, Shroomish Spores ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM082",
+      "kind": "TM",
+      "name": "Thunder Wave",
+      "type": "Electric",
+      "category": "Status",
+      "location": "South Province (Area One), Infernal Pass (Teal Mask), Blueberry Academy (Indigo Disk)",
+      "cost": "400 LP; Mareep Wool ×3, Pawmi Fur ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM083",
+      "kind": "TM",
+      "name": "Poison Jab",
+      "type": "Poison",
+      "category": "Physical",
+      "location": "Glaseado Mountain, North Province (Area One), Mossfell Confluence (Teal Mask), Canyon Biome (Indigo Disk) Defeat Team Star Boss Atticus (recipe)",
+      "cost": "5,000 LP; Shroodle Ink ×3, Seviper Fang ×3, Mareanie Spike ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM084",
+      "kind": "TM",
+      "name": "Stomping Tantrum",
+      "type": "Ground",
+      "category": "Physical",
+      "location": "Levincia, Area Zero, Reveler's Road (Teal Mask)",
+      "cost": "5,000 LP; Mudbray Mud ×3, Phanpy Nail ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM085",
+      "kind": "TM",
+      "name": "Rest",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Los Platos, East Province (Area One), South Province (Area Five), West Province (Area Two), Apple Hills (Teal Mask)",
+      "cost": "400 LP; Drowzee Fur ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM086",
+      "kind": "TM",
+      "name": "Rock Slide",
+      "type": "Rock",
+      "category": "Physical",
+      "location": "South Province (Area Three), East Province (Area Three), North Province (Area Two), Oni Mountain (Teal Mask), Blueberry Academy (Indigo Disk), Chargestone Cavern (Indigo Disk) Defeat Team Star Boss Atticus (recipe)",
+      "cost": "5,000 LP; Nacli Salt ×3, Rockruff Rock ×3, Bonsly Tears ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM087",
+      "kind": "TM",
+      "name": "Taunt",
+      "type": "Dark",
+      "category": "Status",
+      "location": "Asado Desert, Casseroya Lake, Socarrat Trail, South Province (Area One), Paradise Barrens (Teal Mask), Blueberry Academy (Indigo Disk), Polar Biome (Indigo Disk) Defeat Team Star Boss Eri (recipe)",
+      "cost": "3,000 LP; Meowth Fur ×3, Sableye Gem ×3, Sneasel Claw ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM088",
+      "kind": "TM",
+      "name": "Swords Dance",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Casseroya Lake, North Province (Area One), North Province (Area Two), West Province (Area One), Blueberry Academy (Indigo Disk), Savanna Biome (Indigo Disk) Defeat Team Star Boss Eri (recipe)",
+      "cost": "5,000 LP; Zangoose Claw ×3, Gible Scales ×3, Scyther Claw ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM089",
+      "kind": "TM",
+      "name": "Body Press",
+      "type": "Fighting",
+      "category": "Physical",
+      "location": "Glaseado Mountain, East Province (Area Three), North Province (Area Three), South Province (Area Four), Blueberry Academy, Savanna Biome, Blueberry Academy (Indigo Disk), Canyon Biome (Indigo Disk) Defeat Team Star Boss Eri (recipe)",
+      "cost": "8,000 LP; Cetoddle Grease ×5, Hawlucha Down ×3, Pawniard Blade ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM090",
+      "kind": "TM",
+      "name": "Spikes",
+      "type": "Ground",
+      "category": "Status",
+      "location": "Asado Desert, East Province (Area Three), West Province (Area One), Fellhorn Gorge (Teal Mask)",
+      "cost": "3,000 LP; Pincurchin Spines ×3, Qwilfish Spines ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM091",
+      "kind": "TM",
+      "name": "Toxic Spikes",
+      "type": "Poison",
+      "category": "Status",
+      "location": "Tagtree Thicket, East Province (Area Two), Fellhorn Gorge (Teal Mask)",
+      "cost": "3,000 LP; Mareanie Spike ×3, Pineco Husk ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM092",
+      "kind": "TM",
+      "name": "Imprison",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Alfornada, Navi Squad's Base, North Province (Area Two), Timeless Woods (Teal Mask)",
+      "cost": "3,000 LP; Bronzor Fragment ×3, Zorua Fur ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM093",
+      "kind": "TM",
+      "name": "Flash Cannon",
+      "type": "Steel",
+      "category": "Special",
+      "location": "Area Zero, North Paldean Sea, East Province (Area Two), South Province (Area Three), Oni Mountain (Teal Mask), Polar Biome (Indigo Disk) Defeat Team Star Boss Ortega (recipe)",
+      "cost": "8,000 LP; Varoom Fume ×3, Klefki Key ×3, Tinkatink Hair ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM094",
+      "kind": "TM",
+      "name": "Dark Pulse",
+      "type": "Dark",
+      "category": "Special",
+      "location": "Glaseado Mountain, East Province (Area Three), North Province (Area Two), Fellhorn Gorge (Teal Mask), Coastal Biome (Indigo Disk) Defeat Team Star Boss Ortega (recipe)",
+      "cost": "8,000 LP; Zorua Fur ×3, Impidimp Hair ×3, Spiritomb Fragment ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM095",
+      "kind": "TM",
+      "name": "Leech Life",
+      "type": "Bug",
+      "category": "Physical",
+      "location": "Montenevera, Tagtree Thicket, North Province (Area One), West Province (Area One) Defeat Team Star Boss Ortega (recipe)",
+      "cost": "8,000 LP; Surskit Syrup ×3, Venonat Fang ×3, Kricketot Shell ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM096",
+      "kind": "TM",
+      "name": "Eerie Impulse",
+      "type": "Electric",
+      "category": "Status",
+      "location": "Poco Path, West Province (Area Three) Defeat Team Star Boss Giacomo (recipe)",
+      "cost": "400 LP; Voltorb Sparks ×3, Shinx Fang ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM097",
+      "kind": "TM",
+      "name": "Fly",
+      "type": "Flying",
+      "category": "Physical",
+      "location": "Area Zero, East Province (Area One), West Province (Area One), West Province (Area Two), Wistful Fields (Teal Mask) Defeat Team Star Boss Atticus (recipe)",
+      "cost": "5,000 LP; Squawkabilly Feather ×3, Bombirdier Feather ×3, Rufflet Feather ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM098",
+      "kind": "TM",
+      "name": "Skill Swap",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Alfornada, Artazon, Casseroya Lake, Crystal Pool (Teal Mask)",
+      "cost": "3,000 LP; Girafarig Fur ×3, Flittle Down ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM099",
+      "kind": "TM",
+      "name": "Iron Head",
+      "type": "Steel",
+      "category": "Physical",
+      "location": "Levincia, Casseroya Lake, West Province (Area One), Timeless Woods (Teal Mask), Savanna Biome (Indigo Disk) Defeat Team Star Boss Ortega (recipe)",
+      "cost": "8,000 LP; Cufant Tarnish ×5, Pawniard Blade ×3, Rookidee Feather ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM100",
+      "kind": "TM",
+      "name": "Dragon Dance",
+      "type": "Dragon",
+      "category": "Status",
+      "location": "Area Zero, Inlet Grotto, North Province (Area Two), West Province (Area One), Kitakami Wilds (Teal Mask), Blueberry Academy (Indigo Disk) Defeat Team Star Boss Eri (recipe)",
+      "cost": "5,000 LP; Tatsugiri Scales ×3, Gible Scales ×3, Noibat Fur ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM101",
+      "kind": "TM",
+      "name": "Power Gem",
+      "type": "Rock",
+      "category": "Special",
+      "location": "Area Zero, Dalizapa Passage, East Province (Area Three), South Province (Area Three), Crystal Pool (Teal Mask) Defeat Team Star Boss Ortega (recipe)",
+      "cost": "8,000 LP; Spoink Pearl ×3, Sableye Gem ×3, Mareep Wool ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM102",
+      "kind": "TM",
+      "name": "Gunk Shot",
+      "type": "Poison",
+      "category": "Physical",
+      "location": "Area Zero Navi Squad's Base (Boss reward) Defeat Team Star Boss Atticus (recipe)",
+      "cost": "5,000 LP; Grimer Toxin ×3, Croagunk Poison ×3, Varoom Fume ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM103",
+      "kind": "TM",
+      "name": "Substitute",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Mesagoza, Alfornada, Poco Path, South Province (Area Three), East Province (Area One), Timeless Woods (Teal Mask), Blueberry Academy (Indigo Disk) Defeat Team Star Boss Eri (recipe)",
+      "cost": "5,000 LP; Mimikyu Scrap ×3, Azurill Fur ×3, Falinks Sweat ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM104",
+      "kind": "TM",
+      "name": "Iron Defense",
+      "type": "Steel",
+      "category": "Status",
+      "location": "East Province (Area One), East Province (Area Three), North Province (Area One), South Province (Area Five), Paradise Barrens (Teal Mask), Blueberry Academy (Indigo Disk), Canyon Biome (Indigo Disk) Defeat Team Star Boss Mela (recipe)",
+      "cost": "1,500 LP; Bronzor Fragment ×3, Pineco Husk ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM105",
+      "kind": "TM",
+      "name": "X-Scissor",
+      "type": "Bug",
+      "category": "Physical",
+      "location": "Mesagoza, Dalizapa Passage, Socarrat Trail, East Province (Area One), West Province (Area Three), Kitakami Road (Teal Mask) Defeat Team Star Boss Atticus (recipe)",
+      "cost": "5,000 LP; Fomantis Leaf ×3, Tarountula Thread ×3, Kricketot Shell ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM106",
+      "kind": "TM",
+      "name": "Drill Run",
+      "type": "Ground",
+      "category": "Physical",
+      "location": "Dalizapa Passage, East Province (Area Three), South Province (Area Two), Torchlit Labyrinth (Indigo Disk) Defeat Team Star Boss Ortega (recipe)",
+      "cost": "8,000 LP; Pineco Husk ×5, Dunsparce Scales ×3, Arrokuda Scales ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM107",
+      "kind": "TM",
+      "name": "Will-O-Wisp",
+      "type": "Fire",
+      "category": "Status",
+      "location": "West Paldean Sea, North Province (Area Two), Infernal Pass (Teal Mask), Blueberry Academy (Indigo Disk), Polar Biome (Indigo Disk) Defeat Team Star Boss Mela (recipe)",
+      "cost": "3,000 LP; Salandit Gas ×3, Shuppet Scrap ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM108",
+      "kind": "TM",
+      "name": "Crunch",
+      "type": "Dark",
+      "category": "Physical",
+      "location": "North Paldean Sea, East Province (Area Three), Oni's Maw (Teal Mask), Blueberry Academy (Indigo Disk), Polar Biome (Indigo Disk) Defeat Team Star Boss Ortega (recipe)",
+      "cost": "8,000 LP; Maschiff Fang ×5, Bruxish Tooth ×3, Yungoos Fur ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM109",
+      "kind": "TM",
+      "name": "Trick",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Medali, North Paldean Sea, West Province (Area One), Kitakami Road (Teal Mask), Blueberry Academy (Indigo Disk) Defeat Team Star Boss Eri (recipe)",
+      "cost": "5,000 LP; Shuppet Scrap ×3, Sableye Gem ×3, Sinistea Chip ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM110",
+      "kind": "TM",
+      "name": "Liquidation",
+      "type": "Water",
+      "category": "Physical",
+      "location": "Glaseado Mountain, North Province (Area One), South Province (Area Three), South Province (Area Six), Mossfell Confluence (Teal Mask), Blueberry Academy (Indigo Disk) Defeat Team Star Boss Eri (recipe)",
+      "cost": "10,000 LP; Arrokuda Scales ×5, Wiglett Sand ×3, Buizel Fur ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM111",
+      "kind": "TM",
+      "name": "Giga Drain",
+      "type": "Grass",
+      "category": "Special",
+      "location": "Area Zero, Casseroya Lake, East Province (Area One), West Province (Area Three), Mossfell Confluence (Teal Mask), Blueberry Academy (Indigo Disk) Defeat Team Star Boss Ortega (recipe)",
+      "cost": "8,000 LP; Capsakid Seed ×5, Hoppip Leaf ×3, Skiddo Leaf ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM112",
+      "kind": "TM",
+      "name": "Aura Sphere",
+      "type": "Fighting",
+      "category": "Special",
+      "location": "Dalizapa Passage, Glaseado Mountain, North Province (Area Two), South Province (Area Four), Paradise Barrens (Teal Mask), Blueberry Academy (Indigo Disk), Canyon Biome (Indigo Disk), Coastal Biome (Indigo Disk) Defeat Team Star Boss Ortega (recipe)",
+      "cost": "8,000 LP; Ralts Dust ×5, Riolu Fur ×3, Charcadet Soot ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM113",
+      "kind": "TM",
+      "name": "Tailwind",
+      "type": "Flying",
+      "category": "Status",
+      "location": "Levincia, Poco Path, East Province (Area One), West Province (Area One), Wistful Fields (Teal Mask), Blueberry Academy (Indigo Disk), Polar Biome (Indigo Disk)",
+      "cost": "5,000 LP; Rufflet Feather ×3, Rookidee Feather ×3, Bombirdier Feather ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM114",
+      "kind": "TM",
+      "name": "Shadow Ball",
+      "type": "Ghost",
+      "category": "Special",
+      "location": "Montenevera (Gym reward), Area Zero",
+      "cost": "8,000 LP; Gastly Gas ×5, Sandygast Sand ×3, Sinistea Chip ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM115",
+      "kind": "TM",
+      "name": "Dragon Pulse",
+      "type": "Dragon",
+      "category": "Special",
+      "location": "Dalizapa Passage, North Province (Area One), North Province (Area Two), Fellhorn Gorge (Teal Mask), Blueberry Academy (Indigo Disk), Canyon Biome (Indigo Disk) Defeat Team Star Boss Ortega (recipe)",
+      "cost": "8,000 LP; Goomy Goo ×5, Swablu Fluff ×3, Tatsugiri Scales ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM116",
+      "kind": "TM",
+      "name": "Stealth Rock",
+      "type": "Rock",
+      "category": "Status",
+      "location": "South Province (Area Two), South Province (Area Five), West Province (Area Two), Oni Mountain (Teal Mask)",
+      "cost": "5,000 LP; Rolycoly Coal ×3, Rockruff Rock ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM117",
+      "kind": "TM",
+      "name": "Hyper Voice",
+      "type": "Normal",
+      "category": "Special",
+      "location": "South Province (Area Six), Fellhorn Gorge (Teal Mask), Blueberry Academy (Indigo Disk), Canyon Biome (Indigo Disk) Defeat Team Star Boss Ortega (recipe)",
+      "cost": "8,000 LP; Litleo Tuft ×5, Tandemaus Fur ×3, Skwovet Fur ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM118",
+      "kind": "TM",
+      "name": "Heat Wave",
+      "type": "Fire",
+      "category": "Special",
+      "location": "Asado Desert, West Paldean Sea, West Province (Area Two), Infernal Pass (Teal Mask), Blueberry Academy (Indigo Disk), Savanna Plaza (Indigo Disk) Defeat Team Star Boss Ortega (recipe)",
+      "cost": "10,000 LP; Growlithe Fur ×5, Torkoal Coal ×3, Larvesta Fuzz ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM119",
+      "kind": "TM",
+      "name": "Energy Ball",
+      "type": "Grass",
+      "category": "Special",
+      "location": "Ruchbah Squad's Base, North Province (Area One), West Province (Area One), Reveler's Road (Teal Mask), Blueberry Academy (Indigo Disk), Canyon Biome (Indigo Disk) Defeat Team Star Boss Eri (recipe)",
+      "cost": "10,000 LP; Deerling Hair ×5, Applin Juice ×3, Bramblin Twig ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM120",
+      "kind": "TM",
+      "name": "Psychic",
+      "type": "Psychic",
+      "category": "Special",
+      "location": "Alfornada (Gym reward)",
+      "cost": "10,000 LP; Rellor Mud ×5, Indeedee Fur ×3, Ralts Dust ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM121",
+      "kind": "TM",
+      "name": "Heavy Slam",
+      "type": "Steel",
+      "category": "Physical",
+      "location": "Glaseado Mountain, South Province (Area Three), West Province (Area One), Fellhorn Gorge (Teal Mask), Coastal Biome (Indigo Disk) Defeat Team Star Boss Ortega (recipe)",
+      "cost": "5,000 LP; Cufant Tarnish ×3, Bronzor Fragment ×3, Dondozo Whisker ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM122",
+      "kind": "TM",
+      "name": "Encore",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Levincia, Casseroya Lake, Segin Squad's Base, North Province (Area Three), South Province (Area Four), Infernal Pass (Teal Mask)",
+      "cost": "3,000 LP; Hawlucha Down ×3, Slakoth Fur ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM123",
+      "kind": "TM",
+      "name": "Surf",
+      "type": "Water",
+      "category": "Special",
+      "location": "Levincia, Porto Marinada, South Paldean Sea, Kitakami Wilds (Teal Mask)",
+      "cost": "10,000 LP; Finneon Scales ×5, Finizen Mucus ×3, Wiglett Sand ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM124",
+      "kind": "TM",
+      "name": "Ice Spinner",
+      "type": "Ice",
+      "category": "Physical",
+      "location": "Glaseado Mountain (Gym reward), Blueberry Academy (Indigo Disk)",
+      "cost": "8,000 LP; Cetoddle Grease ×5, Bergmite Ice ×3, Frigibax Scales ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM125",
+      "kind": "TM",
+      "name": "Flamethrower",
+      "type": "Fire",
+      "category": "Special",
+      "location": "Glaseado Mountain, East Province (Area One), North Province (Area One), West Province (Area One), Oni's Maw (Teal Mask), Blueberry Academy (Indigo Disk), Coastal Biome (Indigo Disk) Defeat Team Star Boss Eri (recipe)",
+      "cost": "10,000 LP; Litleo Tuft ×5, Houndour Fang ×3, Numel Lava ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM126",
+      "kind": "TM",
+      "name": "Thunderbolt",
+      "type": "Electric",
+      "category": "Special",
+      "location": "Caph Squad's Base, Glaseado Mountain, East Province (Area Three), West Province (Area Two), Chilling Waterhead (Teal Mask), Blueberry Academy (Indigo Disk), Chargestone Cavern (Indigo Disk) Defeat Team Star Boss Eri (recipe)",
+      "cost": "10,000 LP; Pachirisu Fur ×5, Tadbulb Mucus ×3, Pichu Fur ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM127",
+      "kind": "TM",
+      "name": "Play Rough",
+      "type": "Fairy",
+      "category": "Physical",
+      "location": "East Province (Area One), South Province (Area One), South Province (Area Six), Kitakami Wilds (Teal Mask), Blueberry Academy (Indigo Disk), Canyon Biome (Indigo Disk) Defeat Team Star Boss Eri (recipe)",
+      "cost": "10,000 LP; Fidough Fur ×5, Tandemaus Fur ×3, Tinkatink Hair ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM128",
+      "kind": "TM",
+      "name": "Amnesia",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Mesagoza, East Province (Area Three), North Province (Area Two), South Province (Area Three), Mossui Town (Teal Mask), Polar Biome (Indigo Disk) Defeat Team Star Boss Mela (recipe)",
+      "cost": "1,500 LP; Slowpoke Claw ×3, Slakoth Fur ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM129",
+      "kind": "TM",
+      "name": "Calm Mind",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "North Province (Area Two), South Province (Area One), South Province (Area Five), Apple Hills (Teal Mask), Blueberry Academy (Indigo Disk), Polar Biome (Indigo Disk) Defeat Team Star Boss Atticus (recipe)",
+      "cost": "3,000 LP; Stantler Hair ×3, Indeedee Fur ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM130",
+      "kind": "TM",
+      "name": "Helping Hand",
+      "type": "Normal",
+      "category": "Status",
+      "location": "North Paldean Sea, Segin Squad's Base, South Province (Area Three), West Province (Area One), Kitakami Hall (Teal Mask), Blueberry Academy (Indigo Disk), Savanna Biome (Indigo Disk)",
+      "cost": "400 LP; Eevee Fur ×1",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM131",
+      "kind": "TM",
+      "name": "Pollen Puff",
+      "type": "Bug",
+      "category": "Special",
+      "location": "Glaseado Mountain, South Province (Area One), North Province (Area One), West Province (Area Three), Fellhorn Gorge (Teal Mask), Coastal Biome (Indigo Disk) Defeat Team Star Boss Ortega (recipe)",
+      "cost": "10,000 LP; Rellor Mud ×5, Petilil Leaf ×3, Kricketot Shell ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM132",
+      "kind": "TM",
+      "name": "Baton Pass",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Medali, Asado Desert, Glaseado Mountain, Kitakami Hall (Teal Mask), Mossfell Confluence (Teal Mask) Defeat Team Star Boss Mela (recipe)",
+      "cost": "3,000 LP; Girafarig Fur ×3, Eevee Fur ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM133",
+      "kind": "TM",
+      "name": "Earth Power",
+      "type": "Ground",
+      "category": "Special",
+      "location": "Area Zero, Asado Desert, Glaseado Mountain, South Province (Area Six), Blueberry Academy (Indigo Disk), Coastal Biome (Indigo Disk) Defeat Team Star Boss Eri (recipe)",
+      "cost": "10,000 LP; Silicobra Sand ×5, Shellos Mucus ×3, Barboach Slime ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM134",
+      "kind": "TM",
+      "name": "Reversal",
+      "type": "Fighting",
+      "category": "Physical",
+      "location": "Casseroya Lake, East Province (Area One)",
+      "cost": "3,000 LP; Falinks Sweat ×3, Heracross Claw ×3, Mankey Fur ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM135",
+      "kind": "TM",
+      "name": "Ice Beam",
+      "type": "Ice",
+      "category": "Special",
+      "location": "Glaseado Mountain, Socarrat Trail, East Province (Area One), North Province (Area One), West Province (Area One), West Province (Area Three), Timeless Woods (Teal Mask), Blueberry Academy (Indigo Disk), Polar Biome (Indigo Disk) Defeat Team Star Boss Eri (recipe)",
+      "cost": "10,000 LP; Cryogonal Ice ×5, Shellder Pearl ×3, Delibird Parcel ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM136",
+      "kind": "TM",
+      "name": "Electric Terrain",
+      "type": "Electric",
+      "category": "Status",
+      "location": "Levincia, Glaseado Mountain, South Province (Area Three), Chargestone Cavern (Indigo Disk)",
+      "cost": "3,000 LP; Pincurchin Spines ×3, Tadbulb Mucus ×3, Pawmi Fur ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM137",
+      "kind": "TM",
+      "name": "Grassy Terrain",
+      "type": "Grass",
+      "category": "Status",
+      "location": "Area Zero, East Province (Area One), East Province (Area Three), South Province (Area Two), West Province (Area One), West Province (Area Two), Kitakami Road (Teal Mask), Coastal Biome (Indigo Disk)",
+      "cost": "3,000 LP; Flabébé Pollen ×3, Sunkern Leaf ×3, Fomantis Leaf ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM138",
+      "kind": "TM",
+      "name": "Psychic Terrain",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Area Zero, East Province (Area Two), South Province (Area Four), West Province (Area One), Wistful Fields (Teal Mask), Coastal Biome (Indigo Disk)",
+      "cost": "3,000 LP; Slowpoke Claw ×3, Indeedee Fur ×3, Drowzee Fur ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM139",
+      "kind": "TM",
+      "name": "Misty Terrain",
+      "type": "Fairy",
+      "category": "Status",
+      "location": "Tagtree Thicket, North Province (Area Two), South Province (Area Four), Timeless Woods (Teal Mask), Canyon Biome (Indigo Disk)",
+      "cost": "3,000 LP; Klefki Key ×3, Igglybuff Fluff ×3, Flabébé Pollen ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM140",
+      "kind": "TM",
+      "name": "Nasty Plot",
+      "type": "Dark",
+      "category": "Status",
+      "location": "Area Zero, Naranja Academy^{S}/Uva Academy^{V}, Kitakami Road (Teal Mask), Blueberry Academy (Indigo Disk), Polar Biome (Indigo Disk)",
+      "cost": "5,000 LP; Meowth Fur ×3, Spiritomb Fragment ×3, Tatsugiri Scales ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM141",
+      "kind": "TM",
+      "name": "Fire Blast",
+      "type": "Fire",
+      "category": "Special",
+      "location": "Casseroya Lake, North Province (Area Two), South Province (Area Five), Fellhorn Gorge (Teal Mask), Area Zero Underdepths (Indigo Disk), Blueberry Academy (Indigo Disk), Canyon Biome (Indigo Disk)",
+      "cost": "12,000 LP; Numel Lava ×5, Larvesta Fuzz ×3, Torkoal Coal ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM142",
+      "kind": "TM",
+      "name": "Hydro Pump",
+      "type": "Water",
+      "category": "Special",
+      "location": "Area Zero, Casseroya Lake, Fellhorn Gorge (Teal Mask), Oni Mountain (Teal Mask), Area Zero Underdepths (Indigo Disk), Blueberry Academy (Indigo Disk), Coastal Biome (Indigo Disk)",
+      "cost": "12,000 LP; Finizen Mucus ×5, Finneon Scales ×3, Luvdisc Scales ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM143",
+      "kind": "TM",
+      "name": "Blizzard",
+      "type": "Ice",
+      "category": "Special",
+      "location": "Area Zero, Glaseado Mountain, Area Zero Underdepths (Indigo Disk), Blueberry Academy (Indigo Disk), Polar Biome (Indigo Disk)",
+      "cost": "12,000 LP; Snorunt Fur ×5, Snover Berries ×3, Cryogonal Ice ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM144",
+      "kind": "TM",
+      "name": "Fire Pledge",
+      "type": "Fire",
+      "category": "Special",
+      "location": "East Paldean Sea, Torchlit Labyrinth (Indigo Disk) Defeat Team Star Boss Atticus (recipe)",
+      "cost": "8,000 LP; Salandit Gas ×3, Numel Lava ×3, Capsakid Seed ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM145",
+      "kind": "TM",
+      "name": "Water Pledge",
+      "type": "Water",
+      "category": "Special",
+      "location": "East Paldean Sea, Torchlit Labyrinth (Indigo Disk) Defeat Team Star Boss Atticus (recipe)",
+      "cost": "8,000 LP; Luvdisc Scales ×3, Alomomola Mucus ×3, Shellder Pearl ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM146",
+      "kind": "TM",
+      "name": "Grass Pledge",
+      "type": "Grass",
+      "category": "Special",
+      "location": "East Paldean Sea, Torchlit Labyrinth (Indigo Disk) Defeat Team Star Boss Atticus (recipe)",
+      "cost": "8,000 LP; Applin Juice ×3, Toedscool Flaps ×3, Deerling Hair ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM147",
+      "kind": "TM",
+      "name": "Wild Charge",
+      "type": "Electric",
+      "category": "Physical",
+      "location": "North Province (Area Two), Paradise Barrens (Teal Mask) Defeat Team Star Boss Eri (recipe)",
+      "cost": "10,000 LP; Shinx Fang ×5, Pichu Fur ×3, Tynamo Slime ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM148",
+      "kind": "TM",
+      "name": "Sludge Bomb",
+      "type": "Poison",
+      "category": "Special",
+      "location": "North Province (Area Two), South Province (Area Six), Apple Hills (Teal Mask), Blueberry Academy (Indigo Disk), Coastal Biome (Indigo Disk) Defeat Team Star Boss Eri (recipe)",
+      "cost": "10,000 LP; Croagunk Poison ×5, Grimer Toxin ×3, Foongus Spores ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM149",
+      "kind": "TM",
+      "name": "Earthquake",
+      "type": "Ground",
+      "category": "Physical",
+      "location": "Cascarrafa, Area Zero, Oni Mountain (Teal Mask), Area Zero Underdepths (Indigo Disk), Blueberry Academy (Indigo Disk), Canyon Biome (Indigo Disk)",
+      "cost": "12,000 LP; Phanpy Nail ×5, Diglett Dirt ×3, Barboach Slime ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM150",
+      "kind": "TM",
+      "name": "Stone Edge",
+      "type": "Rock",
+      "category": "Physical",
+      "location": "Area Zero, North Province (Area One), Paradise Barrens (Teal Mask), Area Zero Underdepths (Indigo Disk), Blueberry Academy (Indigo Disk), Canyon Biome (Indigo Disk)",
+      "cost": "12,000 LP; Rolycoly Coal ×5, Rockruff Rock ×3, Klawf Claw ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM151",
+      "kind": "TM",
+      "name": "Phantom Force",
+      "type": "Ghost",
+      "category": "Physical",
+      "location": "Inlet Grotto, West Paldean Sea, Timeless Woods (Teal Mask) Defeat Team Star Boss Eri (recipe)",
+      "cost": "10,000 LP; Sinistea Chip ×5, Shuppet Scrap ×3, Greavard Wax ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM152",
+      "kind": "TM",
+      "name": "Giga Impact",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Alfornada Cavern, Area Zero, East Paldean Sea, North Province (Area Two), South Province (Area Six), Oni Mountain (Teal Mask)",
+      "cost": "14,000 LP; Tauros Hair ×8, Zangoose Claw ×5, Slakoth Fur ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM153",
+      "kind": "TM",
+      "name": "Blast Burn",
+      "type": "Fire",
+      "category": "Special",
+      "location": "North Province (Area One), Savanna Biome (Indigo Disk)",
+      "cost": "14,000 LP; Houndour Fang ×8, Charcadet Soot ×5, Growlithe Fur ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM154",
+      "kind": "TM",
+      "name": "Hydro Cannon",
+      "type": "Water",
+      "category": "Special",
+      "location": "North Province (Area One), Coastal Biome (Indigo Disk)",
+      "cost": "14,000 LP; Qwilfish Spines ×8, Dondozo Whisker ×5, Luvdisc Scales ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM155",
+      "kind": "TM",
+      "name": "Frenzy Plant",
+      "type": "Grass",
+      "category": "Special",
+      "location": "North Province (Area One), Canyon Biome (Indigo Disk)",
+      "cost": "14,000 LP; Tropius Leaf ×8, Skiddo Leaf ×5, Cacnea Needle ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM156",
+      "kind": "TM",
+      "name": "Outrage",
+      "type": "Dragon",
+      "category": "Physical",
+      "location": "Area Zero, North Province (Area Two), Area Zero Underdepths (Indigo Disk), Blueberry Academy (Indigo Disk)",
+      "cost": "12,000 LP; Axew Scales ×5, Dratini Scales ×3, Frigibax Scales ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM157",
+      "kind": "TM",
+      "name": "Overheat",
+      "type": "Fire",
+      "category": "Special",
+      "location": "Alfornada Cavern, Glaseado Mountain, South Province (Area Three), Blueberry Academy (Indigo Disk)",
+      "cost": "12,000 LP; Litleo Tuft ×5, Numel Lava ×3, Capsakid Seed ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM158",
+      "kind": "TM",
+      "name": "Focus Blast",
+      "type": "Fighting",
+      "category": "Special",
+      "location": "Alfornada, Alfornada Cavern, Area Zero, West Province (Area One), Kitakami Wilds (Teal Mask), Blueberry Academy (Indigo Disk), Canyon Biome (Indigo Disk)",
+      "cost": "12,000 LP; Flamigo Down ×5, Meditite Sweat ×3, Impidimp Hair ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM159",
+      "kind": "TM",
+      "name": "Leaf Storm",
+      "type": "Grass",
+      "category": "Special",
+      "location": "Area Zero, North Province (Area Three), Area Zero Underdepths (Indigo Disk), Blueberry Academy (Indigo Disk)",
+      "cost": "12,000 LP; Bounsweet Sweat ×5, Tropius Leaf ×3, Toedscool Flaps ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM160",
+      "kind": "TM",
+      "name": "Hurricane",
+      "type": "Flying",
+      "category": "Special",
+      "location": "Casseroya Lake, North Province (Area One), South Province (Area Six), Oni Mountain (Teal Mask), Blueberry Academy (Indigo Disk), Canyon Biome (Indigo Disk)",
+      "cost": "12,000 LP; Swablu Fluff ×5, Oricorio Feather ×3, Wingull Feather ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM161",
+      "kind": "TM",
+      "name": "Trick Room",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Levincia, Area Zero, West Province (Area One), Fellhorn Gorge (Teal Mask), Blueberry Academy (Indigo Disk), Canyon Biome (Indigo Disk)",
+      "cost": "5,000 LP; Hatenna Dust ×3, Bronzor Fragment ×3, Gothita Eyelash ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM162",
+      "kind": "TM",
+      "name": "Bug Buzz",
+      "type": "Bug",
+      "category": "Special",
+      "location": "Casseroya Lake, North Province (Area Two), South Province (Area Four), Reveler's Road (Teal Mask), Blueberry Academy (Indigo Disk) Defeat Team Star Boss Eri (recipe)",
+      "cost": "10,000 LP; Kricketot Shell ×5, Combee Honey ×3, Venonat Fang ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM163",
+      "kind": "TM",
+      "name": "Hyper Beam",
+      "type": "Normal",
+      "category": "Special",
+      "location": "Area Zero, East Paldean Sea, Glaseado Mountain, North Province (Area Two), West Province (Area Two), Oni Mountain (Teal Mask), Blueberry Academy (Indigo Disk)",
+      "cost": "14,000 LP; Dratini Scales ×8, Goomy Goo ×5, Tauros Hair ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM164",
+      "kind": "TM",
+      "name": "Brave Bird",
+      "type": "Flying",
+      "category": "Physical",
+      "location": "Casseroya Lake, North Province (Area One), South Province (Area Four), Fellhorn Gorge (Teal Mask), Blueberry Academy (Indigo Disk)",
+      "cost": "12,000 LP; Starly Feather ×5, Rufflet Feather ×3, Rookidee Feather ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM165",
+      "kind": "TM",
+      "name": "Flare Blitz",
+      "type": "Fire",
+      "category": "Physical",
+      "location": "Alfornada, Area Zero, Crystal Pool (Teal Mask), Area Zero Underdepths (Indigo Disk), Blueberry Academy (Indigo Disk), Canyon Biome (Indigo Disk)",
+      "cost": "12,000 LP; Growlithe Fur ×5, Fletchling Feather ×3, Charcadet Soot ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM166",
+      "kind": "TM",
+      "name": "Thunder",
+      "type": "Electric",
+      "category": "Special",
+      "location": "Casseroya Lake, Levincia, South Province (Area Three), South Province (Area Six), Timeless Woods (Teal Mask), Blueberry Academy (Indigo Disk), Coastal Biome (Indigo Disk)",
+      "cost": "12,000 LP; Dedenne Fur ×5, Pichu Fur ×3, Tynamo Slime ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM167",
+      "kind": "TM",
+      "name": "Close Combat",
+      "type": "Fighting",
+      "category": "Physical",
+      "location": "Caph Squad's Base (Boss reward) Defeat Team Star Boss Eri (recipe)",
+      "cost": "12,000 LP; Riolu Fur ×5, Crabrawler Shell ×3, Makuhita Sweat ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM168",
+      "kind": "TM",
+      "name": "Solar Beam",
+      "type": "Grass",
+      "category": "Special",
+      "location": "Casseroya Lake, East Province (Area Three), North Province (Area One), Canyon Biome (Indigo Disk)",
+      "cost": "12,000 LP; Bounsweet Sweat ×5, Tropius Leaf ×3, Foongus Spores ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM169",
+      "kind": "TM",
+      "name": "Draco Meteor",
+      "type": "Dragon",
+      "category": "Special",
+      "location": "Mesagoza, Area Zero",
+      "cost": "14,000 LP; Goomy Goo ×8, Frigibax Scales ×5, Applin Juice ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM170",
+      "kind": "TM",
+      "name": "Steel Beam",
+      "type": "Steel",
+      "category": "Special",
+      "location": "Area Zero, North Province (Area Three), Kitakami Wilds (Teal Mask)",
+      "cost": "14,000 LP; Magnemite Screw ×8, Orthworm Tarnish ×5, Cufant Tarnish ×3",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM171",
+      "kind": "TM",
+      "name": "Tera Blast",
+      "type": "Normal",
+      "category": "Special",
+      "location": "Variable (reward for clearing 5 Gyms), Area Zero, Area Zero Underdepths (Indigo Disk), Blueberry Academy (Indigo Disk), Central Plaza (Indigo Disk)",
+      "cost": "8,000 LP; Glimmet Crystal ×8",
+      "note": "Craft at a TM Machine after recipe unlock."
+    },
+    {
+      "id": "TM172",
+      "kind": "TM",
+      "name": "Roar",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Kitakami Road (Teal Mask)",
+      "cost": "200 LP; Poochyena Fang ×3, Houndour Fang ×2",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM173",
+      "kind": "TM",
+      "name": "Charge",
+      "type": "Electric",
+      "category": "Status",
+      "location": "Mossui Town (Teal Mask)",
+      "cost": "400 LP; Pichu Fur ×3",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM174",
+      "kind": "TM",
+      "name": "Haze",
+      "type": "Ice",
+      "category": "Status",
+      "location": "Fellhorn Gorge (Teal Mask), Polar Biome (Indigo Disk)",
+      "cost": "400 LP; Feebas Scales ×2",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM175",
+      "kind": "TM",
+      "name": "Toxic",
+      "type": "Poison",
+      "category": "Status",
+      "location": "Loyalty Plaza (Teal Mask)",
+      "cost": "800 LP; Ekans Fang ×3, Koffing Gas ×3",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM176",
+      "kind": "TM",
+      "name": "Sand Tomb",
+      "type": "Ground",
+      "category": "Physical",
+      "location": "Oni Mountain (Teal Mask)",
+      "cost": "400 LP; Sandshrew Claw ×3, Diglett Dirt ×2",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM177",
+      "kind": "TM",
+      "name": "Spite",
+      "type": "Ghost",
+      "category": "Status",
+      "location": "Mossui Town (Teal Mask)",
+      "cost": "200 LP; Duskull Fragment ×2, Gastly Gas ×2",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM178",
+      "kind": "TM",
+      "name": "Gravity",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Fellhorn Gorge (Teal Mask)",
+      "cost": "400 LP; Cleffa Fur ×2, Nosepass Fragment ×4",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM179",
+      "kind": "TM",
+      "name": "Smack Down",
+      "type": "Rock",
+      "category": "Physical",
+      "location": "Wistful Fields (Teal Mask)",
+      "cost": "800 LP; Geodude Fragment ×3, Carbink Jewel ×3",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM180",
+      "kind": "TM",
+      "name": "Gyro Ball",
+      "type": "Steel",
+      "category": "Physical",
+      "location": "Infernal Pass (Teal Mask)",
+      "cost": "10,000 LP; Nosepass Fragment ×4, Bronzor Fragment ×2",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM181",
+      "kind": "TM",
+      "name": "Knock Off",
+      "type": "Dark",
+      "category": "Physical",
+      "location": "Oni Mountain (Teal Mask), Savanna Biome (Indigo Disk)",
+      "cost": "14,000 LP; Corphish Shell ×4, Seedot Stem ×4",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM182",
+      "kind": "TM",
+      "name": "Bug Bite",
+      "type": "Bug",
+      "category": "Physical",
+      "location": "Apple Hills (Teal Mask)",
+      "cost": "3,000 LP; Yanma Spike ×2, Surskit Syrup ×2, Sewaddle Leaf ×2",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM183",
+      "kind": "TM",
+      "name": "Super Fang",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Oni's Maw (Teal Mask)",
+      "cost": "5,000 LP; Sandshrew Claw ×3, Tandemaus Fur ×3",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM184",
+      "kind": "TM",
+      "name": "Vacuum Wave",
+      "type": "Fighting",
+      "category": "Special",
+      "location": "Infernal Pass (Teal Mask)",
+      "cost": "3,000 LP; Riolu Fur ×3, Croagunk Poison ×2",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM185",
+      "kind": "TM",
+      "name": "Lunge",
+      "type": "Bug",
+      "category": "Physical",
+      "location": "Reveler's Road (Teal Mask), Savanna Biome (Indigo Disk)",
+      "cost": "5,000 LP; Sewaddle Leaf ×3, Kricketot Shell ×3",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM186",
+      "kind": "TM",
+      "name": "High Horsepower",
+      "type": "Ground",
+      "category": "Physical",
+      "location": "Paradise Barrens (Teal Mask), Canyon Biome (Indigo Disk)",
+      "cost": "5,000 LP; Swinub Hair ×2, Mudbray Mud ×4",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM187",
+      "kind": "TM",
+      "name": "Icicle Spear",
+      "type": "Ice",
+      "category": "Physical",
+      "location": "Chilling Waterhead (Teal Mask), Blueberry Academy (Indigo Disk), Polar Biome (Indigo Disk)",
+      "cost": "10,000 LP; Swinub Hair ×2, Snorunt Fur ×3",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM188",
+      "kind": "TM",
+      "name": "Scald",
+      "type": "Water",
+      "category": "Special",
+      "location": "Infernal Pass (Teal Mask), Coastal Biome (Indigo Disk)",
+      "cost": "8,000 LP; Poltchageist Powder ×3, Slowpoke Claw ×3",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM189",
+      "kind": "TM",
+      "name": "Heat Crash",
+      "type": "Fire",
+      "category": "Physical",
+      "location": "Kitakami Wilds (Teal Mask)",
+      "cost": "8,000 LP; Slugma Lava ×4, Munchlax Fang ×2",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM190",
+      "kind": "TM",
+      "name": "Solar Blade",
+      "type": "Grass",
+      "category": "Physical",
+      "location": "Oni Mountain (Teal Mask), Coastal Biome (Indigo Disk)",
+      "cost": "12,000 LP; Seedot Stem ×4, Sewaddle Leaf ×2",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM191",
+      "kind": "TM",
+      "name": "Uproar",
+      "type": "Normal",
+      "category": "Special",
+      "location": "Oni's Maw (Teal Mask)",
+      "cost": "5,000 LP; Lotad Leaf ×4, Chingling Fragment ×2",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM192",
+      "kind": "TM",
+      "name": "Focus Punch",
+      "type": "Fighting",
+      "category": "Physical",
+      "location": "Reveler's Road (Teal Mask)",
+      "cost": "8,000 LP; Timburr Sweat ×3, Jangmo-o Scales ×3",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM193",
+      "kind": "TM",
+      "name": "Weather Ball",
+      "type": "Normal",
+      "category": "Special",
+      "location": "Kitakami Road (Teal Mask), Polar Biome (Indigo Disk)",
+      "cost": "1,500 LP; Vulpix Fur ×3, Petilil Leaf ×3",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM194",
+      "kind": "TM",
+      "name": "Grassy Glide",
+      "type": "Grass",
+      "category": "Physical",
+      "location": "Apple Hills (Teal Mask), Coastal Biome (Indigo Disk)",
+      "cost": "10,000 LP; Bellsprout Vine ×3, Seedot Stem ×3",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM195",
+      "kind": "TM",
+      "name": "Burning Jealousy",
+      "type": "Fire",
+      "category": "Special",
+      "location": "Fellhorn Gorge (Teal Mask)",
+      "cost": "8,000 LP; Litwick Soot ×2, Vulpix Fur ×2, Mimikyu Scrap ×2",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM196",
+      "kind": "TM",
+      "name": "Flip Turn",
+      "type": "Water",
+      "category": "Physical",
+      "location": "Chilling Waterhead (Teal Mask), Blueberry Academy (Indigo Disk), Canyon Biome (Indigo Disk)",
+      "cost": "5,000 LP; Basculin Fang ×2, Veluza Fillet ×2, Finizen Mucus ×2",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM197",
+      "kind": "TM",
+      "name": "Dual Wingbeat",
+      "type": "Flying",
+      "category": "Physical",
+      "location": "Fellhorn Gorge (Teal Mask), Blueberry Academy (Indigo Disk)",
+      "cost": "5,000 LP; Ducklett Feather ×3, Bombirdier Feather ×3",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM198",
+      "kind": "TM",
+      "name": "Poltergeist",
+      "type": "Ghost",
+      "category": "Physical",
+      "location": "Reveler's Road (Teal Mask)",
+      "cost": "14,000 LP; Litwick Soot ×2, Phantump Twig ×2, Duskull Fragment ×2",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM199",
+      "kind": "TM",
+      "name": "Lash Out",
+      "type": "Dark",
+      "category": "Physical",
+      "location": "Timeless Woods (Teal Mask)",
+      "cost": "5,000 LP; Vullaby Feather ×3, Pawniard Blade ×2, Poochyena Fang ×2",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM200",
+      "kind": "TM",
+      "name": "Scale Shot",
+      "type": "Dragon",
+      "category": "Physical",
+      "location": "Oni Mountain (Teal Mask), Blueberry Academy (Indigo Disk)",
+      "cost": "10,000 LP; Jangmo-o Scales ×2, Gible Scales ×2, Arrokuda Scales ×2",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM201",
+      "kind": "TM",
+      "name": "Misty Explosion",
+      "type": "Fairy",
+      "category": "Special",
+      "location": "Kitakami Wilds (Teal Mask), Canyon Biome (Indigo Disk)",
+      "cost": "14,000 LP; Carbink Jewel ×2, Cleffa Fur ×3",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM202",
+      "kind": "TM",
+      "name": "Pain Split",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Savanna Biome (Indigo Disk)",
+      "cost": "3,000 LP; Solosis Gel ×2, Comfey Flower ×3",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM203",
+      "kind": "TM",
+      "name": "Psych Up",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Coastal Biome (Indigo Disk)",
+      "cost": "400 LP; Porygon Fragment ×2, Stantler Hair ×3",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM204",
+      "kind": "TM",
+      "name": "Double-Edge",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Savanna Biome (Indigo Disk)",
+      "cost": "10,000 LP; Rhyhorn Fang ×2, Tauros Hair ×3",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM205",
+      "kind": "TM",
+      "name": "Endeavor",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Savanna Biome (Indigo Disk)",
+      "cost": "400 LP; Porygon Fragment ×2, Stantler Hair ×3",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM206",
+      "kind": "TM",
+      "name": "Petal Blizzard",
+      "type": "Grass",
+      "category": "Physical",
+      "location": "Coastal Biome (Indigo Disk)",
+      "cost": "5,000 LP; Oddish Leaf ×2, Comfey Flower ×2, Cottonee Fluff ×1",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM207",
+      "kind": "TM",
+      "name": "Temper Flare",
+      "type": "Fire",
+      "category": "Physical",
+      "location": "Defeat Crispin (Indigo Disk)",
+      "cost": "3,000 LP; Magby Hair ×3, Numel Lava ×2",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM208",
+      "kind": "TM",
+      "name": "Whirlpool",
+      "type": "Water",
+      "category": "Special",
+      "location": "Polar Biome (Indigo Disk)",
+      "cost": "800 LP; Horsea Ink ×2, Seel Fur ×2, Lapras Teardrop ×1",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM209",
+      "kind": "TM",
+      "name": "Muddy Water",
+      "type": "Water",
+      "category": "Special",
+      "location": "Polar Biome (Indigo Disk), Savanna Biome (Indigo Disk)",
+      "cost": "10,000 LP; Horsea Ink ×3, Wooper Slime ×3",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM210",
+      "kind": "TM",
+      "name": "Supercell Slam",
+      "type": "Electric",
+      "category": "Physical",
+      "location": "Canyon Biome (Indigo Disk), Chargestone Cavern (Indigo Disk)",
+      "cost": "5,000 LP; Elekid Fur ×3, Blitzle Mane Hair ×2",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM211",
+      "kind": "TM",
+      "name": "Electroweb",
+      "type": "Electric",
+      "category": "Special",
+      "location": "Chargestone Cavern (Indigo Disk)",
+      "cost": "800 LP; Joltik Thread ×5",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM212",
+      "kind": "TM",
+      "name": "Triple Axel",
+      "type": "Ice",
+      "category": "Physical",
+      "location": "Polar Biome (Indigo Disk)",
+      "cost": "8,000 LP; Tyrogue Sweat ×1, Minccino Fur ×1, Sneasel Claw ×3",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM213",
+      "kind": "TM",
+      "name": "Coaching",
+      "type": "Fighting",
+      "category": "Status",
+      "location": "Savanna Biome (Indigo Disk)",
+      "cost": "800 LP; Scraggy Sweat ×3, Pawmi Fur ×1, Tyrogue Sweat ×1",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM214",
+      "kind": "TM",
+      "name": "Sludge Wave",
+      "type": "Poison",
+      "category": "Special",
+      "location": "Coastal Biome (Indigo Disk)",
+      "cost": "10,000 LP; Tentacool Stinger ×2, Qwilfish Spines ×2, Gastly Gas ×2",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM215",
+      "kind": "TM",
+      "name": "Scorching Sands",
+      "type": "Ground",
+      "category": "Special",
+      "location": "Coastal Biome (Indigo Disk), Savanna Biome (Indigo Disk)",
+      "cost": "10,000 LP; Trapinch Shell ×2, Sandile Claw ×1, Drilbur Claw ×2",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM216",
+      "kind": "TM",
+      "name": "Feather Dance",
+      "type": "Flying",
+      "category": "Status",
+      "location": "Canyon Biome (Indigo Disk)",
+      "cost": "400 LP; Pikipek Feather ×3, Murkrow Bauble ×2",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM217",
+      "kind": "TM",
+      "name": "Future Sight",
+      "type": "Psychic",
+      "category": "Special",
+      "location": "Canyon Biome (Indigo Disk)",
+      "cost": "5,000 LP; Solosis Gel ×2, Slowpoke Claw ×2, Drowzee Fur ×2",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM218",
+      "kind": "TM",
+      "name": "Expanding Force",
+      "type": "Psychic",
+      "category": "Special",
+      "location": "Savanna Biome (Indigo Disk)",
+      "cost": "10,000 LP; Espurr Fur ×3, Exeggcute Shell ×2",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM219",
+      "kind": "TM",
+      "name": "Skitter Smack",
+      "type": "Bug",
+      "category": "Physical",
+      "location": "Canyon Biome (Indigo Disk)",
+      "cost": "3,000 LP; Dewpider Thread ×3, Rellor Mud ×2",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM220",
+      "kind": "TM",
+      "name": "Meteor Beam",
+      "type": "Rock",
+      "category": "Special",
+      "location": "Canyon Biome (Indigo Disk), Polar Biome (Indigo Disk), Area Zero Underdepths (Indigo Disk)",
+      "cost": "15,000 LP; Minior Shell ×8",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM221",
+      "kind": "TM",
+      "name": "Throat Chop",
+      "type": "Dark",
+      "category": "Physical",
+      "location": "Savanna Biome (Indigo Disk)",
+      "cost": "5,000 LP; Scraggy Sweat ×2, Zorua Fur ×3",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM222",
+      "kind": "TM",
+      "name": "Breaking Swipe",
+      "type": "Dragon",
+      "category": "Physical",
+      "location": "Polar Biome (Indigo Disk)",
+      "cost": "3,000 LP; Duraludon Tarnish ×3, Axew Scales ×2, Cyclizar Scales ×1",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM223",
+      "kind": "TM",
+      "name": "Metal Sound",
+      "type": "Steel",
+      "category": "Status",
+      "location": "Torchlit Labyrinth (Indigo Disk)",
+      "cost": "800 LP; Magnemite Screw ×2, Elekid Fur ×2^{[1]}",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM224",
+      "kind": "TM",
+      "name": "Curse",
+      "type": "Ghost",
+      "category": "Status",
+      "location": "Polar Biome (Indigo Disk)",
+      "cost": "400 LP; Golett Shard ×4, Nacli Salt ×2",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM225",
+      "kind": "TM",
+      "name": "Hard Press",
+      "type": "Steel",
+      "category": "Physical",
+      "location": "Defeat Amarys (Indigo Disk)",
+      "cost": "5,000 LP; Beldum Claw ×3, Cufant Tarnish ×3",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM226",
+      "kind": "TM",
+      "name": "Dragon Cheer",
+      "type": "Dragon",
+      "category": "Status",
+      "location": "Defeat Drayton (Indigo Disk)",
+      "cost": "1,500 LP; Tatsugiri Scales ×2, Lapras Teardrop ×2, Applin Juice ×1",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM227",
+      "kind": "TM",
+      "name": "Alluring Voice",
+      "type": "Fairy",
+      "category": "Special",
+      "location": "Defeat Lacey (Indigo Disk)",
+      "cost": "3,000 LP; Igglybuff Fluff ×3, Ralts Dust ×2, Cottonee Fluff ×2",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM228",
+      "kind": "TM",
+      "name": "Psychic Noise",
+      "type": "Psychic",
+      "category": "Special",
+      "location": "Central Plaza (Indigo Disk)",
+      "cost": "3,000 LP; Psyduck Down ×3, Chingling Fragment ×3",
+      "note": "DLC recipe; craft at a TM Machine."
+    },
+    {
+      "id": "TM229",
+      "kind": "TM",
+      "name": "Upper Hand",
+      "type": "Fighting",
+      "category": "Physical",
+      "location": "Savanna Biome (Indigo Disk)",
+      "cost": "1,500 LP; Makuhita Sweat ×3, Tyrogue Sweat ×3",
+      "note": "DLC recipe; craft at a TM Machine."
+    }
   ]
 }
