@@ -16357,5 +16357,1023 @@
       "location": "Isle of Armor — Master Dojo, after first trial",
       "cost": "5 Armorite Ore"
     }
+  ],
+  "23": [
+    {
+      "id": "TM01",
+      "kind": "TM",
+      "name": "Focus Punch",
+      "type": "Fighting",
+      "category": "Physical",
+      "location": "Oreburgh Gate B1F; Grand Underground Swampy Cave, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM02",
+      "kind": "TM",
+      "name": "Dragon Claw",
+      "type": "Dragon",
+      "category": "Physical",
+      "location": "Mt. Coronet, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM03",
+      "kind": "TM",
+      "name": "Water Pulse",
+      "type": "Water",
+      "category": "Special",
+      "location": "Ravaged Path, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM04",
+      "kind": "TM",
+      "name": "Calm Mind",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Battle Tower, Grand Underground Rocky Cave, Grand Underground sphere merchant",
+      "cost": "48 BP; Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM05",
+      "kind": "TM",
+      "name": "Roar",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Route 213, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM06",
+      "kind": "TM",
+      "name": "Toxic",
+      "type": "Poison",
+      "category": "Status",
+      "location": "Route 212, Battle Tower, Grand Underground Swampy Cave, Grand Underground sphere merchant",
+      "cost": "32 BP; Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM07",
+      "kind": "TM",
+      "name": "Hail",
+      "type": "Ice",
+      "category": "Status",
+      "location": "Routes 212, 217",
+      "cost": "10 Green Shards"
+    },
+    {
+      "id": "TM08",
+      "kind": "TM",
+      "name": "Bulk Up",
+      "type": "Fighting",
+      "category": "Status",
+      "location": "Battle Tower, Grand Underground sphere merchant",
+      "cost": "48 BP; Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM09",
+      "kind": "TM",
+      "name": "Bullet Seed",
+      "type": "Grass",
+      "category": "Physical",
+      "location": "Route 204, Grand Underground Still-Water Cavern, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM10",
+      "kind": "TM",
+      "name": "Work Up",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Trainers' School, Veilstone Department Store",
+      "cost": "₽1,500"
+    },
+    {
+      "id": "TM11",
+      "kind": "TM",
+      "name": "Sunny Day",
+      "type": "Fire",
+      "category": "Status",
+      "location": "Route 212 — shard trader",
+      "cost": "10 Red Shards"
+    },
+    {
+      "id": "TM12",
+      "kind": "TM",
+      "name": "Taunt",
+      "type": "Dark",
+      "category": "Status",
+      "location": "Route 211, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM13",
+      "kind": "TM",
+      "name": "Ice Beam",
+      "type": "Ice",
+      "category": "Special",
+      "location": "Route 216, Veilstone Department Store",
+      "cost": "₽3,000"
+    },
+    {
+      "id": "TM14",
+      "kind": "TM",
+      "name": "Blizzard",
+      "type": "Ice",
+      "category": "Special",
+      "location": "Lake Acuity, Veilstone Department Store",
+      "cost": "₽5,500"
+    },
+    {
+      "id": "TM15",
+      "kind": "TM",
+      "name": "Hyper Beam",
+      "type": "Normal",
+      "category": "Special",
+      "location": "Veilstone Department Store",
+      "cost": "₽7,500"
+    },
+    {
+      "id": "TM16",
+      "kind": "TM",
+      "name": "Light Screen",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Veilstone Department Store",
+      "cost": "₽2,000"
+    },
+    {
+      "id": "TM17",
+      "kind": "TM",
+      "name": "Protect",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Veilstone Department Store",
+      "cost": "₽2,000"
+    },
+    {
+      "id": "TM18",
+      "kind": "TM",
+      "name": "Rain Dance",
+      "type": "Water",
+      "category": "Status",
+      "location": "Route 223, Route 212 — shard trader",
+      "cost": "10 Blue Shards"
+    },
+    {
+      "id": "TM19",
+      "kind": "TM",
+      "name": "Giga Drain",
+      "type": "Grass",
+      "category": "Special",
+      "location": "Route 209, Grand Underground Bogsunk Cavern, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM20",
+      "kind": "TM",
+      "name": "Safeguard",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Veilstone Department Store",
+      "cost": "₽2,000"
+    },
+    {
+      "id": "TM21",
+      "kind": "TM",
+      "name": "Dazzling Gleam",
+      "type": "Fairy",
+      "category": "Special",
+      "location": "Veilstone Department Store, Team Galactic HQ",
+      "cost": "₽3,000"
+    },
+    {
+      "id": "TM22",
+      "kind": "TM",
+      "name": "Solar Beam",
+      "type": "Grass",
+      "category": "Special",
+      "location": "Veilstone Department Store",
+      "cost": "₽3,000"
+    },
+    {
+      "id": "TM23",
+      "kind": "TM",
+      "name": "Iron Tail",
+      "type": "Steel",
+      "category": "Physical",
+      "location": "Iron Island, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM24",
+      "kind": "TM",
+      "name": "Thunderbolt",
+      "type": "Electric",
+      "category": "Special",
+      "location": "Valley Windworks, Veilstone Department Store",
+      "cost": "₽3,000"
+    },
+    {
+      "id": "TM25",
+      "kind": "TM",
+      "name": "Thunder",
+      "type": "Electric",
+      "category": "Special",
+      "location": "Lake Valor, Veilstone Department Store",
+      "cost": "₽5,500"
+    },
+    {
+      "id": "TM26",
+      "kind": "TM",
+      "name": "Earthquake",
+      "type": "Ground",
+      "category": "Physical",
+      "location": "Wayward Cave, Battle Tower, Grand Underground sphere merchant",
+      "cost": "80 BP; Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM27",
+      "kind": "TM",
+      "name": "Low Sweep",
+      "type": "Fighting",
+      "category": "Physical",
+      "location": "Lost Tower, Veilstone Department Store",
+      "cost": "₽3,000"
+    },
+    {
+      "id": "TM28",
+      "kind": "TM",
+      "name": "Dig",
+      "type": "Ground",
+      "category": "Physical",
+      "location": "Ruin Maniac Cave"
+    },
+    {
+      "id": "TM29",
+      "kind": "TM",
+      "name": "Psychic",
+      "type": "Psychic",
+      "category": "Special",
+      "location": "Route 211, Veilstone Department Store",
+      "cost": "₽3,000"
+    },
+    {
+      "id": "TM30",
+      "kind": "TM",
+      "name": "Shadow Ball",
+      "type": "Ghost",
+      "category": "Special",
+      "location": "Route 210, Battle Tower, Grand Underground sphere merchant",
+      "cost": "64 BP; Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM31",
+      "kind": "TM",
+      "name": "Brick Break",
+      "type": "Fighting",
+      "category": "Physical",
+      "location": "Oreburgh Gate, Battle Tower, Grand Underground sphere merchant",
+      "cost": "40 BP; Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM32",
+      "kind": "TM",
+      "name": "Double Team",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Wayward Cave, Veilstone Department Store",
+      "cost": "₽1,000"
+    },
+    {
+      "id": "TM33",
+      "kind": "TM",
+      "name": "Reflect",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Veilstone Department Store",
+      "cost": "₽2,000"
+    },
+    {
+      "id": "TM34",
+      "kind": "TM",
+      "name": "Shock Wave",
+      "type": "Electric",
+      "category": "Special",
+      "location": "Route 215, Grand Underground Big Bluff Cavern, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM35",
+      "kind": "TM",
+      "name": "Flamethrower",
+      "type": "Fire",
+      "category": "Special",
+      "location": "Fuego Ironworks, Veilstone Department Store",
+      "cost": "₽3,000"
+    },
+    {
+      "id": "TM36",
+      "kind": "TM",
+      "name": "Sludge Bomb",
+      "type": "Poison",
+      "category": "Special",
+      "location": "Galactic Warehouse, Battle Tower, Grand Underground sphere merchant",
+      "cost": "80 BP; Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM37",
+      "kind": "TM",
+      "name": "Sandstorm",
+      "type": "Rock",
+      "category": "Status",
+      "location": "Route 212 — shard trader, Route 228, Grand Underground Rocky Cave",
+      "cost": "10 Yellow Shards"
+    },
+    {
+      "id": "TM38",
+      "kind": "TM",
+      "name": "Fire Blast",
+      "type": "Fire",
+      "category": "Special",
+      "location": "Lake Verity, Veilstone Department Store",
+      "cost": "₽5,500"
+    },
+    {
+      "id": "TM39",
+      "kind": "TM",
+      "name": "Rock Tomb",
+      "type": "Rock",
+      "category": "Physical",
+      "location": "Ravaged Path, Grand Underground Rocky Cave, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM40",
+      "kind": "TM",
+      "name": "Aerial Ace",
+      "type": "Flying",
+      "category": "Physical",
+      "location": "Route 213, Battle Tower, Grand Underground sphere merchant",
+      "cost": "40 BP; Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM41",
+      "kind": "TM",
+      "name": "Torment",
+      "type": "Dark",
+      "category": "Status",
+      "location": "Victory Road, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM42",
+      "kind": "TM",
+      "name": "Facade",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Survival Area, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM43",
+      "kind": "TM",
+      "name": "Volt Switch",
+      "type": "Electric",
+      "category": "Special",
+      "location": "Amity Square, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM44",
+      "kind": "TM",
+      "name": "Rest",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Veilstone Department Store",
+      "cost": "₽3,000"
+    },
+    {
+      "id": "TM45",
+      "kind": "TM",
+      "name": "Attract",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Amity Square, Battle Tower, Grand Underground Dazzling Cave, Grand Underground sphere merchant",
+      "cost": "32 BP; Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM46",
+      "kind": "TM",
+      "name": "Thief",
+      "type": "Dark",
+      "category": "Physical",
+      "location": "Eterna City, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM47",
+      "kind": "TM",
+      "name": "Steel Wing",
+      "type": "Steel",
+      "category": "Physical",
+      "location": "Route 209, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM48",
+      "kind": "TM",
+      "name": "Skill Swap",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Canalave City, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM49",
+      "kind": "TM",
+      "name": "Scald",
+      "type": "Water",
+      "category": "Special",
+      "location": "Team Galactic HQ, Grand Underground Volcanic Cave, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM50",
+      "kind": "TM",
+      "name": "Overheat",
+      "type": "Fire",
+      "category": "Special",
+      "location": "Stark Mountain, Grand Underground Typhlo Cavern, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM51",
+      "kind": "TM",
+      "name": "Roost",
+      "type": "Flying",
+      "category": "Status",
+      "location": "Route 210, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM52",
+      "kind": "TM",
+      "name": "Focus Blast",
+      "type": "Fighting",
+      "category": "Special",
+      "location": "Veilstone Department Store",
+      "cost": "₽5,500"
+    },
+    {
+      "id": "TM53",
+      "kind": "TM",
+      "name": "Energy Ball",
+      "type": "Grass",
+      "category": "Special",
+      "location": "Route 226, Battle Tower, Grand Underground sphere merchant",
+      "cost": "64 BP; Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM54",
+      "kind": "TM",
+      "name": "False Swipe",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Veilstone Department Store",
+      "cost": "₽2,000"
+    },
+    {
+      "id": "TM55",
+      "kind": "TM",
+      "name": "Brine",
+      "type": "Water",
+      "category": "Special",
+      "location": "Prize for defeating Crasher Wake, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM56",
+      "kind": "TM",
+      "name": "Fling",
+      "type": "Dark",
+      "category": "Physical",
+      "location": "Route 222, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM57",
+      "kind": "TM",
+      "name": "Charge Beam",
+      "type": "Electric",
+      "category": "Special",
+      "location": "Prize for defeating Volkner, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM58",
+      "kind": "TM",
+      "name": "Endure",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Veilstone Department Store",
+      "cost": "₽2,000"
+    },
+    {
+      "id": "TM59",
+      "kind": "TM",
+      "name": "Dragon Pulse",
+      "type": "Dragon",
+      "category": "Special",
+      "location": "Victory Road, Battle Tower, Grand Underground Stargleam Cavern, Grand Underground sphere merchant",
+      "cost": "80 BP; Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM60",
+      "kind": "TM",
+      "name": "Drain Punch",
+      "type": "Fighting",
+      "category": "Physical",
+      "location": "Prize for defeating Maylene, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM61",
+      "kind": "TM",
+      "name": "Will-O-Wisp",
+      "type": "Fire",
+      "category": "Status",
+      "location": "Battle Tower, Grand Underground sphere merchant",
+      "cost": "32 BP; Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM62",
+      "kind": "TM",
+      "name": "Bug Buzz",
+      "type": "Bug",
+      "category": "Special",
+      "location": "Route 212, Grand Underground Grassland Cave, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM63",
+      "kind": "TM",
+      "name": "Nasty Plot",
+      "type": "Dark",
+      "category": "Status",
+      "location": "Veilstone City, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM64",
+      "kind": "TM",
+      "name": "Explosion",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM65",
+      "kind": "TM",
+      "name": "Shadow Claw",
+      "type": "Ghost",
+      "category": "Physical",
+      "location": "Prize for defeating Fantina, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM66",
+      "kind": "TM",
+      "name": "Payback",
+      "type": "Dark",
+      "category": "Physical",
+      "location": "Route 215, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM67",
+      "kind": "TM",
+      "name": "Recycle",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Eterna Condominiums, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM68",
+      "kind": "TM",
+      "name": "Giga Impact",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Veilstone Department Store",
+      "cost": "₽7,500"
+    },
+    {
+      "id": "TM69",
+      "kind": "TM",
+      "name": "Rock Polish",
+      "type": "Rock",
+      "category": "Status",
+      "location": "Mt. Coronet, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM70",
+      "kind": "TM",
+      "name": "Flash",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Oreburgh Gate, Veilstone Department Store",
+      "cost": "₽1,000"
+    },
+    {
+      "id": "TM71",
+      "kind": "TM",
+      "name": "Stone Edge",
+      "type": "Rock",
+      "category": "Physical",
+      "location": "Victory Road, Battle Tower, Grand Underground Typhlo Cavern, Grand Underground sphere merchant",
+      "cost": "80 BP; Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM72",
+      "kind": "TM",
+      "name": "Avalanche",
+      "type": "Ice",
+      "category": "Physical",
+      "location": "Prize for defeating Candice, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM73",
+      "kind": "TM",
+      "name": "Thunder Wave",
+      "type": "Electric",
+      "category": "Status",
+      "location": "Battle Tower",
+      "cost": "32 BP"
+    },
+    {
+      "id": "TM74",
+      "kind": "TM",
+      "name": "Gyro Ball",
+      "type": "Steel",
+      "category": "Physical",
+      "location": "Veilstone Department Store",
+      "cost": "₽3,000"
+    },
+    {
+      "id": "TM75",
+      "kind": "TM",
+      "name": "Swords Dance",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Veilstone Department Store",
+      "cost": "₽1,500"
+    },
+    {
+      "id": "TM76",
+      "kind": "TM",
+      "name": "Stealth Rock",
+      "type": "Rock",
+      "category": "Status",
+      "location": "Prize for defeating Roark, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM77",
+      "kind": "TM",
+      "name": "Psych Up",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Route 211, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM78",
+      "kind": "TM",
+      "name": "Snarl",
+      "type": "Dark",
+      "category": "Special",
+      "location": "Route 204, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM79",
+      "kind": "TM",
+      "name": "Dark Pulse",
+      "type": "Dark",
+      "category": "Special",
+      "location": "Victory Road, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM80",
+      "kind": "TM",
+      "name": "Rock Slide",
+      "type": "Rock",
+      "category": "Physical",
+      "location": "Mt. Coronet, Grand Underground Glacial Cavern, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM81",
+      "kind": "TM",
+      "name": "X-Scissor",
+      "type": "Bug",
+      "category": "Physical",
+      "location": "Route 221, Battle Tower, Grand Underground Grassland Cave, Grand Underground sphere merchant",
+      "cost": "64 BP; Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM82",
+      "kind": "TM",
+      "name": "Sleep Talk",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Eterna Forest, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM83",
+      "kind": "TM",
+      "name": "Bulldoze",
+      "type": "Ground",
+      "category": "Physical",
+      "location": "Veilstone Department Store",
+      "cost": "₽3,000"
+    },
+    {
+      "id": "TM84",
+      "kind": "TM",
+      "name": "Poison Jab",
+      "type": "Poison",
+      "category": "Physical",
+      "location": "Route 212, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM85",
+      "kind": "TM",
+      "name": "Dream Eater",
+      "type": "Psychic",
+      "category": "Special",
+      "location": "Valor Lakefront, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM86",
+      "kind": "TM",
+      "name": "Grass Knot",
+      "type": "Grass",
+      "category": "Special",
+      "location": "Prize for defeating Gardenia, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM87",
+      "kind": "TM",
+      "name": "Swagger",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Pokémon Mansion, Grand Underground Fountainspring Cave, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM88",
+      "kind": "TM",
+      "name": "Pluck",
+      "type": "Flying",
+      "category": "Physical",
+      "location": "Floaroma Town, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM89",
+      "kind": "TM",
+      "name": "U-turn",
+      "type": "Bug",
+      "category": "Physical",
+      "location": "Canalave City, Veilstone Department Store",
+      "cost": "₽3,000"
+    },
+    {
+      "id": "TM90",
+      "kind": "TM",
+      "name": "Substitute",
+      "type": "Normal",
+      "category": "Status",
+      "location": "Old Chateau, Veilstone Department Store",
+      "cost": "₽2,000"
+    },
+    {
+      "id": "TM91",
+      "kind": "TM",
+      "name": "Flash Cannon",
+      "type": "Steel",
+      "category": "Special",
+      "location": "Prize for defeating Byron, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM92",
+      "kind": "TM",
+      "name": "Trick Room",
+      "type": "Psychic",
+      "category": "Status",
+      "location": "Hotel Grand Lake, Grand Underground sphere merchant",
+      "cost": "Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM93",
+      "kind": "TM",
+      "name": "Cut",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Eterna City, Battle Tower, Grand Underground sphere merchant",
+      "cost": "32 BP; Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM94",
+      "kind": "TM",
+      "name": "Fly",
+      "type": "Flying",
+      "category": "Physical",
+      "location": "Veilstone Galactic Warehouse, Battle Tower, Grand Underground sphere merchant",
+      "cost": "40 BP; Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM95",
+      "kind": "TM",
+      "name": "Surf",
+      "type": "Water",
+      "category": "Special",
+      "location": "Celestic Town, Battle Tower, Grand Underground sphere merchant",
+      "cost": "64 BP; Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM96",
+      "kind": "TM",
+      "name": "Strength",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Lost Tower, Battle Tower, Grand Underground sphere merchant",
+      "cost": "40 BP; Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM97",
+      "kind": "TM",
+      "name": "Defog",
+      "type": "Flying",
+      "category": "Status",
+      "location": "Great Marsh, Battle Tower, Grand Underground sphere merchant",
+      "cost": "32 BP; Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM98",
+      "kind": "TM",
+      "name": "Rock Smash",
+      "type": "Fighting",
+      "category": "Physical",
+      "location": "Oreburgh Gate, Battle Tower, Grand Underground sphere merchant",
+      "cost": "40 BP; Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM99",
+      "kind": "TM",
+      "name": "Waterfall",
+      "type": "Water",
+      "category": "Physical",
+      "location": "Sunyshore City, Battle Tower, Grand Underground sphere merchant",
+      "cost": "64 BP; Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "TM100",
+      "kind": "TM",
+      "name": "Rock Climb",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Route 217, Battle Tower, Grand Underground sphere merchant",
+      "cost": "32 BP; Spheres (rotating merchant stock)"
+    },
+    {
+      "id": "hidden-rocksmash",
+      "kind": "HM",
+      "name": "Rock Smash",
+      "type": "Fighting",
+      "category": "Physical",
+      "location": "Oreburgh Gate — Hiker",
+      "cost": "Coal Badge required for field use"
+    },
+    {
+      "id": "hidden-cut",
+      "kind": "HM",
+      "name": "Cut",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Eterna City — Cynthia",
+      "cost": "Forest Badge required for field use"
+    },
+    {
+      "id": "hidden-fly",
+      "kind": "HM",
+      "name": "Fly",
+      "type": "Flying",
+      "category": "Physical",
+      "location": "Veilstone City — Galactic Warehouse",
+      "cost": "Cobble Badge required for field use"
+    },
+    {
+      "id": "hidden-defog",
+      "kind": "HM",
+      "name": "Defog",
+      "type": "Flying",
+      "category": "Status",
+      "location": "Great Marsh — Ace Trainer at entrance",
+      "cost": "Fen Badge required for field use"
+    },
+    {
+      "id": "hidden-surf",
+      "kind": "HM",
+      "name": "Surf",
+      "type": "Water",
+      "category": "Special",
+      "location": "Celestic Town — Cynthia’s grandmother",
+      "cost": "Relic Badge required for field use"
+    },
+    {
+      "id": "hidden-strength",
+      "kind": "HM",
+      "name": "Strength",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Lost Tower — top floor",
+      "cost": "Mine Badge required for field use"
+    },
+    {
+      "id": "hidden-rockclimb",
+      "kind": "HM",
+      "name": "Rock Climb",
+      "type": "Normal",
+      "category": "Physical",
+      "location": "Route 217 — behind western house",
+      "cost": "Icicle Badge required for field use"
+    },
+    {
+      "id": "hidden-waterfall",
+      "kind": "HM",
+      "name": "Waterfall",
+      "type": "Water",
+      "category": "Physical",
+      "location": "Sunyshore City — Jasmine",
+      "cost": "Beacon Badge required for field use"
+    },
+    {
+      "id": "tutor-movereminder",
+      "kind": "Tutor",
+      "name": "Move Reminder",
+      "type": "Service",
+      "category": "Service",
+      "location": "Pastoria City",
+      "cost": "1 Heart Scale; free after 10"
+    },
+    {
+      "id": "tutor-blastburn",
+      "kind": "Tutor",
+      "name": "Blast Burn",
+      "type": "Fire",
+      "category": "Special",
+      "location": "Route 228 — fully evolved Fire starter",
+      "cost": "Free"
+    },
+    {
+      "id": "tutor-frenzyplant",
+      "kind": "Tutor",
+      "name": "Frenzy Plant",
+      "type": "Grass",
+      "category": "Special",
+      "location": "Route 228 — fully evolved Grass starter",
+      "cost": "Free"
+    },
+    {
+      "id": "tutor-hydrocannon",
+      "kind": "Tutor",
+      "name": "Hydro Cannon",
+      "type": "Water",
+      "category": "Special",
+      "location": "Route 228 — fully evolved Water starter",
+      "cost": "Free"
+    },
+    {
+      "id": "tutor-dracometeor",
+      "kind": "Tutor",
+      "name": "Draco Meteor",
+      "type": "Dragon",
+      "category": "Special",
+      "location": "Route 210 — Dragon-type Pokémon",
+      "cost": "Free"
+    }
   ]
 }

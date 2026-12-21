@@ -1,0 +1,3313 @@
+{
+  "version": 1,
+  "game": "Brilliant Diamond / Shining Pearl",
+  "battles": [
+    {
+      "id": "bdsp-barry-route203",
+      "name": "Barry",
+      "location": "Route 203",
+      "category": "Rival",
+      "phase": "Opening — Oreburgh City",
+      "sprite": "barry",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Barry_(game)",
+      "note": "",
+      "variants": {
+        "Piplup": [
+          {
+            "id": 396,
+            "level": 7,
+            "moves": "Tackle · Quick Attack · Growl",
+            "ability": "Keen Eye",
+            "item": "None"
+          },
+          {
+            "id": 387,
+            "level": 9,
+            "moves": "Tackle · Withdraw",
+            "ability": "Overgrow",
+            "item": "None"
+          }
+        ],
+        "Turtwig": [
+          {
+            "id": 396,
+            "level": 7,
+            "moves": "Tackle · Quick Attack · Growl",
+            "ability": "Keen Eye",
+            "item": "None"
+          },
+          {
+            "id": 390,
+            "level": 9,
+            "moves": "Scratch · Leer",
+            "ability": "Blaze",
+            "item": "None"
+          }
+        ],
+        "Chimchar": [
+          {
+            "id": 396,
+            "level": 7,
+            "moves": "Tackle · Quick Attack · Growl",
+            "ability": "Keen Eye",
+            "item": "None"
+          },
+          {
+            "id": 393,
+            "level": 9,
+            "moves": "Pound · Growl",
+            "ability": "Torrent",
+            "item": "None"
+          }
+        ]
+      },
+      "detailSource": "https://www.serebii.net/brilliantdiamondshiningpearl/barry.shtml"
+    },
+    {
+      "id": "bdsp-roark",
+      "name": "Roark",
+      "location": "Oreburgh City Gym",
+      "category": "Gym",
+      "phase": "Opening — Oreburgh City",
+      "sprite": "roark",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/gyms.shtml",
+      "note": "Coal Badge; TM76 Stealth Rock.",
+      "team": [
+        {
+          "id": 74,
+          "level": 12,
+          "moves": "Stealth Rock · Defense Curl · Rollout",
+          "ability": "Rock Head",
+          "item": "None"
+        },
+        {
+          "id": 95,
+          "level": 12,
+          "moves": "Stealth Rock · Rock Throw · Bind",
+          "ability": "Sturdy",
+          "item": "None"
+        },
+        {
+          "id": 408,
+          "level": 14,
+          "moves": "Headbutt · Bulldoze · Leer",
+          "ability": "Mold Breaker",
+          "item": "None"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Roark"
+    },
+    {
+      "id": "bdsp-mars-windworks",
+      "name": "Mars",
+      "location": "Valley Windworks",
+      "category": "Villain",
+      "phase": "Valley Windworks & Eterna City",
+      "sprite": "mars",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/teamgalactic.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 41,
+          "level": 14,
+          "moves": "Absorb · Supersonic · Astonish · U-turn",
+          "ability": "Inner Focus",
+          "item": "None"
+        },
+        {
+          "id": 432,
+          "level": 16,
+          "moves": "Fake Out · Scratch · Growl · Thief",
+          "ability": "Thick Fat",
+          "item": "Oran Berry"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Mars"
+    },
+    {
+      "id": "bdsp-gardenia",
+      "name": "Gardenia",
+      "location": "Eterna City Gym",
+      "category": "Gym",
+      "phase": "Valley Windworks & Eterna City",
+      "sprite": "gardenia",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/gyms.shtml",
+      "note": "Forest Badge; TM86 Grass Knot.",
+      "team": [
+        {
+          "id": 420,
+          "level": 19,
+          "moves": "Grass Knot · Growth · Dazzling Gleam · Safeguard",
+          "ability": "Chlorophyll",
+          "item": "None"
+        },
+        {
+          "id": 387,
+          "level": 19,
+          "moves": "Grass Knot · Razor Leaf · Reflect · Work Up",
+          "ability": "Shell Armor",
+          "item": "Miracle Seed"
+        },
+        {
+          "id": 407,
+          "level": 22,
+          "moves": "Grass Knot · Petal Blizzard · Poison Sting · Stun Spore",
+          "ability": "Technician",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Gardenia"
+    },
+    {
+      "id": "bdsp-jupiter-eterna",
+      "name": "Jupiter",
+      "location": "Eterna Galactic Building",
+      "category": "Villain",
+      "phase": "Valley Windworks & Eterna City",
+      "sprite": "jupiter",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/teamgalactic.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 41,
+          "level": 18,
+          "moves": "Absorb · Supersonic · Mean Look · Poison Fang",
+          "ability": "Inner Focus",
+          "item": "None"
+        },
+        {
+          "id": 435,
+          "level": 20,
+          "moves": "Flamethrower · Poison Gas · Acid Spray · Snarl",
+          "ability": "Aftermath",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Jupiter"
+    },
+    {
+      "id": "bdsp-barry-hearthome",
+      "name": "Barry",
+      "location": "Hearthome City",
+      "category": "Rival",
+      "phase": "Hearthome, Veilstone & Pastoria",
+      "sprite": "barry",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Barry_(game)",
+      "note": "",
+      "variants": {
+        "Piplup": [
+          {
+            "id": 396,
+            "level": 19,
+            "moves": "Quick Attack · Double Team · Endeavor · Pluck",
+            "ability": "Keen Eye",
+            "item": "None"
+          },
+          {
+            "id": 418,
+            "level": 20,
+            "moves": "Tail Whip · Quick Attack · Water Gun · Bite",
+            "ability": "Swift Swim",
+            "item": "None"
+          },
+          {
+            "id": 77,
+            "level": 20,
+            "moves": "Tackle · Tail Whip · Flame Charge · Agility",
+            "ability": "Flash Fire",
+            "item": "None"
+          },
+          {
+            "id": 388,
+            "level": 21,
+            "moves": "Absorb · Razor Leaf · Curse · Stealth Rock",
+            "ability": "Overgrow",
+            "item": "None"
+          }
+        ],
+        "Turtwig": [
+          {
+            "id": 396,
+            "level": 19,
+            "moves": "Quick Attack · Double Team · Endeavor · Pluck",
+            "ability": "Keen Eye",
+            "item": "None"
+          },
+          {
+            "id": 418,
+            "level": 20,
+            "moves": "Tail Whip · Quick Attack · Water Gun · Bite",
+            "ability": "Swift Swim",
+            "item": "None"
+          },
+          {
+            "id": 315,
+            "level": 20,
+            "moves": "Poison Sting · Mega Drain · Leech Seed · Grass Knot",
+            "ability": "Poison Point",
+            "item": "None"
+          },
+          {
+            "id": 391,
+            "level": 21,
+            "moves": "Mach Punch · Leer · Flame Wheel · Stealth Rock",
+            "ability": "Blaze",
+            "item": "None"
+          }
+        ],
+        "Chimchar": [
+          {
+            "id": 396,
+            "level": 19,
+            "moves": "Quick Attack · Double Team · Endeavor · Pluck",
+            "ability": "Keen Eye",
+            "item": "None"
+          },
+          {
+            "id": 77,
+            "level": 20,
+            "moves": "Tackle · Growl · Flame Charge · Agility",
+            "ability": "Flash Fire",
+            "item": "None"
+          },
+          {
+            "id": 315,
+            "level": 20,
+            "moves": "Poison Sting · Mega Drain · Leech Seed · Grass Knot",
+            "ability": "Poison Point",
+            "item": "None"
+          },
+          {
+            "id": 394,
+            "level": 21,
+            "moves": "Metal Claw · Bubble Beam · Stealth Rock · Grass Knot",
+            "ability": "Torrent",
+            "item": "None"
+          }
+        ]
+      },
+      "detailSource": "https://www.serebii.net/brilliantdiamondshiningpearl/barry.shtml"
+    },
+    {
+      "id": "bdsp-maylene",
+      "name": "Maylene",
+      "location": "Veilstone City Gym",
+      "category": "Gym",
+      "phase": "Hearthome, Veilstone & Pastoria",
+      "sprite": "maylene",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/gyms.shtml",
+      "note": "Cobble Badge; TM60 Drain Punch.",
+      "team": [
+        {
+          "id": 307,
+          "level": 27,
+          "moves": "Drain Punch · Light Screen · Flash · Bulk Up",
+          "ability": "Pure Power",
+          "item": "Light Clay"
+        },
+        {
+          "id": 67,
+          "level": 27,
+          "moves": "Low Sweep · Knock Off · Rock Tomb · Bulldoze",
+          "ability": "Guts",
+          "item": "Expert Belt"
+        },
+        {
+          "id": 448,
+          "level": 30,
+          "moves": "Drain Punch · Screech · Metal Claw · Bulk Up",
+          "ability": "Steadfast",
+          "item": "Big Root"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Maylene"
+    },
+    {
+      "id": "bdsp-wake",
+      "name": "Crasher Wake",
+      "location": "Pastoria City Gym",
+      "category": "Gym",
+      "phase": "Hearthome, Veilstone & Pastoria",
+      "sprite": "crasherwake",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/gyms.shtml",
+      "note": "Fen Badge; TM55 Brine.",
+      "team": [
+        {
+          "id": 130,
+          "level": 27,
+          "moves": "Brine · Ice Fang · Crunch · Flail",
+          "ability": "Intimidate",
+          "item": "Wide Lens"
+        },
+        {
+          "id": 195,
+          "level": 27,
+          "moves": "Rain Dance · Haze · Mud Shot · Scald",
+          "ability": "Damp",
+          "item": "Damp Rock"
+        },
+        {
+          "id": 419,
+          "level": 30,
+          "moves": "Brine · Ice Fang · Bite · Aqua Jet",
+          "ability": "Swift Swim",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Crasher_Wake"
+    },
+    {
+      "id": "bdsp-barry-pastoria",
+      "name": "Barry",
+      "location": "Pastoria City",
+      "category": "Rival",
+      "phase": "Hearthome, Veilstone & Pastoria",
+      "sprite": "barry",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Barry_(game)",
+      "note": "",
+      "variants": {
+        "Piplup": [
+          {
+            "id": 396,
+            "level": 26,
+            "moves": "Quick Attack · Double Team · Endeavor · Pluck",
+            "ability": "Keen Eye",
+            "item": "Quick Claw"
+          },
+          {
+            "id": 418,
+            "level": 26,
+            "moves": "Tail Whip · Bite · Swift · Aqua Jet",
+            "ability": "Swift Swim",
+            "item": "Sea Incense"
+          },
+          {
+            "id": 77,
+            "level": 27,
+            "moves": "Tackle · Tail Whip · Agility · Flame Wheel",
+            "ability": "Flash Fire",
+            "item": "Shell Bell"
+          },
+          {
+            "id": 388,
+            "level": 31,
+            "moves": "Razor Leaf · Bite · Mega Drain · Stealth Rock",
+            "ability": "Overgrow",
+            "item": "Miracle Seed"
+          }
+        ],
+        "Turtwig": [
+          {
+            "id": 396,
+            "level": 26,
+            "moves": "Quick Attack · Double Team · Endeavor · Pluck",
+            "ability": "Keen Eye",
+            "item": "Quick Claw"
+          },
+          {
+            "id": 418,
+            "level": 26,
+            "moves": "Tail Whip · Bite · Swift · Aqua Jet",
+            "ability": "Swift Swim",
+            "item": "Sea Incense"
+          },
+          {
+            "id": 315,
+            "level": 27,
+            "moves": "Poison Sting · Mega Drain · Sweet Scent · Grass Knot",
+            "ability": "Poison Point",
+            "item": "Miracle Seed"
+          },
+          {
+            "id": 391,
+            "level": 31,
+            "moves": "Mach Punch · Leer · Power-Up Punch · Flame Wheel",
+            "ability": "Blaze",
+            "item": "Shell Bell"
+          }
+        ],
+        "Chimchar": [
+          {
+            "id": 396,
+            "level": 26,
+            "moves": "Quick Attack · Double Team · Endeavor · Pluck",
+            "ability": "Keen Eye",
+            "item": "Quick Claw"
+          },
+          {
+            "id": 77,
+            "level": 27,
+            "moves": "Tackle · Tail Whip · Agility · Flame Wheel",
+            "ability": "Flash Fire",
+            "item": "Shell Bell"
+          },
+          {
+            "id": 315,
+            "level": 27,
+            "moves": "Poison Sting · Mega Drain · Sweet Scent · Grass Knot",
+            "ability": "Poison Point",
+            "item": "Miracle Seed"
+          },
+          {
+            "id": 394,
+            "level": 31,
+            "moves": "Metal Claw · Charm · Bubble Beam · Grass Knot",
+            "ability": "Torrent",
+            "item": "Sea Incense"
+          }
+        ]
+      },
+      "detailSource": "https://www.serebii.net/brilliantdiamondshiningpearl/barry.shtml"
+    },
+    {
+      "id": "bdsp-fantina",
+      "name": "Fantina",
+      "location": "Hearthome City Gym",
+      "category": "Gym",
+      "phase": "Celestic Town & Hearthome Gym",
+      "sprite": "fantina",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/gyms.shtml",
+      "note": "Relic Badge; TM65 Shadow Claw.",
+      "team": [
+        {
+          "id": 426,
+          "level": 32,
+          "moves": "Strength Sap · Hex · Fly · Will-O-Wisp",
+          "ability": "Aftermath",
+          "item": "Zoom Lens"
+        },
+        {
+          "id": 94,
+          "level": 34,
+          "moves": "Shadow Claw · Confuse Ray · Sludge Bomb · Dazzling Gleam",
+          "ability": "Cursed Body",
+          "item": "Colbur Berry"
+        },
+        {
+          "id": 429,
+          "level": 36,
+          "moves": "Confuse Ray · Phantom Force · Magical Leaf · Dazzling Gleam",
+          "ability": "Levitate",
+          "item": "Expert Belt"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Fantina"
+    },
+    {
+      "id": "bdsp-barry-canalave",
+      "name": "Barry",
+      "location": "Canalave City",
+      "category": "Rival",
+      "phase": "Canalave City & the lakes",
+      "sprite": "barry",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Barry_(game)",
+      "note": "",
+      "variants": {
+        "Piplup": [
+          {
+            "id": 397,
+            "level": 32,
+            "moves": "Quick Attack · Double Team · Endeavor · Pluck",
+            "ability": "Intimidate",
+            "item": "Quick Claw"
+          },
+          {
+            "id": 418,
+            "level": 33,
+            "moves": "Tail Whip · Bite · Swift · Brine",
+            "ability": "Swift Swim",
+            "item": "Sea Incense"
+          },
+          {
+            "id": 214,
+            "level": 32,
+            "moves": "Leer · Aerial Ace · Brick Break · Thief",
+            "ability": "Swarm",
+            "item": "None"
+          },
+          {
+            "id": 77,
+            "level": 34,
+            "moves": "Tail Whip · Agility · Flame Wheel · Stomp",
+            "ability": "Flash Fire",
+            "item": "Shell Bell"
+          },
+          {
+            "id": 388,
+            "level": 37,
+            "moves": "Razor Leaf · Bite · Leech Seed · Stealth Rock",
+            "ability": "Overgrow",
+            "item": "Big Root"
+          }
+        ],
+        "Turtwig": [
+          {
+            "id": 397,
+            "level": 32,
+            "moves": "Quick Attack · Double Team · Endeavor · Pluck",
+            "ability": "Intimidate",
+            "item": "Quick Claw"
+          },
+          {
+            "id": 418,
+            "level": 33,
+            "moves": "Tail Whip · Bite · Swift · Brine",
+            "ability": "Swift Swim",
+            "item": "Sea Incense"
+          },
+          {
+            "id": 214,
+            "level": 32,
+            "moves": "Leer · Aerial Ace · Brick Break · Thief",
+            "ability": "Swarm",
+            "item": "None"
+          },
+          {
+            "id": 315,
+            "level": 34,
+            "moves": "Poison Sting · Sweet Scent · Giga Drain · Grass Knot",
+            "ability": "Poison Point",
+            "item": "Big Root"
+          },
+          {
+            "id": 391,
+            "level": 37,
+            "moves": "Mach Punch · Power-Up Punch · Flame Wheel · Shadow Claw",
+            "ability": "Blaze",
+            "item": "Shell Bell"
+          }
+        ],
+        "Chimchar": [
+          {
+            "id": 397,
+            "level": 32,
+            "moves": "Quick Attack · Double Team · Endeavor · Pluck",
+            "ability": "Intimidate",
+            "item": "Quick Claw"
+          },
+          {
+            "id": 315,
+            "level": 34,
+            "moves": "Poison Sting · Sweet Scent · Giga Drain · Grass Knot",
+            "ability": "Poison Point",
+            "item": "Big Root"
+          },
+          {
+            "id": 214,
+            "level": 32,
+            "moves": "Leer · Aerial Ace · Brick Break · Thief",
+            "ability": "Swarm",
+            "item": "None"
+          },
+          {
+            "id": 77,
+            "level": 34,
+            "moves": "Tail Whip · Agility · Flame Wheel · Stomp",
+            "ability": "Flash Fire",
+            "item": "Shell Bell"
+          },
+          {
+            "id": 394,
+            "level": 37,
+            "moves": "Metal Claw · Charm · Grass Knot · Brine",
+            "ability": "Torrent",
+            "item": "Sea Incense"
+          }
+        ]
+      },
+      "detailSource": "https://www.serebii.net/brilliantdiamondshiningpearl/barry.shtml"
+    },
+    {
+      "id": "bdsp-byron",
+      "name": "Byron",
+      "location": "Canalave City Gym",
+      "category": "Gym",
+      "phase": "Canalave City & the lakes",
+      "sprite": "byron",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/gyms.shtml",
+      "note": "Mine Badge; TM91 Flash Cannon.",
+      "team": [
+        {
+          "id": 436,
+          "level": 36,
+          "moves": "Confuse Ray · Sandstorm · Trick Room · Flash Cannon",
+          "ability": "Levitate",
+          "item": "None"
+        },
+        {
+          "id": 208,
+          "level": 36,
+          "moves": "Thunder Fang · Earthquake · Sandstorm · Gyro Ball",
+          "ability": "Sturdy",
+          "item": "Soft Sand"
+        },
+        {
+          "id": 411,
+          "level": 39,
+          "moves": "Iron Defense · Thunderbolt · Stone Edge · Flash Cannon",
+          "ability": "Sturdy",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Byron"
+    },
+    {
+      "id": "bdsp-saturn-valor",
+      "name": "Saturn",
+      "location": "Lake Valor",
+      "category": "Villain",
+      "phase": "Canalave City & the lakes",
+      "sprite": "saturn",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/teamgalactic.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 64,
+          "level": 35,
+          "moves": "Kinesis · Reflect · Psychic · Rain Dance",
+          "ability": "Inner Focus",
+          "item": "Damp Rock"
+        },
+        {
+          "id": 436,
+          "level": 35,
+          "moves": "Confuse Ray · Payback · Gyro Ball · Extrasensory",
+          "ability": "Levitate",
+          "item": "None"
+        },
+        {
+          "id": 454,
+          "level": 37,
+          "moves": "Mud-Slap · Revenge · Toxic · Thief",
+          "ability": "Dry Skin",
+          "item": "None"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Saturn"
+    },
+    {
+      "id": "bdsp-mars-verity",
+      "name": "Mars",
+      "location": "Lake Verity",
+      "category": "Villain",
+      "phase": "Canalave City & the lakes",
+      "sprite": "mars",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/teamgalactic.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 42,
+          "level": 37,
+          "moves": "Astonish · Poison Fang · Bite · U-turn",
+          "ability": "Inner Focus",
+          "item": "None"
+        },
+        {
+          "id": 436,
+          "level": 37,
+          "moves": "Confuse Ray · Payback · Gyro Ball · Iron Defense",
+          "ability": "Levitate",
+          "item": "None"
+        },
+        {
+          "id": 432,
+          "level": 39,
+          "moves": "Growl · Aerial Ace · Slash · U-turn",
+          "ability": "Thick Fat",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Mars"
+    },
+    {
+      "id": "bdsp-candice",
+      "name": "Candice",
+      "location": "Snowpoint City Gym",
+      "category": "Gym",
+      "phase": "Snowpoint City & Galactic HQ",
+      "sprite": "candice",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/gyms.shtml",
+      "note": "Icicle Badge; TM72 Avalanche.",
+      "team": [
+        {
+          "id": 459,
+          "level": 38,
+          "moves": "Mist · Razor Leaf · Water Pulse · Avalanche",
+          "ability": "Snow Warning",
+          "item": "Icy Rock"
+        },
+        {
+          "id": 215,
+          "level": 38,
+          "moves": "Metal Claw · Hone Claws · Dig · Avalanche",
+          "ability": "Pickpocket",
+          "item": "Chople Berry"
+        },
+        {
+          "id": 308,
+          "level": 40,
+          "moves": "Ice Punch · Bulk Up · Brick Break · Rock Slide",
+          "ability": "Pure Power",
+          "item": "Expert Belt"
+        },
+        {
+          "id": 460,
+          "level": 42,
+          "moves": "Aurora Veil · Giga Drain · Earthquake · Blizzard",
+          "ability": "Snow Warning",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Candice"
+    },
+    {
+      "id": "bdsp-cyrus-hq",
+      "name": "Cyrus",
+      "location": "Galactic HQ — Veilstone City",
+      "category": "Villain",
+      "phase": "Snowpoint City & Galactic HQ",
+      "sprite": "cyrus",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/teamgalactic.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 198,
+          "level": 40,
+          "moves": "Wing Attack · Night Shade · Assurance · Taunt",
+          "ability": "Insomnia",
+          "item": "None"
+        },
+        {
+          "id": 42,
+          "level": 40,
+          "moves": "Screech · Poison Fang · Air Cutter · Bite",
+          "ability": "Inner Focus",
+          "item": "None"
+        },
+        {
+          "id": 215,
+          "level": 43,
+          "moves": "Metal Claw · Icy Wind · Hone Claws · Beat Up",
+          "ability": "Keen Eye",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Cyrus"
+    },
+    {
+      "id": "bdsp-saturn-hq",
+      "name": "Saturn",
+      "location": "Galactic HQ — lab",
+      "category": "Villain",
+      "phase": "Snowpoint City & Galactic HQ",
+      "sprite": "saturn",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/teamgalactic.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 64,
+          "level": 38,
+          "moves": "Kinesis · Reflect · Psychic · Rain Dance",
+          "ability": "Inner Focus",
+          "item": "Damp Rock"
+        },
+        {
+          "id": 436,
+          "level": 38,
+          "moves": "Confuse Ray · Payback · Gyro Ball · Extrasensory",
+          "ability": "Levitate",
+          "item": "None"
+        },
+        {
+          "id": 454,
+          "level": 40,
+          "moves": "Mud-Slap · Toxic · Thief · Brick Break",
+          "ability": "Dry Skin",
+          "item": "None"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Saturn"
+    },
+    {
+      "id": "bdsp-mars-jupiter-spear-pillar",
+      "name": "Mars & Jupiter",
+      "location": "Spear Pillar",
+      "category": "Villain",
+      "phase": "Spear Pillar & Sunyshore City",
+      "sprite": "mars",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/teamgalactic.shtml",
+      "note": "Multi Battle alongside Barry. First three opponents belong to Mars, last three to Jupiter.",
+      "extraPortraitSprite": "jupiter",
+      "team": [
+        {
+          "id": 436,
+          "level": 41,
+          "moves": "Confuse Ray · Payback · Gyro Ball · Reflect",
+          "ability": "Levitate",
+          "item": "None"
+        },
+        {
+          "id": 42,
+          "level": 42,
+          "moves": "Poison Fang · Bite · Haze · U-turn",
+          "ability": "Inner Focus",
+          "item": "None"
+        },
+        {
+          "id": 432,
+          "level": 45,
+          "moves": "Aerial Ace · Body Slam · Dig · U-turn",
+          "ability": "Thick Fat",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 436,
+          "level": 41,
+          "moves": "Confuse Ray · Payback · Extrasensory · Light Screen",
+          "ability": "Levitate",
+          "item": "None"
+        },
+        {
+          "id": 42,
+          "level": 41,
+          "moves": "Air Cutter · Haze · Giga Drain · Sludge Bomb",
+          "ability": "Inner Focus",
+          "item": "None"
+        },
+        {
+          "id": 435,
+          "level": 46,
+          "moves": "Flamethrower · Poison Gas · Belch · Snarl",
+          "ability": "Aftermath",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Mars"
+    },
+    {
+      "id": "bdsp-cyrus-spear-pillar",
+      "name": "Cyrus",
+      "location": "Spear Pillar",
+      "category": "Villain",
+      "phase": "Spear Pillar & Sunyshore City",
+      "sprite": "cyrus",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/teamgalactic.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 430,
+          "level": 45,
+          "moves": "Air Cutter · Night Slash · Steel Wing · Defog",
+          "ability": "Super Luck",
+          "item": "Scope Lens"
+        },
+        {
+          "id": 169,
+          "level": 46,
+          "moves": "Cross Poison · Tailwind · Air Cutter · U-turn",
+          "ability": "Infiltrator",
+          "item": "Quick Claw"
+        },
+        {
+          "id": 130,
+          "level": 45,
+          "moves": "Ice Fang · Waterfall · Crunch · Earthquake",
+          "ability": "Intimidate",
+          "item": "Wacan Berry"
+        },
+        {
+          "id": 461,
+          "level": 48,
+          "moves": "Metal Claw · Fling · Dig · Aerial Ace",
+          "ability": "Pickpocket",
+          "item": "Chople Berry"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Cyrus"
+    },
+    {
+      "id": "bdsp-volkner",
+      "name": "Volkner",
+      "location": "Sunyshore City Gym",
+      "category": "Gym",
+      "phase": "Spear Pillar & Sunyshore City",
+      "sprite": "volkner",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/gyms.shtml",
+      "note": "Beacon Badge; TM57 Charge Beam.",
+      "team": [
+        {
+          "id": 26,
+          "level": 46,
+          "moves": "Nuzzle · Volt Switch · Surf · Charge Beam",
+          "ability": "Static",
+          "item": "Shuca Berry"
+        },
+        {
+          "id": 424,
+          "level": 47,
+          "moves": "Fake Out · Thunderbolt · Double Hit · Last Resort",
+          "ability": "Technician",
+          "item": "Chople Berry"
+        },
+        {
+          "id": 224,
+          "level": 47,
+          "moves": "Octazooka · Focus Energy · Aurora Beam · Charge Beam",
+          "ability": "Sniper",
+          "item": "Expert Belt"
+        },
+        {
+          "id": 405,
+          "level": 49,
+          "moves": "Thunder Fang · Ice Fang · Crunch · Iron Tail",
+          "ability": "Intimidate",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Volkner"
+    },
+    {
+      "id": "bdsp-barry-league",
+      "name": "Barry",
+      "location": "Pokémon League entrance",
+      "category": "Rival",
+      "phase": "Victory Road & Pokémon League",
+      "sprite": "barry",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Barry_(game)",
+      "note": "",
+      "variants": {
+        "Piplup": [
+          {
+            "id": 398,
+            "level": 49,
+            "moves": "Close Combat · Pluck · Sunny Day · U-turn",
+            "ability": "Intimidate",
+            "item": "Focus Sash"
+          },
+          {
+            "id": 419,
+            "level": 49,
+            "moves": "Ice Fang · Crunch · Swift · Brine",
+            "ability": "Swift Swim",
+            "item": "Quick Claw"
+          },
+          {
+            "id": 214,
+            "level": 51,
+            "moves": "Pin Missile · Swords Dance · Rock Slide · Thief",
+            "ability": "Swarm",
+            "item": "None"
+          },
+          {
+            "id": 78,
+            "level": 49,
+            "moves": "Smart Strike · Megahorn · Poison Jab · Flame Wheel",
+            "ability": "Flash Fire",
+            "item": "Expert Belt"
+          },
+          {
+            "id": 143,
+            "level": 52,
+            "moves": "Covet · Yawn · Crunch · High Horsepower",
+            "ability": "Thick Fat",
+            "item": "None"
+          },
+          {
+            "id": 389,
+            "level": 55,
+            "moves": "Earthquake · Wood Hammer · Roar · Stealth Rock",
+            "ability": "Overgrow",
+            "item": "Leftovers"
+          }
+        ],
+        "Turtwig": [
+          {
+            "id": 398,
+            "level": 49,
+            "moves": "Close Combat · Pluck · Steel Wing · U-turn",
+            "ability": "Intimidate",
+            "item": "Focus Sash"
+          },
+          {
+            "id": 419,
+            "level": 49,
+            "moves": "Ice Fang · Crunch · Swift · Brine",
+            "ability": "Swift Swim",
+            "item": "Quick Claw"
+          },
+          {
+            "id": 214,
+            "level": 51,
+            "moves": "Pin Missile · Swords Dance · Rock Slide · Thief",
+            "ability": "Swarm",
+            "item": "None"
+          },
+          {
+            "id": 407,
+            "level": 49,
+            "moves": "Grassy Terrain · Giga Drain · Toxic · Grass Knot",
+            "ability": "Poison Point",
+            "item": "Big Root"
+          },
+          {
+            "id": 143,
+            "level": 52,
+            "moves": "Covet · Yawn · Crunch · Hammer Arm",
+            "ability": "Thick Fat",
+            "item": "None"
+          },
+          {
+            "id": 392,
+            "level": 55,
+            "moves": "Close Combat · Flame Wheel · U-turn · Shadow Claw",
+            "ability": "Blaze",
+            "item": "Expert Belt"
+          }
+        ],
+        "Chimchar": [
+          {
+            "id": 398,
+            "level": 49,
+            "moves": "Close Combat · Pluck · Rain Dance · U-turn",
+            "ability": "Intimidate",
+            "item": "Focus Sash"
+          },
+          {
+            "id": 407,
+            "level": 49,
+            "moves": "Grassy Terrain · Giga Drain · Toxic · Grass Knot",
+            "ability": "Poison Point",
+            "item": "Big Root"
+          },
+          {
+            "id": 214,
+            "level": 51,
+            "moves": "Pin Missile · Swords Dance · Rock Slide · Thief",
+            "ability": "Swarm",
+            "item": "None"
+          },
+          {
+            "id": 78,
+            "level": 49,
+            "moves": "Smart Strike · Megahorn · Poison Jab · Flame Wheel",
+            "ability": "Flash Fire",
+            "item": "Expert Belt"
+          },
+          {
+            "id": 143,
+            "level": 52,
+            "moves": "Covet · Yawn · Crunch · High Horsepower",
+            "ability": "Thick Fat",
+            "item": "None"
+          },
+          {
+            "id": 395,
+            "level": 55,
+            "moves": "Charm · Grass Knot · Brine · Flash Cannon",
+            "ability": "Torrent",
+            "item": "Quick Claw"
+          }
+        ]
+      },
+      "detailSource": "https://www.serebii.net/brilliantdiamondshiningpearl/barry.shtml"
+    },
+    {
+      "id": "bdsp-aaron",
+      "name": "Aaron",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Victory Road & Pokémon League",
+      "sprite": "aaron",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/elitefour.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 269,
+          "level": 53,
+          "moves": "Toxic · Bug Buzz · Moonlight · Light Screen",
+          "ability": "Shield Dust",
+          "item": "Black Sludge"
+        },
+        {
+          "id": 267,
+          "level": 53,
+          "moves": "Bug Buzz · Shadow Ball · Psychic · Quiver Dance",
+          "ability": "Swarm",
+          "item": "Wise Glasses"
+        },
+        {
+          "id": 416,
+          "level": 54,
+          "moves": "Acrobatics · Attack Order · Aerial Ace · Defend Order",
+          "ability": "Unnerve",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 214,
+          "level": 54,
+          "moves": "Earthquake · Rock Slide · Facade · Brick Break",
+          "ability": "Guts",
+          "item": "Flame Orb"
+        },
+        {
+          "id": 452,
+          "level": 57,
+          "moves": "Cross Poison · Night Slash · Earthquake · X-Scissor",
+          "ability": "Sniper",
+          "item": "Scope Lens"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Aaron_(Elite_Four)"
+    },
+    {
+      "id": "bdsp-bertha",
+      "name": "Bertha",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Victory Road & Pokémon League",
+      "sprite": "bertha",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/elitefour.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 195,
+          "level": 55,
+          "moves": "Recover · Toxic · Earthquake · Surf",
+          "ability": "Water Absorb",
+          "item": "Leftovers"
+        },
+        {
+          "id": 185,
+          "level": 56,
+          "moves": "Double-Edge · Head Smash · Sucker Punch · Low Kick",
+          "ability": "Rock Head",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 76,
+          "level": 56,
+          "moves": "Rock Polish · Heavy Slam · Earthquake · Stone Edge",
+          "ability": "Sturdy",
+          "item": "Soft Sand"
+        },
+        {
+          "id": 340,
+          "level": 55,
+          "moves": "Bulldoze · Ice Beam · Belch · Hydro Pump",
+          "ability": "Hydration",
+          "item": "Rindo Berry"
+        },
+        {
+          "id": 450,
+          "level": 59,
+          "moves": "Ice Fang · Earthquake · Crunch · Rest",
+          "ability": "Sand Stream",
+          "item": "Chesto Berry"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Bertha"
+    },
+    {
+      "id": "bdsp-flint",
+      "name": "Flint",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Victory Road & Pokémon League",
+      "sprite": "flint",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/elitefour.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 78,
+          "level": 58,
+          "moves": "Flame Charge · Iron Tail · Poison Jab · Hypnosis",
+          "ability": "Flame Body",
+          "item": "Wide Lens"
+        },
+        {
+          "id": 208,
+          "level": 57,
+          "moves": "Thunder Fang · Fire Fang · Iron Tail · Crunch",
+          "ability": "Sheer Force",
+          "item": "Life Orb"
+        },
+        {
+          "id": 426,
+          "level": 58,
+          "moves": "Strength Sap · Minimize · Baton Pass · Will-O-Wisp",
+          "ability": "Unburden",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 428,
+          "level": 57,
+          "moves": "Mirror Coat · High Jump Kick · Quick Attack · Fire Punch",
+          "ability": "Cute Charm",
+          "item": "Leftovers"
+        },
+        {
+          "id": 392,
+          "level": 61,
+          "moves": "Fire Punch · Thunder Punch · Close Combat · Mach Punch",
+          "ability": "Iron Fist",
+          "item": "Focus Sash"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Flint_(Elite_Four)"
+    },
+    {
+      "id": "bdsp-lucian",
+      "name": "Lucian",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Victory Road & Pokémon League",
+      "sprite": "lucian",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/elitefour.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 122,
+          "level": 59,
+          "moves": "Light Screen · Reflect · Psychic · Dazzling Gleam",
+          "ability": "Filter",
+          "item": "Light Clay"
+        },
+        {
+          "id": 203,
+          "level": 59,
+          "moves": "Light Screen · Psychic · Thunderbolt · Trick Room",
+          "ability": "Sap Sipper",
+          "item": "Mental Herb"
+        },
+        {
+          "id": 308,
+          "level": 60,
+          "moves": "Zen Headbutt · High Jump Kick · Thunder Punch · Ice Punch",
+          "ability": "Pure Power",
+          "item": "Muscle Band"
+        },
+        {
+          "id": 65,
+          "level": 60,
+          "moves": "Nasty Plot · Psychic · Future Sight · Shock Wave",
+          "ability": "Magic Guard",
+          "item": "Life Orb"
+        },
+        {
+          "id": 437,
+          "level": 63,
+          "moves": "Gyro Ball · Earthquake · Payback · Trick Room",
+          "ability": "Levitate",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Lucian"
+    },
+    {
+      "id": "bdsp-cynthia",
+      "name": "Cynthia",
+      "location": "Pokémon League",
+      "category": "Champion",
+      "phase": "Victory Road & Pokémon League",
+      "sprite": "cynthia",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/elitefour.shtml",
+      "note": "",
+      "team": [
+        {
+          "id": 442,
+          "level": 61,
+          "moves": "Shadow Ball · Dark Pulse · Psychic · Sucker Punch",
+          "ability": "Pressure",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 407,
+          "level": 60,
+          "moves": "Dazzling Gleam · Shadow Ball · Sludge Bomb · Energy Ball",
+          "ability": "Poison Point",
+          "item": "Expert Belt"
+        },
+        {
+          "id": 423,
+          "level": 60,
+          "moves": "Scald · Earthquake · Sludge Bomb · Rock Tomb",
+          "ability": "Storm Drain",
+          "item": "Leftovers"
+        },
+        {
+          "id": 448,
+          "level": 63,
+          "moves": "Aura Sphere · Dragon Pulse · Flash Cannon · Nasty Plot",
+          "ability": "Inner Focus",
+          "item": "Wise Glasses"
+        },
+        {
+          "id": 350,
+          "level": 63,
+          "moves": "Recover · Mirror Coat · Ice Beam · Scald",
+          "ability": "Marvel Scale",
+          "item": "Flame Orb"
+        },
+        {
+          "id": 445,
+          "level": 66,
+          "moves": "Dragon Claw · Earthquake · Swords Dance · Poison Jab",
+          "ability": "Rough Skin",
+          "item": "Yache Berry"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Cynthia"
+    },
+    {
+      "id": "bdsp-roark-rematch",
+      "name": "Roark",
+      "location": "Oreburgh City Gym",
+      "category": "Postgame",
+      "phase": "Postgame — Gym rematches",
+      "sprite": "roark",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/gymrematch.shtml",
+      "note": "Daily after becoming Champion and obtaining the National Pokédex.",
+      "team": [
+        {
+          "id": 248,
+          "level": 68,
+          "moves": "Crunch · Stone Edge · Roar · Stealth Rock",
+          "ability": "Sand Stream",
+          "item": "Smooth Rock"
+        },
+        {
+          "id": 142,
+          "level": 66,
+          "moves": "Stone Edge · Roar · Roost · Stealth Rock",
+          "ability": "Unnerve",
+          "item": "Scope Lens"
+        },
+        {
+          "id": 348,
+          "level": 70,
+          "moves": "Stone Edge · X-Scissor · Brine · Earthquake",
+          "ability": "Swift Swim",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 476,
+          "level": 68,
+          "moves": "Power Gem · Flash Cannon · Body Press · Discharge",
+          "ability": "Sand Force",
+          "item": "Focus Sash"
+        },
+        {
+          "id": 369,
+          "level": 64,
+          "moves": "Head Smash",
+          "ability": "Rock Head",
+          "item": "Choice Band"
+        },
+        {
+          "id": 409,
+          "level": 72,
+          "moves": "Stone Edge · Iron Tail · Zen Headbutt · Head Smash",
+          "ability": "Sheer Force",
+          "item": "Life Orb"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Roark"
+    },
+    {
+      "id": "bdsp-gardenia-rematch",
+      "name": "Gardenia",
+      "location": "Eterna City Gym",
+      "category": "Postgame",
+      "phase": "Postgame — Gym rematches",
+      "sprite": "gardenia",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/gymrematch.shtml",
+      "note": "Daily after becoming Champion and obtaining the National Pokédex.",
+      "team": [
+        {
+          "id": 189,
+          "level": 66,
+          "moves": "Giga Drain · Sleep Powder · Leech Seed · Sunny Day",
+          "ability": "Chlorophyll",
+          "item": "Heat Rock"
+        },
+        {
+          "id": 192,
+          "level": 70,
+          "moves": "Solar Beam",
+          "ability": "Solar Power",
+          "item": "Choice Scarf"
+        },
+        {
+          "id": 421,
+          "level": 69,
+          "moves": "Petal Blizzard · Solar Beam · Growth · Sunny Day",
+          "ability": "Flower Gift",
+          "item": "Focus Sash"
+        },
+        {
+          "id": 286,
+          "level": 68,
+          "moves": "Focus Punch · Leech Seed · Substitute · Spore",
+          "ability": "Poison Heal",
+          "item": "Toxic Orb"
+        },
+        {
+          "id": 389,
+          "level": 68,
+          "moves": "Wood Hammer · Earthquake · Stone Edge · Iron Tail",
+          "ability": "Overgrow",
+          "item": "Life Orb"
+        },
+        {
+          "id": 407,
+          "level": 72,
+          "moves": "Solar Beam · Sludge Bomb · Grassy Terrain · Sunny Day",
+          "ability": "Natural Cure",
+          "item": "Power Herb"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Gardenia"
+    },
+    {
+      "id": "bdsp-maylene-rematch",
+      "name": "Maylene",
+      "location": "Veilstone City Gym",
+      "category": "Postgame",
+      "phase": "Postgame — Gym rematches",
+      "sprite": "maylene",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/gymrematch.shtml",
+      "note": "Daily after becoming Champion and obtaining the National Pokédex.",
+      "team": [
+        {
+          "id": 237,
+          "level": 64,
+          "moves": "Close Combat · Stone Edge · Sucker Punch · Brick Break",
+          "ability": "Intimidate",
+          "item": "Expert Belt"
+        },
+        {
+          "id": 286,
+          "level": 66,
+          "moves": "Bullet Seed · Mach Punch · Rock Tomb · Force Palm",
+          "ability": "Technician",
+          "item": "Life Orb"
+        },
+        {
+          "id": 214,
+          "level": 68,
+          "moves": "Megahorn · Close Combat · Facade · Stone Edge",
+          "ability": "Guts",
+          "item": "Flame Orb"
+        },
+        {
+          "id": 392,
+          "level": 70,
+          "moves": "Flare Blitz · Close Combat · Acrobatics · Overheat",
+          "ability": "Blaze",
+          "item": "White Herb"
+        },
+        {
+          "id": 308,
+          "level": 72,
+          "moves": "High Jump Kick · Zen Headbutt · Fire Punch · Thunder Punch",
+          "ability": "Pure Power",
+          "item": "Choice Band"
+        },
+        {
+          "id": 448,
+          "level": 74,
+          "moves": "Aura Sphere · Flash Cannon · Water Pulse · Vacuum Wave",
+          "ability": "Justified",
+          "item": "Focus Sash"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Maylene"
+    },
+    {
+      "id": "bdsp-crasher-wake-rematch",
+      "name": "Crasher Wake",
+      "location": "Pastoria City Gym",
+      "category": "Postgame",
+      "phase": "Postgame — Gym rematches",
+      "sprite": "crasherwake",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/gymrematch.shtml",
+      "note": "Daily after becoming Champion and obtaining the National Pokédex.",
+      "team": [
+        {
+          "id": 186,
+          "level": 68,
+          "moves": "Surf · Ice Beam · Focus Blast · Perish Song",
+          "ability": "Drizzle",
+          "item": "Damp Rock"
+        },
+        {
+          "id": 230,
+          "level": 68,
+          "moves": "Hydro Pump · Dragon Pulse · Ice Beam · Rest",
+          "ability": "Swift Swim",
+          "item": "Chesto Berry"
+        },
+        {
+          "id": 272,
+          "level": 68,
+          "moves": "Energy Ball · Hydro Pump · Substitute · Teeter Dance",
+          "ability": "Swift Swim",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 367,
+          "level": 70,
+          "moves": "Crunch · Aqua Tail · Ice Fang · Shell Smash",
+          "ability": "Swift Swim",
+          "item": "Focus Sash"
+        },
+        {
+          "id": 130,
+          "level": 70,
+          "moves": "Aqua Tail · Stone Edge · Earthquake · Dragon Dance",
+          "ability": "Intimidate",
+          "item": "Wacan Berry"
+        },
+        {
+          "id": 419,
+          "level": 72,
+          "moves": "Aqua Tail · Brick Break · Crunch · Ice Fang",
+          "ability": "Swift Swim",
+          "item": "Life Orb"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Crasher_Wake"
+    },
+    {
+      "id": "bdsp-fantina-rematch",
+      "name": "Fantina",
+      "location": "Hearthome City Gym",
+      "category": "Postgame",
+      "phase": "Postgame — Gym rematches",
+      "sprite": "fantina",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/gymrematch.shtml",
+      "note": "Daily after becoming Champion and obtaining the National Pokédex.",
+      "team": [
+        {
+          "id": 426,
+          "level": 68,
+          "moves": "Shadow Ball · Thunderbolt · Psychic · Strength Sap",
+          "ability": "Flare Boost",
+          "item": "Flame Orb"
+        },
+        {
+          "id": 354,
+          "level": 65,
+          "moves": "Shadow Sneak · Sucker Punch · Payback · Trick",
+          "ability": "Cursed Body",
+          "item": "Iron Ball"
+        },
+        {
+          "id": 477,
+          "level": 70,
+          "moves": "Shadow Sneak · Earthquake · Will-O-Wisp · Confuse Ray",
+          "ability": "Pressure",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 429,
+          "level": 70,
+          "moves": "Shadow Ball · Energy Ball · Mystical Fire · Dazzling Gleam",
+          "ability": "Levitate",
+          "item": "Expert Belt"
+        },
+        {
+          "id": 478,
+          "level": 72,
+          "moves": "Hex · Frost Breath · Will-O-Wisp · Destiny Bond",
+          "ability": "Cursed Body",
+          "item": "Focus Sash"
+        },
+        {
+          "id": 94,
+          "level": 72,
+          "moves": "Hex · Sludge Bomb · Focus Blast · Toxic",
+          "ability": "Cursed Body",
+          "item": "Life Orb"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Fantina"
+    },
+    {
+      "id": "bdsp-byron-rematch",
+      "name": "Byron",
+      "location": "Canalave City Gym",
+      "category": "Postgame",
+      "phase": "Postgame — Gym rematches",
+      "sprite": "byron",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/gymrematch.shtml",
+      "note": "Daily after becoming Champion and obtaining the National Pokédex.",
+      "team": [
+        {
+          "id": 227,
+          "level": 69,
+          "moves": "Steel Wing · Stealth Rock · Iron Defense · Taunt",
+          "ability": "Sturdy",
+          "item": "Leftovers"
+        },
+        {
+          "id": 208,
+          "level": 69,
+          "moves": "Iron Tail · Earthquake · Ice Fang · Crunch",
+          "ability": "Sheer Force",
+          "item": "Life Orb"
+        },
+        {
+          "id": 462,
+          "level": 70,
+          "moves": "Thunderbolt · Flash Cannon · Light Screen · Magnet Rise",
+          "ability": "Analytic",
+          "item": "Focus Sash"
+        },
+        {
+          "id": 395,
+          "level": 70,
+          "moves": "Hydro Pump · Flash Cannon · Ice Beam · Roar",
+          "ability": "Torrent",
+          "item": "Expert Belt"
+        },
+        {
+          "id": 306,
+          "level": 71,
+          "moves": "Head Smash",
+          "ability": "Rock Head",
+          "item": "Choice Scarf"
+        },
+        {
+          "id": 411,
+          "level": 72,
+          "moves": "Heavy Slam · Metal Burst · Roar · Stealth Rock",
+          "ability": "Sturdy",
+          "item": "Lum Berry"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Byron"
+    },
+    {
+      "id": "bdsp-candice-rematch",
+      "name": "Candice",
+      "location": "Snowpoint City Gym",
+      "category": "Postgame",
+      "phase": "Postgame — Gym rematches",
+      "sprite": "candice",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/gymrematch.shtml",
+      "note": "Daily after becoming Champion and obtaining the National Pokédex.",
+      "team": [
+        {
+          "id": 460,
+          "level": 68,
+          "moves": "Wood Hammer · Ice Punch · Earthquake · Aurora Veil",
+          "ability": "Snow Warning",
+          "item": "Icy Rock"
+        },
+        {
+          "id": 124,
+          "level": 70,
+          "moves": "Blizzard · Focus Blast · Sweet Kiss · Lovely Kiss",
+          "ability": "Dry Skin",
+          "item": "Focus Sash"
+        },
+        {
+          "id": 473,
+          "level": 68,
+          "moves": "Ice Shard · Earthquake · Stone Edge · Double Team",
+          "ability": "Snow Cloak",
+          "item": "Expert Belt"
+        },
+        {
+          "id": 478,
+          "level": 70,
+          "moves": "Blizzard · Shadow Ball · Double Team · Aurora Veil",
+          "ability": "Snow Cloak",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 471,
+          "level": 70,
+          "moves": "Blizzard · Freeze-Dry · Baby-Doll Eyes · Double Team",
+          "ability": "Ice Body",
+          "item": "Leftovers"
+        },
+        {
+          "id": 461,
+          "level": 72,
+          "moves": "Ice Shard · Night Slash · Brick Break · X-Scissor",
+          "ability": "Pressure",
+          "item": "Life Orb"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Candice"
+    },
+    {
+      "id": "bdsp-volkner-rematch",
+      "name": "Volkner",
+      "location": "Sunyshore City Gym",
+      "category": "Postgame",
+      "phase": "Postgame — Gym rematches",
+      "sprite": "volkner",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/gymrematch.shtml",
+      "note": "Daily after becoming Champion and obtaining the National Pokédex.",
+      "team": [
+        {
+          "id": 279,
+          "level": 70,
+          "moves": "Hydro Pump · Hurricane · Ice Beam · U-turn",
+          "ability": "Drizzle",
+          "item": "Damp Rock"
+        },
+        {
+          "id": 26,
+          "level": 70,
+          "moves": "Thunder · Surf · Focus Blast · Volt Switch",
+          "ability": "Lightning Rod",
+          "item": "Choice Scarf"
+        },
+        {
+          "id": 405,
+          "level": 70,
+          "moves": "Ice Fang · Play Rough · Volt Switch · Electric Terrain",
+          "ability": "Intimidate",
+          "item": "Focus Sash"
+        },
+        {
+          "id": 171,
+          "level": 66,
+          "moves": "Thunder · Surf · Ice Beam · Volt Switch",
+          "ability": "Volt Absorb",
+          "item": "Expert Belt"
+        },
+        {
+          "id": 135,
+          "level": 68,
+          "moves": "Thunder · Reflect · Shadow Ball · Volt Switch",
+          "ability": "Quick Feet",
+          "item": "Toxic Orb"
+        },
+        {
+          "id": 466,
+          "level": 75,
+          "moves": "Thunder · Flamethrower · Cross Chop · Earthquake",
+          "ability": "Motor Drive",
+          "item": "Life Orb"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Volkner"
+    },
+    {
+      "id": "bdsp-aaron-rematch1",
+      "name": "Aaron",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Postgame — League rematch I",
+      "sprite": "aaron",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/elitefour.shtml",
+      "note": "After becoming Champion and obtaining the National Pokédex.",
+      "team": [
+        {
+          "id": 469,
+          "level": 65,
+          "moves": "Bug Buzz · Air Slash · Detect · Ancient Power",
+          "ability": "Speed Boost",
+          "item": "Wise Glasses"
+        },
+        {
+          "id": 212,
+          "level": 65,
+          "moves": "Bullet Punch · X-Scissor · Night Slash · Swords Dance",
+          "ability": "Technician",
+          "item": "Occa Berry"
+        },
+        {
+          "id": 416,
+          "level": 66,
+          "moves": "Power Gem · Attack Order · Aerial Ace · Defend Order",
+          "ability": "Unnerve",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 214,
+          "level": 67,
+          "moves": "Earthquake · Rock Slide · Facade · Close Combat",
+          "ability": "Guts",
+          "item": "Flame Orb"
+        },
+        {
+          "id": 452,
+          "level": 69,
+          "moves": "Cross Poison · Night Slash · Earthquake · X-Scissor",
+          "ability": "Sniper",
+          "item": "Scope Lens"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Aaron_(Elite_Four)"
+    },
+    {
+      "id": "bdsp-bertha-rematch1",
+      "name": "Bertha",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Postgame — League rematch I",
+      "sprite": "bertha",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/elitefour.shtml",
+      "note": "After becoming Champion and obtaining the National Pokédex.",
+      "team": [
+        {
+          "id": 340,
+          "level": 66,
+          "moves": "Earthquake · Ice Beam · Scald · Zen Headbutt",
+          "ability": "Hydration",
+          "item": "Rindo Berry"
+        },
+        {
+          "id": 472,
+          "level": 69,
+          "moves": "Earthquake · Thunder Fang · Guillotine · X-Scissor",
+          "ability": "Hyper Cutter",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 76,
+          "level": 68,
+          "moves": "Rock Polish · Heavy Slam · Earthquake · Stone Edge",
+          "ability": "Sturdy",
+          "item": "Soft Sand"
+        },
+        {
+          "id": 450,
+          "level": 68,
+          "moves": "Ice Fang · Earthquake · Crunch · Rest",
+          "ability": "Sand Stream",
+          "item": "Chesto Berry"
+        },
+        {
+          "id": 464,
+          "level": 71,
+          "moves": "Earthquake · Rock Wrecker · Megahorn · Thunder Fang",
+          "ability": "Solid Rock",
+          "item": "Muscle Band"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Bertha"
+    },
+    {
+      "id": "bdsp-flint-rematch1",
+      "name": "Flint",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Postgame — League rematch I",
+      "sprite": "flint",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/elitefour.shtml",
+      "note": "After becoming Champion and obtaining the National Pokédex.",
+      "team": [
+        {
+          "id": 229,
+          "level": 68,
+          "moves": "Flamethrower · Dark Pulse · Destiny Bond · Nasty Plot",
+          "ability": "Unnerve",
+          "item": "Wise Glasses"
+        },
+        {
+          "id": 136,
+          "level": 71,
+          "moves": "Flare Blitz · Flail · Will-O-Wisp · Quick Attack",
+          "ability": "Flash Fire",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 78,
+          "level": 69,
+          "moves": "Flare Blitz · Iron Tail · Poison Jab · Hypnosis",
+          "ability": "Flame Body",
+          "item": "Wide Lens"
+        },
+        {
+          "id": 392,
+          "level": 71,
+          "moves": "Fire Punch · Thunder Punch · Close Combat · Mach Punch",
+          "ability": "Iron Fist",
+          "item": "Focus Sash"
+        },
+        {
+          "id": 467,
+          "level": 73,
+          "moves": "Fire Blast · Thunderbolt · Focus Blast · Psychic",
+          "ability": "Flame Body",
+          "item": "Lum Berry"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Flint_(Elite_Four)"
+    },
+    {
+      "id": "bdsp-lucian-rematch1",
+      "name": "Lucian",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Postgame — League rematch I",
+      "sprite": "lucian",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/elitefour.shtml",
+      "note": "After becoming Champion and obtaining the National Pokédex.",
+      "team": [
+        {
+          "id": 122,
+          "level": 69,
+          "moves": "Light Screen · Reflect · Psychic · Dazzling Gleam",
+          "ability": "Filter",
+          "item": "Light Clay"
+        },
+        {
+          "id": 196,
+          "level": 71,
+          "moves": "Psychic · Dazzling Gleam · Shadow Ball · Light Screen",
+          "ability": "Magic Bounce",
+          "item": "Mental Herb"
+        },
+        {
+          "id": 437,
+          "level": 70,
+          "moves": "Gyro Ball · Earthquake · Payback · Rock Slide",
+          "ability": "Levitate",
+          "item": "Muscle Band"
+        },
+        {
+          "id": 65,
+          "level": 72,
+          "moves": "Nasty Plot · Psychic · Dazzling Gleam · Shock Wave",
+          "ability": "Magic Guard",
+          "item": "Life Orb"
+        },
+        {
+          "id": 475,
+          "level": 75,
+          "moves": "Close Combat · Psycho Cut · Poison Jab · Shadow Sneak",
+          "ability": "Justified",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Lucian"
+    },
+    {
+      "id": "bdsp-cynthia-rematch1",
+      "name": "Cynthia",
+      "location": "Pokémon League",
+      "category": "Champion",
+      "phase": "Postgame — League rematch I",
+      "sprite": "cynthia",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/elitefour.shtml",
+      "note": "After becoming Champion and obtaining the National Pokédex.",
+      "team": [
+        {
+          "id": 442,
+          "level": 74,
+          "moves": "Shadow Ball · Dark Pulse · Will-O-Wisp · Sucker Punch",
+          "ability": "Pressure",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 407,
+          "level": 74,
+          "moves": "Dazzling Gleam · Shadow Ball · Sludge Bomb · Energy Ball",
+          "ability": "Poison Point",
+          "item": "Expert Belt"
+        },
+        {
+          "id": 468,
+          "level": 76,
+          "moves": "Air Slash · Dazzling Gleam · Aura Sphere · Thunder Wave",
+          "ability": "Serene Grace",
+          "item": "Leftovers"
+        },
+        {
+          "id": 448,
+          "level": 76,
+          "moves": "Aura Sphere · Dragon Pulse · Flash Cannon · Psychic",
+          "ability": "Inner Focus",
+          "item": "Wise Glasses"
+        },
+        {
+          "id": 350,
+          "level": 74,
+          "moves": "Recover · Mirror Coat · Ice Beam · Scald",
+          "ability": "Marvel Scale",
+          "item": "Flame Orb"
+        },
+        {
+          "id": 445,
+          "level": 78,
+          "moves": "Dragon Claw · Earthquake · Swords Dance · Poison Jab",
+          "ability": "Rough Skin",
+          "item": "Yache Berry"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Cynthia"
+    },
+    {
+      "id": "bdsp-aaron-rematch2",
+      "name": "Aaron",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Postgame — League rematch II",
+      "sprite": "aaron",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/elitefour.shtml",
+      "note": "After defeating the first rematch League and catching Heatran.",
+      "team": [
+        {
+          "id": 469,
+          "level": 75,
+          "moves": "Bug Buzz · Air Slash · Detect · Ancient Power",
+          "ability": "Speed Boost",
+          "item": "Wise Glasses"
+        },
+        {
+          "id": 212,
+          "level": 75,
+          "moves": "Bullet Punch · X-Scissor · Night Slash · Swords Dance",
+          "ability": "Technician",
+          "item": "Occa Berry"
+        },
+        {
+          "id": 416,
+          "level": 77,
+          "moves": "Power Gem · Attack Order · Aerial Ace · Defend Order",
+          "ability": "Unnerve",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 214,
+          "level": 77,
+          "moves": "Earthquake · Rock Slide · Facade · Close Combat",
+          "ability": "Guts",
+          "item": "Flame Orb"
+        },
+        {
+          "id": 330,
+          "level": 75,
+          "moves": "Dragon Pulse · Earth Power · Boomburst · Bug Buzz",
+          "ability": "Levitate",
+          "item": "Wise Glasses"
+        },
+        {
+          "id": 452,
+          "level": 79,
+          "moves": "Cross Poison · Night Slash · Earthquake · X-Scissor",
+          "ability": "Sniper",
+          "item": "Scope Lens"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Aaron_(Elite_Four)"
+    },
+    {
+      "id": "bdsp-bertha-rematch2",
+      "name": "Bertha",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Postgame — League rematch II",
+      "sprite": "bertha",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/elitefour.shtml",
+      "note": "After defeating the first rematch League and catching Heatran.",
+      "team": [
+        {
+          "id": 340,
+          "level": 76,
+          "moves": "Earthquake · Ice Beam · Scald · Zen Headbutt",
+          "ability": "Hydration",
+          "item": "Rindo Berry"
+        },
+        {
+          "id": 472,
+          "level": 79,
+          "moves": "Earthquake · Thunder Fang · Guillotine · X-Scissor",
+          "ability": "Hyper Cutter",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 34,
+          "level": 78,
+          "moves": "Sludge Bomb · Earth Power · Thunderbolt · Ice Beam",
+          "ability": "Sheer Force",
+          "item": "Life Orb"
+        },
+        {
+          "id": 450,
+          "level": 78,
+          "moves": "Ice Fang · Earthquake · Crunch · Rest",
+          "ability": "Sand Stream",
+          "item": "Chesto Berry"
+        },
+        {
+          "id": 473,
+          "level": 78,
+          "moves": "Earthquake · Icicle Spear · Ice Shard · Double-Edge",
+          "ability": "Thick Fat",
+          "item": "Never-Melt Ice"
+        },
+        {
+          "id": 464,
+          "level": 81,
+          "moves": "Earthquake · Rock Wrecker · Megahorn · Thunder Fang",
+          "ability": "Solid Rock",
+          "item": "Muscle Band"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Bertha"
+    },
+    {
+      "id": "bdsp-flint-rematch2",
+      "name": "Flint",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Postgame — League rematch II",
+      "sprite": "flint",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/elitefour.shtml",
+      "note": "After defeating the first rematch League and catching Heatran.",
+      "team": [
+        {
+          "id": 38,
+          "level": 78,
+          "moves": "Flamethrower · Solar Beam · Hypnosis · Nasty Plot",
+          "ability": "Drought",
+          "item": "Heat Rock"
+        },
+        {
+          "id": 229,
+          "level": 78,
+          "moves": "Flamethrower · Dark Pulse · Destiny Bond · Nasty Plot",
+          "ability": "Unnerve",
+          "item": "Wise Glasses"
+        },
+        {
+          "id": 78,
+          "level": 79,
+          "moves": "Flare Blitz · Iron Tail · Poison Jab · Hypnosis",
+          "ability": "Flame Body",
+          "item": "Wide Lens"
+        },
+        {
+          "id": 392,
+          "level": 81,
+          "moves": "Fire Punch · Thunder Punch · Close Combat · Mach Punch",
+          "ability": "Iron Fist",
+          "item": "Focus Sash"
+        },
+        {
+          "id": 59,
+          "level": 81,
+          "moves": "Flare Blitz · Play Rough · Close Combat · Extreme Speed",
+          "ability": "Intimidate",
+          "item": "Shuca Berry"
+        },
+        {
+          "id": 467,
+          "level": 83,
+          "moves": "Fire Blast · Thunderbolt · Focus Blast · Psychic",
+          "ability": "Flame Body",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Flint_(Elite_Four)"
+    },
+    {
+      "id": "bdsp-lucian-rematch2",
+      "name": "Lucian",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "Postgame — League rematch II",
+      "sprite": "lucian",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/elitefour.shtml",
+      "note": "After defeating the first rematch League and catching Heatran.",
+      "team": [
+        {
+          "id": 122,
+          "level": 79,
+          "moves": "Light Screen · Reflect · Psychic · Dazzling Gleam",
+          "ability": "Filter",
+          "item": "Light Clay"
+        },
+        {
+          "id": 196,
+          "level": 81,
+          "moves": "Psychic · Dazzling Gleam · Shadow Ball · Light Screen",
+          "ability": "Magic Bounce",
+          "item": "Mental Herb"
+        },
+        {
+          "id": 437,
+          "level": 80,
+          "moves": "Gyro Ball · Earthquake · Payback · Rock Slide",
+          "ability": "Levitate",
+          "item": "Muscle Band"
+        },
+        {
+          "id": 65,
+          "level": 82,
+          "moves": "Nasty Plot · Psychic · Dazzling Gleam · Shock Wave",
+          "ability": "Magic Guard",
+          "item": "Life Orb"
+        },
+        {
+          "id": 80,
+          "level": 82,
+          "moves": "Scald · Psychic · Flamethrower · Slack Off",
+          "ability": "Regenerator",
+          "item": "Leftovers"
+        },
+        {
+          "id": 475,
+          "level": 85,
+          "moves": "Close Combat · Psycho Cut · Poison Jab · Shadow Sneak",
+          "ability": "Justified",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Lucian"
+    },
+    {
+      "id": "bdsp-cynthia-rematch2",
+      "name": "Cynthia",
+      "location": "Pokémon League",
+      "category": "Champion",
+      "phase": "Postgame — League rematch II",
+      "sprite": "cynthia",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/elitefour.shtml",
+      "note": "After defeating the first rematch League and catching Heatran.",
+      "team": [
+        {
+          "id": 442,
+          "level": 84,
+          "moves": "Shadow Ball · Dark Pulse · Will-O-Wisp · Sucker Punch",
+          "ability": "Pressure",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 474,
+          "level": 85,
+          "moves": "Hyper Beam · Shadow Ball · Ice Beam · Thunderbolt",
+          "ability": "Adaptability",
+          "item": "Expert Belt"
+        },
+        {
+          "id": 468,
+          "level": 86,
+          "moves": "Air Slash · Dazzling Gleam · Aura Sphere · Thunder Wave",
+          "ability": "Serene Grace",
+          "item": "Leftovers"
+        },
+        {
+          "id": 448,
+          "level": 86,
+          "moves": "Close Combat · Meteor Mash · Earthquake · Extreme Speed",
+          "ability": "Inner Focus",
+          "item": "Focus Sash"
+        },
+        {
+          "id": 350,
+          "level": 84,
+          "moves": "Recover · Mirror Coat · Ice Beam · Scald",
+          "ability": "Marvel Scale",
+          "item": "Flame Orb"
+        },
+        {
+          "id": 445,
+          "level": 88,
+          "moves": "Dragon Claw · Earthquake · Swords Dance · Poison Jab",
+          "ability": "Rough Skin",
+          "item": "Yache Berry"
+        }
+      ],
+      "abilitySource": "https://bulbapedia.bulbagarden.net/wiki/Cynthia"
+    },
+    {
+      "id": "bdsp-barry-rematch",
+      "name": "Barry",
+      "location": "Fight Area — Battle Park gate",
+      "category": "Postgame",
+      "phase": "Postgame — Rival rematches",
+      "sprite": "barry",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Barry_(game)",
+      "note": "Weekend battle after National Pokédex and Stark Mountain quest.",
+      "variants": {
+        "Piplup": [
+          {
+            "id": 398,
+            "level": 58,
+            "moves": "Close Combat · Pluck · Sunny Day · U-turn",
+            "ability": "Intimidate",
+            "item": "Focus Sash"
+          },
+          {
+            "id": 419,
+            "level": 59,
+            "moves": "Ice Fang · Crunch · Swift · Waterfall",
+            "ability": "Swift Swim",
+            "item": "Quick Claw"
+          },
+          {
+            "id": 214,
+            "level": 60,
+            "moves": "Megahorn · Swords Dance · Rock Slide · Close Combat",
+            "ability": "Swarm",
+            "item": "None"
+          },
+          {
+            "id": 78,
+            "level": 59,
+            "moves": "Smart Strike · Megahorn · Poison Jab · Flame Wheel",
+            "ability": "Flash Fire",
+            "item": "Expert Belt"
+          },
+          {
+            "id": 143,
+            "level": 60,
+            "moves": "Covet · Yawn · Crunch · High Horsepower",
+            "ability": "Thick Fat",
+            "item": "None"
+          },
+          {
+            "id": 389,
+            "level": 64,
+            "moves": "Earthquake · Wood Hammer · Roar · Stealth Rock",
+            "ability": "Overgrow",
+            "item": "Leftovers"
+          }
+        ],
+        "Turtwig": [
+          {
+            "id": 398,
+            "level": 58,
+            "moves": "Close Combat · Pluck · Steel Wing · U-turn",
+            "ability": "Intimidate",
+            "item": "Focus Sash"
+          },
+          {
+            "id": 419,
+            "level": 59,
+            "moves": "Ice Fang · Crunch · Swift · Waterfall",
+            "ability": "Swift Swim",
+            "item": "Quick Claw"
+          },
+          {
+            "id": 214,
+            "level": 60,
+            "moves": "Megahorn · Swords Dance · Rock Slide · Close Combat",
+            "ability": "Swarm",
+            "item": "None"
+          },
+          {
+            "id": 407,
+            "level": 59,
+            "moves": "Grassy Terrain · Giga Drain · Toxic · Sludge Bomb",
+            "ability": "Poison Point",
+            "item": "Black Sludge"
+          },
+          {
+            "id": 143,
+            "level": 60,
+            "moves": "Covet · Yawn · Crunch · Hammer Arm",
+            "ability": "Thick Fat",
+            "item": "None"
+          },
+          {
+            "id": 392,
+            "level": 64,
+            "moves": "Close Combat · Flare Blitz · U-turn · Shadow Claw",
+            "ability": "Blaze",
+            "item": "Expert Belt"
+          }
+        ],
+        "Chimchar": [
+          {
+            "id": 398,
+            "level": 58,
+            "moves": "Close Combat · Pluck · Rain Dance · U-turn",
+            "ability": "Intimidate",
+            "item": "Focus Sash"
+          },
+          {
+            "id": 407,
+            "level": 59,
+            "moves": "Sludge Bomb · Giga Drain · Stun Spore · Shadow Ball",
+            "ability": "Natural Cure",
+            "item": "Black Sludge"
+          },
+          {
+            "id": 214,
+            "level": 60,
+            "moves": "Megahorn · Swords Dance · Rock Slide · Close Combat",
+            "ability": "Swarm",
+            "item": "None"
+          },
+          {
+            "id": 78,
+            "level": 59,
+            "moves": "Smart Strike · Megahorn · Poison Jab · Flame Wheel",
+            "ability": "Flash Fire",
+            "item": "Expert Belt"
+          },
+          {
+            "id": 143,
+            "level": 60,
+            "moves": "Covet · Yawn · Crunch · High Horsepower",
+            "ability": "Thick Fat",
+            "item": "None"
+          },
+          {
+            "id": 395,
+            "level": 64,
+            "moves": "Charm · Grass Knot · Surf · Flash Cannon",
+            "ability": "Torrent",
+            "item": "Quick Claw"
+          }
+        ]
+      },
+      "detailSource": "https://www.serebii.net/brilliantdiamondshiningpearl/barry.shtml"
+    },
+    {
+      "id": "bdsp-barry-rematch-upgraded",
+      "name": "Barry",
+      "location": "Fight Area — Battle Park gate",
+      "category": "Postgame",
+      "phase": "Postgame — Rival rematches",
+      "sprite": "barry",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Barry_(game)",
+      "note": "Stronger weekend roster after 20 League wins.",
+      "variants": {
+        "Piplup": [
+          {
+            "id": 398,
+            "level": 68,
+            "moves": "Close Combat · Pluck · Sunny Day · U-turn",
+            "ability": "Intimidate",
+            "item": "Focus Sash"
+          },
+          {
+            "id": 419,
+            "level": 69,
+            "moves": "Ice Fang · Crunch · Swift · Waterfall",
+            "ability": "Swift Swim",
+            "item": "Quick Claw"
+          },
+          {
+            "id": 214,
+            "level": 70,
+            "moves": "Megahorn · Swords Dance · Rock Slide · Close Combat",
+            "ability": "Swarm",
+            "item": "None"
+          },
+          {
+            "id": 78,
+            "level": 69,
+            "moves": "Smart Strike · Megahorn · Poison Jab · Flare Blitz",
+            "ability": "Flash Fire",
+            "item": "Expert Belt"
+          },
+          {
+            "id": 143,
+            "level": 70,
+            "moves": "Covet · Yawn · Crunch · Hammer Arm",
+            "ability": "Thick Fat",
+            "item": "None"
+          },
+          {
+            "id": 389,
+            "level": 74,
+            "moves": "Earthquake · Wood Hammer · Roar · Stealth Rock",
+            "ability": "Overgrow",
+            "item": "Leftovers"
+          }
+        ],
+        "Turtwig": [
+          {
+            "id": 398,
+            "level": 68,
+            "moves": "Close Combat · Pluck · Steel Wing · U-turn",
+            "ability": "Intimidate",
+            "item": "Focus Sash"
+          },
+          {
+            "id": 419,
+            "level": 69,
+            "moves": "Ice Fang · Crunch · Swift · Waterfall",
+            "ability": "Swift Swim",
+            "item": "Quick Claw"
+          },
+          {
+            "id": 214,
+            "level": 70,
+            "moves": "Megahorn · Swords Dance · Rock Slide · Close Combat",
+            "ability": "Swarm",
+            "item": "None"
+          },
+          {
+            "id": 407,
+            "level": 69,
+            "moves": "Grassy Terrain · Giga Drain · Toxic · Sludge Bomb",
+            "ability": "Poison Point",
+            "item": "Black Sludge"
+          },
+          {
+            "id": 143,
+            "level": 70,
+            "moves": "Covet · Yawn · Crunch · Hammer Arm",
+            "ability": "Thick Fat",
+            "item": "None"
+          },
+          {
+            "id": 392,
+            "level": 74,
+            "moves": "Close Combat · Flare Blitz · U-turn · Shadow Claw",
+            "ability": "Blaze",
+            "item": "Expert Belt"
+          }
+        ],
+        "Chimchar": [
+          {
+            "id": 398,
+            "level": 68,
+            "moves": "Close Combat · Pluck · Rain Dance · U-turn",
+            "ability": "Intimidate",
+            "item": "Focus Sash"
+          },
+          {
+            "id": 407,
+            "level": 69,
+            "moves": "Sludge Bomb · Giga Drain · Stun Spore · Shadow Ball",
+            "ability": "Natural Cure",
+            "item": "Black Sludge"
+          },
+          {
+            "id": 214,
+            "level": 70,
+            "moves": "Megahorn · Swords Dance · Rock Slide · Close Combat",
+            "ability": "Swarm",
+            "item": "None"
+          },
+          {
+            "id": 78,
+            "level": 69,
+            "moves": "Smart Strike · Megahorn · Poison Jab · Flare Blitz",
+            "ability": "Flash Fire",
+            "item": "Expert Belt"
+          },
+          {
+            "id": 143,
+            "level": 70,
+            "moves": "Covet · Yawn · Crunch · Hammer Arm",
+            "ability": "Thick Fat",
+            "item": "None"
+          },
+          {
+            "id": 395,
+            "level": 74,
+            "moves": "Aqua Jet · Grass Knot · Surf · Flash Cannon",
+            "ability": "Torrent",
+            "item": "Quick Claw"
+          }
+        ]
+      },
+      "detailSource": "https://www.serebii.net/brilliantdiamondshiningpearl/barry.shtml"
+    },
+    {
+      "id": "bdsp-lucas-rematch",
+      "name": "Lucas",
+      "location": "Sandgem Town — Rowan’s lab",
+      "category": "Postgame",
+      "phase": "Postgame — Rival rematches",
+      "sprite": "lucas",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Lucas_(game)",
+      "note": "After National Pokédex; choose Professor Rowan’s assistant above.",
+      "bdAssistant": "Lucas",
+      "variants": {
+        "Chimchar": [
+          {
+            "id": 414,
+            "level": 58,
+            "moves": "Bug Buzz · Air Slash · Energy Ball · Quiver Dance",
+            "ability": "Tinted Lens",
+            "item": "Focus Sash"
+          },
+          {
+            "id": 350,
+            "level": 59,
+            "moves": "Scald · Substitute · Calm Mind · Recover",
+            "ability": "Marvel Scale",
+            "item": "Flame Orb"
+          },
+          {
+            "id": 475,
+            "level": 63,
+            "moves": "Psycho Cut · Close Combat · Stone Edge · Swords Dance",
+            "ability": "Justified",
+            "item": "Life Orb"
+          },
+          {
+            "id": 467,
+            "level": 59,
+            "moves": "Fire Blast · Thunderbolt · Focus Blast · Will-O-Wisp",
+            "ability": "Vital Spirit",
+            "item": "Expert Belt"
+          },
+          {
+            "id": 36,
+            "level": 60,
+            "moves": "Moonblast · Calm Mind · Moonlight · Minimize",
+            "ability": "Unaware",
+            "item": "Sitrus Berry"
+          },
+          {
+            "id": 389,
+            "level": 64,
+            "moves": "Earthquake · Synthesis · Leech Seed · Curse",
+            "ability": "Overgrow",
+            "item": "Leftovers"
+          }
+        ],
+        "Piplup": [
+          {
+            "id": 414,
+            "level": 58,
+            "moves": "Bug Buzz · Air Slash · Energy Ball · Quiver Dance",
+            "ability": "Tinted Lens",
+            "item": "Focus Sash"
+          },
+          {
+            "id": 465,
+            "level": 59,
+            "moves": "Power Whip · Earthquake · Rock Slide · Brick Break",
+            "ability": "Regenerator",
+            "item": "Lum Berry"
+          },
+          {
+            "id": 475,
+            "level": 63,
+            "moves": "Psycho Cut · Close Combat · Stone Edge · Swords Dance",
+            "ability": "Justified",
+            "item": "Life Orb"
+          },
+          {
+            "id": 350,
+            "level": 59,
+            "moves": "Scald · Substitute · Calm Mind · Recover",
+            "ability": "Marvel Scale",
+            "item": "Flame Orb"
+          },
+          {
+            "id": 36,
+            "level": 60,
+            "moves": "Moonblast · Calm Mind · Moonlight · Minimize",
+            "ability": "Unaware",
+            "item": "Sitrus Berry"
+          },
+          {
+            "id": 392,
+            "level": 64,
+            "moves": "Earthquake · Close Combat · Flare Blitz · Acrobatics",
+            "ability": "Blaze",
+            "item": "White Herb"
+          }
+        ],
+        "Turtwig": [
+          {
+            "id": 414,
+            "level": 58,
+            "moves": "Bug Buzz · Air Slash · Energy Ball · Quiver Dance",
+            "ability": "Tinted Lens",
+            "item": "Focus Sash"
+          },
+          {
+            "id": 467,
+            "level": 59,
+            "moves": "Fire Blast · Thunderbolt · Focus Blast · Will-O-Wisp",
+            "ability": "Vital Spirit",
+            "item": "Expert Belt"
+          },
+          {
+            "id": 475,
+            "level": 63,
+            "moves": "Psycho Cut · Close Combat · Stone Edge · Swords Dance",
+            "ability": "Justified",
+            "item": "Life Orb"
+          },
+          {
+            "id": 465,
+            "level": 59,
+            "moves": "Power Whip · Earthquake · Rock Slide · Brick Break",
+            "ability": "Regenerator",
+            "item": "Lum Berry"
+          },
+          {
+            "id": 36,
+            "level": 60,
+            "moves": "Moonblast · Calm Mind · Moonlight · Minimize",
+            "ability": "Unaware",
+            "item": "Sitrus Berry"
+          },
+          {
+            "id": 395,
+            "level": 64,
+            "moves": "Aqua Jet · Waterfall · Steel Wing · Earthquake",
+            "ability": "Torrent",
+            "item": "Choice Band"
+          }
+        ]
+      },
+      "detailSource": "https://www.serebii.net/brilliantdiamondshiningpearl/dawnlucas.shtml"
+    },
+    {
+      "id": "bdsp-lucas-rematch-upgraded",
+      "name": "Lucas",
+      "location": "Sandgem Town — Rowan’s lab",
+      "category": "Postgame",
+      "phase": "Postgame — Rival rematches",
+      "sprite": "lucas",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Lucas_(game)",
+      "note": "Stronger roster after ten further League victories.",
+      "bdAssistant": "Lucas",
+      "variants": {
+        "Chimchar": [
+          {
+            "id": 477,
+            "level": 68,
+            "moves": "Brick Break · Earthquake · Trick Room · Will-O-Wisp",
+            "ability": "Pressure",
+            "item": "Lum Berry"
+          },
+          {
+            "id": 136,
+            "level": 69,
+            "moves": "Flare Blitz · Facade · Iron Tail · Will-O-Wisp",
+            "ability": "Guts",
+            "item": "Toxic Orb"
+          },
+          {
+            "id": 409,
+            "level": 70,
+            "moves": "Head Smash · Earthquake · Iron Tail · Zen Headbutt",
+            "ability": "Mold Breaker",
+            "item": "Focus Sash"
+          },
+          {
+            "id": 479,
+            "level": 69,
+            "moves": "Hydro Pump · Thunderbolt · Volt Switch · Hex",
+            "ability": "Levitate",
+            "item": "Choice Specs",
+            "displayName": "Rotom (Wash)",
+            "spriteId": 10009
+          },
+          {
+            "id": 206,
+            "level": 70,
+            "moves": "Rock Slide · Roost · Coil · Glare",
+            "ability": "Serene Grace",
+            "item": "King's Rock"
+          },
+          {
+            "id": 389,
+            "level": 74,
+            "moves": "Earthquake · Synthesis · Leech Seed · Curse",
+            "ability": "Overgrow",
+            "item": "Leftovers"
+          }
+        ],
+        "Piplup": [
+          {
+            "id": 359,
+            "level": 68,
+            "moves": "Megahorn · Psycho Cut · Stone Edge · Night Slash",
+            "ability": "Super Luck",
+            "item": "Razor Claw"
+          },
+          {
+            "id": 141,
+            "level": 69,
+            "moves": "Rock Slide · Liquidation · Leech Life · Swords Dance",
+            "ability": "Weak Armor",
+            "item": "Focus Sash"
+          },
+          {
+            "id": 196,
+            "level": 70,
+            "moves": "Psychic · Psyshock · Grass Knot · Dazzling Gleam",
+            "ability": "Magic Bounce",
+            "item": "Life Orb"
+          },
+          {
+            "id": 479,
+            "level": 69,
+            "moves": "Leaf Storm · Thunderbolt · Volt Switch · Hex",
+            "ability": "Levitate",
+            "item": "Choice Specs",
+            "displayName": "Rotom (Mow)",
+            "spriteId": 10012
+          },
+          {
+            "id": 474,
+            "level": 70,
+            "moves": "Tri Attack · Hyper Beam · Thunder Wave · Dark Pulse",
+            "ability": "Adaptability",
+            "item": "Silk Scarf"
+          },
+          {
+            "id": 392,
+            "level": 74,
+            "moves": "Earthquake · Close Combat · Flare Blitz · Acrobatics",
+            "ability": "Blaze",
+            "item": "White Herb"
+          }
+        ],
+        "Turtwig": [
+          {
+            "id": 472,
+            "level": 68,
+            "moves": "Earthquake · Acrobatics · Fling · Roost",
+            "ability": "Poison Heal",
+            "item": "Toxic Orb"
+          },
+          {
+            "id": 346,
+            "level": 69,
+            "moves": "Giga Drain · Leech Seed · Ingrain · Stockpile",
+            "ability": "Storm Drain",
+            "item": "Big Root"
+          },
+          {
+            "id": 471,
+            "level": 70,
+            "moves": "Freeze-Dry · Blizzard · Hail · Water Pulse",
+            "ability": "Ice Body",
+            "item": "Leftovers"
+          },
+          {
+            "id": 479,
+            "level": 69,
+            "moves": "Overheat · Thunderbolt · Volt Switch · Hex",
+            "ability": "Levitate",
+            "item": "Choice Specs",
+            "displayName": "Rotom (Heat)",
+            "spriteId": 10008
+          },
+          {
+            "id": 128,
+            "level": 70,
+            "moves": "Hyper Beam · Blizzard · Fire Blast · Thunder",
+            "ability": "Intimidate",
+            "item": "Life Orb"
+          },
+          {
+            "id": 395,
+            "level": 74,
+            "moves": "Aqua Jet · Waterfall · Steel Wing · Earthquake",
+            "ability": "Torrent",
+            "item": "Choice Band"
+          }
+        ]
+      },
+      "detailSource": "https://www.serebii.net/brilliantdiamondshiningpearl/dawnlucas.shtml"
+    },
+    {
+      "id": "bdsp-dawn-rematch",
+      "name": "Dawn",
+      "location": "Sandgem Town — Rowan’s lab",
+      "category": "Postgame",
+      "phase": "Postgame — Rival rematches",
+      "sprite": "dawn",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Dawn_(game)",
+      "note": "After National Pokédex; choose Professor Rowan’s assistant above.",
+      "bdAssistant": "Dawn",
+      "variants": {
+        "Chimchar": [
+          {
+            "id": 413,
+            "level": 58,
+            "moves": "Gyro Ball · Sucker Punch · Metal Burst · Stealth Rock",
+            "ability": "Anticipation",
+            "item": "Leftovers",
+            "displayName": "Wormadam (Trash Cloak)",
+            "spriteId": 10005
+          },
+          {
+            "id": 467,
+            "level": 59,
+            "moves": "Fire Blast · Focus Blast · Thunderbolt · Will-O-Wisp",
+            "ability": "Vital Spirit",
+            "item": "Expert Belt"
+          },
+          {
+            "id": 478,
+            "level": 60,
+            "moves": "Hex · Frost Breath · Thunderbolt · Will-O-Wisp",
+            "ability": "Cursed Body",
+            "item": "Focus Sash"
+          },
+          {
+            "id": 350,
+            "level": 59,
+            "moves": "Hydro Pump · Ice Beam · Hyper Beam · Recover",
+            "ability": "Competitive",
+            "item": "Life Orb"
+          },
+          {
+            "id": 36,
+            "level": 60,
+            "moves": "Moonblast · Calm Mind · Moonlight · Minimize",
+            "ability": "Unaware",
+            "item": "Sitrus Berry"
+          },
+          {
+            "id": 389,
+            "level": 64,
+            "moves": "Wood Hammer · Earthquake · Stone Edge · Curse",
+            "ability": "Overgrow",
+            "item": "Yache Berry"
+          }
+        ],
+        "Piplup": [
+          {
+            "id": 413,
+            "level": 58,
+            "moves": "Bug Bite · Fissure · Earthquake · Double Team",
+            "ability": "Anticipation",
+            "item": "Leftovers",
+            "displayName": "Wormadam (Sandy Cloak)",
+            "spriteId": 10004
+          },
+          {
+            "id": 350,
+            "level": 59,
+            "moves": "Hydro Pump · Ice Beam · Hyper Beam · Recover",
+            "ability": "Competitive",
+            "item": "Life Orb"
+          },
+          {
+            "id": 478,
+            "level": 60,
+            "moves": "Hex · Frost Breath · Thunderbolt · Will-O-Wisp",
+            "ability": "Cursed Body",
+            "item": "Focus Sash"
+          },
+          {
+            "id": 465,
+            "level": 59,
+            "moves": "Energy Ball · Sludge Bomb · Focus Blast · Hyper Beam",
+            "ability": "Regenerator",
+            "item": "Choice Specs"
+          },
+          {
+            "id": 36,
+            "level": 60,
+            "moves": "Moonblast · Calm Mind · Moonlight · Minimize",
+            "ability": "Unaware",
+            "item": "Sitrus Berry"
+          },
+          {
+            "id": 392,
+            "level": 64,
+            "moves": "Flare Blitz · Close Combat · Earthquake · U-turn",
+            "ability": "Blaze",
+            "item": "Expert Belt"
+          }
+        ],
+        "Turtwig": [
+          {
+            "id": 413,
+            "level": 58,
+            "moves": "Leaf Storm · Bug Buzz · Psychic · Quiver Dance",
+            "ability": "Overcoat",
+            "item": "White Herb",
+            "displayName": "Wormadam (Plant Cloak)"
+          },
+          {
+            "id": 465,
+            "level": 59,
+            "moves": "Energy Ball · Sludge Bomb · Focus Blast · Hyper Beam",
+            "ability": "Regenerator",
+            "item": "Choice Specs"
+          },
+          {
+            "id": 478,
+            "level": 60,
+            "moves": "Hex · Frost Breath · Thunderbolt · Will-O-Wisp",
+            "ability": "Cursed Body",
+            "item": "Focus Sash"
+          },
+          {
+            "id": 467,
+            "level": 59,
+            "moves": "Fire Blast · Focus Blast · Thunderbolt · Will-O-Wisp",
+            "ability": "Vital Spirit",
+            "item": "Expert Belt"
+          },
+          {
+            "id": 36,
+            "level": 60,
+            "moves": "Moonblast · Calm Mind · Moonlight · Minimize",
+            "ability": "Unaware",
+            "item": "Sitrus Berry"
+          },
+          {
+            "id": 395,
+            "level": 64,
+            "moves": "Hydro Pump · Flash Cannon · Ice Beam · Grass Knot",
+            "ability": "Torrent",
+            "item": "Leftovers"
+          }
+        ]
+      },
+      "detailSource": "https://www.serebii.net/brilliantdiamondshiningpearl/dawnlucas.shtml"
+    },
+    {
+      "id": "bdsp-dawn-rematch-upgraded",
+      "name": "Dawn",
+      "location": "Sandgem Town — Rowan’s lab",
+      "category": "Postgame",
+      "phase": "Postgame — Rival rematches",
+      "sprite": "dawn",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Dawn_(game)",
+      "note": "Stronger roster after ten further League victories.",
+      "bdAssistant": "Dawn",
+      "variants": {
+        "Chimchar": [
+          {
+            "id": 169,
+            "level": 68,
+            "moves": "Cross Poison · U-turn · Super Fang · Tailwind",
+            "ability": "Inner Focus",
+            "item": "Sitrus Berry"
+          },
+          {
+            "id": 59,
+            "level": 69,
+            "moves": "Flare Blitz · Play Rough · Extreme Speed · Reversal",
+            "ability": "Intimidate",
+            "item": "Life Orb"
+          },
+          {
+            "id": 122,
+            "level": 70,
+            "moves": "Psychic · Power Whip · Reflect · Light Screen",
+            "ability": "Filter",
+            "item": "Leftovers"
+          },
+          {
+            "id": 9,
+            "level": 69,
+            "moves": "Hydro Pump · Ice Beam · Focus Blast · Shell Smash",
+            "ability": "Torrent",
+            "item": "Focus Sash"
+          },
+          {
+            "id": 463,
+            "level": 70,
+            "moves": "Focus Blast · Ice Beam · Fire Blast · Shadow Ball",
+            "ability": "Own Tempo",
+            "item": "Expert Belt"
+          },
+          {
+            "id": 389,
+            "level": 74,
+            "moves": "Wood Hammer · Earthquake · Stone Edge · Curse",
+            "ability": "Overgrow",
+            "item": "Yache Berry"
+          }
+        ],
+        "Piplup": [
+          {
+            "id": 430,
+            "level": 68,
+            "moves": "Sucker Punch · Night Slash · Taunt · Roost",
+            "ability": "Super Luck",
+            "item": "Scope Lens"
+          },
+          {
+            "id": 368,
+            "level": 69,
+            "moves": "Hydro Pump · Ice Beam · Baton Pass · Shell Smash",
+            "ability": "Swift Swim",
+            "item": "Wiki Berry"
+          },
+          {
+            "id": 478,
+            "level": 70,
+            "moves": "Hex · Frost Breath · Thunderbolt · Will-O-Wisp",
+            "ability": "Cursed Body",
+            "item": "Focus Sash"
+          },
+          {
+            "id": 254,
+            "level": 69,
+            "moves": "Leaf Blade · Earthquake · Leaf Storm · Brick Break",
+            "ability": "Unburden",
+            "item": "White Herb"
+          },
+          {
+            "id": 424,
+            "level": 70,
+            "moves": "Double Hit · Fake Out · Dual Chop · U-turn",
+            "ability": "Technician",
+            "item": "Life Orb"
+          },
+          {
+            "id": 392,
+            "level": 74,
+            "moves": "Flare Blitz · Close Combat · Earthquake · U-turn",
+            "ability": "Blaze",
+            "item": "Expert Belt"
+          }
+        ],
+        "Turtwig": [
+          {
+            "id": 468,
+            "level": 68,
+            "moves": "Dazzling Gleam · Air Slash · Aura Sphere · Thunder Wave",
+            "ability": "Serene Grace",
+            "item": "Lum Berry"
+          },
+          {
+            "id": 182,
+            "level": 69,
+            "moves": "Moonblast · Petal Dance · Toxic · Quiver Dance",
+            "ability": "Chlorophyll",
+            "item": "Persim Berry"
+          },
+          {
+            "id": 473,
+            "level": 70,
+            "moves": "Ice Shard · Earthquake · Stone Edge · Avalanche",
+            "ability": "Thick Fat",
+            "item": "Life Orb"
+          },
+          {
+            "id": 157,
+            "level": 69,
+            "moves": "Eruption",
+            "ability": "Flash Fire",
+            "item": "Choice Scarf"
+          },
+          {
+            "id": 428,
+            "level": 70,
+            "moves": "High Jump Kick · Thunder Wave · Sweet Kiss · Switcheroo",
+            "ability": "Klutz",
+            "item": "Lagging Tail"
+          },
+          {
+            "id": 395,
+            "level": 74,
+            "moves": "Hydro Pump · Flash Cannon · Ice Beam · Grass Knot",
+            "ability": "Torrent",
+            "item": "Leftovers"
+          }
+        ]
+      },
+      "detailSource": "https://www.serebii.net/brilliantdiamondshiningpearl/dawnlucas.shtml"
+    },
+    {
+      "id": "bdsp-distortion-giratina",
+      "name": "Giratina (Origin Forme)",
+      "location": "Ramanas Park — Distortion Room",
+      "category": "Special",
+      "phase": "Postgame — Special battles",
+      "sprite": "giratina(originforme)",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/ramanaspark.shtml",
+      "note": "Uncatchable battle after catching Giratina at Turnback Cave; use the Distortion Slate. Rewards Griseous Orb.",
+      "pokemonPortrait": 10007,
+      "storyBoss": true,
+      "team": [
+        {
+          "id": 487,
+          "level": 100,
+          "moves": "Dragon Claw · Earth Power · Shadow Force · Aura Sphere",
+          "ability": "Levitate",
+          "item": "None",
+          "displayName": "Giratina (Origin Forme)",
+          "spriteId": 10007
+        }
+      ]
+    },
+    {
+      "id": "bdsp-palmer-21",
+      "name": "Palmer",
+      "location": "Battle Tower — 21st single battle",
+      "category": "Facility",
+      "phase": "Battle Tower",
+      "sprite": "palmer",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/battletower/singles/palmer-singles21.shtml",
+      "note": "Normal Class singles, 21-win milestone.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 350,
+          "level": 50,
+          "moves": "Dragon Pulse · Hypnosis · Hydro Pump · Recover",
+          "ability": "Marvel Scale",
+          "item": "Salac Berry"
+        },
+        {
+          "id": 464,
+          "level": 50,
+          "moves": "Rock Wrecker · Ice Beam · Thunderbolt · Flamethrower",
+          "ability": "Solid Rock",
+          "item": "Expert Belt"
+        },
+        {
+          "id": 149,
+          "level": 50,
+          "moves": "Dragon Rush · Aqua Tail · Iron Tail · Stone Edge",
+          "ability": "Multiscale",
+          "item": "Wide Lens"
+        }
+      ]
+    },
+    {
+      "id": "bdsp-palmer-49",
+      "name": "Palmer",
+      "location": "Battle Tower — 49th single battle",
+      "category": "Facility",
+      "phase": "Battle Tower",
+      "sprite": "palmer",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/battletower/singles/palmer-singles49.shtml",
+      "note": "Normal Class singles, 49-win milestone.",
+      "facilityBoss": true,
+      "team": [
+        {
+          "id": 485,
+          "level": 50,
+          "moves": "Earth Power · Magma Storm · Dark Pulse · Flash Cannon",
+          "ability": "Flash Fire",
+          "item": "Bright Powder"
+        },
+        {
+          "id": 488,
+          "level": 50,
+          "moves": "Calm Mind · Moonlight · Stored Power · Substitute",
+          "ability": "Levitate",
+          "item": "Leftovers"
+        },
+        {
+          "id": 486,
+          "level": 50,
+          "moves": "Crush Grip · Ice Punch · Stone Edge · Protect",
+          "ability": "Slow Start",
+          "item": "Chople Berry"
+        }
+      ]
+    },
+    {
+      "id": "bdsp-battle-tower-masters",
+      "name": "Battle Tower — Master Class",
+      "location": "Battle Park",
+      "category": "Facility",
+      "phase": "Battle Tower",
+      "sprite": "battletower—masterclass",
+      "source": "https://www.serebii.net/brilliantdiamondshiningpearl/battletower.shtml",
+      "note": "Master Class uses multiple possible boss teams in Singles and Doubles, including Gym Leaders, partners, Team Galactic and Palmer. Open the reference for individual team pools.",
+      "referenceOnly": true,
+      "randomTeam": true,
+      "noPortrait": true
+    }
+  ]
+}

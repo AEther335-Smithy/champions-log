@@ -9282,6 +9282,610 @@
         "note": "Dynamax Adventure final boss; one capture per save. Ultra Beasts unlocked after three legendary clues and fourth clue.",
         "source": "https://www.serebii.net/swordshield/dynamaxadventures.shtml"
       }
+    ],
+    "23": [
+      {
+        "key": "sp-23-680d3666e07f",
+        "cat": "Gifted",
+        "ids": [
+          387,
+          390,
+          393
+        ],
+        "location": "Lake Verity",
+        "level": "5",
+        "note": "Choose one starter from Rowan’s briefcase.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/gift.shtml"
+      },
+      {
+        "key": "sp-23-018ce0f5c848",
+        "cat": "Mythical",
+        "ids": [
+          151
+        ],
+        "location": "Floaroma Town",
+        "level": "1",
+        "note": "Gift from elderly woman with Let’s Go Pikachu/Eevee save data.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/gift.shtml"
+      },
+      {
+        "key": "sp-23-c7c5f1a32978",
+        "cat": "Mythical",
+        "ids": [
+          385
+        ],
+        "location": "Floaroma Town",
+        "level": "5",
+        "note": "Gift from elderly man with Sword/Shield save data.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/gift.shtml"
+      },
+      {
+        "key": "sp-23-bc9dee998468",
+        "cat": "Gifted",
+        "ids": [
+          440
+        ],
+        "location": "Hearthome City",
+        "level": "1",
+        "note": "Egg from traveler at southeast gate.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/gift.shtml"
+      },
+      {
+        "key": "sp-23-24478a91536b",
+        "cat": "Gifted",
+        "ids": [
+          447
+        ],
+        "location": "Iron Island",
+        "level": "1",
+        "note": "Egg from Riley after helping him defeat Team Galactic.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/gift.shtml"
+      },
+      {
+        "key": "sp-23-cbc46a312415",
+        "cat": "Gifted",
+        "ids": [
+          133
+        ],
+        "location": "Hearthome City",
+        "level": "5",
+        "note": "Gift from Bebe after obtaining National Pokédex.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/gift.shtml"
+      },
+      {
+        "key": "sp-23-517f294670a2",
+        "cat": "Gifted",
+        "ids": [
+          138
+        ],
+        "location": "Oreburgh Mining Museum",
+        "level": "1",
+        "note": "Revive Helix Fossil from Grand Underground.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/gift.shtml"
+      },
+      {
+        "key": "sp-23-c050c29affc0",
+        "cat": "Gifted",
+        "ids": [
+          140
+        ],
+        "location": "Oreburgh Mining Museum",
+        "level": "1",
+        "note": "Revive Dome Fossil from Grand Underground.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/gift.shtml"
+      },
+      {
+        "key": "sp-23-3af2aaa4c1a3",
+        "cat": "Gifted",
+        "ids": [
+          142
+        ],
+        "location": "Oreburgh Mining Museum",
+        "level": "1",
+        "note": "Revive Old Amber from Grand Underground.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/gift.shtml"
+      },
+      {
+        "key": "sp-23-3e4246acb7a7",
+        "cat": "Gifted",
+        "ids": [
+          345
+        ],
+        "location": "Oreburgh Mining Museum",
+        "level": "1",
+        "note": "Revive Root Fossil from Grand Underground.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/gift.shtml"
+      },
+      {
+        "key": "sp-23-9cf06edfd748",
+        "cat": "Gifted",
+        "ids": [
+          347
+        ],
+        "location": "Oreburgh Mining Museum",
+        "level": "1",
+        "note": "Revive Claw Fossil from Grand Underground.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/gift.shtml"
+      },
+      {
+        "key": "sp-23-4139fcc2b76b",
+        "cat": "Gifted",
+        "ids": [
+          408
+        ],
+        "location": "Oreburgh Mining Museum",
+        "level": "1",
+        "note": "Revive Skull Fossil from Grand Underground.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/gift.shtml",
+        "versions": [
+          "brilliantdiamond"
+        ]
+      },
+      {
+        "key": "sp-23-53e067fbb6b2",
+        "cat": "Gifted",
+        "ids": [
+          410
+        ],
+        "location": "Oreburgh Mining Museum",
+        "level": "1",
+        "note": "Revive Armor Fossil from Grand Underground.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/gift.shtml",
+        "versions": [
+          "shiningpearl"
+        ]
+      },
+      {
+        "key": "sp-23-3dcff890bba3",
+        "cat": "Legendary",
+        "ids": [
+          483
+        ],
+        "location": "Spear Pillar",
+        "level": "47",
+        "note": "After defeating Cyrus; Brilliant Diamond only.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/legendary.shtml",
+        "versions": [
+          "brilliantdiamond"
+        ]
+      },
+      {
+        "key": "sp-23-0a8ca07c8c44",
+        "cat": "Legendary",
+        "ids": [
+          484
+        ],
+        "location": "Spear Pillar",
+        "level": "47",
+        "note": "After defeating Cyrus; Shining Pearl only.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/legendary.shtml",
+        "versions": [
+          "shiningpearl"
+        ]
+      },
+      {
+        "key": "sp-23-d82f1a78a16d",
+        "cat": "Legendary",
+        "ids": [
+          480
+        ],
+        "location": "Lake Acuity — Acuity Cavern",
+        "level": "50",
+        "note": "After Spear Pillar.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/legendary.shtml"
+      },
+      {
+        "key": "sp-23-124b026d2c65",
+        "cat": "Legendary",
+        "ids": [
+          481
+        ],
+        "location": "Lake Verity — Verity Cavern",
+        "level": "50",
+        "note": "Roaming across Sinnoh after greeting it; use Marking Map.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/legendary.shtml"
+      },
+      {
+        "key": "sp-23-02b255634a82",
+        "cat": "Legendary",
+        "ids": [
+          482
+        ],
+        "location": "Lake Valor — Valor Cavern",
+        "level": "50",
+        "note": "After Spear Pillar.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/legendary.shtml"
+      },
+      {
+        "key": "sp-23-f91d1f6f9a96",
+        "cat": "Legendary",
+        "ids": [
+          485
+        ],
+        "location": "Stark Mountain",
+        "level": "70",
+        "note": "Return after Buck replaces Magma Stone; National Pokédex.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/legendary.shtml"
+      },
+      {
+        "key": "sp-23-8a28136fd99e",
+        "cat": "Legendary",
+        "ids": [
+          486
+        ],
+        "location": "Snowpoint Temple",
+        "level": "70",
+        "note": "National Pokédex; bring Regirock, Regice and Registeel.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/legendary.shtml"
+      },
+      {
+        "key": "sp-23-153e2675005b",
+        "cat": "Legendary",
+        "ids": [
+          487
+        ],
+        "location": "Turnback Cave",
+        "level": "70",
+        "note": "National Pokédex; find three pillars before 30 rooms.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/legendary.shtml"
+      },
+      {
+        "key": "sp-23-8822bf619a80",
+        "cat": "Legendary",
+        "ids": [
+          488
+        ],
+        "location": "Fullmoon Island",
+        "level": "50",
+        "note": "Help sailor’s child after National Pokédex; roams Sinnoh.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/legendary.shtml"
+      },
+      {
+        "key": "sp-23-7c7c2a0162d1",
+        "cat": "Mythical",
+        "ids": [
+          492
+        ],
+        "location": "Flower Paradise",
+        "level": "30",
+        "note": "Requires Oak’s Letter; original distribution ended March 27, 2022.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/legendary.shtml",
+        "event": true
+      },
+      {
+        "key": "sp-23-5b49785d740e",
+        "cat": "Mythical",
+        "ids": [
+          491
+        ],
+        "location": "Newmoon Island",
+        "level": "50",
+        "note": "Requires Member Card; original distribution ended April 2022.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/legendary.shtml",
+        "event": true
+      },
+      {
+        "key": "sp-23-37466917dc1d",
+        "cat": "Mythical",
+        "ids": [
+          493
+        ],
+        "location": "Hall of Origin",
+        "level": "80",
+        "note": "Complete all main missions in Legends: Arceus on same Switch, enter Hall of Fame and obtain National Pokédex; Azure Flute in Twinleaf bedroom.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/legendary.shtml"
+      },
+      {
+        "key": "sp-23-29f8bb71888f",
+        "cat": "Static",
+        "ids": [
+          425
+        ],
+        "location": "Valley Windworks",
+        "level": "22",
+        "note": "Fridays after Team Galactic is defeated; not the same day Mars is defeated.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/interactable.shtml"
+      },
+      {
+        "key": "sp-23-0983b85e2c57",
+        "cat": "Static",
+        "ids": [
+          442
+        ],
+        "location": "Route 209 — Hallowed Tower",
+        "level": "25",
+        "note": "Insert Odd Keystone; speak to 32 different named Grand Underground NPCs.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/interactable.shtml"
+      },
+      {
+        "key": "sp-23-7fa008ffdd17",
+        "cat": "Static",
+        "ids": [
+          479
+        ],
+        "location": "Old Chateau — TV room",
+        "level": "15",
+        "note": "National Pokédex; interact at night.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/interactable.shtml"
+      },
+      {
+        "key": "sp-23-9cb6134fd175",
+        "cat": "Trade",
+        "ids": [
+          63
+        ],
+        "location": "Oreburgh City",
+        "level": "9",
+        "note": "Trade Machop.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/ingametrades.shtml"
+      },
+      {
+        "key": "sp-23-2d4f524d5b6a",
+        "cat": "Trade",
+        "ids": [
+          441
+        ],
+        "location": "Eterna City",
+        "level": "15",
+        "note": "Trade Buizel.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/ingametrades.shtml"
+      },
+      {
+        "key": "sp-23-58e7101aad1e",
+        "cat": "Trade",
+        "ids": [
+          93
+        ],
+        "location": "Snowpoint City",
+        "level": "33",
+        "note": "Trade Medicham (holds Everstone; will not evolve).",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/ingametrades.shtml"
+      },
+      {
+        "key": "sp-23-150633d3b8f9",
+        "cat": "Trade",
+        "ids": [
+          129
+        ],
+        "location": "Route 226",
+        "level": "45",
+        "note": "Trade Finneon.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/ingametrades.shtml"
+      },
+      {
+        "key": "sp-23-7bb8c5033b5b",
+        "cat": "Mythical",
+        "ids": [
+          490
+        ],
+        "location": "Mystery Gift",
+        "level": "1",
+        "note": "Egg distribution ended February 21, 2022; can hatch an already-claimed egg.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/List_of_event_Pokémon_distributions_(Brilliant_Diamond_and_Shining_Pearl)",
+        "event": true
+      },
+      {
+        "key": "sp-23-bc2ef80aa2c1",
+        "cat": "Mythical",
+        "ids": [
+          489
+        ],
+        "location": "Pokémon Nursery — Solaceon Town",
+        "level": "1",
+        "note": "Breed Manaphy or Phione with Ditto.",
+        "source": "https://bulbapedia.bulbagarden.net/wiki/Phione"
+      },
+      {
+        "key": "sp-23-a3a0eeeea3c8",
+        "cat": "Legendary",
+        "ids": [
+          377
+        ],
+        "location": "Ramanas Park — Discovery Room",
+        "level": "70",
+        "note": "National Pokédex; exchange Mysterious Shards for Discovery Slate. Use one slate per encounter. Available first.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/ramanaspark.shtml"
+      },
+      {
+        "key": "sp-23-7288258279af",
+        "cat": "Legendary",
+        "ids": [
+          378
+        ],
+        "location": "Ramanas Park — Discovery Room",
+        "level": "70",
+        "note": "National Pokédex; exchange Mysterious Shards for Discovery Slate. Use one slate per encounter. Available first.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/ramanaspark.shtml"
+      },
+      {
+        "key": "sp-23-3429d6df3889",
+        "cat": "Legendary",
+        "ids": [
+          379
+        ],
+        "location": "Ramanas Park — Discovery Room",
+        "level": "70",
+        "note": "National Pokédex; exchange Mysterious Shards for Discovery Slate. Use one slate per encounter. Available first.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/ramanaspark.shtml"
+      },
+      {
+        "key": "sp-23-8fa6e70ab9cf",
+        "cat": "Legendary",
+        "ids": [
+          243
+        ],
+        "location": "Ramanas Park — Johto Room",
+        "level": "70",
+        "note": "National Pokédex; exchange Mysterious Shards for Johto Slate. Use one slate per encounter. Catch the three Regis first.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/ramanaspark.shtml",
+        "versions": [
+          "brilliantdiamond"
+        ]
+      },
+      {
+        "key": "sp-23-2517545c2931",
+        "cat": "Legendary",
+        "ids": [
+          244
+        ],
+        "location": "Ramanas Park — Johto Room",
+        "level": "70",
+        "note": "National Pokédex; exchange Mysterious Shards for Johto Slate. Use one slate per encounter. Catch the three Regis first.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/ramanaspark.shtml",
+        "versions": [
+          "brilliantdiamond"
+        ]
+      },
+      {
+        "key": "sp-23-1cdc83b8d80c",
+        "cat": "Legendary",
+        "ids": [
+          245
+        ],
+        "location": "Ramanas Park — Johto Room",
+        "level": "70",
+        "note": "National Pokédex; exchange Mysterious Shards for Johto Slate. Use one slate per encounter. Catch the three Regis first.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/ramanaspark.shtml",
+        "versions": [
+          "brilliantdiamond"
+        ]
+      },
+      {
+        "key": "sp-23-244daefe9e3f",
+        "cat": "Legendary",
+        "ids": [
+          144
+        ],
+        "location": "Ramanas Park — Kanto Room",
+        "level": "70",
+        "note": "National Pokédex; exchange Mysterious Shards for Kanto Slate. Use one slate per encounter. Catch the three Regis first.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/ramanaspark.shtml",
+        "versions": [
+          "shiningpearl"
+        ]
+      },
+      {
+        "key": "sp-23-d01cabc5fb90",
+        "cat": "Legendary",
+        "ids": [
+          145
+        ],
+        "location": "Ramanas Park — Kanto Room",
+        "level": "70",
+        "note": "National Pokédex; exchange Mysterious Shards for Kanto Slate. Use one slate per encounter. Catch the three Regis first.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/ramanaspark.shtml",
+        "versions": [
+          "shiningpearl"
+        ]
+      },
+      {
+        "key": "sp-23-719019fc20a4",
+        "cat": "Legendary",
+        "ids": [
+          146
+        ],
+        "location": "Ramanas Park — Kanto Room",
+        "level": "70",
+        "note": "National Pokédex; exchange Mysterious Shards for Kanto Slate. Use one slate per encounter. Catch the three Regis first.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/ramanaspark.shtml",
+        "versions": [
+          "shiningpearl"
+        ]
+      },
+      {
+        "key": "sp-23-1f9151c4113c",
+        "cat": "Legendary",
+        "ids": [
+          380
+        ],
+        "location": "Ramanas Park — Soul Room",
+        "level": "70",
+        "note": "National Pokédex; exchange Mysterious Shards for Soul Slate. Use one slate per encounter. Catch the three Regis first.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/ramanaspark.shtml"
+      },
+      {
+        "key": "sp-23-362cdb2a6be8",
+        "cat": "Legendary",
+        "ids": [
+          381
+        ],
+        "location": "Ramanas Park — Soul Room",
+        "level": "70",
+        "note": "National Pokédex; exchange Mysterious Shards for Soul Slate. Use one slate per encounter. Catch the three Regis first.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/ramanaspark.shtml"
+      },
+      {
+        "key": "sp-23-bb26726fcd90",
+        "cat": "Legendary",
+        "ids": [
+          250
+        ],
+        "location": "Ramanas Park — Rainbow Room",
+        "level": "70",
+        "note": "National Pokédex; exchange Mysterious Shards for Rainbow Slate. Use one slate per encounter. Catch Johto trio and both Latias and Latios first.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/ramanaspark.shtml",
+        "versions": [
+          "brilliantdiamond"
+        ]
+      },
+      {
+        "key": "sp-23-26ff83d9e03a",
+        "cat": "Legendary",
+        "ids": [
+          249
+        ],
+        "location": "Ramanas Park — Squall Room",
+        "level": "70",
+        "note": "National Pokédex; exchange Mysterious Shards for Squall Slate. Use one slate per encounter. Catch Kanto trio first.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/ramanaspark.shtml",
+        "versions": [
+          "shiningpearl"
+        ]
+      },
+      {
+        "key": "sp-23-f5ae6fae3b5c",
+        "cat": "Legendary",
+        "ids": [
+          382
+        ],
+        "location": "Ramanas Park — Oceanic Room",
+        "level": "70",
+        "note": "National Pokédex; exchange Mysterious Shards for Oceanic Slate. Use one slate per encounter. Catch version-exclusive legendary trio first.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/ramanaspark.shtml"
+      },
+      {
+        "key": "sp-23-6d144343205b",
+        "cat": "Legendary",
+        "ids": [
+          383
+        ],
+        "location": "Ramanas Park — Tectonic Room",
+        "level": "70",
+        "note": "National Pokédex; exchange Mysterious Shards for Tectonic Slate. Use one slate per encounter. Catch version-exclusive legendary trio first.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/ramanaspark.shtml"
+      },
+      {
+        "key": "sp-23-b60de051b90e",
+        "cat": "Legendary",
+        "ids": [
+          384
+        ],
+        "location": "Ramanas Park — Stratospheric Room",
+        "level": "70",
+        "note": "National Pokédex; exchange Mysterious Shards for Stratospheric Slate. Use one slate per encounter. Catch version-exclusive legendary trio first.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/ramanaspark.shtml"
+      },
+      {
+        "key": "sp-23-e0b27beefd93",
+        "cat": "Legendary",
+        "ids": [
+          150
+        ],
+        "location": "Ramanas Park — Genome Room",
+        "level": "70",
+        "note": "National Pokédex; exchange Mysterious Shards for Genome Slate. Use one slate per encounter. Catch version-exclusive legendary trio first.",
+        "source": "https://www.serebii.net/brilliantdiamondshiningpearl/ramanaspark.shtml"
+      }
     ]
   }
 }
