@@ -1,4 +1,4 @@
-const CACHE = 'champions-log-pwa-2.8.58';
+const CACHE = 'champions-log-pwa-2.8.59';
 const PAGE = new URL('./champions-log-preview.html', self.location).href;
 const PRIVACY = new URL('./privacy-policy.html', self.location).href;
 const TERMS = new URL('./terms-of-use.html', self.location).href;
