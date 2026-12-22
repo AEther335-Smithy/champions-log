@@ -1,4 +1,4 @@
-const CACHE = 'champions-log-pwa-2.8.56';
+const CACHE = 'champions-log-pwa-2.8.57';
 const PAGE = new URL('./champions-log-preview.html', self.location).href;
 const PRIVACY = new URL('./privacy-policy.html', self.location).href;
 const LIB = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2';
