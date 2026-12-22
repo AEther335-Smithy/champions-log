@@ -1,15 +1,16 @@
-const CACHE = 'champions-log-pwa-2.8.59';
+const CACHE = 'champions-log-pwa-2.8.60';
 const PAGE = new URL('./champions-log-preview.html', self.location).href;
 const PRIVACY = new URL('./privacy-policy.html', self.location).href;
 const TERMS = new URL('./terms-of-use.html', self.location).href;
+const SUPPORT = new URL('./support.html', self.location).href;
 const LIB = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2';
-const assets = ['./privacy-policy.html','./terms-of-use.html','./held-items.json','./battle-data-za.json','./battle-data-sv.json','./battle-data-pla.json','./battle-data-bdsp.json','./battle-data-swsh.json','./battle-data-lgpe.json','./battle-data-usum.json','./battle-data-sm.json','./battle-data-oras.json','./move-locations.json','./special-encounters.json','./battle-data-xy.json','./battle-data-bw2.json','./battle-data-bw.json','./battle-data-pt.json','./battle-data-dp.json','./battle-data-frlg.json','./battle-data-emerald.json','./battle-data-rs.json','./battle-data-gs.json','./battle-data-crystal.json','./battle-data-hgss.json','./battle-data-rb.json','./battle-data-yellow.json','./champions-log-preview.html','./champions-log.webmanifest','./champions-icon-192.png','./champions-icon-512.png','./champions-logo.png','./champions-favicon.png'];
+const assets = ['./privacy-policy.html','./terms-of-use.html','./support.html','./held-items.json','./battle-data-za.json','./battle-data-sv.json','./battle-data-pla.json','./battle-data-bdsp.json','./battle-data-swsh.json','./battle-data-lgpe.json','./battle-data-usum.json','./battle-data-sm.json','./battle-data-oras.json','./move-locations.json','./special-encounters.json','./battle-data-xy.json','./battle-data-bw2.json','./battle-data-bw.json','./battle-data-pt.json','./battle-data-dp.json','./battle-data-frlg.json','./battle-data-emerald.json','./battle-data-rs.json','./battle-data-gs.json','./battle-data-crystal.json','./battle-data-hgss.json','./battle-data-rb.json','./battle-data-yellow.json','./champions-log-preview.html','./champions-log.webmanifest','./champions-icon-192.png','./champions-icon-512.png','./champions-logo.png','./champions-favicon.png'];
 self.addEventListener('install', event => {event.waitUntil((async()=>{const c=await caches.open(CACHE);await c.add(new Request(PAGE,{cache:'reload'}));await Promise.allSettled(assets.filter(a=>!a.endsWith('champions-log-preview.html')).map(a=>c.add(new Request(a,{cache:'reload'}))));try{await c.add(new Request(LIB,{mode:'cors',credentials:'omit',cache:'reload'}));}catch{}await self.skipWaiting();})());});
 self.addEventListener('activate', event => {event.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith('champions-log-pwa-')&&k!==CACHE)await caches.delete(k);await self.clients.claim();})());});
 self.addEventListener('fetch', event => {
  const r=event.request,u=new URL(r.url);if(r.method!=='GET')return;
  // Cache the public privacy page without query strings; never cache auth or API responses.
- if(r.mode==='navigate'&&(u.href===PRIVACY||u.href===TERMS)){
+ if(r.mode==='navigate'&&(u.href===PRIVACY||u.href===TERMS||u.href===SUPPORT)){
   event.respondWith((async()=>{const c=await caches.open(CACHE);try{const response=await fetch(r,{cache:'no-cache'});if(response.ok&&!response.redirected)try{await c.put(u.href,response.clone());}catch{}return response;}catch{return await c.match(u.href)||Response.error();}})());return;
  }
  // Only intercept this preview page. Never cache authentication, API responses or recovery URLs.
